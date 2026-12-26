@@ -71,11 +71,17 @@ describe("validateData", () => {
     expect(validateData(dir, TODAY).errors.join()).toContain("used more than once");
   });
 
-  it("checks trades once the trade list exists", () => {
-    mkdirSync(path.join(dir, "reference"));
-    writeFileSync(path.join(dir, "reference/trades.json"), '{"welding":{}}');
+  it("rejects a trade that isn't on the list", () => {
+    edit(PUBLISHED, (p) => (p.trades = ["plumbing", "juggling"]));
     expect(validateData(dir, TODAY).errors).toEqual([
-      `${PUBLISHED}: trade "electrical" isn't in reference/trades.json`,
+      `${PUBLISHED}: trade "juggling" isn't in reference/trades.json`,
+    ]);
+  });
+
+  it("reports missing reference files", () => {
+    expect(validateData(dir, TODAY, path.join(dir, "missing")).errors).toEqual([
+      "reference/trades.json: file is missing",
+      "reference/occupations.json: file is missing",
     ]);
   });
 

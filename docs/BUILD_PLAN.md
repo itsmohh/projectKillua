@@ -27,7 +27,7 @@ A free website where people aged 14–21 find their next step after high school:
 |---|---|---|---|
 | 1 | **CareerOneStop Web API** (US DOL) | WIOA-eligible training programs and providers (includes NJ ETPL), youth programs (ages 14–24), apprenticeship offices, occupation wages and outlook | Free API; owner requests a key |
 | 1 | **College Scorecard API** (US Dept. of Education) | Schools and field-of-study data by CIP code and credential level (earnings, debt). No program-level cost. | Free api.data.gov key |
-| 1 | **BLS OEWS** | NJ and metro-area wages by SOC occupation code | Annual flat files, no key needed |
+| 1 | **BLS OEWS** | NJ and metro-area wages by SOC occupation code | BLS public API, no key needed. It carries the same figures as the annual files. Statewide only for now. |
 | 1 | **NJ Training Explorer / ETPL** | NJ-approved programs, costs and outcome report cards | Its open-source code is at github.com/newjersey/d4ad. Check whether program and provider CSVs are published; otherwise use it as a web source. The owner can also email TrainingEvaluationUnit@dol.nj.gov to request a data export. |
 | 1 | **apprenticeship.gov** | Registered apprenticeship data and program finder | Public data pages and downloads |
 | 2 | **Provider official websites** | Deadlines, start dates, schedules, age and eligibility details, how to apply | Fetched pages, plus AI extraction with verified excerpts |
@@ -35,7 +35,7 @@ A free website where people aged 14–21 find their next step after high school:
 
 Never use forums, review sites, SEO directories or "best trade schools" lists.
 
-**Fetching etiquette:** identify our crawler with a clear User-Agent and contact URL, respect `robots.txt`, keep it to 1 request per second per domain, use conditional requests (`If-None-Match` / `If-Modified-Since`), and cache responses within a run.
+**Fetching etiquette:** identify our crawler with a clear User-Agent and contact URL (the `/how-we-verify` page on the live site, never personal details), respect `robots.txt`, keep it to 1 request per second per domain, use conditional requests (`If-None-Match` / `If-Modified-Since`), and cache responses within a run.
 
 ---
 
@@ -90,7 +90,8 @@ A new year means adding a new offering, not rewriting the program.
 `{ url, sourceType: "api" | "dataset" | "webpage", retrievedAt, supports: string[] (field paths), excerpt (≤25 words; required for webpage sources), apiRecordId? }`
 
 ### Validation (`npm run validate:data`)
-- Every file matches its schema, slugs are unique, and every `providerSlug` exists.
+- Every file matches its schema, slugs are unique, every `providerSlug` exists, and every trade is in `reference/trades.json`.
+- `reference/occupations.json` covers exactly the jobs in `reference/trades.json`.
 - A `published` program has: title, provider, category, summary, location.format, cost.type, howToApply.url, at least one source, and lastVerified.
 - Every non-null factual field appears in some source's `supports` list.
 - Time-based checks are **warnings** here, so an out-of-date listing never blocks an unrelated PR: an offering still marked open or upcoming after its deadline, and `lastVerified` older than 30 days.
@@ -121,7 +122,7 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 **A. Ingest (scripts, no AI)**: `scripts/ingest/*.ts`
 - `careeronestop.ts`: NJ training programs and providers filtered to our trade CIP and SOC codes, plus NJ youth programs → `data/candidates/careeronestop/`
 - `scorecard.ts`: NJ institutions and fields of study for our CIP codes → `data/candidates/scorecard/`
-- `bls-oews.ts`: NJ wages for our SOC codes → `data/reference/occupations.json`
+- `bls-oews.ts` (`npm run ingest:bls`): NJ wages for our SOC codes → `data/reference/occupations.json`. One request covers 5 jobs (25 series), so a sixth means splitting it.
 - Each record is normalized to a common candidate shape with automatic provenance (`sourceType: "api"`, the record ID, and the retrieval date).
 - Dedupe and match against existing providers and programs using `externalIds`, then a normalized name plus city.
 
@@ -199,12 +200,12 @@ Each run:
 ### Phase 2: Data pipeline (before adding listings in bulk)
 4. `reference/trades.json` (electrical, HVAC, plumbing, carpentry, welding, mapped to SOC and CIP codes) and the BLS OEWS ingest
 5. CareerOneStop and College Scorecard ingest → candidates, with dedupe and matching. *(Needs the owner's API keys; see the setup checklist.)*
-6. Enrichment procedure and `scripts/verify.ts`, with tests that prove a made-up excerpt fails
+6. Enrichment procedure and `scripts/verify.ts`, with tests that prove a made-up excerpt fails. Includes a short first version of `/how-we-verify` that explains our crawler, because its User-Agent links there and the page must be live before we fetch any provider website
 7. **First 30 NJ trade programs**, built through the pipeline, prioritizing Essex and nearby counties, free and paid-to-learn options, and ages 16–21
 8. **15 NJ pre-college programs**
 
 ### Phase 3: Trust and feedback
-9. Last-verified badges, source lists, and the `/how-we-verify` page
+9. Last-verified badges, source lists, and the full `/how-we-verify` page
 10. The `error_reports` migration and the `/report` form (honeypot field, length limits)
 11. Cookieless Vercel Web Analytics that records only page paths, plus "How to apply" click events by program category. Query parameters are never recorded (see `CLAUDE.md`), with a test that proves they're removed
 

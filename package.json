@@ -9,7 +9,8 @@
     "lint": "eslint",
     "test": "vitest run",
     "validate:data": "tsx scripts/validate-data.ts",
-    "health": "tsx scripts/health.ts"
+    "health": "tsx scripts/health.ts",
+    "ingest:bls": "tsx scripts/ingest/bls-oews.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

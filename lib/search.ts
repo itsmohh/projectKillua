@@ -1,3 +1,4 @@
+import type { Trades } from "./data/reference";
 import type { Program, Provider } from "./data/schema";
 import {
   CATEGORIES,
@@ -18,8 +19,9 @@ const DEADLINE_DAYS = 30;
 /** One entry in /search-index.json: only what the cards and filters need. */
 export type ProgramSummary = Pick<
   Program,
-  "slug" | "title" | "summary" | "category" | "trades"
+  "slug" | "title" | "summary" | "category"
 > & {
+  trades: { key: string; name: string }[];
   provider: string | null;
   cost: Program["cost"]["type"];
   format: Program["location"]["format"];
@@ -37,14 +39,15 @@ export type ProgramSummary = Pick<
 export function summarize(
   program: Program,
   provider: Provider | null,
+  trades: Trades,
 ): ProgramSummary {
-  const { slug, title, summary, category, trades, eligibility } = program;
+  const { slug, title, summary, category, eligibility } = program;
   return {
     slug,
     title,
     summary,
     category,
-    trades,
+    trades: program.trades.map((key) => ({ key, name: trades[key].name })),
     provider: provider?.name ?? null,
     cost: program.cost.type,
     format: program.location.format,
@@ -78,36 +81,31 @@ export function filterOptions(programs: ProgramSummary[]): FilterOptions {
     (Object.keys(labels) as K[])
       .filter((value) => used.includes(value))
       .map((value) => ({ value, label: labels[value] }));
-  const sorted = (values: (string | null)[], label = (value: string) => value) =>
-    [...new Set(values.filter((value) => value !== null))]
-      .sort()
-      .map((value) => ({ value, label: label(value) }));
+  const counties = new Set(
+    programs.map((p) => p.county).filter((county) => county !== null),
+  );
+  const trades = new Map(
+    programs.flatMap((p) => p.trades).map(({ key, name }) => [key, name]),
+  );
 
   return {
     path: labeled(
       mapValues(CATEGORIES, ({ label }) => label),
       programs.map((p) => p.category),
     ),
-    trade: sorted(
-      programs.flatMap((p) => p.trades),
-      tradeLabel,
-    ),
+    trade: [...trades]
+      .map(([value, label]) => ({ value, label }))
+      .sort((a, b) => a.label.localeCompare(b.label)),
     cost: labeled(
       COST_LABELS,
       programs.map((p) => p.cost),
     ),
-    county: sorted(programs.map((p) => p.county)),
+    county: [...counties].sort().map((county) => ({ value: county, label: county })),
     format: labeled(
       FORMAT_LABELS,
       programs.map((p) => p.format),
     ),
   };
-}
-
-/** Trade names come from reference/trades.json once it exists (step 4). */
-function tradeLabel(trade: string) {
-  const words = trade.replaceAll("-", " ");
-  return words.charAt(0).toUpperCase() + words.slice(1);
 }
 
 function mapValues<K extends string, A, B>(
@@ -194,7 +192,7 @@ export function searchPrograms(
   return programs.filter((program) => {
     const { path, trade, cost, county, format, deadline } = filters;
     if (path && program.category !== path) return false;
-    if (trade && !program.trades.includes(trade)) return false;
+    if (trade && !program.trades.some(({ key }) => key === trade)) return false;
     if (cost && program.cost !== cost) return false;
     if (county && program.county !== county) return false;
     if (format && program.format !== format) return false;
@@ -221,7 +219,7 @@ function searchText(program: ProgramSummary) {
       program.provider,
       program.summary,
       program.category && CATEGORIES[program.category].label,
-      ...program.trades.map(tradeLabel),
+      ...program.trades.map(({ name }) => name),
       program.location,
       program.county && `${program.county} County`,
     ]
