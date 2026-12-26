@@ -4,8 +4,9 @@ Coming soon. Built with [Next.js](https://nextjs.org) (App Router), TypeScript a
 
 ## Prerequisites
 
-- Node.js 20.19+, 22.13+, or 24+
+- Node.js 22.13+ or 24+
 - npm
+- A [Supabase](https://supabase.com) project
 
 ## Setup
 
@@ -13,10 +14,19 @@ Coming soon. Built with [Next.js](https://nextjs.org) (App Router), TypeScript a
 git clone https://github.com/itsmohh/projectKillua.git
 cd projectKillua
 npm install
-npm run dev
+cp .env.example .env.local
 ```
 
-Then open [http://localhost:3000](http://localhost:3000). No environment variables are needed.
+Fill in `.env.local` with the values from your Supabase project's API settings:
+
+- `NEXT_PUBLIC_SUPABASE_URL`: the project URL
+- `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`: the publishable key (starts with `sb_publishable_`)
+
+Then start the app and open [http://localhost:3000](http://localhost:3000):
+
+```bash
+npm run dev
+```
 
 ## Scripts
 
@@ -27,8 +37,20 @@ Then open [http://localhost:3000](http://localhost:3000). No environment variabl
 | `npm start`     | Serve the production build (run the build first)  |
 | `npm run lint`  | Run ESLint                                        |
 
+## Supabase
+
+- In Client Components, use `createClient()` from `@/lib/supabase/client`.
+- In Server Components, Server Actions and Route Handlers, use `await createClient()` from `@/lib/supabase/server`. In a Server Component, render it inside `<Suspense>`, because it reads cookies.
+
+Rules:
+
+- Never use a Supabase secret key (`sb_secret_...` or the legacy `service_role` key) in browser code or in any `NEXT_PUBLIC_` variable. Secret keys bypass Row Level Security.
+- Every table must have Row Level Security turned on, in the same migration that creates it. See [supabase/README.md](supabase/README.md).
+
 ## Project structure
 
 - `app/page.tsx`: home page
 - `app/layout.tsx`: root layout, fonts and page metadata
 - `app/globals.css`: Tailwind import and theme colors
+- `lib/supabase/`: Supabase browser and server clients
+- `supabase/`: Supabase CLI config and database migrations
