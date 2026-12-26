@@ -1,0 +1,36 @@
+{
+  "slug": "montclair-state-university",
+  "name": "Montclair State University",
+  "type": "university",
+  "website": "https://www.montclair.edu/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Montclair",
+  "externalIds": {
+    "ipedsUnitId": "185590"
+  },
+  "sources": [
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Montclair State University"
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "1 Normal Ave Montclair, NJ 07043"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

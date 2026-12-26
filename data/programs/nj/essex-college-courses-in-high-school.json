@@ -1,0 +1,121 @@
+{
+  "slug": "essex-college-courses-in-high-school",
+  "status": "published",
+  "sponsored": false,
+  "title": "College Courses for High School Students",
+  "providerSlug": "essex-county-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take real college classes at Essex County College while you are still in high school, for $60 a credit.",
+  "description": "You join regular college classes in the fall, spring or summer and earn credits you may be able to use at other colleges. Classes are in Newark, in West Caldwell or online. You may have to take a placement test.",
+  "location": {
+    "format": "hybrid",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07102"
+  },
+  "eligibility": {
+    "minAge": 15,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "At least halfway through 10th grade",
+      "A parent or guardian and your school counselor have to sign the form"
+    ]
+  },
+  "cost": {
+    "type": "low_cost",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$60 per credit if you live in Essex County. Textbooks cost extra."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.essex.edu/pre-college-readiness/",
+    "steps": [
+      "Pick your classes with your school counselor.",
+      "Fill out the application and registration form.",
+      "Send it in with your latest high school transcript."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Students who wish to enroll in Essex County College courses while still in high school may apply"
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "303 University Ave, Newark, NJ 07102"
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format",
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "courses taken on Newark or West Essex campus or on-line will be $60.00 per course credit. Textbook fee not included."
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "For Essex County residents, courses taken on Newark or West Essex campus"
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Applicants must be 15 years of age at the time of registration and in their 2nd marking period of 10th grade"
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "with proper signatures of approval from a parent or guardian and a guidance counselor"
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Submit completed applications accompanied by the latest HS transcript to the Pre-College Readiness Office"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

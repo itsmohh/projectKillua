@@ -1,0 +1,235 @@
+{
+  "slug": "rutgers-summer-scholars",
+  "status": "published",
+  "sponsored": false,
+  "title": "Summer Scholars Program",
+  "providerSlug": "rutgers-new-brunswick",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take real Rutgers summer classes for college credit, in person or online, if you are 16 or older.",
+  "description": "You can take up to two college classes with Rutgers students and get a real college grade. There is no housing, so you go home each day or study online. Seniors who are about to graduate can’t join.",
+  "location": {
+    "format": "hybrid",
+    "city": "New Brunswick",
+    "county": "Middlesex",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 18,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "GPA of 3.0 or higher",
+      "U.S. citizen or permanent resident",
+      "Not graduating from high school this year"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Payment plans"
+    ],
+    "costNotes": "If you live in New Jersey, tuition is $496 to $567 per credit, depending on the class. There is also a $162 student fee."
+  },
+  "credentialEarned": "Rutgers college credits",
+  "howToApply": {
+    "url": "https://precollegesummer.rutgers.edu/scholars/application",
+    "steps": [
+      "Pick a class and check its dates.",
+      "Apply online with your transcript.",
+      "Get a parent or guardian to sign the permission form.",
+      "Send one letter of recommendation."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "session-1",
+      "term": "Summer 2027, Session I",
+      "applicationOpens": "2027-02-01",
+      "applicationDeadline": "2027-05-16",
+      "rollingAdmission": null,
+      "startDate": "2027-06-01",
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "upcoming"
+    },
+    {
+      "id": "session-2",
+      "term": "Summer 2027, Session II",
+      "applicationOpens": "2027-02-01",
+      "applicationDeadline": "2027-06-20",
+      "rollingAdmission": null,
+      "startDate": "2027-07-07",
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "upcoming"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The Rutgers Summer Scholars Program allows high school students to participate in college-level coursework while still in high school."
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "This program offers online, hybrid, and in-person course options, depending on availability."
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/academies",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Rutgers–New Brunswick campus in New Brunswick, New Jersey"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/application",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "howToApply.url"
+      ],
+      "excerpt": "Current high school students between the age of 16 to 18"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/application",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Minimum 3.0 grade point average (unweighted) Must be a U.S. Citizen or a Non-Citizen Permanent Resident"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/application",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Graduating, current high school seniors are not eligible for Summer Scholars program."
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/application",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Applicants must submit a Parent/Guardian Permission Form, signed by their parent or guardian. Letter of Recommendation"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/application",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Applicants must submit a current transcript with their unweighted GPA listed for review."
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/tuition",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "In-State Per Credit Cost Out-Of-State Per Credit Cost Arts & Sciences (01) Communication and Information (04) Management & Labor Relations (37) $496.00"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/tuition",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "SEBS (11) $567.00"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/tuition",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Student Fee $162.00"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/tuition",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Rutgers Tuition Payment Plans are available for Summer Scholars students"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/application",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.session-1.term",
+        "offerings.session-1.applicationOpens",
+        "offerings.session-2.term",
+        "offerings.session-2.applicationOpens"
+      ],
+      "excerpt": "application for the Summer Scholars program will open on Monday, February 1, 2027"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/application",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.session-1.term",
+        "offerings.session-1.applicationDeadline",
+        "offerings.session-2.term",
+        "offerings.session-2.applicationDeadline"
+      ],
+      "excerpt": "Session I courses: Sunday, May 16, 2027 Session II courses: Sunday, June 20, 2027"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars/dates",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.session-1.startDate",
+        "offerings.session-2.startDate"
+      ],
+      "excerpt": "Classes begin June 1, 2027 July 7, 2027"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/scholars",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "credentialEarned"
+      ],
+      "excerpt": "Earn Rutgers–New Brunswick college credit"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

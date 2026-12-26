@@ -54,6 +54,14 @@ describe("values", () => {
     (text) => expect(hasDate(text, "2027-05-01")).toBe(false),
   );
 
+  it("reads both ends of a date range", () => {
+    const range = "Program dates are July 6 – 16, 2027.";
+    expect(hasDate(range, "2027-07-06")).toBe(true);
+    expect(hasDate(range, "2027-07-16")).toBe(true);
+    expect(hasDate(range, "2027-07-10")).toBe(false);
+    expect(hasDate(range, "2026-07-16")).toBe(false);
+  });
+
   it("reads numbers as digits or words, but not from dates", () => {
     expect(hasNumber("Ages 16-21", 21)).toBe(true);
     expect(hasNumber("at least sixteen", 16)).toBe(true);
@@ -65,6 +73,7 @@ describe("values", () => {
     expect(hasAmount("1500 dollars", 1500)).toBe(true);
     expect(hasAmount("a 15 week course", 15)).toBe(false);
     expect(hasAmount("no cost to students", 0)).toBe(true);
+    expect(hasAmount("It costs NOTHING! Books are included.", 0)).toBe(true);
     expect(hasAmount("Feel free to call", 0)).toBe(false);
   });
 
@@ -72,6 +81,8 @@ describe("values", () => {
     expect(hasGrades("grades 9-12", [9, 10, 11, 12])).toBe(true);
     expect(hasGrades("10th through 12th graders", [10, 11, 12])).toBe(true);
     expect(hasGrades("juniors and seniors", [11, 12])).toBe(true);
+    expect(hasGrades("a ninth or tenth grader", [9, 10])).toBe(true);
+    expect(hasGrades("a ninth or tenth grader", [9, 11])).toBe(false);
     expect(hasGrades("juniors and seniors", [10, 11, 12])).toBe(false);
   });
 

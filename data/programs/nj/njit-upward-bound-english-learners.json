@@ -1,0 +1,127 @@
+{
+  "slug": "njit-upward-bound-english-learners",
+  "status": "published",
+  "sponsored": false,
+  "title": "Upward Bound for English Language Learners (UBELLs)",
+  "providerSlug": "njit",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "A free college prep program at NJIT for Newark students who are learning English.",
+  "description": "You take Saturday classes at NJIT in English, Spanish, math, science and computers. There is also a six-week summer program on campus. You get counseling and help with college and financial aid.",
+  "location": {
+    "format": "in_person",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07102"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to Barringer or East Side High School in Newark",
+      "Finished 8th grade but not yet in 12th",
+      "In a bilingual or ESL program",
+      "GPA of at least 2.0",
+      "Low income, or first in your family to go to college"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Books, supplies, field trips, meals and bus tickets are free too."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.njit.edu/precollege/upward-bound-english-language-learners-ubells",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.njit.edu/precollege/upward-bound-english-language-learners-ubells",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Upward Bound for English Language Learners (UBELLs)"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/upward-bound-english-language-learners-ubells",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "University Heights, Newark, New Jersey 07102 USA"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/upward-bound-english-language-learners-ubells",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Saturday and academic-year classes at the NJIT campus in computers, science, math, English and Spanish"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/upward-bound-english-language-learners-ubells",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "English-language learners at two Newark high schools: Barringer High School and East Side High School"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/upward-bound-english-language-learners-ubells",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Students who have completed 8th grade but have not entered the 12th grade are eligible to apply"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/upward-bound-english-language-learners-ubells",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Participation in the bilingual and/or ESL program at target high schools • Minimum GPA of 2.0"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/upward-bound-english-language-learners-ubells",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Low-income and/or first-generation college student"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/upward-bound-english-language-learners-ubells",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "It is entirely free. Students are provided with books, instructional supplies, field trips, meals, and public transportation tickets at no cost."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

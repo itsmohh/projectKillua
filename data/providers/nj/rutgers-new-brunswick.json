@@ -1,0 +1,45 @@
+{
+  "slug": "rutgers-new-brunswick",
+  "name": "Rutgers University–New Brunswick",
+  "type": "university",
+  "website": "https://newbrunswick.rutgers.edu/",
+  "state": "NJ",
+  "county": "Middlesex",
+  "city": "New Brunswick",
+  "externalIds": {
+    "ipedsUnitId": "186380"
+  },
+  "sources": [
+    {
+      "url": "https://precollegesummer.rutgers.edu/academies",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city",
+        "name"
+      ],
+      "excerpt": "Rutgers–New Brunswick campus in New Brunswick, New Jersey"
+    },
+    {
+      "url": "https://soe.rutgers.edu/gset",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name"
+      ],
+      "excerpt": "Rutgers University–New Brunswick"
+    },
+    {
+      "url": "https://precollegesummer.rutgers.edu/academies",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "website"
+      ],
+      "excerpt": "Rutgers–New Brunswick campus in New Brunswick, New Jersey"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

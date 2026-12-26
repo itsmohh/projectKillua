@@ -1,0 +1,36 @@
+{
+  "slug": "ramapo-college",
+  "name": "Ramapo College of New Jersey",
+  "type": "university",
+  "website": "https://www.ramapo.edu/",
+  "state": "NJ",
+  "county": "Bergen",
+  "city": "Mahwah",
+  "externalIds": {
+    "ipedsUnitId": "186201"
+  },
+  "sources": [
+    {
+      "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Ramapo College of New Jersey"
+    },
+    {
+      "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "505 Ramapo Valley Road Mahwah, NJ 07430"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

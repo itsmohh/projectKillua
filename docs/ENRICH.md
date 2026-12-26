@@ -35,6 +35,8 @@ Create `data/providers/nj/<slug>.json` if we don't have the provider yet, then `
 - The county can come from the town in the address the source gives. Check it against the school's federal record or a map, since some New Jersey towns share a name.
 - `cost.type` needs words on the page. Don't call a program free, or say it pays, just because programs like it usually do. If no page says, leave it `null` and keep the listing as a draft.
 - Check that dates and requirements belong to this program and this campus, not to the whole school or an advanced course.
+- For pre-college programs, `trades` is empty. `gradeLevels` is the grade a student is in when they apply. If the page gives the grade they're going into ("rising juniors"), put that in `otherRequirements` instead.
+- If tuition depends on the option you pick, `tuitionUsd` is the cheapest full option, and `costNotes` says what it covers and what the others cost. If a program only gives a price per credit, leave `tuitionUsd` as `null` and put the price in `costNotes`.
 - Don't put numbers in `summary` or `description` that no excerpt gives.
 - Facts from College Scorecard use `"sourceType": "api"`, with the candidate's `record.url` and `record.recordId`.
 - Include the provider's `ipedsUnitId` in `externalIds` if the candidate has one. It's how we avoid duplicates.

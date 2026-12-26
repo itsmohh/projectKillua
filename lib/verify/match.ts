@@ -42,6 +42,8 @@ const MONTHS =
   "january february march april may june july august september october november december".split(" ");
 const MONTH_NAME = MONTHS.map((m) => (m === "may" ? m : `${m.slice(0, 3)}(?:${m.slice(3)}|t)?`)).join("|");
 const MONTH_FIRST = new RegExp(`\\b(${MONTH_NAME})\\.? (\\d{1,2})(?:st|nd|rd|th)?\\b(?:,? (\\d{4})\\b)?`, "gi");
+/** "July 6-16, 2027" is two dates. */
+const DAY_RANGE = new RegExp(`\\b(${MONTH_NAME})\\.? (\\d{1,2})-(\\d{1,2})\\b(?:,? (\\d{4})\\b)?`, "gi");
 const DAY_FIRST = new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)? (${MONTH_NAME})\\b\\.?(?:,? (\\d{4})\\b)?`, "gi");
 const ISO = /\b(\d{4})-(\d{1,2})-(\d{1,2})\b/g;
 const SLASHES = /\b(\d{1,2})\/(\d{1,2})(?:\/(\d{4}|\d{2}))?\b/g;
@@ -60,6 +62,7 @@ function findDates(text: string) {
   const rest = normalize(text)
     .replace(ISO, (_, y, m, d) => add(Number(m), d, y))
     .replace(SLASHES, (_, m, d, y) => add(Number(m), d, y))
+    .replace(DAY_RANGE, (_, m, from, to, y) => add(monthNumber(m), from, y) + add(monthNumber(m), to, y))
     .replace(MONTH_FIRST, (_, m, d, y) => add(monthNumber(m), d, y))
     .replace(DAY_FIRST, (_, d, m, y) => add(monthNumber(m), d, y));
   return { dates, rest };
@@ -87,7 +90,10 @@ export function hasDate(evidence: string, date: string) {
 
 const WORDS =
   "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split(" ");
-const GRADES: Record<string, number> = { freshman: 9, freshmen: 9, sophomore: 10, junior: 11, senior: 12 };
+const GRADES: Record<string, number> = {
+  freshman: 9, freshmen: 9, sophomore: 10, junior: 11, senior: 12,
+  sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10, eleventh: 11, twelfth: 12,
+};
 
 function findNumbers(text: string) {
   const digits = [...text.matchAll(/\d+(?:,\d{3})*(?:\.\d+)?/g)].map(([number]) =>
@@ -109,7 +115,7 @@ export function hasAmount(evidence: string, amount: number) {
   const text = normalize(evidence);
   if (
     amount === 0 &&
-    /(?<!feel )\b(free|no (cost|charge|tuition|fees?)|tuition-free|at no cost)\b/i.test(text)
+    /(?<!feel )\b(free|no (cost|charge|tuition|fees?)|tuition-free|at no cost|costs? nothing)\b/i.test(text)
   ) {
     return true;
   }

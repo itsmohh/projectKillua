@@ -1,0 +1,125 @@
+{
+  "slug": "ramapo-upward-bound-math-science",
+  "status": "published",
+  "sponsored": false,
+  "title": "Upward Bound Math Science Program",
+  "providerSlug": "ramapo-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "A free science and math program at Ramapo College for Paterson high school students.",
+  "description": "You get weekly tutoring at your high school, Saturday science workshops, SAT and ACT prep, and college trips. Each summer you live on the Mahwah campus for six weeks and take classes. You stay in the program until you graduate from high school. It takes about 20 new students a year.",
+  "location": {
+    "format": "in_person",
+    "city": "Mahwah",
+    "county": "Bergen",
+    "state": "NJ",
+    "zip": "07430"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to one of the Paterson high schools on the program page",
+      "U.S. citizen, permanent resident or applying for it",
+      "First in your family to earn a bachelor’s degree, or meet income rules"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Supplies, books, housing, meals and rides are covered."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Upward Bound Math Science Program"
+    },
+    {
+      "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "505 Ramapo Valley Road Mahwah, NJ 07430"
+    },
+    {
+      "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Participants spend six weeks during the summer living on the Ramapo College campus"
+    },
+    {
+      "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "funded to accept approximately 20 new students each year"
+    },
+    {
+      "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Attend one of the following Paterson, New Jersey high schools"
+    },
+    {
+      "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Have U.S. citizenship, permanent residency, or be applying for permanent residency. Must not have a parent with a Bachelor’s Degree and/or"
+    },
+    {
+      "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes",
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "It costs NOTHING! All necessary supplies, books, room and board, and transportation will be provided for by Ramapo College."
+    },
+    {
+      "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type"
+      ],
+      "excerpt": "The Ramapo College Upward Bound Math Science program is federally funded by the U.S. Department of Education"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

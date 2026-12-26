@@ -1,0 +1,28 @@
+{
+  "slug": "njit",
+  "name": "New Jersey Institute of Technology",
+  "type": "university",
+  "website": "https://www.njit.edu/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Newark",
+  "externalIds": {
+    "ipedsUnitId": "185828"
+  },
+  "sources": [
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website",
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "New Jersey Institute of Technology campus in Newark, NJ"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

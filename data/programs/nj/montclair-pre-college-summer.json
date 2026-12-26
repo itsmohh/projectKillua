@@ -1,0 +1,208 @@
+{
+  "slug": "montclair-pre-college-summer",
+  "status": "published",
+  "sponsored": false,
+  "title": "Pre-College Summer Programs",
+  "providerSlug": "montclair-state-university",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Live at Montclair State for a week and try a subject like animation, acting, law or psychology.",
+  "description": "You pick one topic and spend the week on it, with classes on most days and at least one field trip. You live in a dorm and eat on campus. You can go to one session or both.",
+  "location": {
+    "format": "in_person",
+    "city": "Montclair",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07043"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      9,
+      10,
+      11
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 2150,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$2,150 is for one week and covers classes, meals, housing and field trips. You pay a $500 deposit when you get in, and you can’t get it back."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://apply.montclair.edu/register/precollege27",
+    "steps": [
+      "Apply online.",
+      "You should hear back within two weeks.",
+      "Pay the $500 deposit by June 11 to save your spot.",
+      "Fill out the health and permission forms."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "session-1",
+      "term": "Summer 2027, Session I",
+      "applicationOpens": "2026-11-23",
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-07-11",
+      "endDate": "2027-07-17",
+      "duration": "One week",
+      "schedule": null,
+      "status": "open"
+    },
+    {
+      "id": "session-2",
+      "term": "Summer 2027, Session II",
+      "applicationOpens": "2026-11-23",
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-07-25",
+      "endDate": "2027-07-31",
+      "duration": "One week",
+      "schedule": null,
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Pre-College Summer Programs"
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Start Your Pre-College Summer Program Application"
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "1 Normal Ave Montclair, NJ 07043"
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format",
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "residential experience for high school students in grades 9-11"
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "The cost of Montclair Pre-College is $2150 per program, which covers tuition, meals, housing, and field trips."
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "A $500 non-refundable deposit is due upon acceptance."
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Applications will be processed within two weeks and decisions will be sent via email."
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Deposits cannot be submitted after June 11."
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.session-1.term",
+        "offerings.session-1.startDate",
+        "offerings.session-1.endDate"
+      ],
+      "excerpt": "Session I: Sunday, July 11 – Saturday, July 17, 2027"
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.session-2.term",
+        "offerings.session-2.startDate",
+        "offerings.session-2.endDate"
+      ],
+      "excerpt": "Session II: Sunday, July 25 – Saturday, July 31, 2027"
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.session-1.applicationOpens",
+        "offerings.session-2.applicationOpens"
+      ],
+      "excerpt": "Application will go live November 23, 2026"
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.session-1.term",
+        "offerings.session-2.term"
+      ],
+      "excerpt": "There will be two sessions offered in Summer 2027"
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.session-1.duration",
+        "offerings.session-2.duration"
+      ],
+      "excerpt": "one-week academic and residential experience"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

@@ -1,0 +1,167 @@
+{
+  "slug": "governors-school-sciences",
+  "status": "published",
+  "sponsored": false,
+  "title": "Governor’s School in the Sciences",
+  "providerSlug": "drew-university",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "A free three-week summer program at Drew University for high school juniors who love science and math.",
+  "description": "You live on campus, take science and math classes, and work on a research project with a team. There are no exams, grades or college credit. Your high school has to nominate you first, so talk to your school counselor right away.",
+  "location": {
+    "format": "in_person",
+    "city": "Madison",
+    "county": "Morris",
+    "state": "NJ",
+    "zip": "07940"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      11
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Nominated by your high school"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Tuition, room, meals and books are covered. You pay for personal things like laundry and snacks."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/apply/",
+    "steps": [
+      "Tell your school counselor you want to be nominated.",
+      "Fill out the student information form online.",
+      "Write two one-page essays and finish the application packet.",
+      "Your school uploads your application between mid-November and mid-January."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "summer-2027",
+      "term": "Summer 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-07-11",
+      "endDate": "2027-07-31",
+      "duration": "3 weeks",
+      "schedule": null,
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.nj.gov/govschool/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Governor's School in the Sciences Drew University 36 Madison Avenue Madison, NJ 07940"
+    },
+    {
+      "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format",
+        "offerings.summer-2027.duration"
+      ],
+      "excerpt": "is a 3-week residential program where students are immersed in intense college-level research on the campus of Drew University"
+    },
+    {
+      "url": "https://www.nj.gov/govschool/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.residencyRequired",
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "who are New Jersey residents and who have completed their junior year"
+    },
+    {
+      "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/apply/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.gradeLevels",
+        "eligibility.otherRequirements",
+        "howToApply.steps",
+        "howToApply.url"
+      ],
+      "excerpt": "Fall of the junior year: The student must be nominated by his/her high school."
+    },
+    {
+      "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/apply/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Mid-November to mid-January: The applications of nominees are submitted"
+    },
+    {
+      "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/apply/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Two single-page essays on topics described in the application"
+    },
+    {
+      "url": "https://www.nj.gov/govschool/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "It is a tuition-free, summer, residential program"
+    },
+    {
+      "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/about-us/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "books, and extracurricular program expenses are provided to participants by our corporate and individual sponsors"
+    },
+    {
+      "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/about-us/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Scholars are responsible for their personal expenses, such as laundry"
+    },
+    {
+      "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.term",
+        "offerings.summer-2027.startDate",
+        "offerings.summer-2027.endDate"
+      ],
+      "excerpt": "The Governor’s School in the Sciences will be in session next year on July 11 – July 31, 2027."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": "The page says applications are due by mid-January but gives no exact day. Check again after January 15, 2027 and close this round."
+}
