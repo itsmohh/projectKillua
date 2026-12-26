@@ -1,0 +1,37 @@
+{
+  "id": "hohokus-school-of-trade-and-technical-sciences-pcs-electrician-apprenticeship",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Electrician Apprenticeship",
+  "trades": {
+    "electrical": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "46.0302"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "47-2111"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "HoHoKus School of Trade and Technical Sciences PCS",
+    "city": "Paterson",
+    "state": "NJ",
+    "zip": "07513",
+    "website": null,
+    "ipedsUnitId": "184746"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "HoHoKus School of Trade and Technical Sciences PCS | Electrician Apprenticeship",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "middlesex-county-college-career-training-center-mig-welding-certificate",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "MIG Welding Certificate",
+  "trades": {
+    "welding": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "48.0508"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "51-4122"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Middlesex County College Career Training Center",
+    "city": "Edison",
+    "state": "NJ",
+    "zip": "08818",
+    "website": null,
+    "ipedsUnitId": "185536"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Middlesex County College Career Training Center | MIG Welding Certificate",
+    "retrievedAt": "2026-12-26"
+  }
+}

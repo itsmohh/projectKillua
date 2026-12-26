@@ -1,0 +1,34 @@
+{
+  "id": "184481-4605-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Plumbing and Related Water Supply Services",
+  "trades": {
+    "plumbing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "46.05"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Essex County College",
+    "city": "Newark",
+    "state": "NJ",
+    "zip": "07102",
+    "website": "https://www.essex.edu/",
+    "ipedsUnitId": "184481"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184481-4605-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

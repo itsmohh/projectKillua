@@ -1,5 +1,6 @@
 import path from "node:path";
 import { todayInNewJersey } from "../lib/data/dates";
+import { checkCandidates } from "../lib/data/candidates";
 import { validateData } from "../lib/data/validate";
 
 // The examples are frozen, so check them against the day they were written.
@@ -26,5 +27,10 @@ for (const { label, result } of runs) {
   for (const warning of warnings) console.warn(`  warning  ${warning}`);
   for (const error of result.errors) console.error(`  error    ${error}`);
 }
+
+const candidateErrors = checkCandidates();
+console.log(`data/candidates: ${candidateErrors.length} errors`);
+for (const error of candidateErrors) console.error(`  error    ${error}`);
+if (candidateErrors.length > 0) process.exitCode = 1;
 
 if (runs.some(({ result }) => result.errors.length > 0)) process.exitCode = 1;

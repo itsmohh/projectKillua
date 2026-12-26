@@ -10,7 +10,10 @@
     "test": "vitest run",
     "validate:data": "tsx scripts/validate-data.ts",
     "health": "tsx scripts/health.ts",
-    "ingest:bls": "tsx scripts/ingest/bls-oews.ts"
+    "ingest:bls": "tsx scripts/ingest/bls-oews.ts",
+    "ingest:training-providers": "tsx scripts/ingest/training-provider-results.ts",
+    "ingest:scorecard": "tsx scripts/ingest/scorecard.ts",
+    "leads": "tsx scripts/leads.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
@@ -27,6 +30,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "fflate": "^0.8.4",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.16",
     "typescript": "^5",

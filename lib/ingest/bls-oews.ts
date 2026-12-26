@@ -1,4 +1,3 @@
-import { z } from "zod";
 import {
   occupationsSchema,
   type Occupation,
@@ -7,13 +6,15 @@ import {
 
 /**
  * New Jersey wages from the BLS Occupational Employment and Wage Statistics
- * (OEWS), through the BLS public API. No key is needed.
+ * (OEWS). This is BLS's bulk file of the latest estimates for every area, one
+ * figure per line. Unlike the BLS API, it has no daily limit and needs no key.
+ * The format is described in oe.txt, in the same folder.
  */
-export const BLS_API = "https://api.bls.gov/publicAPI/v2/timeseries/data/";
+export const BLS_FILE =
+  "https://download.bls.gov/pub/time.series/oe/oe.data.0.Current";
 const NJ_AREA = "3400000";
 const ALL_INDUSTRIES = "000000";
-/** The API's limit for one request without a key. */
-const MAX_SERIES = 25;
+const COLUMNS = ["series_id", "year", "period", "value", "footnote_codes"];
 
 const MEASURES = {
   employment: "01",
@@ -31,60 +32,45 @@ export function seriesId(soc: string, measure: Measure) {
 
 const measures = Object.keys(MEASURES) as Measure[];
 
-export function seriesFor(socCodes: string[]) {
-  const ids = socCodes.flatMap((soc) => measures.map((m) => seriesId(soc, m)));
-  if (ids.length > MAX_SERIES) {
-    throw new Error(
-      `${ids.length} series needed, but BLS allows ${MAX_SERIES} per request. Split the request.`,
-    );
-  }
-  return ids;
-}
-
-const responseSchema = z.object({
-  status: z.string(),
-  message: z.array(z.string()).default([]),
-  Results: z
-    .object({
-      series: z.array(
-        z.object({
-          seriesID: z.string(),
-          data: z.array(
-            z.object({ year: z.string(), period: z.string(), value: z.string() }),
-          ),
-        }),
-      ),
-    })
-    .optional(),
-});
-
 /**
- * Turns a BLS response into the occupations file. Throws on anything
+ * Reads the bulk file's lines into the occupations file. Throws on anything
  * unexpected, so bad data is never saved.
  */
-export function parseResponse(
-  json: unknown,
+export async function parseFile(
+  lines: AsyncIterable<string> | Iterable<string>,
   titles: Map<string, string>,
   retrievedAt: string,
-): OccupationsFile {
-  const response = responseSchema.parse(json);
-  if (response.status !== "REQUEST_SUCCEEDED" || !response.Results) {
-    throw new Error(`BLS refused: ${response.status} ${response.message.join(" ")}`);
+): Promise<OccupationsFile> {
+  const wanted = new Set(
+    [...titles.keys()].flatMap((soc) => measures.map((m) => seriesId(soc, m))),
+  );
+  const latest = new Map<string, { year: string; value: string }>();
+  let checkedColumns = false;
+
+  for await (const line of lines) {
+    if (!checkedColumns) {
+      const columns = line.split("\t").map((name) => name.trim());
+      if (columns.join() !== COLUMNS.join()) {
+        throw new Error(`The BLS file's columns changed: ${columns.join(", ")}`);
+      }
+      checkedColumns = true;
+      continue;
+    }
+    // The file has millions of lines, so skip the others before splitting.
+    const id = line.slice(0, line.indexOf("\t")).trimEnd();
+    if (!wanted.has(id)) continue;
+    const [, year, , value] = line.split("\t").map((cell) => cell.trim());
+    const known = latest.get(id);
+    if (!known || Number(year) > Number(known.year)) latest.set(id, { year, value });
   }
 
-  const latest = new Map(
-    response.Results.series.map(({ seriesID, data }) => [
-      seriesID,
-      data.toSorted((a, b) => Number(b.year) - Number(a.year))[0],
-    ]),
-  );
   const years = new Set<string>();
 
   const occupations = [...titles].map(([soc, title]): Occupation => {
     const read = (measure: Measure) => {
       const id = seriesId(soc, measure);
       const entry = latest.get(id);
-      if (!entry) throw new Error(`BLS sent no data for ${title} (${id})`);
+      if (!entry) throw new Error(`The BLS file has no data for ${title} (${id})`);
       years.add(entry.year);
       return parseValue(entry.value, id);
     };
@@ -101,24 +87,24 @@ export function parseResponse(
   });
 
   if (years.size !== 1) {
-    throw new Error(`BLS sent a mix of years: ${[...years].sort().join(", ")}`);
+    throw new Error(`The BLS file has a mix of years: ${[...years].sort().join(", ")}`);
   }
 
   return occupationsSchema.parse({
     state: "NJ",
     year: Number([...years][0]),
-    sourceUrl: BLS_API,
+    sourceUrl: BLS_FILE,
     retrievedAt,
     occupations,
   });
 }
 
-/** BLS sends "-" or "*" when it doesn't publish a figure. */
+/** BLS uses "-" or "*" when it doesn't publish a figure. */
 function parseValue(value: string, id: string) {
   if (/^[-*#]*$/.test(value.trim())) return null;
   const number = Number(value.replaceAll(",", ""));
   if (!Number.isFinite(number)) {
-    throw new Error(`BLS sent "${value}" for ${id}, which isn't a number`);
+    throw new Error(`The BLS file has "${value}" for ${id}, which isn't a number`);
   }
   return number;
 }

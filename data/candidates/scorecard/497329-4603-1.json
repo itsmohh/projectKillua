@@ -1,0 +1,34 @@
+{
+  "id": "497329-4603-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Electrical and Power Transmission Installers",
+  "trades": {
+    "electrical": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "46.03"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 33,
+  "provider": {
+    "name": "American Institute-Cherry Hill",
+    "city": "Cherry Hill",
+    "state": "NJ",
+    "zip": "08002-4309",
+    "website": "https://www.americaninstitute.edu/",
+    "ipedsUnitId": "497329"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "497329-4603-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

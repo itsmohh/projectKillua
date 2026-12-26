@@ -1,0 +1,37 @@
+{
+  "id": "lincoln-technical-institute-s-plainfield-pcs-welding-technology",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Welding Technology",
+  "trades": {
+    "welding": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "48.0508"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "51-4121"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Lincoln Technical Institute S. Plainfield PCS",
+    "city": "South Plainfield",
+    "state": "NJ",
+    "zip": "07080",
+    "website": null,
+    "ipedsUnitId": "184427"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Lincoln Technical Institute S. Plainfield PCS | Welding Technology",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "fortis-institute-wayne-pcs-heating-ventilation-air-conditioning",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Heating Ventilation Air Conditioning",
+  "trades": {
+    "hvac": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "15.0501"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Fortis Institute Wayne PCS",
+    "city": "Wayne",
+    "state": "NJ",
+    "zip": "07470",
+    "website": null,
+    "ipedsUnitId": "183725"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Fortis Institute Wayne PCS | Heating Ventilation Air Conditioning",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -9,9 +9,9 @@ export const REFERENCE_DIR = path.join(process.cwd(), "data", "reference");
 const text = z.string().trim().min(1);
 const tradeKey = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
 /** Standard Occupational Classification: jobs. */
-const socCode = z.string().regex(/^\d{2}-\d{4}$/, "Use a code like 47-2111");
+export const socCode = z.string().regex(/^\d{2}-\d{4}$/, "Use a code like 47-2111");
 /** Classification of Instructional Programs: school programs. */
-const cipCode = z.string().regex(/^\d{2}\.\d{4}$/, "Use a code like 46.0302");
+export const cipCode = z.string().regex(/^\d{2}\.\d{4}$/, "Use a code like 46.0302");
 
 const tradeSchema = z.strictObject({
   name: text,

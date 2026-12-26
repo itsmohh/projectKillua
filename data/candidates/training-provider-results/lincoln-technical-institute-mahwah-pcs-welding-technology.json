@@ -1,0 +1,34 @@
+{
+  "id": "lincoln-technical-institute-mahwah-pcs-welding-technology",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Welding Technology",
+  "trades": {
+    "welding": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "48.0508"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Lincoln Technical Institute Mahwah PCS",
+    "city": "Mahwah",
+    "state": "NJ",
+    "zip": "07430",
+    "website": null,
+    "ipedsUnitId": "420343"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Lincoln Technical Institute Mahwah PCS | Welding Technology",
+    "retrievedAt": "2026-12-26"
+  }
+}

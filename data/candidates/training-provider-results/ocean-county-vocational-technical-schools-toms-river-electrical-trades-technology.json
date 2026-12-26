@@ -1,0 +1,34 @@
+{
+  "id": "ocean-county-vocational-technical-schools-toms-river-electrical-trades-technology",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Electrical Trades Technology",
+  "trades": {
+    "electrical": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "46.0302"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Ocean County Vocational Technical Schools Toms River",
+    "city": "Toms River",
+    "state": "NJ",
+    "zip": "08753",
+    "website": null,
+    "ipedsUnitId": "431716"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Ocean County Vocational Technical Schools Toms River | Electrical Trades Technology",
+    "retrievedAt": "2026-12-26"
+  }
+}

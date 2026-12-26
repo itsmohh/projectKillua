@@ -1,0 +1,36 @@
+{
+  "id": "cape-may-county-technical-school-adultpost-secondary-day-division-aluminum-welding",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Aluminum Welding",
+  "trades": {
+    "welding": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "48.0508"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "51-4122"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Cape May County Technical School AdultPost Secondary Day Division",
+    "city": "Cape May Court House",
+    "state": "NJ",
+    "zip": "08210",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Cape May County Technical School AdultPost Secondary Day Division | Aluminum Welding",
+    "retrievedAt": "2026-12-26"
+  }
+}

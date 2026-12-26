@@ -1,0 +1,34 @@
+{
+  "id": "185536-1505-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Environmental Control Technologies/Technicians",
+  "trades": {
+    "hvac": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "15.05"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Middlesex College",
+    "city": "Edison",
+    "state": "NJ",
+    "zip": "08837",
+    "website": "https://www.middlesexcollege.edu/",
+    "ipedsUnitId": "185536"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185536-1505-2",
+    "retrievedAt": "2026-12-26"
+  }
+}

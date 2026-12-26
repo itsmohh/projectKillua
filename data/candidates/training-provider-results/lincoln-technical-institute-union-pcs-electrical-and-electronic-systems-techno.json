@@ -1,0 +1,34 @@
+{
+  "id": "lincoln-technical-institute-union-pcs-electrical-and-electronic-systems-techno",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Electrical and Electronic Systems Techno",
+  "trades": {
+    "electrical": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "46.0302"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Lincoln Technical Institute Union PCS",
+    "city": "Union",
+    "state": "NJ",
+    "zip": "07083",
+    "website": null,
+    "ipedsUnitId": "185396"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Lincoln Technical Institute Union PCS | Electrical and Electronic Systems Techno",
+    "retrievedAt": "2026-12-26"
+  }
+}

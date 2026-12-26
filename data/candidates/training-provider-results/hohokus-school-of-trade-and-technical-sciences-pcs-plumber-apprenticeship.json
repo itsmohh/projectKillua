@@ -1,0 +1,34 @@
+{
+  "id": "hohokus-school-of-trade-and-technical-sciences-pcs-plumber-apprenticeship",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Plumber Apprenticeship",
+  "trades": {
+    "plumbing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "46.0503"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "HoHoKus School of Trade and Technical Sciences PCS",
+    "city": "Paterson",
+    "state": "NJ",
+    "zip": "07513",
+    "website": null,
+    "ipedsUnitId": "184746"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "HoHoKus School of Trade and Technical Sciences PCS | Plumber Apprenticeship",
+    "retrievedAt": "2026-12-26"
+  }
+}

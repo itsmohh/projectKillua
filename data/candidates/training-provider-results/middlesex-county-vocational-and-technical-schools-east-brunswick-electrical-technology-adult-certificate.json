@@ -1,0 +1,37 @@
+{
+  "id": "middlesex-county-vocational-and-technical-schools-east-brunswick-electrical-technology-adult-certificate",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Electrical Technology Adult Certificate",
+  "trades": {
+    "electrical": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "46.0302"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "47-2111"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Middlesex County Vocational and Technical Schools East Brunswick",
+    "city": "East Brunswick",
+    "state": "NJ",
+    "zip": "08816",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Middlesex County Vocational and Technical Schools East Brunswick | Electrical Technology Adult Certificate",
+    "retrievedAt": "2026-12-26"
+  }
+}

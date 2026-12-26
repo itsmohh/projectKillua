@@ -1,0 +1,34 @@
+{
+  "id": "475024-4702-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician (HAC, HACR, HVAC, HVACR)",
+  "trades": {
+    "hvac": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "47.02"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 50,
+  "provider": {
+    "name": "Fortis Institute-Lawrenceville",
+    "city": "Lawrenceville",
+    "state": "NJ",
+    "zip": "08648",
+    "website": "https://fortis.edu/",
+    "ipedsUnitId": "475024"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "475024-4702-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

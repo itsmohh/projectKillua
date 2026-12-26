@@ -1,0 +1,37 @@
+{
+  "id": "bergen-county-technical-schools-hackensack-wioa-title-2-electrical-technology",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Electrical Technology",
+  "trades": {
+    "electrical": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "46.0302"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "47-2111"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Bergen County Technical Schools Hackensack WIOA Title 2",
+    "city": "Hackensack",
+    "state": "NJ",
+    "zip": "07601",
+    "website": null,
+    "ipedsUnitId": "183983"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Bergen County Technical Schools Hackensack WIOA Title 2 | Electrical Technology",
+    "retrievedAt": "2026-12-26"
+  }
+}

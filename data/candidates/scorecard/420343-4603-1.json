@@ -1,0 +1,34 @@
+{
+  "id": "420343-4603-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Electrical and Power Transmission Installers",
+  "trades": {
+    "electrical": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "46.03"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 233,
+  "provider": {
+    "name": "Lincoln Technical Institute-Mahwah",
+    "city": "Mahwah",
+    "state": "NJ",
+    "zip": "07430",
+    "website": "https://www.lincolntech.edu/campus/mahwah-nj",
+    "ipedsUnitId": "420343"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "420343-4603-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

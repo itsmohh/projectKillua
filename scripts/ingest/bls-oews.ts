@@ -1,5 +1,8 @@
 import { existsSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { createInterface } from "node:readline";
+import { Readable } from "node:stream";
+import type { ReadableStream } from "node:stream/web";
 import { todayInNewJersey } from "../../lib/data/dates";
 import {
   REFERENCE_DIR,
@@ -7,24 +10,25 @@ import {
   readTrades,
   socTitles,
 } from "../../lib/data/reference";
-import { BLS_API, parseResponse, seriesFor } from "../../lib/ingest/bls-oews";
+import { BLS_FILE, parseFile } from "../../lib/ingest/bls-oews";
+import { run, USER_AGENT } from "../../lib/ingest/run";
 
 const file = path.join(REFERENCE_DIR, "occupations.json");
 
-async function main() {
+run("BLS ingest", async () => {
   const titles = socTitles(readTrades());
-  const response = await fetch(BLS_API, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "User-Agent": "nj-program-listings-bot/1.0",
-    },
-    body: JSON.stringify({ seriesid: seriesFor([...titles.keys()]) }),
-    signal: AbortSignal.timeout(30_000),
+  const response = await fetch(BLS_FILE, {
+    headers: { "User-Agent": USER_AGENT },
+    signal: AbortSignal.timeout(300_000),
   });
-  if (!response.ok) throw new Error(`BLS answered HTTP ${response.status}`);
+  if (!response.ok || !response.body) {
+    throw new Error(`BLS answered HTTP ${response.status}`);
+  }
 
-  const next = parseResponse(await response.json(), titles, todayInNewJersey());
+  // The file is over 300 MB, so read it line by line as it arrives.
+  const input = Readable.fromWeb(response.body as ReadableStream);
+  const lines = Readable.from(createInterface({ input, crlfDelay: Infinity }));
+  const next = await parseFile(lines, titles, todayInNewJersey());
 
   // BLS updates once a year. Leave the file alone if only the date would change.
   if (existsSync(file)) {
@@ -37,9 +41,4 @@ async function main() {
   }
   writeFileSync(file, `${JSON.stringify(next, null, 2)}\n`);
   console.log(`Saved May ${next.year} wages for ${next.occupations.length} jobs.`);
-}
-
-main().catch((error: Error) => {
-  console.error(`BLS ingest failed: ${error.message}`, error.cause ?? "");
-  process.exitCode = 1;
 });
