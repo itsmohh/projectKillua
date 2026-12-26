@@ -120,7 +120,8 @@
       "retrievedAt": "2026-12-26",
       "supports": [
         "offerings.rolling.term",
-        "offerings.rolling.rollingAdmission"
+        "offerings.rolling.rollingAdmission",
+        "offerings.rolling.status"
       ],
       "excerpt": "Admissions at Eastwick College and the HoHoKus Schools works on a rolling basis"
     },
@@ -152,6 +153,15 @@
         "cost.financialAid"
       ],
       "excerpt": "Students who qualify can apply for Pell Grants and subsidized loans."
+    },
+    {
+      "url": "https://eastwick.edu/apply/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.rolling.status"
+      ],
+      "excerpt": "Apply Now to Eastwick College"
     }
   ],
   "lastVerified": "2026-12-26",

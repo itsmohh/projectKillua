@@ -12,6 +12,8 @@ import {
   hasGrades,
   hasNumber,
   missingNumbers,
+  sameMonths,
+  saysOpen,
 } from "./match";
 import { readPage } from "./page";
 import { isAllowed, parseRobots } from "./robots";
@@ -53,6 +55,23 @@ describe("values", () => {
     "doesn't find it in %s",
     (text) => expect(hasDate(text, "2027-05-01")).toBe(false),
   );
+
+  it("only takes clear words that applications are open", () => {
+    for (const yes of ["SUMMER 2027 APPLICATIONS NOW OPEN!", "Applications for Summer 2027 open now!", "Spring 2027: Apply Now!", "Registration is open", "may be submitted at any time before the application deadline"]) {
+      expect(saysOpen(yes), yes).toBe(true);
+    }
+    for (const no of ["Spend Summer 2027 with us", "Applications open March 1", "The application will open on Monday", "Reviewed on a rolling basis", "Applications are not yet open"]) {
+      expect(saysOpen(no), no).toBe(false);
+    }
+  });
+
+  it("matches rough deadlines by month and part of the month", () => {
+    const page = "Mid-November to mid-January: applications are submitted";
+    expect(sameMonths(page, "mid-January (exact date not posted)")).toBe(true);
+    expect(sameMonths(page, "late January")).toBe(false);
+    expect(sameMonths(page, "mid-February")).toBe(false);
+    expect(sameMonths(page, "soon")).toBe(false);
+  });
 
   it("reads both ends of a date range", () => {
     const range = "Program dates are July 6 – 16, 2027.";
@@ -301,6 +320,19 @@ describe("verifyRecord", () => {
     expect(next.verificationNotes).toContain("couldn't confirm howToApply.url");
     // The term can't be blank, so a person has to look before this counts as verified.
     expect(next.lastVerified).toBe(json.lastVerified);
+  });
+
+  it("stops saying open when the site stops saying it", async () => {
+    const program = edit((p) => {
+      Object.assign(p.offerings[0], { status: "open", applicationOpens: null });
+      p.sources[2].supports.push("offerings.summer-2027.status");
+      p.sources[2].supports = p.sources[2].supports.filter((f) => !f.endsWith("applicationOpens"));
+    });
+    const result = await verifyRecord(program, reader(), [], TODAY);
+    expect(facts(result.failed)).toEqual(["offerings.summer-2027.status"]);
+    const next = programSchema.parse(applyVerification(program, result, TODAY));
+    expect(next.offerings[0].status).toBe("unknown");
+    expect(next.status).toBe("published");
   });
 
   it("changes nothing when a site is only down", async () => {

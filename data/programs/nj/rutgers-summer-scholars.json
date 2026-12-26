@@ -30,6 +30,7 @@
   "cost": {
     "type": "paid",
     "tuitionUsd": null,
+    "perCreditUsd": 496,
     "stipendOrWage": null,
     "financialAid": [
       "Payment plans"
@@ -155,7 +156,8 @@
       "retrievedAt": "2026-12-26",
       "supports": [
         "cost.type",
-        "cost.costNotes"
+        "cost.costNotes",
+        "cost.perCreditUsd"
       ],
       "excerpt": "In-State Per Credit Cost Out-Of-State Per Credit Cost Arts & Sciences (01) Communication and Information (04) Management & Labor Relations (37) $496.00"
     },

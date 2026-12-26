@@ -6,9 +6,10 @@ import {
   formatAges,
   formatCost,
   formatDate,
+  formatDeadline,
   formatLocation,
   formatStatus,
-  formatUsd,
+  formatTuition,
 } from "@/lib/format";
 
 const linkClass =
@@ -23,7 +24,7 @@ export function ProgramDetails({
 }) {
   const { category, cost, eligibility, howToApply, location } = program;
   const isClosed = program.status === "closed";
-  const isUpcoming = currentOffering(program)?.status === "upcoming";
+  const isOpen = currentOffering(program)?.status === "open";
 
   return (
     <article>
@@ -53,16 +54,11 @@ export function ProgramDetails({
 
       <Section title="Cost">
         <p className="text-2xl font-semibold">
-          {formatCost(cost.type)}
+          {formatCost(cost)}
         </p>
         <Facts
           rows={[
-            [
-              "Tuition",
-              cost.tuitionUsd === null
-                ? NOT_CONFIRMED
-                : formatUsd(cost.tuitionUsd),
-            ],
+            ["Tuition", formatTuition(cost) ?? NOT_CONFIRMED],
             cost.stipendOrWage !== null && ["You earn", cost.stipendOrWage],
             ["Financial aid", list(cost.financialAid, "None offered")],
             cost.costNotes !== null && ["Good to know", cost.costNotes],
@@ -126,9 +122,9 @@ export function ProgramDetails({
               href={howToApply.url}
               className="block rounded-lg bg-blue-700 px-6 py-3 text-center font-semibold text-white hover:bg-blue-800 sm:inline-block"
             >
-              {isUpcoming
-                ? "See how to apply on the program's website"
-                : "Apply on the program's website"}
+              {isOpen
+                ? "Apply on the program's website"
+                : "See how to apply on the program's website"}
             </a>
           ))}
       </Section>
@@ -210,7 +206,7 @@ function Facts({ rows }: { rows: ([string, string] | false)[] }) {
 }
 
 function OfferingDates({ offering }: { offering: Offering }) {
-  const { applicationOpens, applicationDeadline, startDate, endDate } = offering;
+  const { applicationOpens, startDate, endDate } = offering;
   return (
     <>
       <h3 className="font-semibold">
@@ -224,11 +220,8 @@ function OfferingDates({ offering }: { offering: Offering }) {
           ],
           [
             "Apply by",
-            applicationDeadline !== null
-              ? formatDate(applicationDeadline)
-              : offering.rollingAdmission
-                ? "Any time (no set deadline)"
-                : NOT_CONFIRMED,
+            formatDeadline(offering) ??
+              (offering.rollingAdmission ? "No set deadline" : NOT_CONFIRMED),
           ],
           startDate !== null && ["Starts", formatDate(startDate)],
           endDate !== null && ["Ends", formatDate(endDate)],
@@ -252,7 +245,7 @@ function yesNo(value: boolean | null, yes: string, no: string) {
 }
 
 function byStatus(offerings: Offering[]) {
-  const order = { open: 0, upcoming: 1, closed: 2 };
+  const order = { open: 0, upcoming: 1, unknown: 2, closed: 3 };
   return offerings.toSorted((a, b) => order[a.status] - order[b.status]);
 }
 

@@ -5,6 +5,9 @@ import type { Program, Provider } from "./schema";
  * `supports`. Offerings are addressed by id ("offerings.summer-2027.startDate")
  * so paths stay valid when a new cycle is added.
  *
+ * An offering marked open needs a source that says so, unless its opening date
+ * does. We never assume that applications are open.
+ *
  * Our own labels (status, category, trades, codes) and the summary and
  * description aren't included: they must not add facts of their own.
  */
@@ -20,7 +23,10 @@ export function programFacts(program: Program): string[] {
       filled(`offerings.${offering.id}.`, {
         ...offering,
         id: null,
-        status: null,
+        status:
+          offering.status === "open" && offering.applicationOpens === null
+            ? offering.status
+            : null,
       }),
     ),
   ];

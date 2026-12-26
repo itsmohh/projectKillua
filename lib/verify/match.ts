@@ -105,6 +105,29 @@ function findNumbers(text: string) {
   return [...digits, ...words];
 }
 
+/** Whether the evidence names every month in our text, with the same "early", "mid" or "late". */
+export function sameMonths(evidence: string, text: string) {
+  const months = (value: string) =>
+    [...normalize(value).toLowerCase().matchAll(new RegExp(`(?:\\b(early|mid|late)[- ])?\\b(${MONTH_NAME})\\b`, "g"))].map(
+      ([, part, month]) => `${part ?? ""} ${month.slice(0, 3)}`,
+    );
+  const wanted = months(text);
+  const found = months(evidence);
+  return wanted.length > 0 && wanted.every((month) => found.includes(month));
+}
+
+/** Whether the evidence says people can apply now, not just that a program exists. */
+export function saysOpen(evidence: string) {
+  const text = normalize(evidence);
+  return (
+    /\b(apply|register|enroll) (now|today|any ?time)\b/i.test(text) ||
+    /\b(applications?|registration|enrollment)\b[^.!?]{0,40}\b(now open|open now|(is|are) (now )?open)\b/i.test(text) ||
+    /\bapplications open!/i.test(text) ||
+    /\b(now|currently) accepting applications\b/i.test(text) ||
+    /\bat any time before the (application )?deadline\b/i.test(text)
+  );
+}
+
 /** Whether the evidence gives this number, not counting parts of dates. */
 export function hasNumber(evidence: string, number: number) {
   return findNumbers(findDates(evidence).rest).includes(number);

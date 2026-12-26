@@ -167,7 +167,8 @@
       "sourceType": "webpage",
       "retrievedAt": "2026-12-26",
       "supports": [
-        "offerings.spring-2027.term"
+        "offerings.spring-2027.term",
+        "offerings.spring-2027.status"
       ],
       "excerpt": "SPRING 2027 Semester: Apply Now!"
     },

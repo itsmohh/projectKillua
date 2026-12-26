@@ -51,10 +51,20 @@ const STATUS_LABELS: Record<Offering["status"], string> = {
   open: "Open now",
   upcoming: "Not open yet",
   closed: "Closed",
+  unknown: "Check the program's site for application status",
 };
 
-export function formatCost(type: Program["cost"]["type"]) {
-  return type ? COST_LABELS[type] : "Cost not confirmed yet";
+/** "Low cost" always comes with the price, so people can judge for themselves. */
+export function formatCost(cost: Program["cost"]) {
+  if (!cost.type) return "Cost not confirmed yet";
+  const price = formatTuition(cost);
+  const label = COST_LABELS[cost.type];
+  return cost.type === "low_cost" && price ? `${label} · ${price}` : label;
+}
+
+export function formatTuition({ tuitionUsd, perCreditUsd }: Program["cost"]) {
+  if (tuitionUsd !== null) return formatUsd(tuitionUsd);
+  return perCreditUsd === null ? null : `${formatUsd(perCreditUsd)} per credit`;
 }
 
 export function formatStatus(status: Offering["status"]) {
@@ -94,12 +104,20 @@ export function formatLocation({ format, city, state }: Program["location"]) {
   );
 }
 
-/** The offering to feature: one that's open, or else the next one to open. */
+/** The exact deadline, or roughly when it is if that's all the source says. */
+export function formatDeadline(offering: Offering) {
+  return offering.applicationDeadline
+    ? formatDate(offering.applicationDeadline)
+    : offering.applicationDeadlineApprox;
+}
+
+/** The offering to feature: open, or else the next to open, or else unknown. */
 export function currentOffering(program: Program): Offering | null {
   const { offerings } = program;
   return (
     offerings.find((o) => o.status === "open") ??
     offerings.find((o) => o.status === "upcoming") ??
+    offerings.find((o) => o.status === "unknown") ??
     null
   );
 }
@@ -115,7 +133,6 @@ export function formatTiming(program: Program) {
     return `Opens ${formatDate(offering.applicationOpens)}`;
   }
   const label = formatStatus(offering.status);
-  return offering.applicationDeadline
-    ? `${label} · Apply by ${formatDate(offering.applicationDeadline)}`
-    : label;
+  const deadline = formatDeadline(offering);
+  return deadline ? `${label} · Apply by ${deadline}` : label;
 }

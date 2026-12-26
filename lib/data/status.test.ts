@@ -14,6 +14,9 @@ describe("offeringStatus", () => {
     ["opened today", { applicationOpens: TODAY, status: "upcoming" }, "open"],
     ["program already ended", { endDate: "2027-05-14", status: "open" }, "closed"],
     ["closed early", { applicationDeadline: "2027-06-01", status: "closed" }, "closed"],
+    ["not clear from the site", { status: "unknown" }, "unknown"],
+    ["not clear, but the deadline passed", { applicationDeadline: "2027-05-14", status: "unknown" }, "closed"],
+    ["only a rough deadline", { applicationDeadlineApprox: "mid-May (exact date not posted)", status: "unknown" }, "unknown"],
     ["no dates", { status: "open" }, "open"],
     ["deadline ahead, opening date unknown", { applicationDeadline: "2027-06-01", status: "upcoming" }, "upcoming"],
   ])("%s", (_name, fields, expected) => {

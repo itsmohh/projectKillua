@@ -117,7 +117,8 @@
       "sourceType": "webpage",
       "retrievedAt": "2026-12-26",
       "supports": [
-        "offerings.summer-2027.term"
+        "offerings.summer-2027.term",
+        "offerings.summer-2027.status"
       ],
       "excerpt": "SUMMER 2027 APPLICATIONS NOW OPEN!"
     },

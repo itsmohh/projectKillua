@@ -7,7 +7,7 @@
   "category": "pre_college",
   "trades": [],
   "summary": "A free summer program at Rutgers where high school juniors live on campus and study engineering.",
-  "description": "You take college-style classes, do a research project with a team and visit companies. There are no grades and no college credit. It is hard to get in: fewer than 100 students are chosen, and your high school has to nominate you first. Ask your school counselor early.",
+  "description": "You take college-style classes, do a research project with a team and visit companies. There are no grades and no college credit. It is hard to get in: fewer than 100 students are chosen, and your high school has to nominate you first. Ask your school counselor right away.",
   "location": {
     "format": "in_person",
     "city": "Piscataway",
@@ -38,12 +38,23 @@
   "howToApply": {
     "url": "https://soe.rutgers.edu/gset",
     "steps": [
-      "Tell your school counselor you want to be nominated.",
-      "Your school picks its nominees.",
-      "Fill out the application on the program website."
+      "Ask your school counselor to nominate you. They fill out a short form online.",
+      "Watch your email for a link to the student application.",
+      "Write two essays and three short answers, and get two recommendation letters.",
+      "Make sure you and your counselor send in all the forms by January 7, 2027."
     ]
   },
-  "offerings": [],
+  "offerings": [
+    {
+      "id": "summer-2027",
+      "term": "Summer 2027",
+      "applicationDeadline": "2027-01-07",
+      "startDate": "2027-07-05",
+      "endDate": "2027-07-30",
+      "schedule": "Online the first week. You move into the dorms on July 10.",
+      "status": "open"
+    }
+  ],
   "sources": [
     {
       "url": "https://www.nj.gov/govschool/",
@@ -116,8 +127,57 @@
         "cost.costNotes"
       ],
       "excerpt": "students present a $65 check as a key deposit, which is returned (uncashed)"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.status",
+        "offerings.summer-2027.applicationDeadline",
+        "offerings.summer-2027.term"
+      ],
+      "excerpt": "may be submitted at any time before the application deadline of January 7, 2027"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "all three forms must be submitted by January 7, 2027"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.startDate",
+        "offerings.summer-2027.endDate",
+        "offerings.summer-2027.term"
+      ],
+      "excerpt": "Mon July 5 - Fri July 30, 2027: The Governor’s School will be held on the campus of Rutgers University School of Engineering."
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.schedule"
+      ],
+      "excerpt": "The students will move into the dorms on Saturday, July 10, 2027"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "asked to write and upload two essays and three short response compositions in the Student Application form"
     }
   ],
   "lastVerified": "2026-12-26",
-  "verificationNotes": "The page we can read doesn't give the 2027 dates or deadline. They're in a file the checker can't open."
+  "verificationNotes": "The 2027 dates come from the Google Doc that the program's page links to as \"2027 Application and Instructions\"."
 }

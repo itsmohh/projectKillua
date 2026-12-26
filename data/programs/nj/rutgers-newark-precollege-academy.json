@@ -44,7 +44,7 @@
   "offerings": [
     {
       "id": "rolling",
-      "term": "Any time",
+      "term": "Rolling admission",
       "applicationOpens": null,
       "applicationDeadline": null,
       "rollingAdmission": true,
@@ -52,7 +52,7 @@
       "endDate": null,
       "duration": null,
       "schedule": "Summer programs, plus Saturdays every other week in the school year",
-      "status": "open"
+      "status": "unknown"
     }
   ],
   "sources": [

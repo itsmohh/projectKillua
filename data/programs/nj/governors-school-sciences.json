@@ -7,7 +7,7 @@
   "category": "pre_college",
   "trades": [],
   "summary": "A free three-week summer program at Drew University for high school juniors who love science and math.",
-  "description": "You live on campus, take science and math classes, and work on a research project with a team. There are no exams, grades or college credit. Your high school has to nominate you first, so talk to your school counselor right away.",
+  "description": "You live on campus, take science and math classes, and work on a research project with a team. There are no exams, grades or college credit. Your high school has to nominate you first, so talk to your school counselor right away. The exact deadline isn’t posted, so don’t wait for mid-January.",
   "location": {
     "format": "in_person",
     "city": "Madison",
@@ -55,7 +55,8 @@
       "endDate": "2027-07-31",
       "duration": "3 weeks",
       "schedule": null,
-      "status": "open"
+      "status": "unknown",
+      "applicationDeadlineApprox": "mid-January (exact date not posted)"
     }
   ],
   "sources": [
@@ -109,7 +110,8 @@
       "sourceType": "webpage",
       "retrievedAt": "2026-12-26",
       "supports": [
-        "howToApply.steps"
+        "howToApply.steps",
+        "offerings.summer-2027.applicationDeadlineApprox"
       ],
       "excerpt": "Mid-November to mid-January: The applications of nominees are submitted"
     },
@@ -163,5 +165,5 @@
     }
   ],
   "lastVerified": "2026-12-26",
-  "verificationNotes": "The page says applications are due by mid-January but gives no exact day. Check again after January 15, 2027 and close this round."
+  "verificationNotes": "The page says mid-January with no exact day. The state's notice for the 2026 program gave January 8, 2026, so the 2027 deadline may be earlier than mid-January. Listed in data/state/force-check.json."
 }

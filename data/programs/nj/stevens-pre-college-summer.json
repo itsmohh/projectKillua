@@ -184,6 +184,15 @@
         "offerings.summer-2027.duration"
       ],
       "excerpt": "Check out our one- and two-week residential non-credit programs"
+    },
+    {
+      "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.status"
+      ],
+      "excerpt": "Applications for Summer 2027 open now!"
     }
   ],
   "lastVerified": "2026-12-26",

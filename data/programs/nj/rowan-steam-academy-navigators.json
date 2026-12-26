@@ -54,7 +54,7 @@
       "endDate": "2027-07-16",
       "duration": "Two weeks",
       "schedule": null,
-      "status": "open"
+      "status": "unknown"
     }
   ],
   "sources": [
@@ -170,5 +170,5 @@
     }
   ],
   "lastVerified": "2026-12-26",
-  "verificationNotes": "No application deadline on the pages we could read."
+  "verificationNotes": "No application deadline on the pages we could read, and they don't clearly say applications are open."
 }

@@ -29,6 +29,7 @@
   "cost": {
     "type": "low_cost",
     "tuitionUsd": null,
+    "perCreditUsd": 60,
     "stipendOrWage": null,
     "financialAid": null,
     "costNotes": "$60 per credit if you live in Essex County. Textbooks cost extra."
@@ -73,7 +74,8 @@
       "supports": [
         "location.format",
         "cost.type",
-        "cost.costNotes"
+        "cost.costNotes",
+        "cost.perCreditUsd"
       ],
       "excerpt": "courses taken on Newark or West Essex campus or on-line will be $60.00 per course credit. Textbook fee not included."
     },
