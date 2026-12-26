@@ -30,7 +30,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 
 ## How we get data (efficiency rules)
 
-1. **Structured sources first, using plain scripts:** CareerOneStop API, College Scorecard API, BLS OEWS, NJ Training Explorer/ETPL, apprenticeship.gov. Use AI reading of web pages only for fields those sources lack.
+1. **Structured sources first, using plain scripts:** TrainingProviderResults.gov bulk download, College Scorecard API, BLS OEWS, NJ Training Explorer/ETPL, apprenticeship.gov. Use AI reading of web pages only for fields those sources lack.
 2. **Only re-check what changed.** Use the freshness scheduler (`scripts/schedule.ts`) and its cheap pass (conditional requests, hashes, link checks) before any deep re-read. Respect the per-run caps in `docs/BUILD_PLAN.md`.
 3. **Mechanical verification.** Every webpage fact needs a verbatim excerpt, and `scripts/verify.ts` must confirm the excerpt is on the page. Don't treat your own reading as verification.
 4. **Polite fetching:** a clear User-Agent, respect `robots.txt`, about 1 request per second per domain, and caching within a run.
@@ -41,7 +41,9 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 1. **Never invent facts.** Every factual field on a listing (cost, dates, ages, eligibility, pay, location, how to apply) must come from a source you actually opened or an API record you actually pulled during this session.
 2. **Record the source.** Each listing's `sources` array records the URL, the date you retrieved it, which fields it supports, and a short supporting excerpt (under 25 words).
 3. **Unknown means null.** If you can't confirm a field, leave it `null`. Don't guess or estimate from memory. A listing missing required fields gets `status: "draft"` and isn't published.
-4. **Source priority:** official government sources and APIs (CareerOneStop, NJ Training Explorer / ETPL, apprenticeship.gov, NJ Department of Labor, College Scorecard, BLS) first, then the program's own official website, then reputable news. Never use forums, review sites or SEO directories as a source.
+4. **Source priority:** official government sources and APIs (NJ Training Explorer / ETPL, apprenticeship.gov, NJ Department of Labor, College Scorecard, BLS) first, then the program's own official website, then reputable news. Never use forums, review sites or SEO directories as a source.
+   - **TrainingProviderResults.gov is for discovery only.** The US Department of Labor flags New Jersey's data quality. Use it to find programs, never as the source for a published fact. Verify every published fact on the provider's own site.
+   - **CareerOneStop is paused:** it isn't accepting new API registrations. Don't scrape careeronestop.org pages, because their `robots.txt` blocks it.
 5. **When sources disagree,** use the more official one and add a note in the PR under **Needs your decision**.
 6. **Dates:** if a deadline has passed, set that offering to `closed` and add the next cycle if the official site shows one. If no future offering exists, the program shows as closed. Never show a past deadline as upcoming.
 7. **Removals:** never delete a program or provider file. Set `status: "archived"` with a reason.
@@ -57,7 +59,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 - **Analytics track only two things:** the page path and "How to apply" click events. Never record query parameters (anything after `?` in a URL), in page views, events or referrers. `/explore` keeps filters there, including the user's age.
 - **Supabase:** turn on Row Level Security in the same migration that creates a table (see `supabase/README.md`). Only `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` may be used in browser code. Never use, request, print or commit a Supabase secret key (`sb_secret_...`). If a feature truly needs one, stop and explain why in the PR.
 - Never commit `.env.local`, tokens, passwords or keys.
-- Data API keys (CareerOneStop, api.data.gov) are read only from environment variables (`CAREERONESTOP_USER_ID`, `CAREERONESTOP_TOKEN`, `DATA_GOV_API_KEY`). Never print them in logs, PRs or code, and never add a `NEXT_PUBLIC_` prefix to them. Use them only in scripts, never in browser code.
+- Data API keys (api.data.gov) are read only from the environment variable `DATA_GOV_API_KEY`, or added to requests by the cloud environment's network secrets. Never print them in logs, PRs or code, and never add a `NEXT_PUBLIC_` prefix to them. Use them only in scripts, never in browser code.
 
 ## Writing and design rules
 

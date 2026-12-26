@@ -1,0 +1,34 @@
+{
+  "id": "robotech-cad-solutions-pcs-revit-mep",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "REVIT MEP",
+  "trades": [
+    "plumbing"
+  ],
+  "codes": {
+    "cip": [
+      "46.0503"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "47-2152"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Robotech CAD Solutions PCS",
+    "city": "Hoboken",
+    "state": "NJ",
+    "zip": "07030",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Robotech CAD Solutions PCS | REVIT MEP",
+    "retrievedAt": "2026-12-26"
+  }
+}

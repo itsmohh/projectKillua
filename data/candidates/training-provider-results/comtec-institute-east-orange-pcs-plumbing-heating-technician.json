@@ -1,0 +1,34 @@
+{
+  "id": "comtec-institute-east-orange-pcs-plumbing-heating-technician",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Plumbing Heating Technician",
+  "trades": [
+    "plumbing"
+  ],
+  "codes": {
+    "cip": [
+      "46.0503"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "47-2152"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "ComTec Institute East Orange PCS",
+    "city": "Eastorange",
+    "state": "NJ",
+    "zip": "07017",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "ComTec Institute East Orange PCS | Plumbing Heating Technician",
+    "retrievedAt": "2026-12-26"
+  }
+}

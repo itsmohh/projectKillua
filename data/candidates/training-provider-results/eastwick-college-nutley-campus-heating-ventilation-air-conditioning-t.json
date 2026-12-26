@@ -1,0 +1,34 @@
+{
+  "id": "eastwick-college-nutley-campus-heating-ventilation-air-conditioning-t",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Heating Ventilation Air Conditioning T",
+  "trades": [
+    "hvac"
+  ],
+  "codes": {
+    "cip": [
+      "47.0201"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "49-9021"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Eastwick College Nutley Campus",
+    "city": "Nutley",
+    "state": "NJ",
+    "zip": "07110",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Eastwick College Nutley Campus | Heating Ventilation Air Conditioning T",
+    "retrievedAt": "2026-12-26"
+  }
+}

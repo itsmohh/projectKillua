@@ -1,0 +1,32 @@
+{
+  "id": "417831-1505-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Environmental Control Technologies/Technicians",
+  "trades": [
+    "hvac"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "15.05"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Union County Vocational Technical School",
+    "city": "Scotch Plains",
+    "state": "NJ",
+    "zip": "07076",
+    "website": "https://aps.ucvts.org/",
+    "ipedsUnitId": "417831"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "417831-1505-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

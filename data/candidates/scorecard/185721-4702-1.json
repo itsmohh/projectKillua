@@ -1,0 +1,32 @@
+{
+  "id": "185721-4702-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician (HAC, HACR, HVAC, HVACR)",
+  "trades": [
+    "hvac"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "47.02"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": null,
+  "provider": {
+    "name": "Eastwick College-Nutley",
+    "city": "Nutley",
+    "state": "NJ",
+    "zip": "07110",
+    "website": "https://www.eastwickcollege.edu/",
+    "ipedsUnitId": "185721"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185721-4702-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

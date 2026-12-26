@@ -1,0 +1,34 @@
+{
+  "id": "camden-county-college-continuing-education-electrical-residential",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Electrical Residential",
+  "trades": [
+    "electrical"
+  ],
+  "codes": {
+    "cip": [
+      "46.0302"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "47-2111"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Camden County College Continuing Education",
+    "city": "Blackwood",
+    "state": "NJ",
+    "zip": "08012",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Camden County College Continuing Education | Electrical Residential",
+    "retrievedAt": "2026-12-26"
+  }
+}

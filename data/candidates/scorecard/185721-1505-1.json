@@ -1,0 +1,32 @@
+{
+  "id": "185721-1505-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Environmental Control Technologies/Technicians",
+  "trades": [
+    "hvac"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "15.05"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 35,
+  "provider": {
+    "name": "Eastwick College-Nutley",
+    "city": "Nutley",
+    "state": "NJ",
+    "zip": "07110",
+    "website": "https://www.eastwickcollege.edu/",
+    "ipedsUnitId": "185721"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185721-1505-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

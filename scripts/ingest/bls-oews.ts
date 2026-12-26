@@ -8,16 +8,17 @@ import {
   socTitles,
 } from "../../lib/data/reference";
 import { BLS_API, parseResponse, seriesFor } from "../../lib/ingest/bls-oews";
+import { run, USER_AGENT } from "../../lib/ingest/run";
 
 const file = path.join(REFERENCE_DIR, "occupations.json");
 
-async function main() {
+run("BLS ingest", async () => {
   const titles = socTitles(readTrades());
   const response = await fetch(BLS_API, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      "User-Agent": "nj-program-listings-bot/1.0",
+      "User-Agent": USER_AGENT,
     },
     body: JSON.stringify({ seriesid: seriesFor([...titles.keys()]) }),
     signal: AbortSignal.timeout(30_000),
@@ -37,9 +38,4 @@ async function main() {
   }
   writeFileSync(file, `${JSON.stringify(next, null, 2)}\n`);
   console.log(`Saved May ${next.year} wages for ${next.occupations.length} jobs.`);
-}
-
-main().catch((error: Error) => {
-  console.error(`BLS ingest failed: ${error.message}`, error.cause ?? "");
-  process.exitCode = 1;
 });

@@ -1,0 +1,32 @@
+{
+  "id": "184427-4805-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Precision Metal Working",
+  "trades": [
+    "welding"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "48.05"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 120,
+  "provider": {
+    "name": "Lincoln Technical Institute-South Plainfield",
+    "city": "South Plainfield",
+    "state": "NJ",
+    "zip": "07080-2424",
+    "website": "https://www.lincolntech.edu/campus/south-plainfield-nj",
+    "ipedsUnitId": "184427"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184427-4805-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

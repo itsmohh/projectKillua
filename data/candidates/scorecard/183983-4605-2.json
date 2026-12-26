@@ -1,0 +1,32 @@
+{
+  "id": "183983-4605-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Plumbing and Related Water Supply Services",
+  "trades": [
+    "plumbing"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "46.05"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": null,
+  "provider": {
+    "name": "Adult and Continuing Education-BCTS",
+    "city": "Hackensack",
+    "state": "NJ",
+    "zip": "07601-6637",
+    "website": "https://www.bergen.org/site/Default.aspx?PageID=4343",
+    "ipedsUnitId": "183983"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183983-4605-2",
+    "retrievedAt": "2026-12-26"
+  }
+}

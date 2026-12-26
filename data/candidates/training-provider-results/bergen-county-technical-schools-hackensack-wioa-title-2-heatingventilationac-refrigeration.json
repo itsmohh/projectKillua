@@ -1,0 +1,34 @@
+{
+  "id": "bergen-county-technical-schools-hackensack-wioa-title-2-heatingventilationac-refrigeration",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "HeatingVentilationAC Refrigeration",
+  "trades": [
+    "hvac"
+  ],
+  "codes": {
+    "cip": [
+      "47.0201"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "49-9021"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Bergen County Technical Schools Hackensack WIOA Title 2",
+    "city": "Hackensack",
+    "state": "NJ",
+    "zip": "07601",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Bergen County Technical Schools Hackensack WIOA Title 2 | HeatingVentilationAC Refrigeration",
+    "retrievedAt": "2026-12-26"
+  }
+}

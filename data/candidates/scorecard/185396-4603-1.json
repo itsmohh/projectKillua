@@ -1,0 +1,32 @@
+{
+  "id": "185396-4603-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Electrical and Power Transmission Installers",
+  "trades": [
+    "electrical"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "46.03"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 573,
+  "provider": {
+    "name": "Lincoln Technical Institute-Union",
+    "city": "Union",
+    "state": "NJ",
+    "zip": "07083",
+    "website": "https://www.lincolntech.edu/campus/union-nj",
+    "ipedsUnitId": "185396"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185396-4603-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

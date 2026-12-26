@@ -1,0 +1,32 @@
+{
+  "id": "186052-4603-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Electrical and Power Transmission Installers",
+  "trades": [
+    "electrical"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "46.03"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 232,
+  "provider": {
+    "name": "Pennco Tech-Blackwood",
+    "city": "Blackwood",
+    "state": "NJ",
+    "zip": "08012",
+    "website": "https://www.penncotech.edu/",
+    "ipedsUnitId": "186052"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "186052-4603-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

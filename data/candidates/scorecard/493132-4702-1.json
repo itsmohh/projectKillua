@@ -1,0 +1,32 @@
+{
+  "id": "493132-4702-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician (HAC, HACR, HVAC, HVACR)",
+  "trades": [
+    "hvac"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "47.02"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Universal Technical Institute-Bloomfield",
+    "city": "Bloomfield",
+    "state": "NJ",
+    "zip": "07003-3002",
+    "website": "https://www.uti.edu/",
+    "ipedsUnitId": "493132"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "493132-4702-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "431716-4605-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Plumbing and Related Water Supply Services",
+  "trades": [
+    "plumbing"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "46.05"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 2,
+  "provider": {
+    "name": "Ocean County Vocational-Technical School",
+    "city": "Toms River",
+    "state": "NJ",
+    "zip": "08753",
+    "website": "https://www.ocvts.org/",
+    "ipedsUnitId": "431716"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "431716-4605-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

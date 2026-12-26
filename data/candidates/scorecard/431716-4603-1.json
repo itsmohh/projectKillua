@@ -1,0 +1,32 @@
+{
+  "id": "431716-4603-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Electrical and Power Transmission Installers",
+  "trades": [
+    "electrical"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "46.03"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 8,
+  "provider": {
+    "name": "Ocean County Vocational-Technical School",
+    "city": "Toms River",
+    "state": "NJ",
+    "zip": "08753",
+    "website": "https://www.ocvts.org/",
+    "ipedsUnitId": "431716"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "431716-4603-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

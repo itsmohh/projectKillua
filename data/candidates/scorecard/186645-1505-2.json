@@ -1,0 +1,32 @@
+{
+  "id": "186645-1505-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Environmental Control Technologies/Technicians",
+  "trades": [
+    "hvac"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "15.05"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 11,
+  "provider": {
+    "name": "Raritan Valley Community College",
+    "city": "Branchburg",
+    "state": "NJ",
+    "zip": "08876",
+    "website": "https://www.raritanval.edu/",
+    "ipedsUnitId": "186645"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "186645-1505-2",
+    "retrievedAt": "2026-12-26"
+  }
+}

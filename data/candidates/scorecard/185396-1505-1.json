@@ -1,0 +1,32 @@
+{
+  "id": "185396-1505-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Environmental Control Technologies/Technicians",
+  "trades": [
+    "hvac"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "15.05"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 241,
+  "provider": {
+    "name": "Lincoln Technical Institute-Union",
+    "city": "Union",
+    "state": "NJ",
+    "zip": "07083",
+    "website": "https://www.lincolntech.edu/campus/union-nj",
+    "ipedsUnitId": "185396"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185396-1505-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

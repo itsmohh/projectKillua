@@ -1,0 +1,32 @@
+{
+  "id": "185509-1505-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Environmental Control Technologies/Technicians",
+  "trades": [
+    "hvac"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "15.05"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 2,
+  "provider": {
+    "name": "Mercer County Community College",
+    "city": "West Windsor",
+    "state": "NJ",
+    "zip": "08550-3407",
+    "website": "https://www.mccc.edu/",
+    "ipedsUnitId": "185509"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185509-1505-2",
+    "retrievedAt": "2026-12-26"
+  }
+}

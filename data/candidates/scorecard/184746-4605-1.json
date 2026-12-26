@@ -1,0 +1,32 @@
+{
+  "id": "184746-4605-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Plumbing and Related Water Supply Services",
+  "trades": [
+    "plumbing"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "46.05"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 32,
+  "provider": {
+    "name": "Hohokus School of Trade and Technical Sciences",
+    "city": "Paterson",
+    "state": "NJ",
+    "zip": "07513",
+    "website": "https://www.hohokus.edu/",
+    "ipedsUnitId": "184746"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184746-4605-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

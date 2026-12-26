@@ -39,9 +39,14 @@ npm run dev
 | `npm run test`  | Run the tests                                     |
 | `npm run validate:data` | Check every listing file for mistakes (out-of-date listings only warn) |
 | `npm run ingest:bls` | Get the latest New Jersey wages from BLS (they update once a year) |
+| `npm run ingest:training-providers` | Find New Jersey trade programs in the US Department of Labor's full file |
+| `npm run ingest:scorecard` | Find New Jersey trade programs in College Scorecard (needs a key) |
+| `npm run leads` | List the programs those two found that we haven't listed yet |
 | `npm run health` | For updater runs: the same checks, but out-of-date listings are errors |
 
-`ingest:bls` needs access to `api.bls.gov`. In a Claude cloud session, run it as `NODE_USE_ENV_PROXY=1 npm run ingest:bls`, because Node ignores the proxy there otherwise.
+The `ingest` commands need access to `api.bls.gov`, `www.trainingproviderresults.gov` and `api.data.gov`. `ingest:scorecard` reads its key from the environment variable `DATA_GOV_API_KEY`.
+
+In a Claude cloud session, put `NODE_USE_ENV_PROXY=1` before an `ingest` command, because Node ignores the proxy there otherwise. The real api.data.gov key is saved as a network secret and added to each request, so use a placeholder: `DATA_GOV_API_KEY=proxy-injected`.
 
 GitHub runs `validate:data`, `test`, `lint` and `build` on every pull request.
 
@@ -78,6 +83,7 @@ Treat the URL like a password: anyone who has it can trigger a deployment. GitHu
 - `app/globals.css`: Tailwind import and theme colors
 - `components/`: shared page parts
 - `data/`: listings as JSON files (`data/_examples/` holds fake ones for testing. Local dev and Vercel previews show them, with a warning banner, until the first real program is added. The live site never does.)
+- `data/candidates/`: programs the ingest scripts found that might be worth listing. Never shown on the site
 - `data/reference/`: the trades we cover, with official job and school program codes, and New Jersey wages from BLS
 - `docs/BUILD_PLAN.md`: product and technical plan
 - `lib/data/`: listing schemas, checks, and `repository.ts`, the only way pages read listings

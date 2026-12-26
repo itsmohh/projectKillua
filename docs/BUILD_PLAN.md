@@ -25,7 +25,8 @@ A free website where people aged 14–21 find their next step after high school:
 
 | Priority | Source | Gives us | How we get it |
 |---|---|---|---|
-| 1 | **CareerOneStop Web API** (US DOL) | WIOA-eligible training programs and providers (includes NJ ETPL), youth programs (ages 14–24), apprenticeship offices, occupation wages and outlook | Free API; owner requests a key |
+| 1 | **TrainingProviderResults.gov** (US DOL) | WIOA-eligible training programs and providers, by state and SOC code. **Discovery only:** DOL flags NJ's data quality, so every published fact must be verified on the provider's own site | Bulk download, no key |
+| Paused | **CareerOneStop Web API** (US DOL) | Training programs and providers, youth programs (ages 14–24), apprenticeship offices | Paused, add if registrations reopen. Don't scrape careeronestop.org; its `robots.txt` blocks it |
 | 1 | **College Scorecard API** (US Dept. of Education) | Schools and field-of-study data by CIP code and credential level (earnings, debt). No program-level cost. | Free api.data.gov key |
 | 1 | **BLS OEWS** | NJ and metro-area wages by SOC occupation code | BLS public API, no key needed. It carries the same figures as the annual files. Statewide only for now. |
 | 1 | **NJ Training Explorer / ETPL** | NJ-approved programs, costs and outcome report cards | Its open-source code is at github.com/newjersey/d4ad. Check whether program and provider CSVs are published; otherwise use it as a web source. The owner can also email TrainingEvaluationUnit@dol.nj.gov to request a data export. |
@@ -120,11 +121,12 @@ A new year means adding a new offering, not rewriting the program.
 Four steps. Steps A and C are plain scripts. Step B is the only part that uses AI.
 
 **A. Ingest (scripts, no AI)**: `scripts/ingest/*.ts`
-- `careeronestop.ts`: NJ training programs and providers filtered to our trade CIP and SOC codes, plus NJ youth programs → `data/candidates/careeronestop/`
-- `scorecard.ts`: NJ institutions and fields of study for our CIP codes → `data/candidates/scorecard/`
+- `training-provider-results.ts`: NJ training programs filtered to our trade SOC codes → `data/candidates/training-provider-results/`. Discovery only: nothing from it is published without checking the provider's own site. Its website links are often another provider's, so links and costs aren't saved.
+- `careeronestop.ts`: paused, add if registrations reopen.
+- `scorecard.ts`: NJ institutions and fields of study for our CIP codes → `data/candidates/scorecard/`. Scorecard has only 4-digit codes, so a match may turn out to be a related program.
 - `bls-oews.ts` (`npm run ingest:bls`): NJ wages for our SOC codes → `data/reference/occupations.json`. One request covers 5 jobs (25 series), so a sixth means splitting it.
 - Each record is normalized to a common candidate shape with automatic provenance (`sourceType: "api"`, the record ID, and the retrieval date).
-- Dedupe and match against existing providers and programs using `externalIds`, then a normalized name plus city.
+- Dedupe and match against existing providers and programs using `externalIds`, then a normalized name plus city. `npm run leads` shows the result: one line per provider and trade that isn't listed yet.
 
 **B. Enrich (AI, only where needed)**
 - For a candidate worth listing (relevant to ages 14–21, in a covered trade or pre-college) or an existing program flagged as changed: fetch the provider's official page, extract its main text, and fill in only the fields the structured data lacks (ages, deadlines, dates, schedule, how-to-apply steps, cost details).
@@ -199,7 +201,7 @@ Each run:
 
 ### Phase 2: Data pipeline (before adding listings in bulk)
 4. `reference/trades.json` (electrical, HVAC, plumbing, carpentry, welding, mapped to SOC and CIP codes) and the BLS OEWS ingest
-5. CareerOneStop and College Scorecard ingest → candidates, with dedupe and matching. *(Needs the owner's API keys; see the setup checklist.)*
+5. TrainingProviderResults.gov and College Scorecard ingest → candidates, with dedupe and matching. *(College Scorecard needs the owner's api.data.gov key.)*
 6. Enrichment procedure and `scripts/verify.ts`, with tests that prove a made-up excerpt fails. Includes a short first version of `/how-we-verify` that explains our crawler, because its User-Agent links there and the page must be live before we fetch any provider website
 7. **First 30 NJ trade programs**, built through the pipeline, prioritizing Essex and nearby counties, free and paid-to-learn options, and ages 16–21
 8. **15 NJ pre-college programs**
@@ -223,9 +225,9 @@ Each run:
 
 ## 11. Owner setup checklist (things Claude can't do)
 
-- [ ] Request a **CareerOneStop Web API** key (free; data request form on careeronestop.org/Developers)
-- [ ] Get an **api.data.gov** key for College Scorecard (free)
-- [ ] Add both as **GitHub Actions secrets** and as **network secrets** in the Claude cloud environment
+- [ ] Paused: **CareerOneStop Web API** key. Request one if registrations reopen (careeronestop.org/Developers)
+- [x] Get an **api.data.gov** key for College Scorecard (free)
+- [ ] Add the api.data.gov key as the **GitHub Actions secret** `DATA_GOV_API_KEY` before step 13. (It's already a **network secret** in the Claude cloud environment.)
 - [ ] Create the Vercel **deploy hook** for `main` and save its URL as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL` (steps in `README.md`)
 - [ ] Optional: email **TrainingEvaluationUnit@dol.nj.gov** to ask for an NJ ETPL data export
 - [ ] In GitHub: require CI checks on `main`, and turn on **auto-merge** if you want routine PRs to merge themselves

@@ -1,0 +1,32 @@
+{
+  "id": "186645-4603-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Electrical and Power Transmission Installers",
+  "trades": [
+    "electrical"
+  ],
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "46.03"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Raritan Valley Community College",
+    "city": "Branchburg",
+    "state": "NJ",
+    "zip": "08876",
+    "website": "https://www.raritanval.edu/",
+    "ipedsUnitId": "186645"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "186645-4603-2",
+    "retrievedAt": "2026-12-26"
+  }
+}
