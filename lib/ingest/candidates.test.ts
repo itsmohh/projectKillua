@@ -12,6 +12,8 @@ import {
 } from "../data/candidates";
 import { readTrades } from "../data/reference";
 import { programSchema, providerSchema } from "../data/schema";
+import { parseCsv } from "./csv";
+import { findSchool, readSchools } from "./ipeds";
 import { findLeads } from "./leads";
 import { providerKey } from "./names";
 import * as scorecard from "./scorecard";
@@ -30,13 +32,14 @@ const row = (changes: Record<string, string> = {}) => ({
   d117_program_soc_occupation_1: "51-4121",
   d118_program_soc_occupation_2: "",
   d119_program_soc_occupation_3: "",
+  address: "1 Main Street Suite 2",
   city: "Newark",
   state: "NJ",
   zip: "7102",
   ...changes,
 });
 const fromRows = (...rows: Record<string, string>[]) =>
-  tpr.findTradePrograms(rows, trades, TODAY);
+  tpr.findTradePrograms(rows, trades, [], TODAY);
 
 const school = (changes: object = {}) => ({
   id: 123,
@@ -77,19 +80,41 @@ describe("readRows", () => {
 });
 
 describe("TrainingProviderResults.gov", () => {
-  it("keeps New Jersey programs with one of our job codes", () => {
+  it("says whether the job code, the program code or both matched", () => {
+    const [both, socOnly, cipOnly, mixed] = fromRows(
+      row({ d105_program_name: "Both" }),
+      row({ d105_program_name: "Job", d110_cip_code: "" }),
+      row({ d105_program_name: "Program", d117_program_soc_occupation_1: "" }),
+      row({ d105_program_name: "Mixed", d110_cip_code: "46.030200000000001" }),
+    );
+    expect(both.trades).toEqual({ welding: ["soc", "cip"] });
+    expect(socOnly.trades).toEqual({ welding: ["soc"] });
+    expect(cipOnly.trades).toEqual({ welding: ["cip"] });
+    expect(mixed.trades).toEqual({ electrical: ["cip"], welding: ["soc"] });
+  });
+
+  it("stops if two rows would share an ID", () => {
+    expect(() => fromRows(row(), row())).toThrow("Two rows");
+  });
+
+  it("keeps New Jersey programs with one of our codes", () => {
     const found = fromRows(
       row(),
       row({ d105_program_name: "PA", state: "PA" }),
-      row({ d105_program_name: "Nursing", d117_program_soc_occupation_1: "29-1141" }),
-      row({ d105_program_name: "Blank", d117_program_soc_occupation_1: "" }),
+      row({
+        d105_program_name: "Nursing",
+        d110_cip_code: "51.3801",
+        d117_program_soc_occupation_1: "29-1141",
+      }),
+      row({ d105_program_name: "Blank", d110_cip_code: "", d117_program_soc_occupation_1: "" }),
       row({
         d105_program_name: "Second code",
+        d110_cip_code: "",
         d117_program_soc_occupation_1: "",
         d118_program_soc_occupation_2: "47-211100",
       }),
     );
-    expect(found.map((c) => [c.title, c.trades])).toEqual([
+    expect(found.map((c) => [c.title, Object.keys(c.trades)])).toEqual([
       ["Welding Basics", ["welding"]],
       ["Second code", ["electrical"]],
     ]);
@@ -115,7 +140,7 @@ describe("College Scorecard", () => {
     const [candidate] = fromSchools(school());
     expect(candidate).toMatchObject({
       id: "123-4805-1",
-      trades: ["welding"],
+      trades: { welding: ["cip"] },
       recentAwards: 12,
       provider: { website: "https://www.testtech.example/", ipedsUnitId: "123" },
     });
@@ -143,6 +168,58 @@ describe("College Scorecard", () => {
     });
     expect(await scorecard.fetchSchools(pages(2, 1))).toHaveLength(3);
     await expect(scorecard.fetchSchools(pages(2, 0))).rejects.toThrow("Got 2 of 3");
+  });
+});
+
+describe("parseCsv", () => {
+  it("reads quotes, commas, line breaks and empty cells", () => {
+    expect(parseCsv('\uFEFFa,b,c\r\n"x, ""y""",,"two\nlines"\r\n1,2,\r\n')).toEqual([
+      { a: 'x, "y"', b: "", c: "two\nlines" },
+      { a: "1", b: "2", c: "" },
+    ]);
+  });
+});
+
+describe("federal school IDs", () => {
+  const file = (rows: string) =>
+    zipSync({
+      "HD2024.csv": strToU8(
+        `UNITID,INSTNM,IALIAS,ADDR,CITY,STABBR,ZIP\n${rows}`,
+      ),
+    });
+  const schools = readSchools(
+    file(
+      [
+        "1,Adult Education-BCTS,Bergen Technical Schools | BCTS,190 Oak Avenue,Hackensack,NJ,07601-6637",
+        "2,Middle College, ,2600 Wood Ave,Edison,NJ,08837",
+        "3,Other School, ,2600 Wood Ave,Edison,NJ,08837",
+        "4,Twin Academy, ,1 A St,Trenton,NJ,08601",
+        "5,Twin Academy, ,2 B St,Trenton,NJ,08601",
+        "6,Far School, ,1 C St,Easton,PA,18042",
+      ].join("\n"),
+    ),
+  );
+  const find = (name: string, address: string, city: string, zip: string | null = null) =>
+    findSchool({ name, address, city, zip }, schools)?.unitId ?? null;
+
+  it("keeps only New Jersey schools, and stops if there are none", () => {
+    expect(schools.map((s) => s.unitId)).toEqual(["1", "2", "3", "4", "5"]);
+    expect(() => readSchools(file("6,Far School, ,1 C St,Easton,PA,18042"))).toThrow("no New Jersey");
+  });
+
+  it("finds a school by another of its names", () => {
+    expect(find("Bergen Technical School  Hackensack WIOA Title 2", "", "Hackensack")).toBe("1");
+  });
+
+  it("finds a renamed school at the same address", () => {
+    expect(find("Middle County College", "2600 Wood Avenue", "Edison", "08818")).toBe("2");
+  });
+
+  it("doesn't guess", () => {
+    // Same building but another name, a name in another city, and two that fit.
+    expect(find("New Tenant", "2600 Wood Avenue", "Edison", "08837")).toBeNull();
+    expect(find("Middle College", "9 Elm Street", "Newark")).toBeNull();
+    expect(find("Twin Academy", "1 A Street", "Trenton")).toBeNull();
   });
 });
 
@@ -179,6 +256,20 @@ describe("findLeads", () => {
     expect(leads).toHaveLength(1);
     expect(leads[0].candidates).toHaveLength(2);
     expect(leads[0]).toMatchObject({ provider: "Test Tech-Newark", providerSlug: null, programSlugs: [] });
+  });
+
+  it("joins different names with the same school ID", () => {
+    const [found] = fromRows(row({ d101_eligible_training_provider: "Old Name" }));
+    found.provider.ipedsUnitId = "123";
+    expect(findLeads([found, ...fromSchools(school())], [], [])).toHaveLength(1);
+
+    // A trade only one source has still gets the school's one name and website.
+    found.trades = { plumbing: ["cip"] };
+    const leads = findLeads([found, ...fromSchools(school())], [], []);
+    expect(leads.map((lead) => [lead.trade, lead.provider, lead.website])).toEqual([
+      ["welding", "Test Tech-Newark", "https://www.testtech.example/"],
+      ["plumbing", "Test Tech-Newark", "https://www.testtech.example/"],
+    ]);
   });
 
   it.each([

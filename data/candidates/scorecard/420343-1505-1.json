@@ -3,9 +3,11 @@
   "source": "scorecard",
   "discoveryOnly": false,
   "title": "Environmental Control Technologies/Technicians",
-  "trades": [
-    "hvac"
-  ],
+  "trades": {
+    "hvac": [
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [],
     "cipFamily": [

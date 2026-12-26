@@ -1,7 +1,7 @@
 {
   "state": "NJ",
   "year": 2025,
-  "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+  "sourceUrl": "https://download.bls.gov/pub/time.series/oe/oe.data.0.Current",
   "retrievedAt": "2026-12-26",
   "occupations": [
     {

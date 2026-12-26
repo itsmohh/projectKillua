@@ -21,6 +21,12 @@ export type CandidateSource = (typeof CANDIDATE_SOURCES)[number];
 
 const text = z.string().trim().min(1);
 
+/**
+ * How a program was matched to a trade: by the job it trains for ("soc") or by
+ * its program code ("cip"). With "cip" alone, a wrong match is more likely.
+ */
+const matchedBy = z.enum(["soc", "cip"]);
+
 export const candidateSchema = z
   .strictObject({
     id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
@@ -31,7 +37,10 @@ export const candidateSchema = z
      */
     discoveryOnly: z.boolean(),
     title: text,
-    trades: z.array(text).min(1),
+    /** Each trade, and which codes matched it. */
+    trades: z
+      .record(text, z.array(matchedBy).min(1))
+      .refine((trades) => Object.keys(trades).length > 0),
     /** Scorecard groups programs by the first four digits of the CIP code. */
     codes: z.strictObject({
       cip: z.array(cipCode),

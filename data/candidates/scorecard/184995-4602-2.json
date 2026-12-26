@@ -3,9 +3,11 @@
   "source": "scorecard",
   "discoveryOnly": false,
   "title": "Carpenters",
-  "trades": [
-    "carpentry"
-  ],
+  "trades": {
+    "carpentry": [
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [],
     "cipFamily": [

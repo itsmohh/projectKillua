@@ -1,0 +1,34 @@
+{
+  "id": "county-college-of-morris-welding-aws-level-1",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Welding AWS Level 1",
+  "trades": {
+    "welding": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "48.0508"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "County College of Morris",
+    "city": "Randolph",
+    "state": "NJ",
+    "zip": "07869",
+    "website": null,
+    "ipedsUnitId": "184180"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "County College of Morris | Welding AWS Level 1",
+    "retrievedAt": "2026-12-26"
+  }
+}

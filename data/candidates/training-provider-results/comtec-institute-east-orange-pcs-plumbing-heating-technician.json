@@ -3,9 +3,12 @@
   "source": "training-provider-results",
   "discoveryOnly": true,
   "title": "Plumbing Heating Technician",
-  "trades": [
-    "plumbing"
-  ],
+  "trades": {
+    "plumbing": [
+      "soc",
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [
       "46.0503"

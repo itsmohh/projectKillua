@@ -1,0 +1,34 @@
+{
+  "id": "hohokus-school-of-trade-and-technical-sciences-pcs-structural-plate-welding-aws-d11",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Structural Plate Welding AWS D1.1",
+  "trades": {
+    "welding": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "48.0508"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "HoHoKus School of Trade and Technical Sciences PCS",
+    "city": "Paterson",
+    "state": "NJ",
+    "zip": "07513",
+    "website": null,
+    "ipedsUnitId": "184746"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "HoHoKus School of Trade and Technical Sciences PCS | Structural Plate Welding AWS D1.1",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -27,6 +27,7 @@ export function providerKey(name: string, city: string | null) {
   const place = simplify(city ?? "").replaceAll(" ", "");
   const words = simplify(name)
     .replace(EXTRA_WORDS, " ")
+    .replace(/\bschools\b/g, "school")
     .replace(/\bs (?=\w)/g, "south ")
     .replace(/\bn (?=\w)/g, "north ")
     .replaceAll(" ", "");

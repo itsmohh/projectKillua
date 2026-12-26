@@ -1,0 +1,34 @@
+{
+  "id": "camden-county-college-continuing-education-carpentry-technology",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Carpentry Technology",
+  "trades": {
+    "carpentry": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "46.0201"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Camden County College Continuing Education",
+    "city": "Blackwood",
+    "state": "NJ",
+    "zip": "08012",
+    "website": null,
+    "ipedsUnitId": "183938"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Camden County College Continuing Education | Carpentry Technology",
+    "retrievedAt": "2026-12-26"
+  }
+}

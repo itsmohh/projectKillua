@@ -3,9 +3,12 @@
   "source": "training-provider-results",
   "discoveryOnly": true,
   "title": "Heating Ventilation Air Conditioning",
-  "trades": [
-    "hvac"
-  ],
+  "trades": {
+    "hvac": [
+      "soc",
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [
       "47.0201"
@@ -23,7 +26,7 @@
     "state": "NJ",
     "zip": "08012",
     "website": null,
-    "ipedsUnitId": null
+    "ipedsUnitId": "186052"
   },
   "record": {
     "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",

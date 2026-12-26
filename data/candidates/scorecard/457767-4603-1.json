@@ -3,9 +3,11 @@
   "source": "scorecard",
   "discoveryOnly": false,
   "title": "Electrical and Power Transmission Installers",
-  "trades": [
-    "electrical"
-  ],
+  "trades": {
+    "electrical": [
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [],
     "cipFamily": [

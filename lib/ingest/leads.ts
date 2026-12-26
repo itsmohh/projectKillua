@@ -17,7 +17,8 @@ export type Lead = {
 
 /**
  * Groups candidates that describe the same provider and trade, and matches them
- * to listings we already have: by federal school ID first, then name and city.
+ * to listings we already have. Both go by federal school ID (IPEDS) first, then
+ * by name and city.
  */
 export function findLeads(
   candidates: Candidate[],
@@ -30,17 +31,24 @@ export function findLeads(
     ...candidates.filter((c) => c.source !== "scorecard"),
   ];
   const leads = new Map<string, Lead>();
+  const groups = new Map<string, string>();
+  /** What to call each group, so one school has one name and website. */
+  const labels = new Map<string, Candidate["provider"]>();
 
   for (const candidate of ordered) {
-    const { name, city, website, ipedsUnitId } = candidate.provider;
+    const { name, city, ipedsUnitId } = candidate.provider;
     const key = providerKey(name, city);
+    const group = ipedsUnitId ?? groups.get(key) ?? key;
+    if (!groups.has(key)) groups.set(key, group);
+    const label = labels.get(group) ?? candidate.provider;
+    labels.set(group, label);
     const listed =
       providers.find(
         (p) => ipedsUnitId !== null && p.externalIds.ipedsUnitId === ipedsUnitId,
       ) ?? providers.find((p) => providerKey(p.name, p.city) === key);
 
-    for (const trade of candidate.trades) {
-      const leadKey = `${key}|${trade}`;
+    for (const trade of Object.keys(candidate.trades)) {
+      const leadKey = `${group}|${trade}`;
       const lead = leads.get(leadKey);
       if (lead) {
         lead.candidates.push(candidate);
@@ -48,9 +56,9 @@ export function findLeads(
         continue;
       }
       leads.set(leadKey, {
-        provider: name,
-        city,
-        website,
+        provider: label.name,
+        city: label.city,
+        website: label.website,
         trade,
         candidates: [candidate],
         providerSlug: listed?.slug ?? null,

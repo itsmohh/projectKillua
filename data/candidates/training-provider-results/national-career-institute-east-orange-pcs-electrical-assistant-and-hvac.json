@@ -3,9 +3,14 @@
   "source": "training-provider-results",
   "discoveryOnly": true,
   "title": "Electrical Assistant and HVAC",
-  "trades": [
-    "hvac"
-  ],
+  "trades": {
+    "electrical": [
+      "cip"
+    ],
+    "hvac": [
+      "soc"
+    ]
+  },
   "codes": {
     "cip": [
       "46.0302"
@@ -23,7 +28,7 @@
     "state": "NJ",
     "zip": "07018",
     "website": null,
-    "ipedsUnitId": null
+    "ipedsUnitId": "457767"
   },
   "record": {
     "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",

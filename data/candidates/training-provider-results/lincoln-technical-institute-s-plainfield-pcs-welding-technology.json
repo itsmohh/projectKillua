@@ -3,9 +3,12 @@
   "source": "training-provider-results",
   "discoveryOnly": true,
   "title": "Welding Technology",
-  "trades": [
-    "welding"
-  ],
+  "trades": {
+    "welding": [
+      "soc",
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [
       "48.0508"
@@ -23,7 +26,7 @@
     "state": "NJ",
     "zip": "07080",
     "website": null,
-    "ipedsUnitId": null
+    "ipedsUnitId": "184427"
   },
   "record": {
     "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",

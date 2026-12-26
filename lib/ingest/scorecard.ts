@@ -90,7 +90,7 @@ export function findTradePrograms(
         source: "scorecard" as const,
         discoveryOnly: false,
         title: program.title.replace(/\.$/, ""),
-        trades: matching,
+        trades: Object.fromEntries(matching.map((key) => [key, ["cip" as const]])),
         codes: { cip: [], cipFamily: [family], soc: [] },
         credential: program.credential.title,
         recentAwards: program.counts?.ipeds_awards2 ?? null,

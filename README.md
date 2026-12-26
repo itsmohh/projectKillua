@@ -44,7 +44,7 @@ npm run dev
 | `npm run leads` | List the programs those two found that we haven't listed yet |
 | `npm run health` | For updater runs: the same checks, but out-of-date listings are errors |
 
-The `ingest` commands need access to `api.bls.gov`, `www.trainingproviderresults.gov` and `api.data.gov`. `ingest:scorecard` reads its key from the environment variable `DATA_GOV_API_KEY`.
+The `ingest` commands need access to `download.bls.gov`, `www.trainingproviderresults.gov`, `nces.ed.gov` and `api.data.gov`. `ingest:scorecard` reads its key from the environment variable `DATA_GOV_API_KEY`.
 
 In a Claude cloud session, put `NODE_USE_ENV_PROXY=1` before an `ingest` command, because Node ignores the proxy there otherwise. The real api.data.gov key is saved as a network secret and added to each request, so use a placeholder: `DATA_GOV_API_KEY=proxy-injected`.
 

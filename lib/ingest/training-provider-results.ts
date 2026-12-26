@@ -1,5 +1,6 @@
 import type { Candidate } from "../data/candidates";
 import type { Trades } from "../data/reference";
+import { findSchool, type School } from "./ipeds";
 import { slugify } from "./names";
 
 /**
@@ -19,15 +20,20 @@ const COLUMNS = {
   soc1: "d117_program_soc_occupation_1",
   soc2: "d118_program_soc_occupation_2",
   soc3: "d119_program_soc_occupation_3",
+  address: "address",
   city: "city",
   state: "state",
   zip: "zip",
 } as const;
 
-/** New Jersey programs that name one of our trades' job codes. */
+/**
+ * New Jersey programs with one of our trades' job codes or program codes. More
+ * than half of the state's rows have no job code, so we need both.
+ */
 export function findTradePrograms(
   rows: Iterable<Record<string, string>>,
   trades: Trades,
+  schools: School[],
   retrievedAt: string,
 ): Candidate[] {
   const candidates = new Map<string, Candidate>();
@@ -46,17 +52,25 @@ export function findTradePrograms(
     const soc = [row[COLUMNS.soc1], row[COLUMNS.soc2], row[COLUMNS.soc3]]
       .map(parseSoc)
       .filter((code) => code !== null);
-    const matching = Object.keys(trades).filter((key) =>
-      soc.some((code) => code in trades[key].soc),
-    );
-    if (matching.length === 0) continue;
+    const cip = parseCip(row[COLUMNS.cip]);
+    const matching: Candidate["trades"] = {};
+    for (const [key, trade] of Object.entries(trades)) {
+      const by: Candidate["trades"][string] = [];
+      if (soc.some((code) => code in trade.soc)) by.push("soc");
+      if (cip && cip in trade.cip) by.push("cip");
+      if (by.length > 0) matching[key] = by;
+    }
+    if (Object.keys(matching).length === 0) continue;
 
     const provider = clean(row[COLUMNS.provider]);
     const title = clean(row[COLUMNS.title]);
     const city = clean(row[COLUMNS.city]);
-    const cip = parseCip(row[COLUMNS.cip]);
+    const zip = parseZip(row[COLUMNS.zip]);
+    const address = clean(row[COLUMNS.address]);
     // The file has no ID for each program, so build one from what identifies it.
     const id = slugify(`${provider} ${title}`);
+
+    if (candidates.has(id)) throw new Error(`Two rows are both "${id}"`);
 
     candidates.set(id, {
       id,
@@ -71,9 +85,10 @@ export function findTradePrograms(
         name: provider,
         city: city || null,
         state: "NJ",
-        zip: parseZip(row[COLUMNS.zip]),
+        zip,
         website: null,
-        ipedsUnitId: null,
+        ipedsUnitId:
+          findSchool({ name: provider, address, city, zip }, schools)?.unitId ?? null,
       },
       record: {
         url: DOWNLOAD_URL,

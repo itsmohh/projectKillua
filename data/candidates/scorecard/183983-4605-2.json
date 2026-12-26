@@ -3,9 +3,11 @@
   "source": "scorecard",
   "discoveryOnly": false,
   "title": "Plumbing and Related Water Supply Services",
-  "trades": [
-    "plumbing"
-  ],
+  "trades": {
+    "plumbing": [
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [],
     "cipFamily": [

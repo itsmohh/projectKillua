@@ -3,9 +3,12 @@
   "source": "training-provider-results",
   "discoveryOnly": true,
   "title": "Electrical Technology Adult Certificate",
-  "trades": [
-    "electrical"
-  ],
+  "trades": {
+    "electrical": [
+      "soc",
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [
       "46.0302"

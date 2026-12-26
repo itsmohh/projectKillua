@@ -20,9 +20,29 @@ const waiting = leads.filter((lead) => lead.programSlugs.length === 0);
 console.log(
   `${waiting.length} leads to check, ${leads.length - waiting.length} already listed.\n`,
 );
+
+const noSchoolId = new Set(
+  waiting
+    .filter((lead) => lead.candidates.every((c) => !c.provider.ipedsUnitId))
+    .map((lead) => `${lead.provider}, ${lead.city}`),
+);
+if (noSchoolId.size > 0) {
+  console.log("No federal school ID found, so check these for duplicates by hand:");
+  for (const name of noSchoolId) console.log(`  ${name}`);
+  console.log();
+}
+
 for (const lead of waiting) {
+  const byJob = lead.candidates.some((c) => c.trades[lead.trade].includes("soc"));
   const sources = [...new Set(lead.candidates.map((c) => c.source))].join(" + ");
   console.log(
-    [lead.trade, lead.provider, lead.city, lead.website ?? "no website yet", sources].join(" | "),
+    [
+      lead.trade,
+      lead.provider,
+      lead.city,
+      lead.website ?? "no website yet",
+      sources,
+      byJob ? "job code (SOC)" : "program code only (CIP)",
+    ].join(" | "),
   );
 }

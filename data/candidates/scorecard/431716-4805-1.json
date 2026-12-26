@@ -3,9 +3,11 @@
   "source": "scorecard",
   "discoveryOnly": false,
   "title": "Precision Metal Working",
-  "trades": [
-    "welding"
-  ],
+  "trades": {
+    "welding": [
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [],
     "cipFamily": [

@@ -3,9 +3,12 @@
   "source": "training-provider-results",
   "discoveryOnly": true,
   "title": "Electrical and Electronic Systems Techno",
-  "trades": [
-    "electrical"
-  ],
+  "trades": {
+    "electrical": [
+      "soc",
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [
       "46.0302"
@@ -23,7 +26,7 @@
     "state": "NJ",
     "zip": "07430",
     "website": null,
-    "ipedsUnitId": null
+    "ipedsUnitId": "420343"
   },
   "record": {
     "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",

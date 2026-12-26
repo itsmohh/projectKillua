@@ -1,0 +1,36 @@
+{
+  "id": "american-institute-somerset-pcs-electrical-trades-technology",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Electrical Trades Technology",
+  "trades": {
+    "electrical": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "46.0302"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "49-2093"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "American Institute Somerset PCS",
+    "city": "Somerset",
+    "state": "NJ",
+    "zip": "08873",
+    "website": null,
+    "ipedsUnitId": "490869"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "American Institute Somerset PCS | Electrical Trades Technology",
+    "retrievedAt": "2026-12-26"
+  }
+}

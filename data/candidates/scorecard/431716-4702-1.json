@@ -3,9 +3,11 @@
   "source": "scorecard",
   "discoveryOnly": false,
   "title": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician (HAC, HACR, HVAC, HVACR)",
-  "trades": [
-    "hvac"
-  ],
+  "trades": {
+    "hvac": [
+      "cip"
+    ]
+  },
   "codes": {
     "cip": [],
     "cipFamily": [

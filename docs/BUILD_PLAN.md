@@ -28,7 +28,7 @@ A free website where people aged 14–21 find their next step after high school:
 | 1 | **TrainingProviderResults.gov** (US DOL) | WIOA-eligible training programs and providers, by state and SOC code. **Discovery only:** DOL flags NJ's data quality, so every published fact must be verified on the provider's own site | Bulk download, no key |
 | Paused | **CareerOneStop Web API** (US DOL) | Training programs and providers, youth programs (ages 14–24), apprenticeship offices | Paused, add if registrations reopen. Don't scrape careeronestop.org; its `robots.txt` blocks it |
 | 1 | **College Scorecard API** (US Dept. of Education) | Schools and field-of-study data by CIP code and credential level (earnings, debt). No program-level cost. | Free api.data.gov key |
-| 1 | **BLS OEWS** | NJ and metro-area wages by SOC occupation code | BLS public API, no key needed. It carries the same figures as the annual files. Statewide only for now. |
+| 1 | **BLS OEWS** | NJ and metro-area wages by SOC occupation code | Bulk file on download.bls.gov, no key and no daily limit. Statewide only for now. |
 | 1 | **NJ Training Explorer / ETPL** | NJ-approved programs, costs and outcome report cards | Its open-source code is at github.com/newjersey/d4ad. Check whether program and provider CSVs are published; otherwise use it as a web source. The owner can also email TrainingEvaluationUnit@dol.nj.gov to request a data export. |
 | 1 | **apprenticeship.gov** | Registered apprenticeship data and program finder | Public data pages and downloads |
 | 2 | **Provider official websites** | Deadlines, start dates, schedules, age and eligibility details, how to apply | Fetched pages, plus AI extraction with verified excerpts |
@@ -121,12 +121,12 @@ A new year means adding a new offering, not rewriting the program.
 Four steps. Steps A and C are plain scripts. Step B is the only part that uses AI.
 
 **A. Ingest (scripts, no AI)**: `scripts/ingest/*.ts`
-- `training-provider-results.ts`: NJ training programs filtered to our trade SOC codes → `data/candidates/training-provider-results/`. Discovery only: nothing from it is published without checking the provider's own site. Its website links are often another provider's, so links and costs aren't saved.
+- `training-provider-results.ts`: NJ training programs filtered to our trade SOC or CIP codes, noting which matched → `data/candidates/training-provider-results/`. Discovery only: nothing from it is published without checking the provider's own site. Its website links are often another provider's, so links and costs aren't saved.
 - `careeronestop.ts`: paused, add if registrations reopen.
 - `scorecard.ts`: NJ institutions and fields of study for our CIP codes → `data/candidates/scorecard/`. Scorecard has only 4-digit codes, so a match may turn out to be a related program.
-- `bls-oews.ts` (`npm run ingest:bls`): NJ wages for our SOC codes → `data/reference/occupations.json`. One request covers 5 jobs (25 series), so a sixth means splitting it.
+- `bls-oews.ts` (`npm run ingest:bls`): NJ wages for our SOC codes → `data/reference/occupations.json`. Reads the bulk file, not the API, whose daily limit without a key is easy to hit.
 - Each record is normalized to a common candidate shape with automatic provenance (`sourceType: "api"`, the record ID, and the retrieval date).
-- Dedupe and match against existing providers and programs using `externalIds`, then a normalized name plus city. `npm run leads` shows the result: one line per provider and trade that isn't listed yet.
+- Dedupe and match against existing providers and programs using `externalIds`, then a normalized name plus city. TrainingProviderResults.gov has no federal school IDs, so its providers are looked up in the federal school directory (IPEDS). Any that aren't clear are listed for a person to check, never guessed. `npm run leads` shows the result: one line per provider and trade that isn't listed yet.
 
 **B. Enrich (AI, only where needed)**
 - For a candidate worth listing (relevant to ages 14–21, in a covered trade or pre-college) or an existing program flagged as changed: fetch the provider's official page, extract its main text, and fill in only the fields the structured data lacks (ages, deadlines, dates, schedule, how-to-apply steps, cost details).
