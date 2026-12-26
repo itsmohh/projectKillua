@@ -1,0 +1,157 @@
+{
+  "slug": "hohokus-electrician",
+  "status": "published",
+  "sponsored": false,
+  "title": "Electrician Apprenticeship",
+  "providerSlug": "hohokus-school-paterson",
+  "category": "trade_school",
+  "trades": [
+    "electrical"
+  ],
+  "summary": "A Paterson trade school program that gets you ready to start an electrician apprenticeship.",
+  "description": "You learn home, commercial and industrial wiring in class and by practicing. Even though it is called an apprenticeship, this is a school program you pay for, not a paid job. The school says graduates can move into second-year apprentice status with its partner group after passing an exam.",
+  "location": {
+    "format": "in_person",
+    "city": "Paterson",
+    "county": "Passaic",
+    "state": "NJ",
+    "zip": "07513"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Admissions exam"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 23700,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Federal grants and loans, if you qualify"
+    ],
+    "costNotes": "The school lists $25,063 in total with books and fees."
+  },
+  "credentialEarned": "Diploma",
+  "howToApply": {
+    "url": "https://eastwick.edu/apply/",
+    "steps": [
+      "Contact admissions to meet with a counselor.",
+      "Take an admissions exam.",
+      "Bring proof that you finished high school or have a GED."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "rolling",
+      "term": "Any time",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": true,
+      "startDate": null,
+      "endDate": null,
+      "duration": "9 months (day) or 18 months (evening)",
+      "schedule": null,
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://eastwick.edu/program/electrician-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "Electrician Apprenticeship in Paterson NJ"
+    },
+    {
+      "url": "https://eastwick.edu/program/electrician-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "credentialEarned",
+        "offerings.rolling.duration"
+      ],
+      "excerpt": "Program Duration: 9 Months (Day) – 18 Months (Evening) Type: Diploma Program Campus: Paterson"
+    },
+    {
+      "url": "https://eastwick.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "HoHoKus School - Paterson 634 Market Street Paterson, NJ 07513"
+    },
+    {
+      "url": "https://eastwick.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.diplomaOrGedRequired",
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Please be prepared to take an admissions exam and provide proof of high school graduation or GED."
+    },
+    {
+      "url": "https://eastwick.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Your first step is contact the admissions department at the campus of your choice to schedule a personal session with one of our counselors"
+    },
+    {
+      "url": "https://eastwick.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.rolling.term",
+        "offerings.rolling.rollingAdmission"
+      ],
+      "excerpt": "Admissions at Eastwick College and the HoHoKus Schools works on a rolling basis"
+    },
+    {
+      "url": "https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Electrician Apprenticeship Program - 54 credits 900 $23,700 $438.89 $1,238 $25 $100 $25,063"
+    },
+    {
+      "url": "https://eastwick.edu/apply/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Fill out the form below to start the application process."
+    },
+    {
+      "url": "https://eastwick.edu/program/electrician-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Eligible students can apply for federal grants and loans."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

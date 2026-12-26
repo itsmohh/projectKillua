@@ -1,0 +1,36 @@
+{
+  "slug": "hudson-county-community-college",
+  "name": "Hudson County Community College",
+  "type": "community_college",
+  "website": "https://www.hccc.edu/",
+  "state": "NJ",
+  "county": "Hudson",
+  "city": "Jersey City",
+  "externalIds": {
+    "ipedsUnitId": "184995"
+  },
+  "sources": [
+    {
+      "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Hudson County Community College"
+    },
+    {
+      "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "70 Sip Avenue Jersey City, New Jersey 07306"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

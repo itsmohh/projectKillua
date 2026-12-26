@@ -1,0 +1,119 @@
+{
+  "slug": "lincoln-tech-union-hvac",
+  "status": "published",
+  "sponsored": false,
+  "title": "Air Conditioning, Refrigeration, and Heating Systems Technology",
+  "providerSlug": "lincoln-tech-union",
+  "category": "trade_school",
+  "trades": [
+    "hvac"
+  ],
+  "summary": "A heating and cooling certificate program in Union that takes about 52 weeks.",
+  "description": "You learn to install, maintain and repair heating and cooling systems. There are day, afternoon and evening classes. Most hands-on work is on campus, with some classes online.",
+  "location": {
+    "format": "hybrid",
+    "city": "Union",
+    "county": "Union",
+    "state": "NJ",
+    "zip": "07083"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Federal student aid at most campuses, if you qualify"
+    ],
+    "costNotes": "The school charges tuition. We could not confirm the amount."
+  },
+  "credentialEarned": "Certificate",
+  "howToApply": {
+    "url": "https://www.lincolntech.edu/admissions/process",
+    "steps": [
+      "Talk with an admissions representative, who will walk you through it."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.lincolntech.edu/campus/union-nj/programs/hvac/hvac-technician-certificate",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "credentialEarned"
+      ],
+      "excerpt": "Air Conditioning, Refrigeration, and Heating Systems Technology Certificate Program at our Union, New Jersey campus"
+    },
+    {
+      "url": "https://www.lincolntech.edu/campus/union-nj/programs/hvac/hvac-technician-certificate",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "credentialEarned"
+      ],
+      "excerpt": "Certificate Program Length Total Semester Credit Hours: 50.0 Instructional Hours: 1200 Completion Time: Approximately 52 weeks"
+    },
+    {
+      "url": "https://www.lincolntech.edu/campus/union-nj/programs/hvac/hvac-technician-certificate",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Hands-on instruction is provided on-campus, with some coursework delivered online."
+    },
+    {
+      "url": "https://www.lincolntech.edu/campus/union-nj",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "2299 Vauxhall Road Union, NJ 07083"
+    },
+    {
+      "url": "https://www.lincolntech.edu/financial-assistance/info",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "borrow money to pay for school expenses such as tuition, fees, room and board"
+    },
+    {
+      "url": "https://www.lincolntech.edu/financial-assistance/info",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Most Lincoln Tech campuses offer federal financial aid"
+    },
+    {
+      "url": "https://www.lincolntech.edu/admissions/process",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "they’ll walk you step-by-step through the admissions process"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

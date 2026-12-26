@@ -17,7 +17,7 @@ If a lead isn't relevant, add it to `exclude` in `data/candidates/decisions.json
 
 ## 2. Read the official page
 
-Run `npm run page -- <address>`. It prints the page the way the verifier reads it, along with its links. Use this text, not another tool's, so that excerpts match.
+Run `npm run page -- <address> [<address> ...]`. It reads different sites at the same time and prints the page the way the verifier reads it, along with its links. Use this text, not another tool's, so that excerpts match.
 
 - Use only the provider's own website. Leads from TrainingProviderResults.gov have no website, so find the official one and check that the name and address match.
 - If `robots.txt` doesn't allow a page, don't read it another way.
@@ -32,6 +32,9 @@ Create `data/providers/nj/<slug>.json` if we don't have the provider yet, then `
 - Give each fact a source with an excerpt copied word for word: 2 to 24 words, all from one place on the page.
 - The excerpt has to contain the fact's number or date. If the page gives a deadline with no year, add another excerpt that shows the year. If there isn't one, leave the date `null`: it could be last year's.
 - `howToApply.url` has to be the source page or a link on it.
+- The county can come from the town in the address the source gives. Check it against the school's federal record or a map, since some New Jersey towns share a name.
+- `cost.type` needs words on the page. Don't call a program free, or say it pays, just because programs like it usually do. If no page says, leave it `null` and keep the listing as a draft.
+- Check that dates and requirements belong to this program and this campus, not to the whole school or an advanced course.
 - Don't put numbers in `summary` or `description` that no excerpt gives.
 - Facts from College Scorecard use `"sourceType": "api"`, with the candidate's `record.url` and `record.recordId`.
 - Include the provider's `ipedsUnitId` in `externalIds` if the candidate has one. It's how we avoid duplicates.

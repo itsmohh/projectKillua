@@ -1,0 +1,117 @@
+{
+  "slug": "hccc-holz-technik-apprenticeship",
+  "status": "published",
+  "sponsored": false,
+  "title": "Holz Technik Apprenticeship Program",
+  "providerSlug": "hudson-county-community-college",
+  "category": "apprenticeship",
+  "trades": [
+    "carpentry"
+  ],
+  "summary": "Get hired by a woodworking company in Jersey City and earn college degrees with your tuition paid.",
+  "description": "You work for Eastern Millwork and take classes at Hudson County Community College on set days. You start at $31,500 a year, get raises along the way, and can earn an associate degree and then a bachelor's degree. The page still shows dates for an older round, so ask when the next one opens.",
+  "location": {
+    "format": "in_person",
+    "city": "Jersey City",
+    "county": "Hudson",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": 0,
+    "stipendOrWage": "$31,500 a year to start, with raises",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": "Associate degree in Advanced Manufacturing, then a bachelor's degree",
+  "howToApply": {
+    "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+    "steps": [
+      "Fill out a short application and do an interview.",
+      "Take a skills assessment.",
+      "Join a pre-employment program at Eastern Millwork and the college."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "cost.type",
+        "howToApply.url"
+      ],
+      "excerpt": "What is the Holz Technik Apprenticeship Program? It is an earn-while-you-learn model"
+    },
+    {
+      "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Apprentices will work at Eastern Millwork and attend classes on designated days."
+    },
+    {
+      "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Eastern Millwork is located in Jersey City at 143 Chapel Avenue."
+    },
+    {
+      "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.stipendOrWage",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "Eastern Millwork will provide a starting salary of $31,500 for apprentices. Other benefits will include free tuition"
+    },
+    {
+      "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "credentialEarned"
+      ],
+      "excerpt": "Receive paid on-the-job training AND earn an associate's degree at Holz Technik Academy AND a bachelor's degree from Thomas Edison State University"
+    },
+    {
+      "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Applicants interested in participating, will complete a brief application and interview process (Stage 1)."
+    },
+    {
+      "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Those who are a fit for the program will be asked to participate in a Pre-Employment program (Stage 3)."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": "The page gives a January 21, 2025 deadline for a past round, so no dates are listed."
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "lincoln-tech-mahwah-electrical",
+  "status": "published",
+  "sponsored": false,
+  "title": "Electrical and Electronic Systems Technology",
+  "providerSlug": "lincoln-tech-mahwah",
+  "category": "trade_school",
+  "trades": [
+    "electrical"
+  ],
+  "summary": "An electrical certificate program in Mahwah that takes about 52 weeks.",
+  "description": "You learn to install and repair wiring, alarms and other electrical systems in homes and businesses. There are day, afternoon and evening classes, with some classes online.",
+  "location": {
+    "format": "hybrid",
+    "city": "Mahwah",
+    "county": "Bergen",
+    "state": "NJ",
+    "zip": "07430"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Federal student aid at most campuses, if you qualify"
+    ],
+    "costNotes": "The school charges tuition. We could not confirm the amount."
+  },
+  "credentialEarned": "Certificate",
+  "howToApply": {
+    "url": "https://www.lincolntech.edu/admissions/process",
+    "steps": [
+      "Talk with an admissions representative, who will walk you through it."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.lincolntech.edu/campus/mahwah-nj/programs/electrical-electronics/electrical-certificate",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "credentialEarned"
+      ],
+      "excerpt": "Electrical and Electronic Systems Technology Certificate Program at our Mahwah, New Jersey campus"
+    },
+    {
+      "url": "https://www.lincolntech.edu/campus/mahwah-nj/programs/electrical-electronics/electrical-certificate",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "credentialEarned"
+      ],
+      "excerpt": "Certificate Program Length Total Semester Credit Hours: 50.0 Instructional Hours: 1200 Completion Time: Approximately 52 weeks"
+    },
+    {
+      "url": "https://www.lincolntech.edu/campus/mahwah-nj/programs/electrical-electronics/electrical-certificate",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Hands-on instruction is provided on-campus, with some courses delivered online."
+    },
+    {
+      "url": "https://www.lincolntech.edu/campus/mahwah-nj",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "70 McKee Drive Mahwah, NJ 07430"
+    },
+    {
+      "url": "https://www.lincolntech.edu/financial-assistance/info",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "borrow money to pay for school expenses such as tuition, fees, room and board"
+    },
+    {
+      "url": "https://www.lincolntech.edu/financial-assistance/info",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Most Lincoln Tech campuses offer federal financial aid"
+    },
+    {
+      "url": "https://www.lincolntech.edu/admissions/process",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "they’ll walk you step-by-step through the admissions process"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

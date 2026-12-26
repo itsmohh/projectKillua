@@ -1,0 +1,125 @@
+{
+  "slug": "steamfitters-local-475-apprenticeship",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Steamfitters Local 475 Apprenticeship",
+  "providerSlug": "steamfitters-local-475",
+  "category": "apprenticeship",
+  "trades": [
+    "plumbing"
+  ],
+  "summary": "A five-year union pipefitting apprenticeship based in Warren.",
+  "description": "You learn through classes and on-the-job training, working the same hours as fully trained members. In 2026 the union gave out up to 250 applications.",
+  "location": {
+    "format": "in_person",
+    "city": "Warren",
+    "county": "Somerset",
+    "state": "NJ",
+    "zip": "07059"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Driver's license",
+      "Three reference letters"
+    ]
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://ualocal475.org/training/apprenticeship/",
+    "steps": [
+      "Bring copies of all your documents to the training center to get an application."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "fall-2026",
+      "term": "Fall 2026",
+      "applicationOpens": "2026-09-21",
+      "applicationDeadline": "2026-10-02",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": "Five years",
+      "schedule": null,
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ualocal475.org/training/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format",
+        "howToApply.url"
+      ],
+      "excerpt": "Local 475’s apprentices learn through both classroom and on-the-job training"
+    },
+    {
+      "url": "https://ualocal475.org/training/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "136 MT. BETHEL ROAD, WARREN, NJ 07059"
+    },
+    {
+      "url": "https://ualocal475.org/training/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.diplomaOrGedRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "HIGH SCHOOL DIPLOMA OR GED EQUIVALENCY HIGHSCHOOL OR GED TRANSCRIPT A VALID DRIVERS LISENCE THREE (3) LETTERS OF CHARACTER REFERENCE"
+    },
+    {
+      "url": "https://ualocal475.org/training/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "HAVE COPIES OF ALL DOCUMENTS TO SUBMITT TO TRAINING CENTER."
+    },
+    {
+      "url": "https://ualocal475.org/training/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.fall-2026.term",
+        "offerings.fall-2026.applicationOpens",
+        "offerings.fall-2026.applicationDeadline"
+      ],
+      "excerpt": "RECRUITMENT WIL BEGIN ON 9/21/2026 AND END ON 10/2/2026 OR WHEN 250 APPLICATIONS HAVE BEEN DISTRIBUTED."
+    },
+    {
+      "url": "https://ualocal475.org/training/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.fall-2026.duration"
+      ],
+      "excerpt": "The five-year apprenticeship period is divided into one-year segments"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": "Draft: no page on the union's site says apprentices are paid, so the cost type is unknown."
+}

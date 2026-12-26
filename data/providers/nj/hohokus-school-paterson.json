@@ -1,0 +1,36 @@
+{
+  "slug": "hohokus-school-paterson",
+  "name": "HoHoKus School of Trades and Technical Sciences",
+  "type": "private_school",
+  "website": "https://eastwick.edu/hohokus-school-of-trades/",
+  "state": "NJ",
+  "county": "Passaic",
+  "city": "Paterson",
+  "externalIds": {
+    "ipedsUnitId": "184746"
+  },
+  "sources": [
+    {
+      "url": "https://eastwick.edu/hohokus-school-of-trades/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "HoHoKus School of Trades and Technical Sciences ensures that its class sizes are kept manageable"
+    },
+    {
+      "url": "https://eastwick.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "HoHoKus School - Paterson 634 Market Street Paterson, NJ 07513"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

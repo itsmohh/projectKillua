@@ -1,0 +1,159 @@
+{
+  "slug": "fortis-wayne-hvacr",
+  "status": "published",
+  "sponsored": false,
+  "title": "HVACR",
+  "providerSlug": "fortis-institute-wayne",
+  "category": "trade_school",
+  "trades": [
+    "hvac"
+  ],
+  "summary": "A 48-week HVAC and refrigeration program in Wayne.",
+  "description": "You practice on furnaces, heat pumps, air conditioners and refrigeration equipment. When you finish, you can take the EPA test for handling refrigerants.",
+  "location": {
+    "format": "in_person",
+    "city": "Wayne",
+    "county": "Passaic",
+    "state": "NJ",
+    "zip": "07470"
+  },
+  "eligibility": {
+    "minAge": 17,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Entrance exam (Wonderlic)",
+      "Interview"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Available if you qualify and apply"
+    ],
+    "costNotes": "The school charges tuition. We could not confirm the amount."
+  },
+  "credentialEarned": "Diploma",
+  "howToApply": {
+    "url": "https://www.fortis.edu/apply-online.html?campus=wayne",
+    "steps": [
+      "Fill out an information form.",
+      "Do an interview.",
+      "Take the entrance exam."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.fortis.edu/campuses/new-jersey/wayne.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Electrical Systems Technician Lab Technician HVACR"
+    },
+    {
+      "url": "https://www.fortis.edu/campuses/new-jersey/wayne.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Fortis Institute in Wayne 201 Willowbrook Blvd Wayne, NJ 07470"
+    },
+    {
+      "url": "https://www.fortis.edu/campuses/new-jersey/wayne.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "APPLY ONLINE"
+    },
+    {
+      "url": "https://www.fortis.edu/programs/skilled-trades/heating--ventilation--air-conditioning-and-refrigeration-trades.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Hands-on training and skills labs"
+    },
+    {
+      "url": "https://www.fortis.edu/programs/skilled-trades/heating--ventilation--air-conditioning-and-refrigeration-trades.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "credentialEarned"
+      ],
+      "excerpt": "Earn a diploma in 48 instructional weeks"
+    },
+    {
+      "url": "https://www.fortis.edu/programs/skilled-trades/heating--ventilation--air-conditioning-and-refrigeration-trades.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Be at least 17 years old by the time the HVAC program begins."
+    },
+    {
+      "url": "https://www.fortis.edu/programs/skilled-trades/heating--ventilation--air-conditioning-and-refrigeration-trades.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Complete high school or its equivalent, such as passing the General Educational Development (GED) exam"
+    },
+    {
+      "url": "https://www.fortis.edu/programs/skilled-trades/heating--ventilation--air-conditioning-and-refrigeration-trades.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Submit an applicant information form. Complete an interview with an admission advisor or administrative member"
+    },
+    {
+      "url": "https://www.fortis.edu/programs/skilled-trades/heating--ventilation--air-conditioning-and-refrigeration-trades.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Earn a qualifying score on the Wonderlic Scholastic Level Exam (SLE)"
+    },
+    {
+      "url": "https://www.fortis.edu/programs/skilled-trades/heating--ventilation--air-conditioning-and-refrigeration-trades.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "Financial aid available for those who qualify and apply"
+    },
+    {
+      "url": "https://www.fortis.edu/programs/skilled-trades/heating--ventilation--air-conditioning-and-refrigeration-trades.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Financial aid available for those who qualify and apply"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

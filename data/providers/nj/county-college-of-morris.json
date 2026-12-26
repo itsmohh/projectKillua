@@ -1,0 +1,36 @@
+{
+  "slug": "county-college-of-morris",
+  "name": "County College of Morris",
+  "type": "community_college",
+  "website": "https://www.ccm.edu/",
+  "state": "NJ",
+  "county": "Morris",
+  "city": "Randolph",
+  "externalIds": {
+    "ipedsUnitId": "184180"
+  },
+  "sources": [
+    {
+      "url": "https://www.ccm.edu/programs/hvacr-training-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "County College of Morris"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/hvacr-training-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "214 Center Grove Rd. Randolph, NJ 07869"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

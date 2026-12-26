@@ -1,0 +1,36 @@
+{
+  "slug": "national-career-institute",
+  "name": "National Career Institute",
+  "type": "private_school",
+  "website": "https://www.nciedu.com/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "East Orange",
+  "externalIds": {
+    "ipedsUnitId": "457767"
+  },
+  "sources": [
+    {
+      "url": "https://www.nciedu.com/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "National Career Institute is committed to delivering high-quality job training to all students"
+    },
+    {
+      "url": "https://www.nciedu.com/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "134 Evergreen Place East Orange, NJ 07018"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

@@ -1,0 +1,140 @@
+{
+  "slug": "uti-bloomfield-hvacr",
+  "status": "published",
+  "sponsored": false,
+  "title": "HVACR Technician",
+  "providerSlug": "uti-bloomfield",
+  "category": "trade_school",
+  "trades": [
+    "hvac"
+  ],
+  "summary": "Learn to install and fix heating, cooling and refrigeration systems in Bloomfield.",
+  "description": "The program takes 9 to 10 months, depending on the campus. It mixes class time with lab work and gets you ready for the EPA test for handling refrigerants.",
+  "location": {
+    "format": "in_person",
+    "city": "Bloomfield",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "A guardian must agree if you are under 18"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Scholarships and grants, if you qualify",
+      "Help with the FAFSA"
+    ],
+    "costNotes": "Tuition depends on your program and campus. We could not confirm the amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.uti.edu/admissions/admissions-requirements",
+    "steps": [
+      "Fill out the online form.",
+      "Talk with an admissions representative."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.uti.edu/programs/hvacr",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Universal Technical Institute (UTI) offers the HVACR Technician program in 9-10 months, depending on campus."
+    },
+    {
+      "url": "https://www.uti.edu/locations/new-jersey/bloomfield/hvacr",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "offers an HVAC school in Bloomfield, NJ"
+    },
+    {
+      "url": "https://www.uti.edu/programs/hvacr",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "The program combines classroom instruction with hands-on lab training"
+    },
+    {
+      "url": "https://www.uti.edu/locations/new-jersey/bloomfield",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Trade School in Bloomfield, New Jersey"
+    },
+    {
+      "url": "https://www.uti.edu/admissions/admissions-requirements",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.otherRequirements",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Be 18 or older, or at least 16 with guardian consent. Education Requirement A high school diploma, GED certificate or equivalent."
+    },
+    {
+      "url": "https://www.uti.edu/admissions/tuition",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "Your UTI tuition depends on your program, campus location, and any financial aid or scholarships you receive."
+    },
+    {
+      "url": "https://www.uti.edu/locations/new-jersey/bloomfield",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "million+ in scholarships and grants available to those who qualify."
+    },
+    {
+      "url": "https://www.uti.edu/locations/new-jersey/bloomfield",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Help navigating FAFSA."
+    },
+    {
+      "url": "https://www.uti.edu/admissions/admissions-requirements",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "It just takes a few minutes to fill out our online form and we can begin processing your application."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

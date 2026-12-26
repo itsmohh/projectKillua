@@ -1,0 +1,139 @@
+{
+  "slug": "job-corps-edison-building-construction",
+  "status": "published",
+  "sponsored": false,
+  "title": "Building Construction Technology, Pre-Apprentice",
+  "providerSlug": "edison-job-corps",
+  "category": "pre_apprenticeship",
+  "trades": [
+    "electrical",
+    "hvac",
+    "plumbing"
+  ],
+  "summary": "Free training for ages 16 to 24 in keeping large buildings running, from plumbing to wiring.",
+  "description": "You learn to repair floors, plumbing, electrical and HVAC systems, usually in large buildings. Job Corps is run by the U.S. Department of Labor. It is free and can include housing, food and health care. Training can take anywhere from eight months to three years, depending on how fast you move. You can also finish your high school diploma while you are there.",
+  "location": {
+    "format": "in_person",
+    "city": "Edison",
+    "county": "Middlesex",
+    "state": "NJ",
+    "zip": "08817"
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Generally for people with low incomes",
+      "U.S. citizen, legal resident or other approved status",
+      "Background check",
+      "High school diploma or equivalent, which you can earn at the center"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": "A basic living allowance every two weeks",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": "Credentials from the National Association of Home Builders",
+  "howToApply": {
+    "url": "https://enroll.jobcorps.gov/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://edison.jobcorps.gov/jobs/building-construction-technology-pre-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Building Construction Technology, Pre-Apprentice | Job Corps"
+    },
+    {
+      "url": "https://edison.jobcorps.gov/jobs/building-construction-technology-pre-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "credentialEarned"
+      ],
+      "excerpt": "you will earn industry-recognized credentials from the National Association of Home Builders (NAHB)."
+    },
+    {
+      "url": "https://edison.jobcorps.gov/train",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Edison Job Corps Center 500 Plainfield Ave Edison, NJ 08817"
+    },
+    {
+      "url": "https://edison.jobcorps.gov/train",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Edison Job Corps offers hands-on training in the below training areas."
+    },
+    {
+      "url": "https://edison.jobcorps.gov/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "are 16 through 24 years old are low-income individuals meet citizenship, residency, or other approved status requirements meet background requirements"
+    },
+    {
+      "url": "https://edison.jobcorps.gov/jobs/building-construction-technology-pre-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Have a high school diploma or equivalent (can be earned at all Job Corps centers)"
+    },
+    {
+      "url": "https://edison.jobcorps.gov/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "Job Corps is always FREE for students."
+    },
+    {
+      "url": "https://edison.jobcorps.gov/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Throughout your training, you will receive a biweekly basic living allowance."
+    },
+    {
+      "url": "https://edison.jobcorps.gov/train",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "APPLY NOW"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

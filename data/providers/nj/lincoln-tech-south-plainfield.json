@@ -1,0 +1,28 @@
+{
+  "slug": "lincoln-tech-south-plainfield",
+  "name": "Lincoln Technical Institute – South Plainfield",
+  "type": "private_school",
+  "website": "https://www.lincolntech.edu/",
+  "state": "NJ",
+  "county": "Middlesex",
+  "city": "South Plainfield",
+  "externalIds": {
+    "ipedsUnitId": "184427"
+  },
+  "sources": [
+    {
+      "url": "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "state",
+        "county",
+        "city",
+        "website"
+      ],
+      "excerpt": "Lincoln Technical Institute 901 Hadley Road South Plainfield, NJ 07080"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

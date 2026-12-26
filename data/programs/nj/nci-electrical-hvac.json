@@ -1,0 +1,161 @@
+{
+  "slug": "nci-electrical-hvac",
+  "status": "published",
+  "sponsored": false,
+  "title": "Electrical Assistant and HVAC",
+  "providerSlug": "national-career-institute",
+  "category": "trade_school",
+  "trades": [
+    "electrical",
+    "hvac"
+  ],
+  "summary": "Learn basic wiring and HVAC in about three months in East Orange.",
+  "description": "You learn home, commercial and industrial wiring, then heating and cooling. The program is 640 hours. When you finish, you can take the EPA test for handling refrigerants.",
+  "location": {
+    "format": "in_person",
+    "city": "East Orange",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07018"
+  },
+  "eligibility": {
+    "minAge": 17,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Government photo ID",
+      "U.S. citizen or permanent resident"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Pell Grants, if you qualify",
+      "School payment plans"
+    ],
+    "costNotes": "The school charges tuition. We could not confirm the amount."
+  },
+  "credentialEarned": "Diploma",
+  "howToApply": {
+    "url": "https://www.nciedu.com/admissions/",
+    "steps": [
+      "Contact admissions to set up a meeting.",
+      "Turn in your application with your photo ID and proof of high school graduation or GED."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.nciedu.com/electrical-assistant-hvac-2/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "NCI’s Electrical Assistant and HVAC program is"
+    },
+    {
+      "url": "https://www.nciedu.com/electrical-assistant-hvac-2/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "With 640 contact hours to complete, most students can finish the program and earn their diploma in around three months."
+    },
+    {
+      "url": "https://www.nciedu.com/electrical-assistant-hvac-2/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "With about three months of classroom and hands-on training"
+    },
+    {
+      "url": "https://www.nciedu.com/electrical-assistant-hvac-2/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "credentialEarned"
+      ],
+      "excerpt": "earn their diploma in around three months"
+    },
+    {
+      "url": "https://www.nciedu.com/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "134 Evergreen Place East Orange, NJ 07018"
+    },
+    {
+      "url": "https://www.nciedu.com/electrical-assistant-hvac-2/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "you must be at least 17 years old. You must also have a high school diploma or a General Educational Development (GED)."
+    },
+    {
+      "url": "https://www.nciedu.com/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Have a valid government photo ID Be a citizen or permanent resident in the U.S."
+    },
+    {
+      "url": "https://www.nciedu.com/financial-aid/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes",
+        "cost.financialAid"
+      ],
+      "excerpt": "Pell Grants help cover tuition and fees at National Career Institute."
+    },
+    {
+      "url": "https://www.nciedu.com/financial-aid/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "our school payment plans spread tuition into manageable payments."
+    },
+    {
+      "url": "https://www.nciedu.com/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "The first step is to submit an inquiry to our admissions department and schedule a meeting with one of our representatives."
+    },
+    {
+      "url": "https://www.nciedu.com/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Your application should be submitted alongside a government photo ID, a copy of your high school diploma or GED certificate"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

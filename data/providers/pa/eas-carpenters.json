@@ -1,0 +1,24 @@
+{
+  "slug": "eas-carpenters",
+  "name": "Eastern Atlantic States Regional Council of Carpenters",
+  "type": "union",
+  "website": "https://eascarpenters.org/",
+  "state": "PA",
+  "county": null,
+  "city": "Philadelphia",
+  "sources": [
+    {
+      "url": "https://eascarpenters.org/become-a-member/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "state",
+        "city",
+        "website"
+      ],
+      "excerpt": "Eastern Atlantic States Regional Council of Carpenters 5 Crescent Drive Philadelphia, PA 19112"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}
