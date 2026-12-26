@@ -53,7 +53,9 @@ const responseSchema = z.object({
             z.object({ year: z.string(), period: z.string(), value: z.string() }),
           ),
         }),
-      ),
+      )
+      // BLS sends an empty "Results" when it refuses a request.
+      .optional(),
     })
     .optional(),
 });
@@ -68,7 +70,7 @@ export function parseResponse(
   retrievedAt: string,
 ): OccupationsFile {
   const response = responseSchema.parse(json);
-  if (response.status !== "REQUEST_SUCCEEDED" || !response.Results) {
+  if (response.status !== "REQUEST_SUCCEEDED" || !response.Results?.series) {
     throw new Error(`BLS refused: ${response.status} ${response.message.join(" ")}`);
   }
 

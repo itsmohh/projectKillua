@@ -79,4 +79,15 @@ describe("BLS ingest", () => {
     expect(() => parse(response({ annualMedian: "n/a" }))).toThrow("isn't a number");
     expect(() => parse(response({ annualMedian: "10" }))).toThrow("in order");
   });
+
+  it("passes on BLS's own message when it refuses", () => {
+    const refusal = {
+      status: "REQUEST_NOT_PROCESSED",
+      message: ["The daily threshold has been reached."],
+      Results: {},
+    };
+    expect(() => parseResponse(refusal, new Map(), "2026-12-26")).toThrow(
+      "BLS refused: REQUEST_NOT_PROCESSED The daily threshold has been reached.",
+    );
+  });
 });
