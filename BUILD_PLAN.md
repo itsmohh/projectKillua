@@ -1,0 +1,238 @@
+# projectKillua: Build Plan (v2)
+
+This is the product and technical plan. Build it phase by phase, one PR per numbered step. Follow `CLAUDE.md` for all rules.
+
+**Design principles**
+1. **Structured data first, AI second.** Pull everything we can from official APIs and datasets with plain scripts, which are cheap, fast and repeatable. Use AI only for what those sources lack, like deadlines, start dates and age rules on provider web pages.
+2. **Only re-check what changed.** Cheap checks (hashes, HTTP headers, API diffs) decide what needs a deep AI re-check. Nothing gets re-read without a reason.
+3. **Prove every fact mechanically.** Every extracted fact carries an excerpt, and a script confirms the excerpt really appears on the fetched page. The AI can't "verify" its own work.
+4. **Built to grow.** Shared codes (CIP, SOC, provider IDs), separate providers, programs and yearly cycles, multi-state ready, and one data-access layer, so storage can move from files to Postgres without rewriting pages.
+5. **Owner time scales sublinearly.** Low-risk changes can auto-merge once checks pass. Only risky changes (cost, deadline, eligibility, status, new listings) need the owner.
+
+---
+
+## 1. The product in one paragraph
+
+A free website where people aged 14–21 find their next step after high school: pre-college programs, skilled-trades paths (trade schools, pre-apprenticeships, registered apprenticeships, summer trade camps), youth programs and, later, teen jobs. It starts in New Jersey. Every listing shows the real cost (paid-to-learn, free, or cost after aid), age and eligibility rules, deadlines, how to apply, a "last verified" date and its sources. An automated pipeline keeps listings fresh and proposes changes as pull requests.
+
+**v1 goals:** about 30 NJ trade listings and about 15 NJ pre-college listings, mobile search and filters, visible trust signals, an error-report form, the update pipeline running, and one metric: "How to apply" clicks by category.
+
+**Not in v1:** accounts, teen jobs, payments, sponsored listings, other states.
+
+---
+
+## 2. Data sources, in order of use
+
+| Priority | Source | Gives us | How we get it |
+|---|---|---|---|
+| 1 | **CareerOneStop Web API** (US DOL) | WIOA-eligible training programs and providers (includes NJ ETPL), youth programs (ages 14–24), apprenticeship offices, occupation wages and outlook | Free API; owner requests a key |
+| 1 | **College Scorecard API** (US Dept. of Education) | Schools and field-of-study data by CIP code and credential level (earnings, debt). No program-level cost. | Free api.data.gov key |
+| 1 | **BLS OEWS** | NJ and metro-area wages by SOC occupation code | Annual flat files, no key needed |
+| 1 | **NJ Training Explorer / ETPL** | NJ-approved programs, costs and outcome report cards | Its open-source code is at github.com/newjersey/d4ad. Check whether program and provider CSVs are published; otherwise use it as a web source. The owner can also email TrainingEvaluationUnit@dol.nj.gov to request a data export. |
+| 1 | **apprenticeship.gov** | Registered apprenticeship data and program finder | Public data pages and downloads |
+| 2 | **Provider official websites** | Deadlines, start dates, schedules, age and eligibility details, how to apply | Fetched pages, plus AI extraction with verified excerpts |
+| 3 | Reputable news or government press releases | Context only (e.g. a program closing) | Never the only source for a listing fact |
+
+Never use forums, review sites, SEO directories or "best trade schools" lists.
+
+**Fetching etiquette:** identify our crawler with a clear User-Agent and contact URL, respect `robots.txt`, keep it to 1 request per second per domain, use conditional requests (`If-None-Match` / `If-Modified-Since`), and cache responses within a run.
+
+---
+
+## 3. Data model
+
+v1 stores data as JSON files in the repo, validated by Zod schemas in `lib/data/schema.ts`. **All reads go through `lib/data/repository.ts`.** Pages never read files directly. That makes moving to Postgres later a swap of one module.
+
+```
+data/
+  providers/<state>/<provider-slug>.json
+  programs/<state>/<program-slug>.json      # includes its offerings (cycles)
+  candidates/<source>/<id>.json             # raw normalized records from ingest, not published
+  reference/occupations.json                # SOC codes, titles, NJ wages (from BLS)
+  reference/trades.json                     # our trade taxonomy mapped to SOC and CIP codes
+  state/source-state.json                   # per-URL hash, etag, last-modified, last-checked
+```
+
+### Provider
+`slug, name, type (union | employer | community_college | vocational_school | private_school | university | nonprofit | government), website, state, county, city, externalIds { careerOneStopId?, ipedsUnitId?, etplProviderId? }, sources[], lastVerified`
+
+### Program (what it is; mostly stable)
+```ts
+{
+  slug, status: "published" | "draft" | "closed" | "archived", archivedReason?,
+  sponsored: false,
+  title, providerSlug,
+  category: "pre_college" | "trade_school" | "pre_apprenticeship" | "apprenticeship" | "summer_trade_camp" | "youth_program",
+  trades: string[],                 // keys from reference/trades.json
+  codes: { cip?: string[], soc?: string[], rapidsOccupation?: string[] },
+  externalIds: { careerOneStopProgramId?, etplProgramId?, apprenticeshipGovId? },
+  summary, description,             // plain-language text; must not state facts absent from the fields
+  location: { format, city, county, state, zip? },
+  eligibility: { minAge, maxAge, gradeLevels, diplomaOrGedRequired, residencyRequired, otherRequirements[] },
+  cost: { type: "paid_to_learn" | "free" | "low_cost" | "paid", tuitionUsd, stipendOrWage, financialAid[], costNotes },
+  credentialEarned, outcomes,       // outcomes only from official data
+  howToApply: { url, steps[] },
+  offerings: Offering[],            // yearly or seasonal cycles
+  sources: Source[],
+  lastVerified, verificationNotes,
+  freshness: { tier: "hot" | "warm" | "cold", nextCheckDue }   // set by the scheduler
+}
+```
+
+### Offering (one cycle; changes yearly)
+`{ id, term (e.g. "Summer 2027"), applicationOpens?, applicationDeadline?, rollingAdmission?, startDate?, endDate?, duration?, schedule?, status: "upcoming" | "open" | "closed" }`
+
+A new year means adding a new offering, not rewriting the program.
+
+### Source
+`{ url, sourceType: "api" | "dataset" | "webpage", retrievedAt, supports: string[] (field paths), excerpt (≤25 words; required for webpage sources), apiRecordId? }`
+
+### Validation (`npm run validate:data`)
+- Every file matches its schema, slugs are unique, and every `providerSlug` exists.
+- A `published` program has: title, provider, category, summary, location.format, cost.type, howToApply.url, at least one source, and lastVerified.
+- Every non-null factual field appears in some source's `supports` list.
+- No `published` program shows an open offering with a past deadline.
+- `lastVerified` older than 30 days → warning. Older than 60 days on a `published` program → error.
+- Every number in `cost` and every date in an offering must appear in its supporting excerpt or API record (checked by the verifier, section 5).
+
+---
+
+## 4. Pages
+
+| Route | What it shows |
+|---|---|
+| `/` | Headline, paths (college / trades), featured free and paid-to-learn options |
+| `/explore` | Search and filters: path, trade, cost type, age, county, format, "deadline in next 30 days." Filters live in the URL. Paginated. |
+| `/programs/[slug]` | Cost first, then eligibility, open offerings and deadlines, an apply button, "Last verified," sources, and a report link |
+| `/trades`, `/trades/[trade]` | Trade explainers with NJ wages from `reference/occupations.json` (BLS), the path to licensure, and related programs |
+| `/paying-for-it` | A guide to free, paid-to-learn and aid options, with sources |
+| `/how-we-verify`, `/report`, `/privacy` | Trust, feedback and policy pages |
+
+**Performance:** program pages are statically generated. The `/explore` search uses a compact build-time index (`public/search-index.json`, only the fields needed for filters) that's filtered in the browser. When there are more than about 2,000 published programs, switch search to Postgres full-text search (see section 8).
+
+---
+
+## 5. The data pipeline
+
+Four steps. Steps A and C are plain scripts. Step B is the only part that uses AI.
+
+**A. Ingest (scripts, no AI)**: `scripts/ingest/*.ts`
+- `careeronestop.ts`: NJ training programs and providers filtered to our trade CIP and SOC codes, plus NJ youth programs → `data/candidates/careeronestop/`
+- `scorecard.ts`: NJ institutions and fields of study for our CIP codes → `data/candidates/scorecard/`
+- `bls-oews.ts`: NJ wages for our SOC codes → `data/reference/occupations.json`
+- Each record is normalized to a common candidate shape with automatic provenance (`sourceType: "api"`, the record ID, and the retrieval date).
+- Dedupe and match against existing providers and programs using `externalIds`, then a normalized name plus city.
+
+**B. Enrich (AI, only where needed)**
+- For a candidate worth listing (relevant to ages 14–21, in a covered trade or pre-college) or an existing program flagged as changed: fetch the provider's official page, extract its main text, and fill in only the fields the structured data lacks (ages, deadlines, dates, schedule, how-to-apply steps, cost details).
+- Each extracted field records a source with a verbatim excerpt.
+- Relevance rules: skip programs for working adults only (e.g. requiring 21+ or years of experience), and skip anything outside NJ in v1.
+
+**C. Verify (script, no AI)**: `scripts/verify.ts`
+- Re-fetches each webpage source (or uses this run's cache) and confirms every excerpt appears in the page text, after normalizing whitespace and punctuation.
+- Confirms each number or date in a field appears in its excerpt or API record.
+- Any failure → the field is set to `null` and the program is flagged under **Needs your decision**. It's never published on a failed check.
+
+**D. Propose (PRs)**
+- **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. Checks must pass. If the owner enables GitHub auto-merge for this label, these merge on their own.
+- **Review PR** (`label: needs-review`): any change to cost, deadlines, eligibility or status, new or archived programs, source conflicts, and verifier failures. Each item shows before → after values and the source link.
+- If nothing changed, no PR is opened.
+
+---
+
+## 6. Freshness scheduler (only check what's due)
+
+`scripts/schedule.ts` assigns each program a tier and a `nextCheckDue` date:
+
+| Tier | When | Re-check every |
+|---|---|---|
+| **hot** | A deadline within 45 days, an offering "open," or the program was changed in the last 14 days | 3 days |
+| **warm** | Published, no deadline soon | 14 days |
+| **cold** | Closed, or a stable program between cycles | 45 days (and around when the next cycle usually opens) |
+
+Each run:
+1. **Cheap pass (no AI), every program due:** a conditional HTTP request and content hash on each source page, a link check on apply URLs, and a re-pull of API records. Unchanged → just bump `lastChecked`.
+2. **Deep pass (AI), only items whose source changed, link broke, or deadline passed:** run steps B and C.
+3. **Per-run cap:** at most 25 deep checks per run, highest priority first (deadline soonest, then most-clicked, then oldest `lastVerified`). Leftovers carry over to the next run.
+4. Bulk ingest (step A) runs **weekly**, not every run. BLS data updates **yearly**.
+
+---
+
+## 7. Automation setup
+
+- **GitHub Actions: CI on every PR.** Runs `validate:data`, `test` (Vitest), `lint` and `build`. Required to pass before merging.
+- **GitHub Actions: weekly ingest** (`.github/workflows/ingest.yml`, Mondays). Runs step A with no AI and opens a "Dataset refresh" PR if candidates or reference data changed. API keys are stored as GitHub Actions secrets.
+- **Claude scheduled task: every 3 days.** Runs the freshness run in section 6 plus enrichment of the best new candidates (max 5 new programs per run). Prompt lives in `docs/UPDATER.md`. Its cloud environment needs network access to the APIs above and to provider websites. API keys are stored as network secrets, never in the repo.
+- **Data health report** (`npm run health`), included in every updater PR: share of published programs verified within 30 days, broken links, drafts waiting, deep checks done and carried over, and candidates waiting.
+
+**Later scale option:** if the volume of deep checks outgrows the scheduled task, move step B into a GitHub Action that calls the Claude API in batches. The pipeline design doesn't change.
+
+---
+
+## 8. Scaling thresholds (plan now, build later)
+
+| Trigger | Change |
+|---|---|
+| More than about 2,000 published programs, or a second state | Move programs, providers and offerings into Supabase Postgres, with the same schemas mirrored as tables and RLS read-only for the public. Swap `repository.ts`. Use Postgres full-text search for `/explore`. Keep sources and history in a `program_versions` table. |
+| Review PRs regularly over 40 items | Split review PRs by county or trade, and add a small admin review page |
+| Providers want to update their own info | Verified provider accounts (an email domain matching the provider's website), with their edits going into the same review queue |
+| New state | Add `data/*/<state>/`, state-specific ingest filters, and state aid programs on `/paying-for-it` |
+
+---
+
+## 9. Supabase (user-created data only in v1)
+
+**`error_reports`:** `id, created_at, program_slug (nullable), page_url, message (≤2000 chars), status (new | reviewed | fixed)`. RLS on, `anon` can insert only, no personal fields. In v1, the owner reads reports in the Supabase dashboard and can add a program slug to `data/state/force-check.json`. The scheduler treats listed slugs as due for a deep check on the next run. (Letting the updater read reports directly would need privileged database access, so it waits until there's a secure server-side design the owner approves.)
+
+---
+
+## 10. Build phases (one PR per numbered step)
+
+### Phase 1: Foundation
+1. Schemas (`lib/data/schema.ts`), the `repository.ts` data-access layer, `validate:data`, Vitest set up with schema tests, the CI workflow, and 3 fake example programs plus a provider in `data/_examples/`
+2. Program pages and `/explore` with a basic list, read through the repository layer, mobile-first
+3. Filters, the build-time search index and pagination, with filters kept in the URL
+
+### Phase 2: Data pipeline (before adding listings in bulk)
+4. `reference/trades.json` (electrical, HVAC, plumbing, carpentry, welding, mapped to SOC and CIP codes) and the BLS OEWS ingest
+5. CareerOneStop and College Scorecard ingest → candidates, with dedupe and matching. *(Needs the owner's API keys; see the setup checklist.)*
+6. Enrichment procedure and `scripts/verify.ts`, with tests that prove a made-up excerpt fails
+7. **First 30 NJ trade programs**, built through the pipeline, prioritizing Essex and nearby counties, free and paid-to-learn options, and ages 16–21
+8. **15 NJ pre-college programs**
+
+### Phase 3: Trust and feedback
+9. Last-verified badges, source lists, and the `/how-we-verify` page
+10. The `error_reports` migration and the `/report` form (honeypot field, length limits)
+11. Cookieless Vercel Web Analytics, plus "How to apply" click events by category
+
+### Phase 4: Freshness and automation
+12. `scripts/schedule.ts` (tiers, the cheap pass, priority and caps), the `health` report, and the routine/review PR split with labels
+13. The weekly ingest GitHub Action
+14. `docs/UPDATER.md`, the exact prompt and setup steps for the owner's every-3-days scheduled task
+
+### Phase 5: Guides and content
+15. The `/trades` and `/trades/[trade]` pages (5 trades)
+16. The `/paying-for-it` guide
+17. Home page polish and SEO (metadata, sitemap, Open Graph)
+
+---
+
+## 11. Owner setup checklist (things Claude can't do)
+
+- [ ] Request a **CareerOneStop Web API** key (free; data request form on careeronestop.org/Developers)
+- [ ] Get an **api.data.gov** key for College Scorecard (free)
+- [ ] Add both as **GitHub Actions secrets** and as **network secrets** in the Claude cloud environment
+- [ ] Optional: email **TrainingEvaluationUnit@dol.nj.gov** to ask for an NJ ETPL data export
+- [ ] In GitHub: require CI checks on `main`, and turn on **auto-merge** if you want routine PRs to merge themselves
+- [ ] Create the Claude scheduled task once step 14 is merged
+
+---
+
+## 12. Updater run procedure (summary; full prompt in `docs/UPDATER.md`)
+
+1. `npm run schedule`: finds due programs and runs the cheap pass.
+2. Deep-check the top 25 flagged items with enrich + verify.
+3. Enrich up to 5 of the best new candidates as drafts, or as published if every required field is verified.
+4. Run `validate:data`, `test`, `lint`, `build` and `health`.
+5. Open at most two PRs: Routine (`auto-merge-ok`) and Review (`needs-review`), each starting with the health summary.
+6. Never merge. Never change code outside `data/` during an updater run.

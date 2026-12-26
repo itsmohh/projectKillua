@@ -1,0 +1,71 @@
+# CLAUDE.md — projectKillua
+
+Read this at the start of every session. Also follow the rules in AGENTS.md:
+
+@AGENTS.md
+
+The full product plan is in `docs/BUILD_PLAN.md`. Read it before starting any feature.
+
+## What this project is
+
+projectKillua (working name) is a discovery platform for people aged 14–21. It helps them find their next step after high school: pre-college programs, skilled trades (trade schools, pre-apprenticeships, apprenticeships, summer trade camps) and, later, teen jobs. We start with New Jersey only.
+
+Our edge is trust. Every listing must be accurate, sourced, and recently verified, with the real cost after financial aid shown plainly.
+
+## Who you work for
+
+The owner is a solo, non-technical-leaning founder with limited time. They review your work through pull requests and preview links.
+
+- Write every PR description in plain English. Start with a 2–3 line summary of what changed and what the owner should check, then the details.
+- Put anything that needs the owner's decision at the top of the PR, under **Needs your decision**.
+- Keep PRs small and focused: one phase step per PR.
+- Never merge your own PRs. The owner merges.
+
+## Stack and commands
+
+- Next.js (App Router), TypeScript, Tailwind, Zod, Vitest. Deployed on Vercel (project `projectskillua`). Node >= 22.13.
+- Supabase for user-created data only in v1 (error reports, later accounts). Providers and programs live in the repo as JSON files under `data/`.
+- **All data reads go through `lib/data/repository.ts`.** Pages and components never read `data/` files directly, so storage can move to Postgres later without rewriting pages.
+- Before opening or updating any PR, run `npm run validate:data`, `npm run test`, `npm run lint` and `npm run build` (each once it exists). All must pass.
+
+## How we get data (efficiency rules)
+
+1. **Structured sources first, using plain scripts:** CareerOneStop API, College Scorecard API, BLS OEWS, NJ Training Explorer/ETPL, apprenticeship.gov. Use AI reading of web pages only for fields those sources lack.
+2. **Only re-check what changed.** Use the freshness scheduler (`scripts/schedule.ts`) and its cheap pass (conditional requests, hashes, link checks) before any deep re-read. Respect the per-run caps in `docs/BUILD_PLAN.md`.
+3. **Mechanical verification.** Every webpage fact needs a verbatim excerpt, and `scripts/verify.ts` must confirm the excerpt is on the page. Don't treat your own reading as verification.
+4. **Polite fetching:** a clear User-Agent, respect `robots.txt`, about 1 request per second per domain, and caching within a run.
+5. Use shared codes (CIP, SOC) and `externalIds` to match and dedupe records. Don't create a duplicate provider or program.
+
+## Listing accuracy rules (most important)
+
+1. **Never invent facts.** Every factual field on a listing (cost, dates, ages, eligibility, pay, location, how to apply) must come from a source you actually opened or an API record you actually pulled during this session.
+2. **Record the source.** Each listing's `sources` array records the URL, the date you retrieved it, which fields it supports, and a short supporting excerpt (under 25 words).
+3. **Unknown means null.** If you can't confirm a field, leave it `null`. Don't guess or estimate from memory. A listing missing required fields gets `status: "draft"` and isn't published.
+4. **Source priority:** official government sources and APIs (CareerOneStop, NJ Training Explorer / ETPL, apprenticeship.gov, NJ Department of Labor, College Scorecard, BLS) first, then the program's own official website, then reputable news. Never use forums, review sites or SEO directories as a source.
+5. **When sources disagree,** use the more official one and add a note in the PR under **Needs your decision**.
+6. **Dates:** if a deadline has passed, set that offering to `closed` and add the next cycle if the official site shows one. If no future offering exists, the program shows as closed. Never show a past deadline as upcoming.
+7. **Removals:** never delete a program or provider file. Set `status: "archived"` with a reason.
+8. **Sponsored or paid placements** must have `sponsored: true` and are always labeled on the site. Sponsorship never changes the facts shown.
+9. **Yearly cycles:** add a new `offering` for a new term instead of overwriting the old dates.
+10. **PR risk labels:** a change to cost, deadlines, eligibility, status, or a new or archived program always goes in a `needs-review` PR. Only date refreshes, same-domain link fixes, wording changes and reference-data refreshes may go in an `auto-merge-ok` PR.
+
+## Safety and privacy rules
+
+- **Audience includes minors (14–17).** Don't collect personal information from users unless the owner has approved that feature in writing in an issue or PR. No accounts, no tracking pixels, no third-party ads, no selling or sharing data.
+- The error-report form collects only the report text and the listing it's about. No name or email.
+- Use only privacy-friendly, cookieless analytics (for example, Vercel Web Analytics).
+- **Supabase:** turn on Row Level Security in the same migration that creates a table (see `supabase/README.md`). Only `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` may be used in browser code. Never use, request, print or commit a Supabase secret key (`sb_secret_...`). If a feature truly needs one, stop and explain why in the PR.
+- Never commit `.env.local`, tokens, passwords or keys.
+- Data API keys (CareerOneStop, api.data.gov) are read only from environment variables (`CAREERONESTOP_USER_ID`, `CAREERONESTOP_TOKEN`, `DATA_GOV_API_KEY`). Never print them in logs, PRs or code, and never add a `NEXT_PUBLIC_` prefix to them. Use them only in scripts, never in browser code.
+
+## Writing and design rules
+
+- Write site copy at about an 8th-grade reading level: short sentences, plain words, no jargon. Explain terms like "apprenticeship" the first time they appear.
+- Mobile-first. Most users will be on phones.
+- Accessible: WCAG 2.1 AA contrast, real labels on form fields, keyboard navigable, alt text on images.
+- Every listing page shows **Last verified [date]** and links to its sources.
+- Present college and trade paths with equal respect. Don't imply one is better.
+
+## When unsure
+
+If a task is ambiguous, or would change the product's direction, the data model, privacy, or cost (paid services, new accounts), don't guess. Do the safe part, then ask under **Needs your decision** in the PR.
