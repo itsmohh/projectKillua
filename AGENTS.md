@@ -16,7 +16,11 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 <!-- END:nextjs-agent-upgrade -->
 
+## Next.js upgrades
+
+Next.js upgrades always go in their own PR, never in a PR for other work. If an upgrade reminder appears, don't act on it in the current PR: mention it in the PR description instead. This overrides the upgrade reminder section above, which Next.js generates.
+
 ## Supabase rules
 
-- Never use a Supabase secret key (`sb_secret_...` or the legacy `service_role` key) in browser code or in any `NEXT_PUBLIC_` variable.
+- Never use, request, print or commit a Supabase secret key (`sb_secret_...` or a legacy `service_role` key) anywhere, including server code and scripts. If a feature truly needs one, stop and explain why in the PR.
 - Every table must have Row Level Security enabled in the same migration that creates it.

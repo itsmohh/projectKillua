@@ -1,0 +1,133 @@
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { createRepository } from "./repository";
+import { validateData } from "./validate";
+
+const EXAMPLES = path.join(__dirname, "../../data/_examples");
+const TODAY = "2026-12-26";
+const PUBLISHED = "programs/nj/example-electrical-pre-apprenticeship.json";
+const CLOSED = "programs/nj/example-summer-college-program.json";
+const PROVIDER = "providers/nj/example-trades-center.json";
+
+let dir: string;
+beforeEach(() => {
+  dir = mkdtempSync(path.join(tmpdir(), "listings-"));
+  cpSync(EXAMPLES, dir, { recursive: true });
+});
+afterEach(() => rmSync(dir, { recursive: true }));
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- tests write invalid data on purpose
+function edit(file: string, change: (record: any) => void) {
+  const record = JSON.parse(readFileSync(path.join(dir, file), "utf8"));
+  change(record);
+  writeFileSync(path.join(dir, file), JSON.stringify(record));
+}
+
+describe("validateData", () => {
+  it("accepts the example listings", () => {
+    expect(validateData(dir, TODAY)).toEqual({
+      programs: 3,
+      providers: 1,
+      errors: [],
+      warnings: [],
+      overdue: [],
+    });
+  });
+
+  it("accepts a data folder with no listings yet", () => {
+    expect(validateData(path.join(dir, "missing"), TODAY).errors).toEqual([]);
+  });
+
+  it.each<[string, string, Parameters<typeof edit>[1], string]>([
+    ["a fact with no source", PUBLISHED, (p) => (p.eligibility.gradeLevels = [12]), "eligibility.gradeLevels has no source"],
+    ["an unsourced offering date", CLOSED, (p) => (p.offerings[0].startDate = "2026-07-01"), "offerings.summer-2026.startDate has no source"],
+    ["a source for an empty field", PUBLISHED, (p) => (p.cost.tuitionUsd = null), 'supports "cost.tuitionUsd"'],
+    ["an unsourced provider fact", PROVIDER, (p) => (p.sources = []), "name has no source"],
+    ["a missing required field", PUBLISHED, (p) => (p.summary = null), "summary is required"],
+    ["a closed program missing one too", CLOSED, (p) => (p.lastVerified = null), "lastVerified is required"],
+    ["a provider that doesn't exist", PUBLISHED, (p) => (p.providerSlug = "nobody"), 'provider "nobody" doesn\'t exist'],
+    ["a slug that doesn't match its file", PUBLISHED, (p) => (p.slug = "other"), "must match the file name"],
+    ["a program in the wrong state folder", PUBLISHED, (p) => (p.location.state = "NY"), "location.state is NY"],
+    ["a repeated offering id", CLOSED, (p) => p.offerings.push(p.offerings[0]), "used more than once"],
+    ["a published program with only closed offerings", CLOSED, (p) => (p.status = "published"), "every offering is closed"],
+    ["a schema error", PUBLISHED, (p) => (p.cost.type = "cheap"), "cost.type"],
+  ])("rejects %s", (_name, file, change, message) => {
+    edit(file, change);
+    const { errors } = validateData(dir, TODAY);
+    expect(errors.join("\n")).toContain(message);
+    expect(errors.every((error) => error.startsWith(file))).toBe(true);
+  });
+
+  it("reports broken JSON instead of crashing", () => {
+    writeFileSync(path.join(dir, PUBLISHED), "{");
+    expect(validateData(dir, TODAY).errors[0]).toContain("not valid JSON");
+  });
+
+  it("rejects the same slug in two states", () => {
+    mkdirSync(path.join(dir, "programs/ny"));
+    cpSync(path.join(dir, PUBLISHED), path.join(dir, PUBLISHED.replace("/nj/", "/ny/")));
+    expect(validateData(dir, TODAY).errors.join()).toContain("used more than once");
+  });
+
+  it("checks trades once the trade list exists", () => {
+    mkdirSync(path.join(dir, "reference"));
+    writeFileSync(path.join(dir, "reference/trades.json"), '{"welding":{}}');
+    expect(validateData(dir, TODAY).errors).toEqual([
+      `${PUBLISHED}: trade "electrical" isn't in reference/trades.json`,
+    ]);
+  });
+
+  it("reports a passed deadline as overdue, not as an error", () => {
+    edit(PUBLISHED, (p) => (p.lastVerified = "2027-05-15"));
+    expect(validateData(dir, "2027-05-15").overdue).toEqual([]);
+    const { errors, overdue } = validateData(dir, "2027-05-16");
+    expect(errors).toEqual([]);
+    expect(overdue.join()).toContain("has passed");
+  });
+
+  it.each([
+    ["2027-01-25", 0, 0, 0], // 30 days
+    ["2027-01-26", 0, 3, 0], // 31 days: warns for every verified record
+    ["2027-02-24", 0, 3, 0], // 60 days
+    ["2027-02-25", 0, 2, 1], // 61 days: overdue for the published program only
+    ["2026-12-25", 3, 0, 0], // verified in the future
+  ])("on %s gives %i errors, %i warnings, %i overdue", (today, errors, warnings, overdue) => {
+    const result = validateData(dir, today);
+    expect(result.errors).toHaveLength(errors);
+    expect(result.warnings).toHaveLength(warnings);
+    expect(result.overdue).toHaveLength(overdue);
+  });
+});
+
+describe("createRepository", () => {
+  it("returns published and closed programs but never drafts or archived ones", async () => {
+    const repository = createRepository(dir, TODAY);
+    expect((await repository.listPrograms()).map((p) => p.slug)).toEqual([
+      "example-electrical-pre-apprenticeship",
+      "example-summer-college-program",
+    ]);
+    expect(await repository.getProgram("example-welding-program")).toBeNull();
+
+    edit(CLOSED, (p) => Object.assign(p, { status: "archived", archivedReason: "Ended" }));
+    expect(await repository.getProgram("example-summer-college-program")).toBeNull();
+  });
+
+  it("closes a listing the day after its deadline, even if the file is stale", async () => {
+    const slug = "example-electrical-pre-apprenticeship";
+    const on = (today: string) => createRepository(dir, today).getProgram(slug);
+    expect((await on("2027-05-15"))?.offerings[0].status).toBe("open");
+    const after = await on("2027-05-16");
+    expect(after?.offerings[0].status).toBe("closed");
+    expect(after?.status).toBe("closed");
+  });
+
+  it("finds one program or provider by slug", async () => {
+    const repository = createRepository(dir, TODAY);
+    const program = await repository.getProgram("example-electrical-pre-apprenticeship");
+    const provider = await repository.getProvider(program!.providerSlug);
+    expect(provider?.name).toBe("Example Trades Center (fake)");
+    expect(await repository.getProgram("nope")).toBeNull();
+  });
+});

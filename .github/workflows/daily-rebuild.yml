@@ -1,0 +1,26 @@
+name: Daily rebuild
+
+# Open/closed status is worked out when the site is built, so rebuild every day.
+on:
+  schedule:
+    # 05:17 UTC is just after midnight in New Jersey all year (12:17 or 1:17 am).
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Call the Vercel deploy hook
+        env:
+          DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$DEPLOY_HOOK_URL" ]; then
+            echo "::error::The VERCEL_DEPLOY_HOOK_URL secret isn't set. See Deployment in README.md."
+            exit 1
+          fi
+          curl --fail --silent --show-error --output /dev/null --max-time 30 --retry 3 --request POST "$DEPLOY_HOOK_URL"
+          echo "Rebuild requested."
