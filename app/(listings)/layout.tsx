@@ -1,0 +1,28 @@
+import Link from "next/link";
+import { showingExamples } from "@/lib/data/repository";
+
+export default function ListingsLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <>
+      <header className="border-b border-zinc-200 dark:border-zinc-800">
+        {showingExamples && (
+          <p className="bg-amber-200 px-4 py-2 text-center text-sm font-medium text-amber-950">
+            Preview only: these programs are fake examples.
+          </p>
+        )}
+        <nav
+          aria-label="Main"
+          className="mx-auto flex max-w-3xl items-center justify-between px-4 py-2"
+        >
+          <Link href="/" className="py-2 font-semibold">
+            projectKillua
+          </Link>
+          <Link href="/explore" className="py-2 underline underline-offset-4">
+            Explore programs
+          </Link>
+        </nav>
+      </header>
+      <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-8">{children}</main>
+    </>
+  );
+}

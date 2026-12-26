@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "projectKillua",
+  title: { default: "projectKillua", template: "%s | projectKillua" },
   description: "projectKillua — coming soon.",
 };
 

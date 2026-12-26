@@ -53,11 +53,28 @@ function isPublic(program: Program) {
 }
 
 /**
- * Real listings only. The fake ones in data/_examples are never included.
+ * True when the site should show the fake listings in data/_examples: only on a
+ * developer's computer or a Vercel preview, and only until real programs exist.
+ * Anything else, including production, gets real listings only.
+ */
+export function shouldShowExamples(
+  dataDir: string,
+  env: { NODE_ENV?: string; VERCEL_ENV?: string },
+): boolean {
+  const isPreview =
+    env.VERCEL_ENV === "preview" || env.NODE_ENV === "development";
+  return isPreview && readDataFiles(dataDir, "programs").length === 0;
+}
+
+const dataDir = path.join(process.cwd(), "data");
+
+export const showingExamples = shouldShowExamples(dataDir, process.env);
+
+/**
  * The date is read once, when the module loads, because Cache Components doesn't
  * allow reading the clock while prerendering. The daily rebuild keeps it current.
  */
 export const repository = createRepository(
-  path.join(process.cwd(), "data"),
+  showingExamples ? path.join(dataDir, "_examples") : dataDir,
   todayInNewJersey(),
 );

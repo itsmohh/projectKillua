@@ -41,7 +41,7 @@ Never use forums, review sites, SEO directories or "best trade schools" lists.
 
 ## 3. Data model
 
-v1 stores data as JSON files in the repo, validated by Zod schemas in `lib/data/schema.ts`. **All reads go through `lib/data/repository.ts`.** Pages never read files directly. That makes moving to Postgres later a swap of one module.
+v1 stores data as JSON files in the repo, validated by Zod schemas in `lib/data/schema.ts`. **All reads go through `lib/data/repository.ts`.** Pages never read files directly. Until the first real program is added, local dev and Vercel previews show the fake listings in `data/_examples/` with a banner; production never does. That makes moving to Postgres later a swap of one module.
 
 ```
 data/
