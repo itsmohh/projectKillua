@@ -206,7 +206,7 @@ Each run:
 ### Phase 3: Trust and feedback
 9. Last-verified badges, source lists, and the `/how-we-verify` page
 10. The `error_reports` migration and the `/report` form (honeypot field, length limits)
-11. Cookieless Vercel Web Analytics, plus "How to apply" click events by category
+11. Cookieless Vercel Web Analytics that records only page paths, plus "How to apply" click events by program category. Query parameters are never recorded (see `CLAUDE.md`), with a test that proves they're removed
 
 ### Phase 4: Freshness and automation
 12. `scripts/schedule.ts` (tiers, the cheap pass, priority and caps), the `health` report, and the routine/review PR split with labels
