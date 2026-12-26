@@ -69,9 +69,11 @@ Treat the URL like a password: anyone who has it can trigger a deployment. GitHu
 ## Project structure
 
 - `app/page.tsx`: home page
+- `app/(listings)/`: the program list (`/explore`) and program pages (`/programs/[slug]`)
 - `app/layout.tsx`: root layout, fonts and page metadata
 - `app/globals.css`: Tailwind import and theme colors
-- `data/`: listings as JSON files (`data/_examples/` holds fake ones for testing, never shown as real listings)
+- `components/`: shared page parts
+- `data/`: listings as JSON files (`data/_examples/` holds fake ones for testing. Local dev and Vercel previews show them, with a warning banner, until the first real program is added. The live site never does.)
 - `docs/BUILD_PLAN.md`: product and technical plan
 - `lib/data/`: listing schemas, checks, and `repository.ts`, the only way pages read listings
 - `lib/supabase/`: Supabase browser and server clients

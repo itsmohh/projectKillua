@@ -2,7 +2,7 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } f
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { createRepository } from "./repository";
+import { createRepository, shouldShowExamples } from "./repository";
 import { validateData } from "./validate";
 
 const EXAMPLES = path.join(__dirname, "../../data/_examples");
@@ -129,5 +129,22 @@ describe("createRepository", () => {
     const provider = await repository.getProvider(program!.providerSlug);
     expect(provider?.name).toBe("Example Trades Center (fake)");
     expect(await repository.getProgram("nope")).toBeNull();
+  });
+});
+
+describe("shouldShowExamples", () => {
+  const empty = () => path.join(dir, "missing");
+
+  it.each([
+    [{ VERCEL_ENV: "preview", NODE_ENV: "production" }, true],
+    [{ NODE_ENV: "development" }, true],
+    [{ VERCEL_ENV: "production", NODE_ENV: "production" }, false],
+    [{ NODE_ENV: "production" }, false],
+  ])("with no real programs, %o gives %s", (env, expected) => {
+    expect(shouldShowExamples(empty(), env)).toBe(expected);
+  });
+
+  it("stops once there are real programs", () => {
+    expect(shouldShowExamples(dir, { VERCEL_ENV: "preview" })).toBe(false);
   });
 });
