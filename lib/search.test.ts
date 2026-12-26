@@ -1,0 +1,144 @@
+import path from "node:path";
+import { describe, expect, it } from "vitest";
+import { createRepository } from "./data/repository";
+import { buildSearchIndex } from "./data/search-index";
+import {
+  NO_FILTERS,
+  PAGE_SIZE,
+  exploreUrl,
+  filterOptions,
+  paginate,
+  readFilters,
+  readPage,
+  searchPrograms,
+  type Filters,
+  type ProgramSummary,
+} from "./search";
+
+const TODAY = "2027-05-01";
+
+const base: ProgramSummary = {
+  slug: "base",
+  title: "Welding Basics",
+  summary: "Learn to weld.",
+  category: "trade_school",
+  trades: ["welding"],
+  provider: "Peña Trade School",
+  cost: "free",
+  format: "in_person",
+  county: "Essex",
+  minAge: 16,
+  maxAge: 19,
+  deadlines: ["2027-05-15"],
+  ages: "16 to 19",
+  location: "Newark, NJ · In person",
+  timing: "Open now",
+};
+
+const matches = (filters: Partial<Filters>, changes: Partial<ProgramSummary> = {}) =>
+  searchPrograms([{ ...base, ...changes }], { ...NO_FILTERS, ...filters }, TODAY).length === 1;
+
+describe("searchPrograms", () => {
+  it.each<[Partial<Filters>, Partial<Filters>]>([
+    [{ path: "trade_school" }, { path: "pre_college" }],
+    [{ trade: "welding" }, { trade: "electrical" }],
+    [{ cost: "free" }, { cost: "paid" }],
+    [{ county: "Essex" }, { county: "Bergen" }],
+    [{ format: "in_person" }, { format: "online" }],
+    [{ age: "16" }, { age: "15" }],
+    [{ age: "19" }, { age: "20" }],
+    [{ cost: "free", age: "17" }, { cost: "free", age: "21" }],
+  ])("%o matches and %o doesn't", (yes, no) => {
+    expect(matches(yes)).toBe(true);
+    expect(matches(no)).toBe(false);
+  });
+
+  it.each(["WELD", "welding newark", "essex county", "pena", "trade school", " weld  basics "])(
+    "finds %j",
+    (q) => expect(matches({ q })).toBe(true),
+  );
+
+  it("needs every word to match", () => {
+    expect(matches({ q: "welding camden" })).toBe(false);
+  });
+
+  it("keeps programs with unknown ages, but not ones with other unknown facts", () => {
+    expect(matches({ age: "14" }, { minAge: null, maxAge: null })).toBe(true);
+    expect(matches({ age: "20" }, { minAge: null })).toBe(false);
+    expect(matches({ cost: "free" }, { cost: null })).toBe(false);
+    expect(matches({ county: "Essex" }, { county: null })).toBe(false);
+  });
+
+  it.each([
+    [["2027-05-01"], true], // today
+    [["2027-05-31"], true], // 30 days away
+    [["2027-06-01"], false],
+    [["2027-04-30"], false], // already passed
+    [["2027-04-30", "2027-05-20"], true],
+    [[], false],
+  ])("deadline soon with %o: %s", (deadlines, expected) => {
+    expect(matches({ deadline: "soon" }, { deadlines })).toBe(expected);
+  });
+});
+
+describe("URLs", () => {
+  const options = filterOptions([base]);
+
+  it("survives a round trip", () => {
+    const filters = {
+      q: "a & b", path: "trade_school", trade: "welding", cost: "free",
+      age: "16", county: "Essex", format: "in_person", deadline: "soon",
+    };
+    const url = new URL(exploreUrl(filters, 3), "https://example.com");
+    expect(readFilters(url.searchParams, options)).toEqual(filters);
+    expect(readPage(url.searchParams.get("page"))).toBe(3);
+  });
+
+  it("leaves out anything not set", () => {
+    expect(exploreUrl(NO_FILTERS)).toBe("/explore");
+  });
+
+  it("ignores values we don't offer", () => {
+    const params = new URLSearchParams("path=x&trade=x&cost=paid&age=99&county=x&format=x&deadline=x");
+    expect(readFilters(params, options)).toEqual(NO_FILTERS);
+  });
+
+  it.each([[null, 1], ["2", 2], ["0", 1], ["-1", 1], ["1.5", 1], ["abc", 1]])(
+    "page %j is %i",
+    (value, expected) => expect(readPage(value)).toBe(expected),
+  );
+});
+
+describe("paginate", () => {
+  const items = Array.from({ length: PAGE_SIZE * 2 + 1 }, (_, i) => i);
+
+  it("splits items and stops at the last page", () => {
+    expect(paginate(items, 1).items).toHaveLength(PAGE_SIZE);
+    expect(paginate(items, 3)).toEqual({ items: [PAGE_SIZE * 2], page: 3, pageCount: 3 });
+    expect(paginate(items, 99).page).toBe(3);
+    expect(paginate([], 1)).toEqual({ items: [], page: 1, pageCount: 1 });
+  });
+});
+
+describe("buildSearchIndex", () => {
+  const examples = (today: string) =>
+    buildSearchIndex(createRepository(path.join(__dirname, "../data/_examples"), today));
+
+  it("lists closed programs last and leaves out drafts", async () => {
+    expect((await examples(TODAY)).map((p) => p.slug)).toEqual([
+      "example-electrical-pre-apprenticeship",
+      "example-summer-college-program",
+    ]);
+  });
+
+  it("drops deadlines that have passed", async () => {
+    expect((await examples("2027-05-15"))[0].deadlines).toEqual(["2027-05-15"]);
+    expect((await examples("2027-05-16")).flatMap((p) => p.deadlines)).toEqual([]);
+  });
+
+  it("offers only choices that match a program", async () => {
+    const options = filterOptions(await examples(TODAY));
+    expect(options.trade).toEqual([{ value: "electrical", label: "Electrical" }]);
+    expect(options.cost.map((o) => o.label)).toEqual(["Get paid to learn", "Costs money"]);
+  });
+});

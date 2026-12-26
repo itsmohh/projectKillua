@@ -54,6 +54,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 - **Audience includes minors (14–17).** Don't collect personal information from users unless the owner has approved that feature in writing in an issue or PR. No accounts, no tracking pixels, no third-party ads, no selling or sharing data.
 - The error-report form collects only the report text and the listing it's about. No name or email.
 - Use only privacy-friendly, cookieless analytics (for example, Vercel Web Analytics).
+- **Analytics track only two things:** the page path and "How to apply" click events. Never record query parameters (anything after `?` in a URL), in page views, events or referrers. `/explore` keeps filters there, including the user's age.
 - **Supabase:** turn on Row Level Security in the same migration that creates a table (see `supabase/README.md`). Only `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` may be used in browser code. Never use, request, print or commit a Supabase secret key (`sb_secret_...`). If a feature truly needs one, stop and explain why in the PR.
 - Never commit `.env.local`, tokens, passwords or keys.
 - Data API keys (CareerOneStop, api.data.gov) are read only from environment variables (`CAREERONESTOP_USER_ID`, `CAREERONESTOP_TOKEN`, `DATA_GOV_API_KEY`). Never print them in logs, PRs or code, and never add a `NEXT_PUBLIC_` prefix to them. Use them only in scripts, never in browser code.

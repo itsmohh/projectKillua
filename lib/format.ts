@@ -34,14 +34,14 @@ export const CATEGORIES: Record<Category, { label: string; meaning: string }> = 
   },
 };
 
-const COST_LABELS: Record<CostType, string> = {
+export const COST_LABELS: Record<CostType, string> = {
   paid_to_learn: "Get paid to learn",
   free: "Free",
   low_cost: "Low cost",
   paid: "Costs money",
 };
 
-const FORMAT_LABELS: Record<Format, string> = {
+export const FORMAT_LABELS: Record<Format, string> = {
   in_person: "In person",
   online: "Online",
   hybrid: "Online and in person",

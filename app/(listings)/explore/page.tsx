@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
-import { ProgramCard } from "@/components/program-card";
+import { Suspense } from "react";
+import { ExploreResults } from "@/components/explore-results";
+import { Explorer } from "@/components/explorer";
+import { FilterForm } from "@/components/filter-form";
 import { repository } from "@/lib/data/repository";
+import { buildSearchIndex } from "@/lib/data/search-index";
+import { NO_FILTERS, filterOptions } from "@/lib/search";
 
 export const metadata: Metadata = {
   title: "Explore programs",
@@ -9,17 +14,10 @@ export const metadata: Metadata = {
 };
 
 export default async function ExplorePage() {
-  const programs = await repository.listPrograms();
-  // Programs you can still apply to come first.
-  const sorted = [
-    ...programs.filter((program) => program.status !== "closed"),
-    ...programs.filter((program) => program.status === "closed"),
-  ];
-  const cards = await Promise.all(
-    sorted.map(async (program) => ({
-      program,
-      provider: await repository.getProvider(program.providerSlug),
-    })),
+  const programs = await buildSearchIndex(repository);
+  const options = filterOptions(programs);
+  const firstPage = (
+    <ExploreResults results={programs} filters={NO_FILTERS} page={1} />
   );
 
   return (
@@ -28,22 +26,24 @@ export default async function ExplorePage() {
       <p className="mt-2 text-lg">
         Find your next step after high school in New Jersey.
       </p>
-      {cards.length === 0 ? (
+      {programs.length === 0 ? (
         <p className="mt-8">
           No programs yet. We&apos;re checking our first ones now, so please come
           back soon.
         </p>
       ) : (
-        <ul className="mt-6 space-y-4">
-          {cards.map(({ program, provider }) => (
-            <li key={program.slug}>
-              <ProgramCard
-                program={program}
-                providerName={provider?.name ?? null}
-              />
-            </li>
-          ))}
-        </ul>
+        // The built page holds the first page of programs. The browser takes
+        // over from there, because only it knows the filters in the URL.
+        <Suspense
+          fallback={
+            <>
+              <FilterForm filters={NO_FILTERS} options={options} />
+              {firstPage}
+            </>
+          }
+        >
+          <Explorer options={options} firstPage={firstPage} />
+        </Suspense>
       )}
     </>
   );
