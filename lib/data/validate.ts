@@ -1,8 +1,7 @@
-import { existsSync, readFileSync } from "node:fs";
-import path from "node:path";
 import { z } from "zod";
 import { programFacts, providerFacts } from "./facts";
 import { readDataFiles, type DataFile } from "./files";
+import { REFERENCE_DIR, checkReference, readTrades } from "./reference";
 import {
   programSchema,
   providerSchema,
@@ -27,8 +26,14 @@ const WARN_AFTER_DAYS = 30;
 const OVERDUE_AFTER_DAYS = 60;
 
 /** Checks every listing in a data folder. `today` is an ISO date (YYYY-MM-DD). */
-export function validateData(dataDir: string, today: string): ValidationResult {
-  const errors: string[] = [];
+export function validateData(
+  dataDir: string,
+  today: string,
+  referenceDir = REFERENCE_DIR,
+): ValidationResult {
+  const errors = checkReference(referenceDir);
+  // Skip trade checks if the list itself is broken, which is reported already.
+  const trades = errors.length > 0 ? null : readTrades(referenceDir);
   const warnings: string[] = [];
   const overdue: string[] = [];
 
@@ -40,7 +45,6 @@ export function validateData(dataDir: string, today: string): ValidationResult {
   // Compare against file names so one broken provider file doesn't also
   // report every program that uses it.
   const providerSlugs = new Set(providerFiles.map((file) => file.slug));
-  const trades = readTradeKeys(dataDir);
 
   for (const { file, record } of providers) {
     const fail = (message: string) => errors.push(`${file.path}: ${message}`);
@@ -63,7 +67,7 @@ export function validateData(dataDir: string, today: string): ValidationResult {
       fail(`provider "${record.providerSlug}" doesn't exist`);
     }
     for (const trade of record.trades) {
-      if (trades && !trades.has(trade)) {
+      if (trades && !(trade in trades)) {
         fail(`trade "${trade}" isn't in reference/trades.json`);
       }
     }
@@ -218,16 +222,6 @@ function checkAge(
   } else if (days > WARN_AFTER_DAYS) {
     warnings.push(message);
   }
-}
-
-/** Null until the trade list is added (build plan, step 4). */
-function readTradeKeys(dataDir: string): Set<string> | null {
-  const file = path.join(dataDir, "reference", "trades.json");
-  if (!existsSync(file)) return null;
-  const trades = z
-    .record(z.string(), z.unknown())
-    .parse(JSON.parse(readFileSync(file, "utf8")));
-  return new Set(Object.keys(trades));
 }
 
 function duplicates(values: string[]) {

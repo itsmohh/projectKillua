@@ -38,7 +38,10 @@ npm run dev
 | `npm run lint`  | Run ESLint                                        |
 | `npm run test`  | Run the tests                                     |
 | `npm run validate:data` | Check every listing file for mistakes (out-of-date listings only warn) |
+| `npm run ingest:bls` | Get the latest New Jersey wages from BLS (they update once a year) |
 | `npm run health` | For updater runs: the same checks, but out-of-date listings are errors |
+
+`ingest:bls` needs access to `api.bls.gov`. In a Claude cloud session, run it as `NODE_USE_ENV_PROXY=1 npm run ingest:bls`, because Node ignores the proxy there otherwise.
 
 GitHub runs `validate:data`, `test`, `lint` and `build` on every pull request.
 
@@ -75,8 +78,10 @@ Treat the URL like a password: anyone who has it can trigger a deployment. GitHu
 - `app/globals.css`: Tailwind import and theme colors
 - `components/`: shared page parts
 - `data/`: listings as JSON files (`data/_examples/` holds fake ones for testing. Local dev and Vercel previews show them, with a warning banner, until the first real program is added. The live site never does.)
+- `data/reference/`: the trades we cover, with official job and school program codes, and New Jersey wages from BLS
 - `docs/BUILD_PLAN.md`: product and technical plan
 - `lib/data/`: listing schemas, checks, and `repository.ts`, the only way pages read listings
+- `lib/ingest/` and `scripts/ingest/`: scripts that pull official data
 - `lib/search.ts`: how search, filters and page numbers work
 - `lib/supabase/`: Supabase browser and server clients
 - `supabase/`: Supabase CLI config and database migrations

@@ -1,0 +1,88 @@
+{
+  "state": "NJ",
+  "year": 2025,
+  "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+  "retrievedAt": "2026-12-26",
+  "occupations": [
+    {
+      "soc": "47-2111",
+      "title": "Electricians",
+      "employment": 13520,
+      "hourlyMedian": 37.14,
+      "annual10th": 48570,
+      "annualMedian": 77250,
+      "annual90th": 130860,
+      "seriesIds": [
+        "OEUS340000000000047211101",
+        "OEUS340000000000047211108",
+        "OEUS340000000000047211111",
+        "OEUS340000000000047211113",
+        "OEUS340000000000047211115"
+      ]
+    },
+    {
+      "soc": "49-9021",
+      "title": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+      "employment": 10330,
+      "hourlyMedian": 35.79,
+      "annual10th": 48020,
+      "annualMedian": 74450,
+      "annual90th": 116550,
+      "seriesIds": [
+        "OEUS340000000000049902101",
+        "OEUS340000000000049902108",
+        "OEUS340000000000049902111",
+        "OEUS340000000000049902113",
+        "OEUS340000000000049902115"
+      ]
+    },
+    {
+      "soc": "47-2152",
+      "title": "Plumbers, Pipefitters, and Steamfitters",
+      "employment": 8750,
+      "hourlyMedian": 37.61,
+      "annual10th": 48720,
+      "annualMedian": 78240,
+      "annual90th": 136710,
+      "seriesIds": [
+        "OEUS340000000000047215201",
+        "OEUS340000000000047215208",
+        "OEUS340000000000047215211",
+        "OEUS340000000000047215213",
+        "OEUS340000000000047215215"
+      ]
+    },
+    {
+      "soc": "47-2031",
+      "title": "Carpenters",
+      "employment": 14230,
+      "hourlyMedian": 30.77,
+      "annual10th": 43680,
+      "annualMedian": 64010,
+      "annual90th": 121490,
+      "seriesIds": [
+        "OEUS340000000000047203101",
+        "OEUS340000000000047203108",
+        "OEUS340000000000047203111",
+        "OEUS340000000000047203113",
+        "OEUS340000000000047203115"
+      ]
+    },
+    {
+      "soc": "51-4121",
+      "title": "Welders, Cutters, Solderers, and Brazers",
+      "employment": 3730,
+      "hourlyMedian": 28.58,
+      "annual10th": 43290,
+      "annualMedian": 59440,
+      "annual90th": 81760,
+      "seriesIds": [
+        "OEUS340000000000051412101",
+        "OEUS340000000000051412108",
+        "OEUS340000000000051412111",
+        "OEUS340000000000051412113",
+        "OEUS340000000000051412115"
+      ]
+    }
+  ]
+}

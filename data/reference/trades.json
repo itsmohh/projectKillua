@@ -1,0 +1,63 @@
+{
+  "sources": [
+    {
+      "url": "https://nces.ed.gov/ipeds/cipcode/Files/CIP2020_SOC2018_Crosswalk.xlsx",
+      "sourceType": "dataset",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "trades"
+      ]
+    }
+  ],
+  "trades": {
+    "electrical": {
+      "name": "Electrical",
+      "soc": {
+        "47-2111": "Electricians"
+      },
+      "cip": {
+        "46.0302": "Electrician"
+      }
+    },
+    "hvac": {
+      "name": "HVAC (heating and cooling)",
+      "soc": {
+        "49-9021": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers"
+      },
+      "cip": {
+        "47.0201": "Heating, Air Conditioning, Ventilation and Refrigeration Maintenance Technology/Technician",
+        "15.0501": "Heating, Ventilation, Air Conditioning and Refrigeration Engineering Technology/Technician"
+      }
+    },
+    "plumbing": {
+      "name": "Plumbing",
+      "soc": {
+        "47-2152": "Plumbers, Pipefitters, and Steamfitters"
+      },
+      "cip": {
+        "46.0503": "Plumbing Technology/Plumber",
+        "46.0502": "Pipefitting/Pipefitter and Sprinkler Fitter",
+        "46.0599": "Plumbing and Related Water Supply Services, Other"
+      }
+    },
+    "carpentry": {
+      "name": "Carpentry",
+      "soc": {
+        "47-2031": "Carpenters"
+      },
+      "cip": {
+        "46.0201": "Carpentry/Carpenter"
+      }
+    },
+    "welding": {
+      "name": "Welding",
+      "soc": {
+        "51-4121": "Welders, Cutters, Solderers, and Brazers"
+      },
+      "cip": {
+        "48.0508": "Welding Technology/Welder",
+        "15.0614": "Welding Engineering Technology/Technician"
+      }
+    }
+  }
+}

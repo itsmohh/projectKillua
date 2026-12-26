@@ -6,13 +6,18 @@ export async function buildSearchIndex(
   repository: Repository,
 ): Promise<ProgramSummary[]> {
   const programs = await repository.listPrograms();
+  const trades = await repository.getTrades();
   const sorted = [
     ...programs.filter((program) => program.status !== "closed"),
     ...programs.filter((program) => program.status === "closed"),
   ];
   return Promise.all(
     sorted.map(async (program) =>
-      summarize(program, await repository.getProvider(program.providerSlug)),
+      summarize(
+        program,
+        await repository.getProvider(program.providerSlug),
+        trades,
+      ),
     ),
   );
 }

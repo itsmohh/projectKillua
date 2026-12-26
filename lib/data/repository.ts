@@ -2,6 +2,12 @@ import path from "node:path";
 import { todayInNewJersey } from "./dates";
 import { readDataFiles } from "./files";
 import {
+  readOccupations,
+  readTrades,
+  type OccupationsFile,
+  type Trades,
+} from "./reference";
+import {
   programSchema,
   providerSchema,
   type Program,
@@ -22,6 +28,10 @@ export type Repository = {
   /** Null when the program doesn't exist or isn't public. */
   getProgram(slug: string): Promise<Program | null>;
   getProvider(slug: string): Promise<Provider | null>;
+  /** The trades we cover, by key, with their job and school program codes. */
+  getTrades(): Promise<Trades>;
+  /** New Jersey wages for the jobs in those trades. */
+  getOccupations(): Promise<OccupationsFile>;
 };
 
 export function createRepository(dataDir: string, today: string): Repository {
@@ -44,6 +54,12 @@ export function createRepository(dataDir: string, today: string): Repository {
     },
     async getProvider(slug) {
       return providers().find((provider) => provider.slug === slug) ?? null;
+    },
+    async getTrades() {
+      return readTrades();
+    },
+    async getOccupations() {
+      return readOccupations();
     },
   };
 }

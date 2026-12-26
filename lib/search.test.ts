@@ -22,7 +22,7 @@ const base: ProgramSummary = {
   title: "Welding Basics",
   summary: "Learn to weld.",
   category: "trade_school",
-  trades: ["welding"],
+  trades: [{ key: "welding", name: "Welding" }],
   provider: "Peña Trade School",
   cost: "free",
   format: "in_person",
