@@ -4,7 +4,7 @@ Coming soon. Built with [Next.js](https://nextjs.org) (App Router), TypeScript a
 
 ## Prerequisites
 
-- Node.js 22.13+ or 24+
+- Node.js 22.13 or newer (with [nvm](https://github.com/nvm-sh/nvm), run `nvm install` in the repo to get Node 22)
 - npm
 - A [Supabase](https://supabase.com) project
 
@@ -46,6 +46,10 @@ Rules:
 
 - Never use a Supabase secret key (`sb_secret_...` or the legacy `service_role` key) in browser code or in any `NEXT_PUBLIC_` variable. Secret keys bypass Row Level Security.
 - Every table must have Row Level Security turned on, in the same migration that creates it. See [supabase/README.md](supabase/README.md).
+
+## Deployment
+
+The app deploys to Vercel from this repo. The Vercel project is **projectskillua** (note the extra "s"). Both Supabase variables are set there.
 
 ## Project structure
 
