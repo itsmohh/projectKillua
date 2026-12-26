@@ -20,8 +20,8 @@ export default function HowWeVerifyPage() {
 
       <Section title="Where our facts come from">
         <p>
-          We use official government data and each program&apos;s own website. We
-          don&apos;t use forums, review sites or &ldquo;best school&rdquo; lists.
+          We use official government data, each program&apos;s own website, and
+          written answers from the programs themselves. We don&apos;t use forums, review sites or &ldquo;best school&rdquo; lists.
           Every program page links to its sources.
         </p>
       </Section>
@@ -35,6 +35,11 @@ export default function HowWeVerifyPage() {
             A computer check then opens the page again and makes sure those words
             are really there. It also compares numbers and dates, like costs and
             deadlines.
+          </li>
+          <li>
+            Sometimes a program answers our questions by email. A computer
+            can&apos;t check that, so we show you who answered, when, and their
+            exact words. We ask again every 6 months.
           </li>
           <li>
             If we can&apos;t confirm something, we leave it out and say so. We

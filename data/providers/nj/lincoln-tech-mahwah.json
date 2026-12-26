@@ -1,0 +1,28 @@
+{
+  "slug": "lincoln-tech-mahwah",
+  "name": "Lincoln Technical Institute – Mahwah",
+  "type": "private_school",
+  "website": "https://www.lincolntech.edu/",
+  "state": "NJ",
+  "county": "Bergen",
+  "city": "Mahwah",
+  "externalIds": {
+    "ipedsUnitId": "420343"
+  },
+  "sources": [
+    {
+      "url": "https://www.lincolntech.edu/campus/mahwah-nj",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "state",
+        "county",
+        "city",
+        "website"
+      ],
+      "excerpt": "Lincoln Technical Institute 70 McKee Drive Mahwah, NJ 07430"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

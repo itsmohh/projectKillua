@@ -33,6 +33,20 @@ describe("ProgramDetails", () => {
     expect(html.match(/href="https:\/\/example\.com\/electrical"/g)).toHaveLength(1);
   });
 
+  it("shows who confirmed a fact in writing, when, and their words", async () => {
+    const program = (await whileOpen.getProgram(OPEN))!;
+    program.sources.push({
+      sourceType: "provider_confirmation",
+      confirmedOn: "2027-01-15",
+      answeredBy: "Director, Example Trades Center",
+      supports: ["cost.type"],
+      quote: "Everyone in the program is paid.",
+    });
+    const html = renderToStaticMarkup(<ProgramDetails program={program} provider={null} />);
+    expect(html).toContain("Director, Example Trades Center told us in writing: “Everyone in the program is paid.”");
+    expect(html).toContain("answered January 15, 2027");
+  });
+
   it("doesn't say apply before applications open", async () => {
     const early = createRepository(EXAMPLES, "2027-01-31");
     const html = await render(OPEN, early);

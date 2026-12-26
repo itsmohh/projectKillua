@@ -38,10 +38,13 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 
 ## Listing accuracy rules (most important)
 
-1. **Never invent facts.** Every factual field on a listing (cost, dates, ages, eligibility, pay, location, how to apply) must come from a source you actually opened or an API record you actually pulled during this session.
+1. **Never invent facts.** Every factual field on a listing (cost, dates, ages, eligibility, pay, location, how to apply) must come from a source you actually opened or an API record you actually pulled during this session, or a written answer from the program that the owner gave you (rule 2).
 2. **Record the source.** Each listing's `sources` array records the URL, the date you retrieved it, which fields it supports, and a short supporting excerpt (under 25 words).
+   - **Written answers from a program** (an email) use `provider_confirmation`: the date they answered, who answered (job title and organization) and the exact sentence. Only the owner can supply one. Never write or reword the quote yourself.
+   - They count as the program's own word for 6 months, then the program has to confirm again. `npm run health` fails on public listings that are past that.
+   - Never commit email addresses, phone numbers of individuals or whole replies. This repo is public.
 3. **Unknown means null.** If you can't confirm a field, leave it `null`. Don't guess or estimate from memory. A listing missing required fields gets `status: "draft"` and isn't published.
-4. **Source priority:** official government sources and APIs (NJ Training Explorer / ETPL, apprenticeship.gov, NJ Department of Labor, College Scorecard, BLS) first, then the program's own official website, then reputable news. Never use forums, review sites or SEO directories as a source.
+4. **Source priority:** official government sources and APIs (NJ Training Explorer / ETPL, apprenticeship.gov, NJ Department of Labor, College Scorecard, BLS) first, then the program's own official website or written answer, then reputable news. Never use forums, review sites or SEO directories as a source.
    - **TrainingProviderResults.gov is for discovery only.** The US Department of Labor flags New Jersey's data quality. Use it to find programs, never as the source for a published fact. Verify every published fact on the provider's own site.
    - **CareerOneStop is paused:** it isn't accepting new API registrations. Don't scrape careeronestop.org pages, because their `robots.txt` blocks it.
 5. **When sources disagree,** use the more official one and add a note in the PR under **Needs your decision**.

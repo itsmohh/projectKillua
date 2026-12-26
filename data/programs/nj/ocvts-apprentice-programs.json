@@ -1,0 +1,114 @@
+{
+  "slug": "ocvts-apprentice-programs",
+  "status": "published",
+  "sponsored": false,
+  "title": "Apprentice Programs",
+  "providerSlug": "ocean-county-vocational-technical-school",
+  "category": "apprenticeship",
+  "trades": [
+    "electrical",
+    "hvac",
+    "plumbing"
+  ],
+  "summary": "Classes for apprentices in electrical, HVAC-R and plumbing, for ages 18 and up.",
+  "description": "This is the classroom side of an apprenticeship. You pay the school for the classes. Ask the school if you need to have an employer before you sign up. It also covers maintenance mechanics and heavy equipment operators.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": "Ocean",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Each class has its own price, plus a $15 registration fee."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.ocvts.org/adultevening",
+    "steps": [
+      "Register online, in person or by mail."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.ocvts.org/adultevening",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "APPRENTICE PROGRAMS Available in 5 Trade Areas: Electrical, HVAC-R, Plumbing, Maintenance Mechanic, Heavy Equipment Operator."
+    },
+    {
+      "url": "https://www.ocvts.org/adultevening",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Shops and classes are designed so that each student has access to the tools and equipment"
+    },
+    {
+      "url": "https://www.ocvts.org/locations",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "137 Bey Lea Road Toms River NJ 08753"
+    },
+    {
+      "url": "https://www.ocvts.org/adultevening",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Adult vocational education classes are open to all persons eighteen years of age or older"
+    },
+    {
+      "url": "https://www.ocvts.org/adultevening",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type"
+      ],
+      "excerpt": "All courses are tuition-based."
+    },
+    {
+      "url": "https://www.ocvts.org/adultevening",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Fees include tuition, a non-refundable $15 registration fee and, where noted, textbooks and supplies."
+    },
+    {
+      "url": "https://www.ocvts.org/adultevening",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "(1. Register Online (2. In-person (3. By Mail"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

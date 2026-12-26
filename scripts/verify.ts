@@ -25,6 +25,7 @@ run("Verification", async () => {
 
   const getPage = createCrawler();
   const candidates = readCandidates();
+  const today = todayInNewJersey();
   let passed = 0;
 
   for (const { file, schema } of files) {
@@ -33,7 +34,7 @@ run("Verification", async () => {
     // Archived programs aren't on the site, and their pages are often gone.
     if ("status" in record && record.status === "archived") continue;
 
-    const result = await verifyRecord(record, getPage, candidates);
+    const result = await verifyRecord(record, getPage, candidates, today);
     if (result.failed.length + result.unchecked.length === 0) passed++;
     else process.exitCode = 1;
 
@@ -41,9 +42,14 @@ run("Verification", async () => {
     for (const { fact, reason } of result.failed) console.log(`  FAILED     ${fact}: ${reason}`);
     for (const { fact, reason } of result.unchecked) console.log(`  unchecked  ${fact}: ${reason}`);
 
+    for (const source of record.sources) {
+      if (source.sourceType !== "provider_confirmation") continue;
+      console.log(`  by email   ${source.supports.join(", ")}: compare with the reply yourself`);
+    }
+
     if (write) {
       const target = path.join(dataDir, file.path);
-      const next = `${JSON.stringify(applyVerification(json, result, todayInNewJersey()), null, 2)}\n`;
+      const next = `${JSON.stringify(applyVerification(json, result, today), null, 2)}\n`;
       if (next !== readFileSync(target, "utf8")) writeFileSync(target, next);
     }
   }

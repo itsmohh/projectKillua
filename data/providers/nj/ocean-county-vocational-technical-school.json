@@ -1,0 +1,36 @@
+{
+  "slug": "ocean-county-vocational-technical-school",
+  "name": "Ocean County Vocational Technical School",
+  "type": "vocational_school",
+  "website": "https://www.ocvts.org/",
+  "state": "NJ",
+  "county": "Ocean",
+  "city": "Toms River",
+  "externalIds": {
+    "ipedsUnitId": "431716"
+  },
+  "sources": [
+    {
+      "url": "https://www.ocvts.org/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Ocean County Vocational Technical School"
+    },
+    {
+      "url": "https://www.ocvts.org/locations",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "137 Bey Lea Road Toms River NJ 08753"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

@@ -226,7 +226,7 @@ describe("verifyRecord", () => {
   const facts = (problems: { fact: string }[]) => problems.map((p) => p.fact);
 
   it("passes when every excerpt and value is there", async () => {
-    const result = await verifyRecord(edit(() => {}), reader(), []);
+    const result = await verifyRecord(edit(() => {}), reader(), [], TODAY);
     expect(result).toEqual({ failed: [], unchecked: [], badSources: [] });
 
     const next = applyVerification(json, result, TODAY);
@@ -236,9 +236,11 @@ describe("verifyRecord", () => {
 
   it("fails every fact that rests on a made-up excerpt", async () => {
     const program = edit((p) => {
-      p.sources[1].excerpt = "Free for ages 17 to 21 and you earn $15 per hour.";
+      Object.assign(p.sources[1], {
+        excerpt: "Free for ages 17 to 21 and you earn $15 per hour.",
+      });
     });
-    const result = await verifyRecord(program, reader(), []);
+    const result = await verifyRecord(program, reader(), [], TODAY);
     expect(facts(result.failed)).toEqual([
       "eligibility.minAge",
       "eligibility.maxAge",
@@ -260,7 +262,7 @@ describe("verifyRecord", () => {
       p.howToApply.url = "https://example.com/other";
       p.summary = "Pays $25 an hour.";
     });
-    const result = await verifyRecord(program, reader(), []);
+    const result = await verifyRecord(program, reader(), [], TODAY);
     expect(facts(result.failed).toSorted()).toEqual(
       [
         "cost.stipendOrWage",
@@ -276,7 +278,7 @@ describe("verifyRecord", () => {
 
   it("blanks failures and moves the program back to draft if it needed them", async () => {
     const changed = { "https://example.com/electrical/apply": "<p>Applications are closed" };
-    const result = await verifyRecord(edit(() => {}), reader(changed), []);
+    const result = await verifyRecord(edit(() => {}), reader(changed), [], TODAY);
     const next = programSchema.parse(applyVerification(json, result, TODAY));
 
     expect(next.status).toBe("draft");
@@ -296,10 +298,67 @@ describe("verifyRecord", () => {
       edit(() => {}),
       reader({ "https://example.com/electrical": down, "https://example.com/electrical/apply": down }),
       [],
+      TODAY,
     );
     expect(result.failed).toEqual([]);
     expect(result.unchecked.length).toBeGreaterThan(10);
     expect(applyVerification(json, result, TODAY)).toEqual(json);
+  });
+
+  describe("a written answer from the program", () => {
+    // Replaces the web page that gave the cost and age facts.
+    const answered = (quote: string, confirmedOn = "2027-01-10") =>
+      edit((p) => {
+        const supports = p.sources[1].supports;
+        p.sources[1] = {
+          sourceType: "provider_confirmation",
+          confirmedOn,
+          answeredBy: "Training coordinator, Example Trades Center",
+          supports,
+          quote,
+        };
+      });
+    const QUOTE = "We take NJ residents ages 17 to 21, tuition is $0 and we pay $15 per hour.";
+    const check = (program: Program, today = TODAY) =>
+      verifyRecord(program, reader(), [], today);
+
+    it("backs up facts, but not numbers it doesn't give", async () => {
+      expect(await check(answered(QUOTE))).toEqual({ failed: [], unchecked: [], badSources: [] });
+      const { failed } = await check(answered("Yes, it's free and we pay $18 per hour."));
+      expect(facts(failed)).toEqual(["eligibility.minAge", "eligibility.maxAge", "cost.stipendOrWage"]);
+    });
+
+    it("keeps the day they answered when the listing is verified again", async () => {
+      const program = answered(QUOTE);
+      const next = programSchema.parse(applyVerification(program, await check(program), TODAY));
+      expect(next.lastVerified).toBe(TODAY);
+      expect(next.sources[1]).toEqual(program.sources[1]);
+    });
+
+    it("stops counting after 6 months, without blanking anything", async () => {
+      const program = answered(QUOTE);
+      expect((await check(program, "2027-07-10")).unchecked).toEqual([]);
+      const late = await check(program, "2027-07-11");
+      expect(late.failed).toEqual([]);
+      expect(facts(late.unchecked)).toContain("cost.type");
+      expect(applyVerification(program, late, "2027-07-11")).toEqual(program);
+    });
+
+    it("backs up a link only if the quote has it", async () => {
+      const withLink = (quote: string) =>
+        edit((p) => {
+          p.howToApply.url = "https://example.com/join";
+          p.sources.push({
+            sourceType: "provider_confirmation",
+            confirmedOn: "2027-01-10",
+            answeredBy: "Training coordinator, Example Trades Center",
+            supports: ["howToApply.url"],
+            quote,
+          });
+        });
+      expect((await check(withLink("Apply at www.example.com/join."))).failed).toEqual([]);
+      expect(facts((await check(withLink("Apply on our website."))).failed)).toEqual(["howToApply.url"]);
+    });
   });
 
   it("checks official records against the saved candidate", async () => {
@@ -328,7 +387,7 @@ describe("verifyRecord", () => {
       record: { url: "https://api.example/schools", sourceType: "api", recordId: "1-4805-1", retrievedAt: "2026-12-26" },
     } satisfies Candidate;
     const check = async (candidates: Candidate[], city = "Newark") =>
-      facts((await verifyRecord({ ...provider, city }, reader(), candidates)).failed);
+      facts((await verifyRecord({ ...provider, city }, reader(), candidates, TODAY)).failed);
 
     expect(await check([candidate])).toEqual([]);
     expect(await check([candidate], "Trenton")).toEqual(["city"]);

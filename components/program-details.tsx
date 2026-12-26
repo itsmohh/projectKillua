@@ -165,6 +165,14 @@ export function ProgramDetails({
               </span>
             </li>
           ))}
+          {program.sources.filter(isConfirmation).map((source) => (
+            <li key={source.confirmedOn + source.quote}>
+              {source.answeredBy} told us in writing: &ldquo;{source.quote}&rdquo;{" "}
+              <span className="text-sm">
+                (answered {formatDate(source.confirmedOn)})
+              </span>
+            </li>
+          ))}
         </ul>
       </Section>
     </article>
@@ -248,10 +256,18 @@ function byStatus(offerings: Offering[]) {
   return offerings.toSorted((a, b) => order[a.status] - order[b.status]);
 }
 
+type Confirmation = Extract<Source, { sourceType: "provider_confirmation" }>;
+type PublicSource = Exclude<Source, Confirmation>;
+
+function isConfirmation(source: Source): source is Confirmation {
+  return source.sourceType === "provider_confirmation";
+}
+
 /** One link per page, with the most recent date we checked it. */
 function uniqueSources(sources: Source[]) {
-  const latest = new Map<string, Source>();
+  const latest = new Map<string, PublicSource>();
   for (const source of sources) {
+    if (isConfirmation(source)) continue;
     const seen = latest.get(source.url);
     if (!seen || seen.retrievedAt < source.retrievedAt) {
       latest.set(source.url, source);

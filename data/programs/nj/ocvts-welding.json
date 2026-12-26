@@ -1,0 +1,134 @@
+{
+  "slug": "ocvts-welding",
+  "status": "published",
+  "sponsored": false,
+  "title": "Welding",
+  "providerSlug": "ocean-county-vocational-technical-school",
+  "category": "trade_school",
+  "trades": [
+    "welding"
+  ],
+  "summary": "A 10-month evening welding program for ages 18 and up.",
+  "description": "You practice several kinds of welding and metal cutting, and do some work with local companies. This is a full-time, 10-month program for adults and graduating high school seniors. It qualifies for a state scholarship for women and minorities (NJ-GIVS).",
+  "location": {
+    "format": "in_person",
+    "city": "Jackson",
+    "county": "Ocean",
+    "state": "NJ",
+    "zip": "08527"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Federal financial aid, if you qualify",
+      "Veterans benefits, if you qualify"
+    ],
+    "costNotes": "The school charges tuition. We could not confirm the amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.ocvts.org/admissions",
+    "steps": null
+  },
+  "offerings": [
+    {
+      "id": "september-2027",
+      "term": "September 2027",
+      "applicationOpens": "2027-02-05",
+      "applicationDeadline": "2027-04-05",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": "10 months",
+      "schedule": "Monday to Friday, 4:30 PM to 9:30 PM",
+      "status": "upcoming"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ocvts.org/10month",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.city",
+        "location.format",
+        "offerings.september-2027.duration",
+        "offerings.september-2027.schedule"
+      ],
+      "excerpt": "WELDING 10 MONTHS / 900 HOURS / JACKSON / ADULT STUDENTS / 5 DAYS PER WEEK MON - FRI 4:30PM - 9:30PM"
+    },
+    {
+      "url": "https://www.ocvts.org/locations",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "850 Toms River Road Jackson, NJ 08527"
+    },
+    {
+      "url": "https://www.ocvts.org/10month",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "This 10-month, full-time program is open to adults 18 and older with a high school diploma or GED."
+    },
+    {
+      "url": "https://www.ocvts.org/10month",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "Tuition Cost"
+    },
+    {
+      "url": "https://www.ocvts.org/10month",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Students may qualify for Federal Financial Aid or Veterans Benefits."
+    },
+    {
+      "url": "https://www.ocvts.org/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "offerings.september-2027.term",
+        "offerings.september-2027.applicationOpens"
+      ],
+      "excerpt": "Adult Students & Graduating HS Seniors can apply for programs starting in September 2027 beginning on February 5, 2027."
+    },
+    {
+      "url": "https://www.ocvts.org/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.september-2027.applicationDeadline"
+      ],
+      "excerpt": "Applications will close on April 5, 2027."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

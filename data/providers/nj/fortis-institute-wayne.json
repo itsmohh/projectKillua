@@ -1,0 +1,28 @@
+{
+  "slug": "fortis-institute-wayne",
+  "name": "Fortis Institute – Wayne",
+  "type": "private_school",
+  "website": "https://www.fortis.edu/",
+  "state": "NJ",
+  "county": "Passaic",
+  "city": "Wayne",
+  "externalIds": {
+    "ipedsUnitId": "183725"
+  },
+  "sources": [
+    {
+      "url": "https://www.fortis.edu/campuses/new-jersey/wayne.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "state",
+        "county",
+        "city",
+        "website"
+      ],
+      "excerpt": "Fortis Institute in Wayne 201 Willowbrook Blvd Wayne, NJ 07470"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "edison-job-corps",
+  "name": "Edison Job Corps Center",
+  "type": "government",
+  "website": "https://edison.jobcorps.gov/",
+  "state": "NJ",
+  "county": "Middlesex",
+  "city": "Edison",
+  "sources": [
+    {
+      "url": "https://edison.jobcorps.gov/train",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "state",
+        "county",
+        "city",
+        "website"
+      ],
+      "excerpt": "Edison Job Corps Center 500 Plainfield Ave Edison, NJ 08817"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

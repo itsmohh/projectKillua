@@ -1,0 +1,36 @@
+{
+  "slug": "american-institute-clifton",
+  "name": "American Institute – Clifton",
+  "type": "private_school",
+  "website": "https://www.americaninstitute.edu/",
+  "state": "NJ",
+  "county": "Passaic",
+  "city": "Clifton",
+  "externalIds": {
+    "ipedsUnitId": "184092"
+  },
+  "sources": [
+    {
+      "url": "https://www.americaninstitute.edu/locations/clifton/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "American Institute – Clifton 346 Lexington Avenue Clifton, NJ 07011"
+    },
+    {
+      "url": "https://www.americaninstitute.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "d/b/a American Institute"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

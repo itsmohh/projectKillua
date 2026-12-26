@@ -1,0 +1,33 @@
+{
+  "slug": "steamfitters-local-475",
+  "name": "Steamfitters Local 475",
+  "type": "union",
+  "website": "https://ualocal475.org/",
+  "state": "NJ",
+  "county": "Somerset",
+  "city": "Warren",
+  "sources": [
+    {
+      "url": "https://ualocal475.org/about/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Steamfitters Local 475"
+    },
+    {
+      "url": "https://ualocal475.org/training/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "136 MT. BETHEL ROAD, WARREN, NJ 07059"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

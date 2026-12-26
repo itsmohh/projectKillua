@@ -1,0 +1,28 @@
+{
+  "slug": "lincoln-tech-union",
+  "name": "Lincoln Technical Institute – Union",
+  "type": "private_school",
+  "website": "https://www.lincolntech.edu/",
+  "state": "NJ",
+  "county": "Union",
+  "city": "Union",
+  "externalIds": {
+    "ipedsUnitId": "185396"
+  },
+  "sources": [
+    {
+      "url": "https://www.lincolntech.edu/campus/union-nj",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "state",
+        "county",
+        "city",
+        "website"
+      ],
+      "excerpt": "Lincoln Technical Institute 2299 Vauxhall Road Union, NJ 07083"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

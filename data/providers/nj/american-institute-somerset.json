@@ -1,0 +1,36 @@
+{
+  "slug": "american-institute-somerset",
+  "name": "American Institute – Somerset",
+  "type": "private_school",
+  "website": "https://www.americaninstitute.edu/",
+  "state": "NJ",
+  "county": "Somerset",
+  "city": "Somerset",
+  "externalIds": {
+    "ipedsUnitId": "490869"
+  },
+  "sources": [
+    {
+      "url": "https://www.americaninstitute.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Somerset, NJ 80 Cottontail Lane, Suite 103 Somerset, NJ 08873"
+    },
+    {
+      "url": "https://www.americaninstitute.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "d/b/a American Institute"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

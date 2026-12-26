@@ -1,0 +1,36 @@
+{
+  "slug": "uti-bloomfield",
+  "name": "Universal Technical Institute – Bloomfield",
+  "type": "private_school",
+  "website": "https://www.uti.edu/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Bloomfield",
+  "externalIds": {
+    "ipedsUnitId": "493132"
+  },
+  "sources": [
+    {
+      "url": "https://www.uti.edu/locations/new-jersey/bloomfield/welding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Universal Technical Institute’s campus in Bloomfield"
+    },
+    {
+      "url": "https://www.uti.edu/locations/new-jersey/bloomfield",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Trade School in Bloomfield, New Jersey"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

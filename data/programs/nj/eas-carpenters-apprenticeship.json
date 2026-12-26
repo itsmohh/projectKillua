@@ -1,0 +1,93 @@
+{
+  "slug": "eas-carpenters-apprenticeship",
+  "status": "published",
+  "sponsored": false,
+  "title": "Carpenters Union Apprenticeship",
+  "providerSlug": "eas-carpenters",
+  "category": "apprenticeship",
+  "trades": [
+    "carpentry"
+  ],
+  "summary": "A union apprenticeship where you get paid while you learn carpentry.",
+  "description": "You work on real job sites and train at a union center. The union covers New Jersey and nearby states, and one of its training centers is in Hammonton, NJ. The union also has a free program called CARP that helps people get ready for the apprenticeship. Contact the union to ask about both.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": null,
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Hourly wage set by the union contract",
+    "financialAid": null,
+    "costNotes": "Training is at no cost to members. The page does not say what union dues cost."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://eascarpenters.org/become-a-member/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://eascarpenters.org/why-join-the-carpenters-union/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "cost.type"
+      ],
+      "excerpt": "you can apply for a registered apprenticeship where you earn while you learn."
+    },
+    {
+      "url": "https://eascarpenters.org/training-centers/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.state",
+        "location.format"
+      ],
+      "excerpt": "including our state-of-the-art site in Hammonton, NJ where Dockbuilders, Piledrivers, Millwrights, and Carpenters"
+    },
+    {
+      "url": "https://eascarpenters.org/become-a-member/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Every Union member has a guaranteed hourly wage agreed upon by a written contract"
+    },
+    {
+      "url": "https://eascarpenters.org/become-a-member/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "state-of-the-art training centers for apprentices and journeymen at no cost to our members."
+    },
+    {
+      "url": "https://eascarpenters.org/become-a-member/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "title"
+      ],
+      "excerpt": "Apprenticeship for those with no or less than 7 years of carpentry experience."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

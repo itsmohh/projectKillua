@@ -1,4 +1,5 @@
 import type { Candidate } from "../data/candidates";
+import { confirmationExpires } from "../data/dates";
 import { programFacts, providerFacts } from "../data/facts";
 import type { Program, Provider, Source } from "../data/schema";
 import type { GetPage } from "./crawler";
@@ -44,10 +45,11 @@ export async function verifyRecord(
   record: Program | Provider,
   getPage: GetPage,
   candidates: Candidate[],
+  today: string,
 ): Promise<Verification> {
   const checked: Checked[] = [];
   for (const source of record.sources) {
-    checked.push(await checkSource(source, getPage, candidates));
+    checked.push(await checkSource(source, getPage, candidates, today));
   }
 
   const failed: Problem[] = [];
@@ -98,7 +100,19 @@ async function checkSource(
   source: Source,
   getPage: GetPage,
   candidates: Candidate[],
+  today: string,
 ): Promise<Checked> {
+  // Nothing to look up, so all we can check is that the quote gives the fact.
+  if (source.sourceType === "provider_confirmation") {
+    return confirmationExpires(source.confirmedOn) < today
+      ? {
+          source,
+          state: "unchecked",
+          reason: `${source.answeredBy} last confirmed it on ${source.confirmedOn}, so ask again`,
+        }
+      : { source, state: "ok", evidence: source.quote, page: null };
+  }
+
   if (source.sourceType !== "webpage") {
     const found = candidates.find(
       ({ record }) =>
@@ -165,7 +179,7 @@ function checkValue(fact: string, value: unknown, good: Good[]): string | null {
   if (missing.length > 0) return no(missing.join(", "));
 
   // An official record holds the value itself, so it has to be the same.
-  if (good.every((c) => c.page === null)) {
+  if (good.every((c) => c.source.sourceType === "api" || c.source.sourceType === "dataset")) {
     const lines = evidence.split("\n").map((line) => normalize(line).toLowerCase());
     const absent = texts.filter((text) => !lines.includes(normalize(text).toLowerCase()));
     if (absent.length > 0 || texts.length === 0) return no(`"${absent.join(", ") || value}"`);
@@ -174,11 +188,19 @@ function checkValue(fact: string, value: unknown, good: Good[]): string | null {
 }
 
 function backsUrl({ page, evidence }: Good, value: string) {
-  const known = page ? [page.url, ...page.links] : evidence.split("\n");
+  const known = page ? [page.url, ...page.links] : linksIn(evidence);
   if (known.some((link) => sameUrl(link, value))) return true;
   // A provider's website is the home page of the site we read.
   const { origin, pathname } = new URL(value);
   return page !== null && pathname === "/" && new URL(page.url).origin === origin;
+}
+
+/** People often write "www.example.org/apply." with no https and a full stop. */
+function linksIn(text: string) {
+  return text
+    .split(/\s+/)
+    .map((word) => word.replace(/^[(<"“]+|[)>"”.,;:!?]+$/g, ""))
+    .map((word) => (/^https?:/i.test(word) ? word : `https://${word}`));
 }
 
 function sameUrl(a: string, b: string) {
@@ -242,6 +264,7 @@ export function applyVerification(json: Json, result: Verification, today: strin
   const isBad = (source: Json) =>
     result.badSources.some(
       (bad) =>
+        bad.sourceType !== "provider_confirmation" &&
         bad.url === source.url &&
         bad.excerpt === (source.excerpt ?? null) &&
         bad.apiRecordId === (source.apiRecordId ?? null),

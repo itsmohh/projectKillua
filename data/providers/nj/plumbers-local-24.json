@@ -1,0 +1,25 @@
+{
+  "slug": "plumbers-local-24",
+  "name": "Plumbers Local 24",
+  "type": "union",
+  "website": "https://plumbers24.org/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "West Caldwell",
+  "sources": [
+    {
+      "url": "https://plumbers24.org/training/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "state",
+        "county",
+        "city",
+        "website"
+      ],
+      "excerpt": "20 Fairfield Place, West Caldwell, NJ 07006 Plumbers Local 24"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}
