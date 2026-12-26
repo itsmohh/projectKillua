@@ -1,0 +1,51 @@
+import { readFileSync, writeFileSync } from "node:fs";
+import path from "node:path";
+import { readCandidates } from "../lib/data/candidates";
+import { todayInNewJersey } from "../lib/data/dates";
+import { readDataFiles } from "../lib/data/files";
+import { programSchema, providerSchema } from "../lib/data/schema";
+import { run } from "../lib/ingest/run";
+import { createCrawler } from "../lib/verify/crawler";
+import { applyVerification, verifyRecord } from "../lib/verify/verify";
+
+// npm run verify -- [slug ...] [--write]
+const args = process.argv.slice(2);
+const write = args.includes("--write");
+const slugs = args.filter((arg) => !arg.startsWith("--"));
+
+run("Verification", async () => {
+  const dataDir = path.join(process.cwd(), "data");
+  const files = [
+    ...readDataFiles(dataDir, "providers").map((file) => ({ file, schema: providerSchema })),
+    ...readDataFiles(dataDir, "programs").map((file) => ({ file, schema: programSchema })),
+  ].filter(({ file }) => slugs.length === 0 || slugs.includes(file.slug));
+
+  const missing = slugs.filter((slug) => !files.some(({ file }) => file.slug === slug));
+  if (missing.length > 0) throw new Error(`No listing called ${missing.join(", ")}`);
+
+  const getPage = createCrawler();
+  const candidates = readCandidates();
+  let passed = 0;
+
+  for (const { file, schema } of files) {
+    const json = JSON.parse(file.text);
+    const record = schema.parse(json);
+    // Archived programs aren't on the site, and their pages are often gone.
+    if ("status" in record && record.status === "archived") continue;
+
+    const result = await verifyRecord(record, getPage, candidates);
+    if (result.failed.length + result.unchecked.length === 0) passed++;
+    else process.exitCode = 1;
+
+    console.log(file.path);
+    for (const { fact, reason } of result.failed) console.log(`  FAILED     ${fact}: ${reason}`);
+    for (const { fact, reason } of result.unchecked) console.log(`  unchecked  ${fact}: ${reason}`);
+
+    if (write) {
+      const target = path.join(dataDir, file.path);
+      const next = `${JSON.stringify(applyVerification(json, result, todayInNewJersey()), null, 2)}\n`;
+      if (next !== readFileSync(target, "utf8")) writeFileSync(target, next);
+    }
+  }
+  console.log(`\n${passed} of ${files.length} records passed.`);
+});

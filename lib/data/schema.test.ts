@@ -27,6 +27,16 @@ const offering = { id: "summer-2027", term: "Summer 2027", status: "upcoming" };
 const accepts = (value: unknown) =>
   programSchema.safeParse(value).success;
 
+describe("sites that can't be sources", () => {
+  it.each([
+    ["https://www.trainingproviderresults.gov/data/x.xlsx", false],
+    ["https://careeronestop.org/x", false],
+    ["https://notcareeronestop.org/x", true],
+  ])("%s: allowed is %s", (url, allowed) => {
+    expect(sourceSchema.safeParse({ ...source, url }).success).toBe(allowed);
+  });
+});
+
 describe("programSchema", () => {
   it("turns unknown facts into null", () => {
     const parsed = programSchema.parse(program);

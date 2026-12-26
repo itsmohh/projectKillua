@@ -1,0 +1,17 @@
+{
+  "exclude": [
+    {
+      "provider": "Robotech CAD Solutions",
+      "city": "Hoboken",
+      "reason": "Software training, not a trade program",
+      "decidedOn": "2026-12-26"
+    }
+  ],
+  "notDuplicates": [
+    { "provider": "Cape May County Technical School", "city": "Cape May Court House", "decidedOn": "2026-12-26" },
+    { "provider": "ComTec Institute", "city": "East Orange", "decidedOn": "2026-12-26" },
+    { "provider": "Middlesex County Vocational and Technical Schools", "city": "East Brunswick", "decidedOn": "2026-12-26" },
+    { "provider": "Monmouth County Vocational School", "city": "Neptune", "decidedOn": "2026-12-26" },
+    { "provider": "Robotech CAD Solutions", "city": "Hoboken", "decidedOn": "2026-12-26" }
+  ]
+}

@@ -1,4 +1,4 @@
-import type { Candidate } from "../data/candidates";
+import type { Candidate, Decisions } from "../data/candidates";
 import type { Program, Provider } from "../data/schema";
 import { providerKey } from "./names";
 
@@ -14,6 +14,32 @@ export type Lead = {
   /** Our program files for this provider and trade. */
   programSlugs: string[];
 };
+
+/** The leads left after the decisions in data/candidates/decisions.json. */
+export function applyDecisions(leads: Lead[], { exclude, notDuplicates }: Decisions) {
+  const isFor = (lead: Lead, about: { provider: string; city: string }) =>
+    lead.candidates.some(
+      ({ provider }) =>
+        providerKey(provider.name, provider.city) ===
+        providerKey(about.provider, about.city),
+    );
+  const kept = leads.filter(
+    (lead) =>
+      !exclude.some(
+        (entry) => isFor(lead, entry) && (!entry.trade || entry.trade === lead.trade),
+      ),
+  );
+  return {
+    kept,
+    excluded: leads.length - kept.length,
+    /** Providers that could be duplicates and that nobody has checked. */
+    toCheck: kept.filter(
+      (lead) =>
+        lead.candidates.every(({ provider }) => !provider.ipedsUnitId) &&
+        !notDuplicates.some((entry) => isFor(lead, entry)),
+    ),
+  };
+}
 
 /**
  * Groups candidates that describe the same provider and trade, and matches them

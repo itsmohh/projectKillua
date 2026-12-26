@@ -14,7 +14,7 @@ import { readTrades } from "../data/reference";
 import { programSchema, providerSchema } from "../data/schema";
 import { parseCsv } from "./csv";
 import { findSchool, readSchools } from "./ipeds";
-import { findLeads } from "./leads";
+import { applyDecisions, findLeads } from "./leads";
 import { providerKey } from "./names";
 import * as scorecard from "./scorecard";
 import * as tpr from "./training-provider-results";
@@ -285,6 +285,32 @@ describe("findLeads", () => {
       { ...program, trades: ["plumbing"] },
     ]);
     expect(leads[0].programSlugs).toEqual([]);
+  });
+});
+
+describe("applyDecisions", () => {
+  const leads = findLeads(
+    fromRows(
+      row({ d110_cip_code: "46.0302" }),
+      row({ d101_eligible_training_provider: "Other  Trenton  PCS", city: "Trenton" }),
+    ),
+    [],
+    [],
+  );
+  const about = { provider: "Test Tech", city: "Newark", decidedOn: TODAY };
+
+  it("drops excluded leads, for one trade or all of them", () => {
+    const kept = (trade?: string) =>
+      applyDecisions(leads, { exclude: [{ ...about, trade, reason: "Test" }], notDuplicates: [] })
+        .kept.map((lead) => `${lead.city} ${lead.trade}`);
+    expect(kept()).toEqual(["Trenton welding"]);
+    expect(kept("welding")).toEqual(["Newark electrical", "Trenton welding"]);
+  });
+
+  it("stops asking about providers a person checked", () => {
+    const { kept, toCheck } = applyDecisions(leads, { exclude: [], notDuplicates: [about] });
+    expect(kept).toHaveLength(3);
+    expect(toCheck.map((lead) => lead.city)).toEqual(["Trenton"]);
   });
 });
 

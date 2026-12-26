@@ -19,9 +19,14 @@ function wordCount(value: string) {
   return value.trim().split(/\s+/).length;
 }
 
+/** Sites we may not use as a source. See the accuracy rules in CLAUDE.md. */
+const NOT_A_SOURCE = /(^|\.)(trainingproviderresults\.gov|careeronestop\.org)$/;
+
 export const sourceSchema = z
   .strictObject({
-    url,
+    url: url.refine((value) => !NOT_A_SOURCE.test(new URL(value).hostname), {
+      message: "This site can't be a listing's source",
+    }),
     sourceType: z.enum(["api", "dataset", "webpage"]),
     retrievedAt: date,
     /** Field paths this source backs up, e.g. "cost.tuitionUsd". See facts.ts. */
