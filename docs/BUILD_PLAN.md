@@ -35,7 +35,7 @@ A free website where people aged 14–21 find their next step after high school:
 
 Never use forums, review sites, SEO directories or "best trade schools" lists.
 
-**Fetching etiquette:** identify our crawler with a clear User-Agent and contact URL, respect `robots.txt`, keep it to 1 request per second per domain, use conditional requests (`If-None-Match` / `If-Modified-Since`), and cache responses within a run.
+**Fetching etiquette:** identify our crawler with a clear User-Agent and contact URL (the `/how-we-verify` page on the live site, never personal details), respect `robots.txt`, keep it to 1 request per second per domain, use conditional requests (`If-None-Match` / `If-Modified-Since`), and cache responses within a run.
 
 ---
 
@@ -200,12 +200,12 @@ Each run:
 ### Phase 2: Data pipeline (before adding listings in bulk)
 4. `reference/trades.json` (electrical, HVAC, plumbing, carpentry, welding, mapped to SOC and CIP codes) and the BLS OEWS ingest
 5. CareerOneStop and College Scorecard ingest → candidates, with dedupe and matching. *(Needs the owner's API keys; see the setup checklist.)*
-6. Enrichment procedure and `scripts/verify.ts`, with tests that prove a made-up excerpt fails
+6. Enrichment procedure and `scripts/verify.ts`, with tests that prove a made-up excerpt fails. Includes a short first version of `/how-we-verify` that explains our crawler, because its User-Agent links there and the page must be live before we fetch any provider website
 7. **First 30 NJ trade programs**, built through the pipeline, prioritizing Essex and nearby counties, free and paid-to-learn options, and ages 16–21
 8. **15 NJ pre-college programs**
 
 ### Phase 3: Trust and feedback
-9. Last-verified badges, source lists, and the `/how-we-verify` page
+9. Last-verified badges, source lists, and the full `/how-we-verify` page
 10. The `error_reports` migration and the `/report` form (honeypot field, length limits)
 11. Cookieless Vercel Web Analytics that records only page paths, plus "How to apply" click events by program category. Query parameters are never recorded (see `CLAUDE.md`), with a test that proves they're removed
 
