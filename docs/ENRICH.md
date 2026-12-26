@@ -39,6 +39,27 @@ Create `data/providers/nj/<slug>.json` if we don't have the provider yet, then `
 - Facts from College Scorecard use `"sourceType": "api"`, with the candidate's `record.url` and `record.recordId`.
 - Include the provider's `ipedsUnitId` in `externalIds` if the candidate has one. It's how we avoid duplicates.
 
+### Facts from a program's written answer
+
+When a program answers one of our emails (`docs/outreach/`), the owner gives you the reply. Save each fact you use like this:
+
+```json
+{
+  "sourceType": "provider_confirmation",
+  "confirmedOn": "2027-01-15",
+  "answeredBy": "Training coordinator, Example Local 1",
+  "supports": ["cost.type", "cost.stipendOrWage"],
+  "quote": "First-year apprentices earn $20 an hour while they train."
+}
+```
+
+- `confirmedOn` is the day they answered. `answeredBy` is a job title and organization, not a person's name.
+- Copy one whole sentence exactly. If it includes an email address, use a different sentence.
+- The same rules apply as for a web page: the quote has to contain the number, the date with its year, or the link. If it doesn't, leave the fact `null` or ask them again.
+- Don't save the reply itself, or any address, phone number or signature from it.
+- If their answer and their website disagree, list it under **Needs your decision**.
+- After 6 months, ask again. If they confirm, update the date and the quote.
+
 ## 4. Verify
 
 Run `npm run verify -- <provider-slug> <program-slug>`.

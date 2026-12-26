@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { confirmationExpires } from "./dates";
 import { programFacts, providerFacts } from "./facts";
 import { readDataFiles, type DataFile } from "./files";
 import { REFERENCE_DIR, checkReference, readTrades } from "./reference";
@@ -53,6 +54,7 @@ export function validateData(
     }
     checkSources(record.sources, providerFacts(record), fail);
     checkAge(record.lastVerified, today, file, errors, warnings, warnings);
+    checkConfirmations(record.sources, today, file, errors, overdue);
   }
 
   for (const { file, record } of programs) {
@@ -86,6 +88,10 @@ export function validateData(
       record.status === "published" ? overdue : warnings,
     );
     checkDeadlines(record, today, file, overdue);
+    if (record.status !== "archived") {
+      const isPublic = record.status !== "draft";
+      checkConfirmations(record.sources, today, file, errors, isPublic ? overdue : warnings);
+    }
   }
 
   return {
@@ -197,6 +203,27 @@ function checkDeadlines(
     ) {
       overdue.push(
         `${file.path}: offering "${id}" is marked ${status} but its deadline (${applicationDeadline}) has passed`,
+      );
+    }
+  }
+}
+
+/** Written answers from a program only count for a while, then we ask again. */
+function checkConfirmations(
+  sources: Source[],
+  today: string,
+  file: DataFile,
+  errors: string[],
+  expired: string[],
+) {
+  for (const source of sources) {
+    if (source.sourceType !== "provider_confirmation") continue;
+    const { answeredBy, confirmedOn, supports } = source;
+    if (confirmedOn > today) {
+      errors.push(`${file.path}: confirmedOn (${confirmedOn}) is in the future`);
+    } else if (confirmationExpires(confirmedOn) < today) {
+      expired.push(
+        `${file.path}: ask ${answeredBy} to confirm ${supports.join(", ")} again (last answered ${confirmedOn})`,
       );
     }
   }

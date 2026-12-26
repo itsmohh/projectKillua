@@ -22,7 +22,7 @@ function wordCount(value: string) {
 /** Sites we may not use as a source. See the accuracy rules in CLAUDE.md. */
 const NOT_A_SOURCE = /(^|\.)(trainingproviderresults\.gov|careeronestop\.org)$/;
 
-export const sourceSchema = z
+const publicSourceSchema = z
   .strictObject({
     url: url.refine((value) => !NOT_A_SOURCE.test(new URL(value).hostname), {
       message: "This site can't be a listing's source",
@@ -48,6 +48,33 @@ export const sourceSchema = z
       message: "API sources need a record ID or an excerpt",
     },
   );
+
+// The repo and the site are public, so replies are saved without contact details.
+const withoutEmail = text.refine((value) => !/\S@\S/.test(value), {
+  message: "Leave out email addresses",
+});
+
+/**
+ * A written answer (an email) from the program itself. The script can't check
+ * it, so it runs out: see confirmationExpires in dates.ts.
+ */
+const confirmationSchema = z.strictObject({
+  sourceType: z.literal("provider_confirmation"),
+  /** The day they answered. */
+  confirmedOn: date,
+  /** Job title and organization, like "Training coordinator, Example Local 1". */
+  answeredBy: withoutEmail,
+  supports: z.array(text).min(1),
+  /** The exact sentence from their answer. */
+  quote: withoutEmail.refine((value) => wordCount(value) <= 60, {
+    message: "Must be 60 words or fewer. Quote one sentence",
+  }),
+});
+
+export const sourceSchema = z.discriminatedUnion("sourceType", [
+  publicSourceSchema,
+  confirmationSchema,
+]);
 
 export const providerSchema = z.strictObject({
   slug,

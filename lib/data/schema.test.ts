@@ -82,6 +82,29 @@ describe("sourceSchema", () => {
   });
 });
 
+describe("a written answer from a program", () => {
+  const answer = {
+    sourceType: "provider_confirmation",
+    confirmedOn: "2027-01-15",
+    answeredBy: "Training coordinator, Example Local 1",
+    supports: ["cost.type"],
+    quote: "Our apprentices are paid while they train.",
+  };
+
+  it.each<[string, object, boolean]>([
+    ["a complete answer", {}, true],
+    ["no quote", { quote: null }, false],
+    ["nobody named", { answeredBy: undefined }, false],
+    ["no date", { confirmedOn: undefined }, false],
+    ["an email address in the quote", { quote: "Write to jo@example.org to apply." }, false],
+    ["an email address for who answered", { answeredBy: "jo@example.org" }, false],
+    ["an extra email field", { email: "jo@example.org" }, false],
+    ["a whole email", { quote: Array(61).fill("word").join(" ") }, false],
+  ])("%s", (_name, change, accepted) => {
+    expect(sourceSchema.safeParse({ ...answer, ...change }).success).toBe(accepted);
+  });
+});
+
 describe("offeringSchema", () => {
   it.each([
     [{ applicationOpens: "2027-05-01", applicationDeadline: "2027-04-01" }],

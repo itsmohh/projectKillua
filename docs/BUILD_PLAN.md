@@ -91,13 +91,15 @@ A new year means adding a new offering, not rewriting the program.
 ### Source
 `{ url, sourceType: "api" | "dataset" | "webpage", retrievedAt, supports: string[] (field paths), excerpt (≤25 words; required for webpage sources), apiRecordId? }`
 
+Or a written answer from the program: `{ sourceType: "provider_confirmation", confirmedOn, answeredBy (job title and organization), quote (their exact sentence), supports }`. It has no contact details, and it needs re-confirming every 6 months. The outreach emails are in `docs/outreach/`.
+
 ### Validation (`npm run validate:data`)
 - Every file matches its schema, slugs are unique, every `providerSlug` exists, and every trade is in `reference/trades.json`.
 - `reference/occupations.json` covers exactly the jobs in `reference/trades.json`.
 - A `published` program has: title, provider, category, summary, location.format, cost.type, howToApply.url, at least one source, and lastVerified.
 - Every non-null factual field appears in some source's `supports` list.
-- Time-based checks are **warnings** here, so an out-of-date listing never blocks an unrelated PR: an offering still marked open or upcoming after its deadline, and `lastVerified` older than 30 days.
-- In the updater's health report (`npm run health`), these become **errors**: a passed deadline not marked closed, and `lastVerified` older than 60 days on a `published` program.
+- Time-based checks are **warnings** here, so an out-of-date listing never blocks an unrelated PR: an offering still marked open or upcoming after its deadline, `lastVerified` older than 30 days, and a program's written answer older than 6 months.
+- In the updater's health report (`npm run health`), these become **errors**: a passed deadline not marked closed, `lastVerified` older than 60 days on a `published` program, and a written answer older than 6 months on a public one.
 - Every number in `cost` and every date in an offering must appear in its supporting excerpt or API record (checked by the verifier, section 5).
 
 ---
@@ -137,6 +139,7 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 **C. Verify (script, no AI)**: `scripts/verify.ts`
 - Re-fetches each webpage source (or uses this run's cache) and confirms every excerpt appears in the page text, after normalizing whitespace and punctuation.
 - Confirms each number or date in a field appears in its excerpt or API record.
+- Can't look up a program's written answer. It checks the quote for numbers, dates and links, and the owner checks the quote against the email. After 6 months the answer counts as unchecked.
 - A site that's down or blocks us proves nothing, so those facts are reported as unchecked and kept, but the listing doesn't count as verified.
 - Any other failure → the field is set to `null` and the program is flagged under **Needs your decision**. It's never published on a failed check.
 

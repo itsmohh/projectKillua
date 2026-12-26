@@ -12,3 +12,16 @@ export function todayInNewJersey(now = new Date()): string {
   const get = (type: string) => parts.find((part) => part.type === type)?.value;
   return `${get("year")}-${get("month")}-${get("day")}`;
 }
+
+const CONFIRMATION_MONTHS = 6;
+
+/** The last day a program's written answer counts before we have to ask again. */
+export function confirmationExpires(confirmedOn: string): string {
+  const [year, month, day] = confirmedOn.split("-").map(Number);
+  const target = month - 1 + CONFIRMATION_MONTHS;
+  // Day 0 of the next month is the last day of this one, so Aug 31 gives Feb 28.
+  const lastDay = new Date(Date.UTC(year, target + 1, 0)).getUTCDate();
+  return new Date(Date.UTC(year, target, Math.min(day, lastDay)))
+    .toISOString()
+    .slice(0, 10);
+}

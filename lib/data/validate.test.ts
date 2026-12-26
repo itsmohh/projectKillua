@@ -9,6 +9,7 @@ const EXAMPLES = path.join(__dirname, "../../data/_examples");
 const TODAY = "2026-12-26";
 const PUBLISHED = "programs/nj/example-electrical-pre-apprenticeship.json";
 const CLOSED = "programs/nj/example-summer-college-program.json";
+const DRAFT = "programs/nj/example-welding-program.json";
 const PROVIDER = "providers/nj/example-trades-center.json";
 
 let dir: string;
@@ -104,6 +105,38 @@ describe("validateData", () => {
     expect(result.errors).toHaveLength(errors);
     expect(result.warnings).toHaveLength(warnings);
     expect(result.overdue).toHaveLength(overdue);
+  });
+});
+
+describe("written answers from a program", () => {
+  const addAnswer = (file: string, confirmedOn: string) =>
+    edit(file, (record) => {
+      record.lastVerified = null;
+      record.sources.push({
+        sourceType: "provider_confirmation",
+        confirmedOn,
+        answeredBy: "Director, Example Trades Center",
+        supports: record.sources[0].supports,
+        quote: "Yes, that is all correct.",
+      });
+    });
+  const about = (list: string[]) => list.filter((m) => m.includes("Director, Example"));
+
+  it("need confirming again after 6 months", () => {
+    addAnswer(PUBLISHED, "2026-08-31");
+    addAnswer(DRAFT, "2026-08-31");
+    // August 31 plus 6 months is the last day of February.
+    const lastDay = validateData(dir, "2027-02-28");
+    expect(about([...lastDay.warnings, ...lastDay.overdue])).toEqual([]);
+    const after = validateData(dir, "2027-03-01");
+    expect(about(after.overdue)).toHaveLength(1);
+    expect(about(after.overdue)[0]).toContain(PUBLISHED);
+    expect(about(after.warnings)[0]).toContain(DRAFT);
+  });
+
+  it("can't be from the future", () => {
+    addAnswer(PUBLISHED, "2026-12-27");
+    expect(validateData(dir, TODAY).errors.join()).toContain("confirmedOn (2026-12-27) is in the future");
   });
 });
 
