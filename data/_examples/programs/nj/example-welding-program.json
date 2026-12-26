@@ -1,0 +1,30 @@
+{
+  "slug": "example-welding-program",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Example Welding Program (fake)",
+  "providerSlug": "example-trades-center",
+  "category": "trade_school",
+  "trades": [
+    "welding"
+  ],
+  "location": {
+    "state": "NJ"
+  },
+  "eligibility": {},
+  "cost": {},
+  "howToApply": {},
+  "sources": [
+    {
+      "url": "https://example.com/welding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.state"
+      ],
+      "excerpt": "Example Welding Program, New Jersey."
+    }
+  ],
+  "verificationNotes": "Fake listing for testing. A draft, because most facts are still unknown."
+}

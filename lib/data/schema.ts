@@ -1,0 +1,197 @@
+import { z } from "zod";
+
+// "Unknown means null" (CLAUDE.md): a fact we couldn't confirm may be null or
+// left out of the file. Either way it's null once parsed. For lists, null means
+// unknown and [] means a source confirms there are none.
+const unknownable = <T extends z.ZodType>(schema: T) =>
+  schema.nullable().default(null);
+
+const text = z.string().trim().min(1);
+const date = z.iso.date();
+const url = z.url({ protocol: /^https?$/ });
+const slug = z
+  .string()
+  .regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "Use lowercase words joined by hyphens");
+const state = z.string().regex(/^[A-Z]{2}$/, "Use a two-letter code like NJ");
+const age = z.int().min(0).max(120);
+
+function wordCount(value: string) {
+  return value.trim().split(/\s+/).length;
+}
+
+export const sourceSchema = z
+  .strictObject({
+    url,
+    sourceType: z.enum(["api", "dataset", "webpage"]),
+    retrievedAt: date,
+    /** Field paths this source backs up, e.g. "cost.tuitionUsd". See facts.ts. */
+    supports: z.array(text).min(1),
+    excerpt: unknownable(
+      text.refine((value) => wordCount(value) < 25, "Must be under 25 words"),
+    ),
+    apiRecordId: unknownable(text),
+  })
+  .refine((source) => source.sourceType !== "webpage" || source.excerpt, {
+    path: ["excerpt"],
+    message: "Webpage sources need an excerpt",
+  })
+  .refine(
+    (source) =>
+      source.sourceType !== "api" || source.apiRecordId || source.excerpt,
+    {
+      path: ["apiRecordId"],
+      message: "API sources need a record ID or an excerpt",
+    },
+  );
+
+export const providerSchema = z.strictObject({
+  slug,
+  name: text,
+  type: z.enum([
+    "union",
+    "employer",
+    "community_college",
+    "vocational_school",
+    "private_school",
+    "university",
+    "nonprofit",
+    "government",
+  ]),
+  website: unknownable(url),
+  state,
+  county: unknownable(text),
+  city: unknownable(text),
+  externalIds: z
+    .strictObject({
+      careerOneStopId: text.optional(),
+      ipedsUnitId: text.optional(),
+      etplProviderId: text.optional(),
+    })
+    .default({}),
+  sources: z.array(sourceSchema),
+  lastVerified: unknownable(date),
+});
+
+function inOrder(first: string | null, second: string | null) {
+  // ISO dates sort correctly as plain strings.
+  return !first || !second || first <= second;
+}
+
+export const offeringSchema = z
+  .strictObject({
+    id: slug,
+    term: text,
+    applicationOpens: unknownable(date),
+    applicationDeadline: unknownable(date),
+    rollingAdmission: unknownable(z.boolean()),
+    startDate: unknownable(date),
+    endDate: unknownable(date),
+    duration: unknownable(text),
+    schedule: unknownable(text),
+    status: z.enum(["upcoming", "open", "closed"]),
+  })
+  .refine((o) => inOrder(o.applicationOpens, o.applicationDeadline), {
+    path: ["applicationDeadline"],
+    message: "Deadline is before applications open",
+  })
+  .refine((o) => inOrder(o.startDate, o.endDate), {
+    path: ["endDate"],
+    message: "End date is before the start date",
+  });
+
+export const programSchema = z
+  .strictObject({
+    slug,
+    status: z.enum(["published", "draft", "closed", "archived"]),
+    archivedReason: unknownable(text),
+    // Sponsored listings aren't in v1. Allow true only once pages label them.
+    sponsored: z.literal(false),
+    title: text,
+    providerSlug: slug,
+    category: unknownable(
+      z.enum([
+        "pre_college",
+        "trade_school",
+        "pre_apprenticeship",
+        "apprenticeship",
+        "summer_trade_camp",
+        "youth_program",
+      ]),
+    ),
+    trades: z.array(slug).default([]),
+    codes: z
+      .strictObject({
+        cip: z.array(text).optional(),
+        soc: z.array(text).optional(),
+        rapidsOccupation: z.array(text).optional(),
+      })
+      .default({}),
+    externalIds: z
+      .strictObject({
+        careerOneStopProgramId: text.optional(),
+        etplProgramId: text.optional(),
+        apprenticeshipGovId: text.optional(),
+      })
+      .default({}),
+    summary: unknownable(text),
+    description: unknownable(text),
+    location: z.strictObject({
+      format: unknownable(z.enum(["in_person", "online", "hybrid"])),
+      city: unknownable(text),
+      county: unknownable(text),
+      state: unknownable(state),
+      zip: unknownable(z.string().regex(/^\d{5}(-\d{4})?$/)),
+    }),
+    eligibility: z
+      .strictObject({
+        minAge: unknownable(age),
+        maxAge: unknownable(age),
+        gradeLevels: unknownable(z.array(z.int().min(1).max(12))),
+        diplomaOrGedRequired: unknownable(z.boolean()),
+        residencyRequired: unknownable(z.boolean()),
+        otherRequirements: unknownable(z.array(text)),
+      })
+      .refine(
+        (e) => e.minAge === null || e.maxAge === null || e.minAge <= e.maxAge,
+        { path: ["maxAge"], message: "maxAge is lower than minAge" },
+      ),
+    cost: z
+      .strictObject({
+        type: unknownable(
+          z.enum(["paid_to_learn", "free", "low_cost", "paid"]),
+        ),
+        tuitionUsd: unknownable(z.number().nonnegative()),
+        stipendOrWage: unknownable(text),
+        financialAid: unknownable(z.array(text)),
+        costNotes: unknownable(text),
+      })
+      .refine((c) => c.type !== "free" || !c.tuitionUsd, {
+        path: ["tuitionUsd"],
+        message: "A free program can't charge tuition",
+      }),
+    credentialEarned: unknownable(text),
+    outcomes: unknownable(text),
+    howToApply: z.strictObject({
+      url: unknownable(url),
+      steps: unknownable(z.array(text)),
+    }),
+    offerings: z.array(offeringSchema).default([]),
+    sources: z.array(sourceSchema),
+    lastVerified: unknownable(date),
+    verificationNotes: unknownable(text),
+    freshness: unknownable(
+      z.strictObject({
+        tier: z.enum(["hot", "warm", "cold"]),
+        nextCheckDue: date,
+      }),
+    ),
+  })
+  .refine((p) => p.status !== "archived" || p.archivedReason, {
+    path: ["archivedReason"],
+    message: "Archived programs need a reason",
+  });
+
+export type Source = z.infer<typeof sourceSchema>;
+export type Provider = z.infer<typeof providerSchema>;
+export type Offering = z.infer<typeof offeringSchema>;
+export type Program = z.infer<typeof programSchema>;

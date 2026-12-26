@@ -1,0 +1,25 @@
+{
+  "slug": "example-trades-center",
+  "name": "Example Trades Center (fake)",
+  "type": "nonprofit",
+  "website": "https://example.com",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Newark",
+  "sources": [
+    {
+      "url": "https://example.com/about",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website",
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Example Trades Center is a made-up provider in Newark, Essex County, NJ."
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

@@ -36,6 +36,10 @@ npm run dev
 | `npm run build` | Create a production build                         |
 | `npm start`     | Serve the production build (run the build first)  |
 | `npm run lint`  | Run ESLint                                        |
+| `npm run test`  | Run the tests                                     |
+| `npm run validate:data` | Check every listing file for mistakes     |
+
+GitHub runs `validate:data`, `test`, `lint` and `build` on every pull request.
 
 ## Supabase
 
@@ -56,5 +60,8 @@ The app deploys to Vercel from this repo. The Vercel project is **projectskillua
 - `app/page.tsx`: home page
 - `app/layout.tsx`: root layout, fonts and page metadata
 - `app/globals.css`: Tailwind import and theme colors
+- `data/`: listings as JSON files (`data/_examples/` holds fake ones for testing, never shown as real listings)
+- `docs/BUILD_PLAN.md`: product and technical plan
+- `lib/data/`: listing schemas, checks, and `repository.ts`, the only way pages read listings
 - `lib/supabase/`: Supabase browser and server clients
 - `supabase/`: Supabase CLI config and database migrations

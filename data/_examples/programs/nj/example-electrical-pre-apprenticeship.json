@@ -1,0 +1,107 @@
+{
+  "slug": "example-electrical-pre-apprenticeship",
+  "status": "published",
+  "sponsored": false,
+  "title": "Example Electrical Pre-Apprenticeship (fake)",
+  "providerSlug": "example-trades-center",
+  "category": "pre_apprenticeship",
+  "trades": [
+    "electrical"
+  ],
+  "summary": "A made-up program that pays you while you learn basic electrical work.",
+  "description": "This is a fake listing used for testing. A pre-apprenticeship helps you get ready for an apprenticeship, which is a paid job with training.",
+  "location": {
+    "format": "in_person",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ"
+  },
+  "eligibility": {
+    "minAge": 17,
+    "maxAge": 21,
+    "diplomaOrGedRequired": false,
+    "residencyRequired": true
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": 0,
+    "stipendOrWage": "$15 per hour"
+  },
+  "credentialEarned": "Example Safety Card",
+  "howToApply": {
+    "url": "https://example.com/electrical/apply",
+    "steps": [
+      "Fill out the online form.",
+      "Come to an interview."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "summer-2027",
+      "term": "Summer 2027",
+      "applicationOpens": "2027-02-01",
+      "applicationDeadline": "2027-05-15",
+      "startDate": "2027-07-06",
+      "endDate": "2027-08-27",
+      "duration": "8 weeks",
+      "status": "upcoming"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/electrical",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format",
+        "location.city",
+        "location.county",
+        "location.state",
+        "credentialEarned"
+      ],
+      "excerpt": "Example Electrical Pre-Apprenticeship: in person in Newark, Essex County, NJ. Earn the Example Safety Card."
+    },
+    {
+      "url": "https://example.com/electrical",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.diplomaOrGedRequired",
+        "eligibility.residencyRequired",
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "NJ residents ages 17 to 21. No diploma needed. Tuition is $0 and you earn $15 per hour."
+    },
+    {
+      "url": "https://example.com/electrical/apply",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps",
+        "offerings.summer-2027.term",
+        "offerings.summer-2027.applicationOpens",
+        "offerings.summer-2027.applicationDeadline"
+      ],
+      "excerpt": "Summer 2027: apply February 1, 2027 to May 15, 2027. Fill out the online form, then come to an interview."
+    },
+    {
+      "url": "https://example.com/electrical",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.startDate",
+        "offerings.summer-2027.endDate",
+        "offerings.summer-2027.duration"
+      ],
+      "excerpt": "The 8 weeks run July 6, 2027 to August 27, 2027."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": "Fake listing for testing."
+}

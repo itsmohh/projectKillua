@@ -1,0 +1,72 @@
+{
+  "slug": "example-summer-college-program",
+  "status": "closed",
+  "sponsored": false,
+  "title": "Example Summer College Program (fake)",
+  "providerSlug": "example-trades-center",
+  "category": "pre_college",
+  "summary": "A made-up summer program where high school students try college classes.",
+  "location": {
+    "format": "hybrid",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ"
+  },
+  "eligibility": {
+    "gradeLevels": [
+      10,
+      11,
+      12
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 500,
+    "financialAid": [
+      "Full scholarships based on family income"
+    ]
+  },
+  "howToApply": {
+    "url": "https://example.com/summer-college"
+  },
+  "offerings": [
+    {
+      "id": "summer-2026",
+      "term": "Summer 2026",
+      "applicationDeadline": "2026-05-01",
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/summer-college",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format",
+        "location.city",
+        "location.county",
+        "location.state",
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "Example Summer College Program: hybrid classes in Newark, Essex County, NJ for grades 10, 11 and 12."
+    },
+    {
+      "url": "https://example.com/summer-college",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.financialAid",
+        "howToApply.url",
+        "offerings.summer-2026.term",
+        "offerings.summer-2026.applicationDeadline"
+      ],
+      "excerpt": "Tuition is $500. Full scholarships based on family income. Apply here for Summer 2026 by May 1, 2026."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": "Fake listing for testing."
+}
