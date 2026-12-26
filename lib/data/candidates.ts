@@ -72,6 +72,26 @@ export const candidateSchema = z
 
 export type Candidate = z.infer<typeof candidateSchema>;
 
+const about = { provider: text, city: text, decidedOn: z.iso.date() };
+
+/** What a person decided about candidates, so nobody has to check them twice. */
+const decisionsSchema = z.strictObject({
+  /** Not worth listing. Without a trade, it covers everything they offer. */
+  exclude: z.array(
+    z.strictObject({ ...about, trade: text.optional(), reason: text }),
+  ),
+  /** Providers with no federal school ID, checked by hand. */
+  notDuplicates: z.array(z.strictObject(about)),
+});
+
+export type Decisions = z.infer<typeof decisionsSchema>;
+
+export function readDecisions(dir = CANDIDATES_DIR): Decisions {
+  const file = path.join(dir, "decisions.json");
+  if (!existsSync(file)) return { exclude: [], notDuplicates: [] };
+  return decisionsSchema.parse(JSON.parse(readFileSync(file, "utf8")));
+}
+
 export function readCandidates(dir = CANDIDATES_DIR): Candidate[] {
   return candidateFiles(dir).map(({ file }) =>
     candidateSchema.parse(JSON.parse(readFileSync(file, "utf8"))),
@@ -80,7 +100,14 @@ export function readCandidates(dir = CANDIDATES_DIR): Candidate[] {
 
 /** Problems with the candidate files, as messages. */
 export function checkCandidates(dir = CANDIDATES_DIR): string[] {
-  return candidateFiles(dir).flatMap(({ file, source, id }) => {
+  const errors: string[] = [];
+  try {
+    readDecisions(dir);
+  } catch (error) {
+    errors.push(`candidates/decisions.json: ${(error as Error).message}`);
+  }
+
+  const fileErrors = candidateFiles(dir).flatMap(({ file, source, id }) => {
     const label = `candidates/${source}/${id}.json`;
     try {
       const result = candidateSchema.safeParse(
@@ -98,6 +125,7 @@ export function checkCandidates(dir = CANDIDATES_DIR): string[] {
       return [`${label}: ${(error as Error).message}`];
     }
   });
+  return [...errors, ...fileErrors];
 }
 
 function candidateFiles(dir: string) {

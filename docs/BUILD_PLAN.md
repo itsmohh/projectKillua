@@ -49,6 +49,7 @@ data/
   providers/<state>/<provider-slug>.json
   programs/<state>/<program-slug>.json      # includes its offerings (cycles)
   candidates/<source>/<id>.json             # raw normalized records from ingest, not published
+  candidates/decisions.json                 # leads a person ruled out, or checked for duplicates
   reference/occupations.json                # SOC codes, titles, NJ wages (from BLS)
   reference/trades.json                     # our trade taxonomy mapped to SOC and CIP codes
   state/source-state.json                   # per-URL hash, etag, last-modified, last-checked
@@ -130,13 +131,14 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 
 **B. Enrich (AI, only where needed)**
 - For a candidate worth listing (relevant to ages 14–21, in a covered trade or pre-college) or an existing program flagged as changed: fetch the provider's official page, extract its main text, and fill in only the fields the structured data lacks (ages, deadlines, dates, schedule, how-to-apply steps, cost details).
-- Each extracted field records a source with a verbatim excerpt.
-- Relevance rules: skip programs for working adults only (e.g. requiring 21+ or years of experience), and skip anything outside NJ in v1.
+- Each extracted field records a source with a verbatim excerpt. The full procedure is in `docs/ENRICH.md`.
+- Relevance rules: skip programs for working adults only (e.g. requiring 21+ or years of experience), and skip anything outside NJ in v1. Leads that were ruled out are kept in `data/candidates/decisions.json`, so they don't come back.
 
 **C. Verify (script, no AI)**: `scripts/verify.ts`
 - Re-fetches each webpage source (or uses this run's cache) and confirms every excerpt appears in the page text, after normalizing whitespace and punctuation.
 - Confirms each number or date in a field appears in its excerpt or API record.
-- Any failure → the field is set to `null` and the program is flagged under **Needs your decision**. It's never published on a failed check.
+- A site that's down or blocks us proves nothing, so those facts are reported as unchecked and kept, but the listing doesn't count as verified.
+- Any other failure → the field is set to `null` and the program is flagged under **Needs your decision**. It's never published on a failed check.
 
 **D. Propose (PRs)**
 - **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. Checks must pass. If the owner enables GitHub auto-merge for this label, these merge on their own.

@@ -42,6 +42,8 @@ npm run dev
 | `npm run ingest:training-providers` | Find New Jersey trade programs in the US Department of Labor's full file |
 | `npm run ingest:scorecard` | Find New Jersey trade programs in College Scorecard (needs a key) |
 | `npm run leads` | List the programs those two found that we haven't listed yet |
+| `npm run page -- <address>` | Print a provider's web page the way the verifier reads it |
+| `npm run verify` | Check every listing against its sources. Add slugs to check only those, and `--write` to blank what fails |
 | `npm run health` | For updater runs: the same checks, but out-of-date listings are errors |
 
 The `ingest` commands need access to `download.bls.gov`, `www.trainingproviderresults.gov`, `nces.ed.gov` and `api.data.gov`. `ingest:scorecard` reads its key from the environment variable `DATA_GOV_API_KEY`.
@@ -83,11 +85,13 @@ Treat the URL like a password: anyone who has it can trigger a deployment. GitHu
 - `app/globals.css`: Tailwind import and theme colors
 - `components/`: shared page parts
 - `data/`: listings as JSON files (`data/_examples/` holds fake ones for testing. Local dev and Vercel previews show them, with a warning banner, until the first real program is added. The live site never does.)
-- `data/candidates/`: programs the ingest scripts found that might be worth listing. Never shown on the site
+- `data/candidates/`: programs the ingest scripts found that might be worth listing. Never shown on the site. `decisions.json` holds what a person ruled out
 - `data/reference/`: the trades we cover, with official job and school program codes, and New Jersey wages from BLS
 - `docs/BUILD_PLAN.md`: product and technical plan
+- `docs/ENRICH.md`: how to turn a lead into a listing
 - `lib/data/`: listing schemas, checks, and `repository.ts`, the only way pages read listings
 - `lib/ingest/` and `scripts/ingest/`: scripts that pull official data
+- `lib/verify/`: the polite web crawler and the checks behind `npm run verify`
 - `lib/search.ts`: how search, filters and page numbers work
 - `lib/supabase/`: Supabase browser and server clients
 - `supabase/`: Supabase CLI config and database migrations

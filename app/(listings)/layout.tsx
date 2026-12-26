@@ -23,6 +23,13 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
         </nav>
       </header>
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-8">{children}</main>
+      <footer className="border-t border-zinc-200 dark:border-zinc-800">
+        <div className="mx-auto max-w-3xl px-4 py-4">
+          <Link href="/how-we-verify" className="inline-block py-2 underline underline-offset-4">
+            How we verify
+          </Link>
+        </div>
+      </footer>
     </>
   );
 }

@@ -1,8 +1,8 @@
 import path from "node:path";
-import { readCandidates } from "../lib/data/candidates";
+import { readCandidates, readDecisions } from "../lib/data/candidates";
 import { readDataFiles } from "../lib/data/files";
 import { programSchema, providerSchema } from "../lib/data/schema";
-import { findLeads } from "../lib/ingest/leads";
+import { applyDecisions, findLeads } from "../lib/ingest/leads";
 
 // Drafts and archived programs count as already handled, so this reads the
 // files directly. repository.ts returns only what the public can see.
@@ -14,25 +14,22 @@ const programs = readDataFiles(dataDir, "programs").map((file) =>
   programSchema.parse(JSON.parse(file.text)),
 );
 
-const leads = findLeads(readCandidates(), providers, programs);
-const waiting = leads.filter((lead) => lead.programSlugs.length === 0);
+const all = findLeads(readCandidates(), providers, programs);
+const waiting = all.filter((lead) => lead.programSlugs.length === 0);
+const { kept, excluded, toCheck } = applyDecisions(waiting, readDecisions());
 
 console.log(
-  `${waiting.length} leads to check, ${leads.length - waiting.length} already listed.\n`,
+  `${kept.length} leads to check, ${all.length - waiting.length} already listed, ${excluded} excluded.\n`,
 );
 
-const noSchoolId = new Set(
-  waiting
-    .filter((lead) => lead.candidates.every((c) => !c.provider.ipedsUnitId))
-    .map((lead) => `${lead.provider}, ${lead.city}`),
-);
+const noSchoolId = new Set(toCheck.map((lead) => `${lead.provider}, ${lead.city}`));
 if (noSchoolId.size > 0) {
   console.log("No federal school ID found, so check these for duplicates by hand:");
   for (const name of noSchoolId) console.log(`  ${name}`);
   console.log();
 }
 
-for (const lead of waiting) {
+for (const lead of kept) {
   const byJob = lead.candidates.some((c) => c.trades[lead.trade].includes("soc"));
   const sources = [...new Set(lead.candidates.map((c) => c.source))].join(" + ");
   console.log(
