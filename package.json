@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "validate:data": "tsx scripts/validate-data.ts"
+    "validate:data": "tsx scripts/validate-data.ts",
+    "health": "tsx scripts/health.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

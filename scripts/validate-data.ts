@@ -1,4 +1,5 @@
 import path from "node:path";
+import { todayInNewJersey } from "../lib/data/dates";
 import { validateData } from "../lib/data/validate";
 
 // The examples are frozen, so check them against the day they were written.
@@ -6,10 +7,9 @@ import { validateData } from "../lib/data/validate";
 const EXAMPLES_WRITTEN = "2026-12-26";
 
 const dataDir = path.join(process.cwd(), "data");
-const today = new Date().toISOString().slice(0, 10);
 
 const runs = [
-  { label: "data", result: validateData(dataDir, today) },
+  { label: "data", result: validateData(dataDir, todayInNewJersey()) },
   {
     label: "data/_examples",
     result: validateData(path.join(dataDir, "_examples"), EXAMPLES_WRITTEN),
@@ -17,11 +17,13 @@ const runs = [
 ];
 
 for (const { label, result } of runs) {
+  // Going out of date never fails this check. `npm run health` does that.
+  const warnings = [...result.warnings, ...result.overdue];
   console.log(
     `${label}: ${result.programs} programs, ${result.providers} providers, ` +
-      `${result.errors.length} errors, ${result.warnings.length} warnings`,
+      `${result.errors.length} errors, ${warnings.length} warnings`,
   );
-  for (const warning of result.warnings) console.warn(`  warning  ${warning}`);
+  for (const warning of warnings) console.warn(`  warning  ${warning}`);
   for (const error of result.errors) console.error(`  error    ${error}`);
 }
 

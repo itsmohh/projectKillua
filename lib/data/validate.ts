@@ -16,15 +16,21 @@ export type ValidationResult = {
   providers: number;
   errors: string[];
   warnings: string[];
+  /**
+   * Listings that went out of date just because time passed. validate:data warns
+   * about these so they never block unrelated PRs; the health report fails on them.
+   */
+  overdue: string[];
 };
 
 const WARN_AFTER_DAYS = 30;
-const FAIL_AFTER_DAYS = 60;
+const OVERDUE_AFTER_DAYS = 60;
 
 /** Checks every listing in a data folder. `today` is an ISO date (YYYY-MM-DD). */
 export function validateData(dataDir: string, today: string): ValidationResult {
   const errors: string[] = [];
   const warnings: string[] = [];
+  const overdue: string[] = [];
 
   const providerFiles = readDataFiles(dataDir, "providers");
   const programFiles = readDataFiles(dataDir, "programs");
@@ -42,7 +48,7 @@ export function validateData(dataDir: string, today: string): ValidationResult {
       fail(`state is ${record.state} but the file is in the ${file.state} folder`);
     }
     checkSources(record.sources, providerFacts(record), fail);
-    checkAge(record.lastVerified, today, false, file, errors, warnings);
+    checkAge(record.lastVerified, today, file, errors, warnings, warnings);
   }
 
   for (const { file, record } of programs) {
@@ -66,15 +72,16 @@ export function validateData(dataDir: string, today: string): ValidationResult {
     }
 
     checkSources(record.sources, programFacts(record), fail);
-    checkPublicProgram(record, today, fail);
+    checkPublicProgram(record, fail);
     checkAge(
       record.lastVerified,
       today,
-      record.status === "published",
       file,
       errors,
       warnings,
+      record.status === "published" ? overdue : warnings,
     );
+    checkDeadlines(record, today, file, overdue);
   }
 
   return {
@@ -82,6 +89,7 @@ export function validateData(dataDir: string, today: string): ValidationResult {
     providers: providerFiles.length,
     errors,
     warnings,
+    overdue,
   };
 }
 
@@ -144,7 +152,6 @@ function checkSources(
 /** Closed programs are still shown on the site, so they need the same basics. */
 function checkPublicProgram(
   program: Program,
-  today: string,
   fail: (message: string) => void,
 ) {
   if (program.status !== "published" && program.status !== "closed") return;
@@ -161,18 +168,6 @@ function checkPublicProgram(
     if (value === null) fail(`${field} is required once a program is public`);
   }
 
-  for (const { id, status, applicationDeadline } of program.offerings) {
-    if (
-      status !== "closed" &&
-      applicationDeadline !== null &&
-      applicationDeadline < today
-    ) {
-      fail(
-        `offering "${id}" is marked ${status} but its deadline (${applicationDeadline}) has passed`,
-      );
-    }
-  }
-
   if (
     program.status === "published" &&
     program.offerings.length > 0 &&
@@ -182,13 +177,35 @@ function checkPublicProgram(
   }
 }
 
+function checkDeadlines(
+  program: Program,
+  today: string,
+  file: DataFile,
+  overdue: string[],
+) {
+  if (program.status !== "published" && program.status !== "closed") return;
+
+  for (const { id, status, applicationDeadline } of program.offerings) {
+    if (
+      status !== "closed" &&
+      applicationDeadline !== null &&
+      applicationDeadline < today
+    ) {
+      overdue.push(
+        `${file.path}: offering "${id}" is marked ${status} but its deadline (${applicationDeadline}) has passed`,
+      );
+    }
+  }
+}
+
+/** `veryStale` is where records past the longer limit are reported. */
 function checkAge(
   lastVerified: string | null,
   today: string,
-  isPublished: boolean,
   file: DataFile,
   errors: string[],
   warnings: string[],
+  veryStale: string[],
 ) {
   if (lastVerified === null) return;
   const days = (Date.parse(today) - Date.parse(lastVerified)) / 86_400_000;
@@ -196,8 +213,8 @@ function checkAge(
 
   if (days < 0) {
     errors.push(`${file.path}: lastVerified (${lastVerified}) is in the future`);
-  } else if (days > FAIL_AFTER_DAYS && isPublished) {
-    errors.push(message);
+  } else if (days > OVERDUE_AFTER_DAYS) {
+    veryStale.push(message);
   } else if (days > WARN_AFTER_DAYS) {
     warnings.push(message);
   }

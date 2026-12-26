@@ -82,6 +82,8 @@ data/
 ### Offering (one cycle; changes yearly)
 `{ id, term (e.g. "Summer 2027"), applicationOpens?, applicationDeadline?, rollingAdmission?, startDate?, endDate?, duration?, schedule?, status: "upcoming" | "open" | "closed" }`
 
+The stored `status` is what the source last showed. **Pages show a status worked out from the dates at build time** (`lib/data/status.ts`, using New Jersey's date), so a passed deadline is never shown as open even if the data is stale. The stored value is used only when the dates don't settle it, or when it's `closed` (a program can fill up early). When every offering is closed, the program shows as closed.
+
 A new year means adding a new offering, not rewriting the program.
 
 ### Source
@@ -91,8 +93,8 @@ A new year means adding a new offering, not rewriting the program.
 - Every file matches its schema, slugs are unique, and every `providerSlug` exists.
 - A `published` program has: title, provider, category, summary, location.format, cost.type, howToApply.url, at least one source, and lastVerified.
 - Every non-null factual field appears in some source's `supports` list.
-- No `published` program shows an open offering with a past deadline.
-- `lastVerified` older than 30 days → warning. Older than 60 days on a `published` program → error.
+- Time-based checks are **warnings** here, so an out-of-date listing never blocks an unrelated PR: an offering still marked open or upcoming after its deadline, and `lastVerified` older than 30 days.
+- In the updater's health report (`npm run health`), these become **errors**: a passed deadline not marked closed, and `lastVerified` older than 60 days on a `published` program.
 - Every number in `cost` and every date in an offering must appear in its supporting excerpt or API record (checked by the verifier, section 5).
 
 ---
@@ -160,10 +162,11 @@ Each run:
 
 ## 7. Automation setup
 
-- **GitHub Actions: CI on every PR.** Runs `validate:data`, `test` (Vitest), `lint` and `build`. Required to pass before merging.
+- **GitHub Actions: CI on every PR.** Runs `validate:data`, `test` (Vitest), `lint` and `build`. Required to pass before merging. Passed deadlines and stale `lastVerified` dates only warn.
+- **GitHub Actions: daily rebuild** (`.github/workflows/daily-rebuild.yml`, just after midnight New Jersey time). Calls a Vercel deploy hook so open/closed status stays current. The hook URL is stored as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL`.
 - **GitHub Actions: weekly ingest** (`.github/workflows/ingest.yml`, Mondays). Runs step A with no AI and opens a "Dataset refresh" PR if candidates or reference data changed. API keys are stored as GitHub Actions secrets.
 - **Claude scheduled task: every 3 days.** Runs the freshness run in section 6 plus enrichment of the best new candidates (max 5 new programs per run). Prompt lives in `docs/UPDATER.md`. Its cloud environment needs network access to the APIs above and to provider websites. API keys are stored as network secrets, never in the repo.
-- **Data health report** (`npm run health`), included in every updater PR: share of published programs verified within 30 days, broken links, drafts waiting, deep checks done and carried over, and candidates waiting.
+- **Data health report** (`npm run health`), included in every updater PR: share of published programs verified within 30 days, broken links, drafts waiting, deep checks done and carried over, and candidates waiting. Passed deadlines and `lastVerified` dates over 60 days old are errors here. (The time-based errors exist now; the rest comes in step 12.)
 
 **Later scale option:** if the volume of deep checks outgrows the scheduled task, move step B into a GitHub Action that calls the Claude API in batches. The pipeline design doesn't change.
 
@@ -222,6 +225,7 @@ Each run:
 - [ ] Request a **CareerOneStop Web API** key (free; data request form on careeronestop.org/Developers)
 - [ ] Get an **api.data.gov** key for College Scorecard (free)
 - [ ] Add both as **GitHub Actions secrets** and as **network secrets** in the Claude cloud environment
+- [ ] Create the Vercel **deploy hook** for `main` and save its URL as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL` (steps in `README.md`)
 - [ ] Optional: email **TrainingEvaluationUnit@dol.nj.gov** to ask for an NJ ETPL data export
 - [ ] In GitHub: require CI checks on `main`, and turn on **auto-merge** if you want routine PRs to merge themselves
 - [ ] Create the Claude scheduled task once step 14 is merged

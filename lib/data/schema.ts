@@ -88,6 +88,7 @@ export const offeringSchema = z
     endDate: unknownable(date),
     duration: unknownable(text),
     schedule: unknownable(text),
+    /** As last seen on the source. Pages show the status from status.ts. */
     status: z.enum(["upcoming", "open", "closed"]),
   })
   .refine((o) => inOrder(o.applicationOpens, o.applicationDeadline), {

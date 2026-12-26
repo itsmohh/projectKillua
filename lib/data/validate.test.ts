@@ -32,6 +32,7 @@ describe("validateData", () => {
       providers: 1,
       errors: [],
       warnings: [],
+      overdue: [],
     });
   });
 
@@ -78,28 +79,31 @@ describe("validateData", () => {
     ]);
   });
 
-  it("allows a deadline today and rejects it tomorrow", () => {
+  it("reports a passed deadline as overdue, not as an error", () => {
     edit(PUBLISHED, (p) => (p.lastVerified = "2027-05-15"));
-    expect(validateData(dir, "2027-05-15").errors).toEqual([]);
-    expect(validateData(dir, "2027-05-16").errors.join()).toContain("has passed");
+    expect(validateData(dir, "2027-05-15").overdue).toEqual([]);
+    const { errors, overdue } = validateData(dir, "2027-05-16");
+    expect(errors).toEqual([]);
+    expect(overdue.join()).toContain("has passed");
   });
 
   it.each([
-    ["2027-01-25", 0, 0], // 30 days
-    ["2027-01-26", 0, 3], // 31 days: warns for every verified record
-    ["2027-02-24", 0, 3], // 60 days
-    ["2027-02-25", 1, 2], // 61 days: fails for the published program only
-    ["2026-12-25", 3, 0], // verified in the future
-  ])("on %s gives %i errors and %i warnings", (today, errors, warnings) => {
+    ["2027-01-25", 0, 0, 0], // 30 days
+    ["2027-01-26", 0, 3, 0], // 31 days: warns for every verified record
+    ["2027-02-24", 0, 3, 0], // 60 days
+    ["2027-02-25", 0, 2, 1], // 61 days: overdue for the published program only
+    ["2026-12-25", 3, 0, 0], // verified in the future
+  ])("on %s gives %i errors, %i warnings, %i overdue", (today, errors, warnings, overdue) => {
     const result = validateData(dir, today);
     expect(result.errors).toHaveLength(errors);
     expect(result.warnings).toHaveLength(warnings);
+    expect(result.overdue).toHaveLength(overdue);
   });
 });
 
 describe("createRepository", () => {
   it("returns published and closed programs but never drafts or archived ones", async () => {
-    const repository = createRepository(dir);
+    const repository = createRepository(dir, TODAY);
     expect((await repository.listPrograms()).map((p) => p.slug)).toEqual([
       "example-electrical-pre-apprenticeship",
       "example-summer-college-program",
@@ -110,8 +114,17 @@ describe("createRepository", () => {
     expect(await repository.getProgram("example-summer-college-program")).toBeNull();
   });
 
+  it("closes a listing the day after its deadline, even if the file is stale", async () => {
+    const slug = "example-electrical-pre-apprenticeship";
+    const on = (today: string) => createRepository(dir, today).getProgram(slug);
+    expect((await on("2027-05-15"))?.offerings[0].status).toBe("open");
+    const after = await on("2027-05-16");
+    expect(after?.offerings[0].status).toBe("closed");
+    expect(after?.status).toBe("closed");
+  });
+
   it("finds one program or provider by slug", async () => {
-    const repository = createRepository(dir);
+    const repository = createRepository(dir, TODAY);
     const program = await repository.getProgram("example-electrical-pre-apprenticeship");
     const provider = await repository.getProvider(program!.providerSlug);
     expect(provider?.name).toBe("Example Trades Center (fake)");
