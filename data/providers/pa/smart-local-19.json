@@ -1,0 +1,32 @@
+{
+  "slug": "smart-local-19",
+  "name": "Sheet Metal Workers' Local 19",
+  "type": "union",
+  "website": "https://www.smartlu19.org/",
+  "state": "PA",
+  "county": null,
+  "city": "Philadelphia",
+  "sources": [
+    {
+      "url": "https://www.smartlu19.org/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "The Training Program for Local 19 instructs apprentices in the skills they need"
+    },
+    {
+      "url": "https://www.smartlu19.org/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "city"
+      ],
+      "excerpt": "Philadelphia, PA 19147"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

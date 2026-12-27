@@ -1,0 +1,41 @@
+{
+  "slug": "opcmia-local-592",
+  "name": "Cement Masons and Plasterers Local 592",
+  "type": "union",
+  "website": "https://opcmia592.com/",
+  "state": "PA",
+  "county": null,
+  "city": "Philadelphia",
+  "sources": [
+    {
+      "url": "https://opcmia592.com/training-center/apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name"
+      ],
+      "excerpt": "Local 592 2024. All Rights Reserved."
+    },
+    {
+      "url": "https://opcmia592.com/training-center/apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Cement Masons and Plasterers Union"
+    },
+    {
+      "url": "https://opcmia592.com/training-center/apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "city"
+      ],
+      "excerpt": "2843 Snyder Avenue, Philadelphia, PA 19145"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

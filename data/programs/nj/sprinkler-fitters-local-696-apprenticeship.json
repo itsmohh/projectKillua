@@ -1,0 +1,156 @@
+{
+  "slug": "sprinkler-fitters-local-696-apprenticeship",
+  "status": "published",
+  "sponsored": false,
+  "title": "Sprinkler Fitters Apprenticeship, Local 696",
+  "providerSlug": "sprinkler-fitters-local-696",
+  "category": "apprenticeship",
+  "trades": [
+    "plumbing"
+  ],
+  "summary": "A five-year union apprenticeship in northern New Jersey that pays you while you learn to install fire sprinkler systems.",
+  "description": "You learn to install and repair the pipes and equipment that put out fires in buildings. The work can be in a trench or high above the ground. The union takes applications at different times of the year and posts the dates on its website.",
+  "location": {
+    "format": "in_person",
+    "city": "Millburn",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07041"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "High school diploma with an official transcript",
+      "Entrance test"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "A starting wage set by the union contract, with a raise each year if you do well",
+    "financialAid": null,
+    "costNotes": "$60 test fee"
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+    "steps": [
+      "Check the union's website for the next application dates.",
+      "Fill out the application in person. Bring all the documents it lists, with copies."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "If you should become a member of the Local 696 Joint Apprenticeship Program"
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "accepting applications for admission to the Sprinkler Fitters Apprentice Training Program"
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "41-43 East Willow Street, Millburn, NJ 07041"
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Must perform satisfactorily both on the job and in the Related Training Program."
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "howToApply.steps"
+      ],
+      "excerpt": "All applicants must be at least 18 years old and MUST HAVE the following documents ALONG WITH COPIES"
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "High School Diploma with Official Transcript"
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "All successful applicants will be scheduled for a test at a later date"
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Will receive a starting wage as established by Agreement between Local 696 and the National Fire Sprinkler Association"
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Those performing satisfactorily will receive an increase based on a percentage of the Journeyman’s rate each year."
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "There is a testing fee of $60.00 which must be paid at the time of testing"
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "The Application for must be completed on site and must be legible."
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "The last application dates on the union's site are from June 2025."
+}

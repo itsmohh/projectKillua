@@ -1,0 +1,33 @@
+{
+  "slug": "ibew-local-164",
+  "name": "IBEW Local 164",
+  "type": "union",
+  "website": "https://ibew164.org/",
+  "state": "NJ",
+  "county": "Bergen",
+  "city": "Paramus",
+  "sources": [
+    {
+      "url": "https://ibew164.org/training.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "The IBEW Local 164 Training Academy is a state-of-the-art facility"
+    },
+    {
+      "url": "https://ibew164.org/training.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "205 Robin Road, Suite 315, Paramus, NJ 07652"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

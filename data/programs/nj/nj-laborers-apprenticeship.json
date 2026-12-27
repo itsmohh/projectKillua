@@ -1,0 +1,136 @@
+{
+  "slug": "nj-laborers-apprenticeship",
+  "status": "closed",
+  "sponsored": false,
+  "title": "Construction Craft Laborer Apprenticeship",
+  "providerSlug": "nj-laborers",
+  "category": "apprenticeship",
+  "trades": [],
+  "summary": "A union apprenticeship that pays you while you learn construction work. No experience needed.",
+  "description": "You learn skills like placing concrete, building roads and laying pipe, on the job and in class. The union isn't taking applications right now. You can join a list on its website to hear when it does.",
+  "location": {
+    "format": "in_person",
+    "city": "Monroe Township",
+    "county": "Middlesex",
+    "state": "NJ",
+    "zip": "08831"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Physically able to do the work",
+      "Drug test",
+      "Able to read and write English"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Starts at 60% of the full union wage, with raises as you go",
+    "financialAid": null,
+    "costNotes": "Training is free."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.njlaborers.org/resources/become-a-laborer",
+    "steps": [
+      "Join the update list on the union's website to hear when applications open."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "The New Jersey Construction Craft Laborers’ Apprenticeship Program (NJCCLAP)"
+    },
+    {
+      "url": "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Through a combination of classroom and on-the-job training, new members gain the skills to become a Construction Craft Laborer."
+    },
+    {
+      "url": "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "31 Mott Ave Monroe Township, NJ 08831"
+    },
+    {
+      "url": "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "All training is provided free of charge to qualified candidates, and apprentices are paid according to a schedule"
+    },
+    {
+      "url": "https://www.njlaborers.org/resources/become-a-laborer",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "First period at 60% of the journeyworker rate."
+    },
+    {
+      "url": "https://www.njlaborers.org/resources/become-a-laborer",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Physically able to perform the work of the trade."
+    },
+    {
+      "url": "https://www.njlaborers.org/resources/become-a-laborer",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Must submit to a drug test in compliance with current drug testing standards."
+    },
+    {
+      "url": "https://www.njlaborers.org/resources/become-a-laborer",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Must be able to read and write the English language."
+    },
+    {
+      "url": "https://www.njlaborers.org/resources/become-a-laborer",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "you can join the list below to receive future updates and announcements about apprenticeship applications."
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "Closed: the union's page says it isn't accepting applications at this time."
+}

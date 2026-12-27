@@ -1,0 +1,33 @@
+{
+  "slug": "smart-local-27",
+  "name": "Sheet Metal Workers Local 27",
+  "type": "union",
+  "website": "https://www.smwlu27.org/",
+  "state": "NJ",
+  "county": "Monmouth",
+  "city": "Farmingdale",
+  "sources": [
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "The Sheet Metal Workers Local #27 Joint Apprenticeship and Training Committee"
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "322 Squankum-Yellowbrook Road Farmingdale, NJ 07727"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

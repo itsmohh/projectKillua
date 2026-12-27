@@ -1,0 +1,183 @@
+{
+  "slug": "sheet-metal-local-27-apprenticeship",
+  "status": "closed",
+  "sponsored": false,
+  "title": "Sheet Metal Apprenticeship, Local 27",
+  "providerSlug": "smart-local-27",
+  "category": "apprenticeship",
+  "trades": [],
+  "summary": "A union apprenticeship that pays you while you learn sheet metal work, for people in nine New Jersey counties.",
+  "description": "You have to live in Atlantic, Burlington, Cape May, Cumberland, Hunterdon, Mercer, Middlesex, Monmouth or Ocean County. The 2026 application dates have passed, and the next ones aren't posted yet. You apply in person, so check the union's website for the dates.",
+  "location": {
+    "format": "in_person",
+    "city": "Farmingdale",
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": "07727"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Lived in one of the nine counties for the last 12 months",
+      "Driver's license",
+      "Physical exam and drug test, paid for by the union"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "$24.91 an hour to start (2026 rate), plus benefits",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+    "steps": [
+      "Check the union's website for the next application dates.",
+      "Apply in person at the training center.",
+      "Bring copies of your birth certificate, driver's license, and diploma, transcripts or GED."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "spring-2026",
+      "term": "Spring 2026",
+      "applicationOpens": "2026-03-23",
+      "applicationDeadline": "2026-04-02",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Local 27 is now accepting in-person applications for our 2026 apprenticeship program."
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Become a Sheet Metal Apprentice"
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "322 Squankum-Yellowbrook Rd Farmingdale NJ 07727"
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format",
+        "howToApply.steps"
+      ],
+      "excerpt": "APPLICATIONS ACCEPTED IN PERSON ONLY"
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Applicants must be 18 yrs of age or older by September 1, 2026"
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.diplomaOrGedRequired",
+        "howToApply.steps"
+      ],
+      "excerpt": "HIGH SCHOOL Diploma or Transcripts / GED (Bring a photocopy)"
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "VALID driver's license. (Bring a photocopy)"
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Applicants must reside in one of the 9 NJ counties listed above for 12 months prior to their application."
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "required to pass a work-related physical exam, as well as a substance abuse test (including a drug test)"
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "STARTING RATE OF $24.91 PER HOUR PLUS FRINGE BENEFIT PACKAGE"
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Local 27 is now accepting in-person applications for our 2026 apprenticeship program."
+    },
+    {
+      "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.spring-2026.applicationOpens",
+        "offerings.spring-2026.applicationDeadline",
+        "offerings.spring-2026.term"
+      ],
+      "excerpt": "March 23 thru April 2, 2026 9:00 am-12:00 pm"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null
+}
