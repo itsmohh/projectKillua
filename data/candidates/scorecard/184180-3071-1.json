@@ -1,0 +1,34 @@
+{
+  "id": "184180-3071-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Data Analytics",
+  "trades": {
+    "data-analytics": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "30.71"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 9,
+  "provider": {
+    "name": "County College of Morris",
+    "city": "Randolph",
+    "state": "NJ",
+    "zip": "07869-2086",
+    "website": "https://www.ccm.edu/",
+    "ipedsUnitId": "184180"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184180-3071-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

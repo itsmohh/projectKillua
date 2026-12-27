@@ -1,0 +1,34 @@
+{
+  "id": "187444-1101-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Computer and Information Sciences, General",
+  "trades": {
+    "web-design": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "11.01"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "William Paterson University of New Jersey",
+    "city": "Wayne",
+    "state": "NJ",
+    "zip": "07470",
+    "website": "https://www.wpunj.edu/",
+    "ipedsUnitId": "187444"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "187444-1101-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

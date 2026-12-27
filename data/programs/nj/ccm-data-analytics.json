@@ -1,0 +1,199 @@
+{
+  "slug": "ccm-data-analytics",
+  "status": "published",
+  "sponsored": false,
+  "title": "Data Analytics and Visualization",
+  "providerSlug": "county-college-of-morris",
+  "category": "trade_school",
+  "trades": [
+    "data-analytics"
+  ],
+  "summary": "Five short, live online courses that lead to a certificate.",
+  "description": "You learn to work with data in Excel, SQL, Power BI, Python and Tableau. You can take the courses in any order, over one semester or several. You need all five to earn the certificate.",
+  "location": {
+    "format": "online",
+    "city": "Randolph",
+    "county": "Morris",
+    "state": "NJ",
+    "zip": "07869"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Comfortable using Microsoft Excel"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 399,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Scholarships, if you qualify",
+      "A state training voucher, if you are unemployed or underemployed"
+    ],
+    "costNotes": "$399 is for the SQL course. Three other courses cost $425 each, and the Tableau course costs $649.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+    "steps": [
+      "Register for a class on the college's website, at least 3 business days before it begins."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "excel",
+      "term": "Excel course, January 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-01-26",
+      "endDate": "2027-02-09",
+      "duration": null,
+      "schedule": "Tuesdays and Thursdays, 6:30 PM to 8:30 PM",
+      "status": "unknown"
+    },
+    {
+      "id": "sql",
+      "term": "SQL course, March 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-03-09",
+      "endDate": "2027-03-18",
+      "duration": null,
+      "schedule": "Tuesdays and Thursdays, 6:00 PM to 8:00 PM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "214 Center Grove Road, Randolph NJ 07869"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "To obtain your certificate, you must take all five courses."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format",
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "4 sessions: 8 hours, CEU 0.8 Remote-live Cost: $399"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "6 sessions: 12 hours, CEU 1.2 Remote-live Cost: $649"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "5 sessions: 10 hrs, CEU 1.0 Remote-live Cost: $425"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Scholarships are available for those that qualify."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "for NJ residents who are unemployed or underemployed and wish to receive a training voucher to pay for this program"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "PREREQUISITE: Proficient/intermediate knowledge of MS Excel."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.excel.term",
+        "offerings.excel.startDate",
+        "offerings.excel.endDate",
+        "offerings.excel.schedule"
+      ],
+      "excerpt": "Tuesdays and Thursdays, January 26-February 9, 2027 from 6:30-8:30 p.m."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.sql.term",
+        "offerings.sql.startDate",
+        "offerings.sql.endDate",
+        "offerings.sql.schedule"
+      ],
+      "excerpt": "Tuesdays and Thursdays, March 9-18, 2027 from 6:00-8:00 p.m."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Registration closes 3 business days before a class begins."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "REGISTER NOW"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

@@ -336,6 +336,109 @@
       "cip": {
         "51.3501": "Massage Therapy/Therapeutic Massage"
       }
+    },
+    "software": {
+      "name": "Software development",
+      "group": "tech",
+      "onHold": false,
+      "work": "Software developers and programmers design, write and test the programs people use on computers and phones.",
+      "soc": {
+        "15-1252": "Software Developers",
+        "15-1251": "Computer Programmers",
+        "15-1253": "Software Quality Assurance Analysts and Testers"
+      },
+      "cip": {
+        "11.0201": "Computer Programming/Programmer, General",
+        "11.0202": "Computer Programming, Specific Applications",
+        "11.0203": "Computer Programming, Vendor/Product Certification",
+        "11.0204": "Computer Game Programming",
+        "11.0205": "Computer Programming, Specific Platforms"
+      }
+    },
+    "web-design": {
+      "name": "Web design and development",
+      "group": "tech",
+      "onHold": false,
+      "work": "Web developers and designers build websites and web apps. They make sure the pages work well and are easy to use.",
+      "soc": {
+        "15-1254": "Web Developers",
+        "15-1255": "Web and Digital Interface Designers"
+      },
+      "cip": {
+        "11.0801": "Web Page, Digital/Multimedia and Information Resources Design",
+        "11.1004": "Web/Multimedia Management and Webmaster",
+        "11.0105": "Human-Centered Technology Design"
+      }
+    },
+    "data-analytics": {
+      "name": "Data analytics",
+      "group": "tech",
+      "onHold": false,
+      "work": "People in this field use code and charts to turn raw data into useful information.",
+      "soc": {
+        "15-2051": "Data Scientists"
+      },
+      "cip": {
+        "30.7001": "Data Science, General",
+        "30.7101": "Data Analytics, General",
+        "30.7102": "Business Analytics",
+        "30.7103": "Data Visualization",
+        "11.0802": "Data Modeling/Warehousing and Database Administration"
+      }
+    },
+    "graphic-design": {
+      "name": "Graphic design and animation",
+      "group": "design-and-media",
+      "onHold": false,
+      "work": "Graphic designers create packaging, displays, logos and other designs. Animators create moving images for games, films and ads.",
+      "soc": {
+        "27-1024": "Graphic Designers",
+        "27-1014": "Special Effects Artists and Animators"
+      },
+      "cip": {
+        "50.0409": "Graphic Design",
+        "50.0402": "Commercial and Advertising Art",
+        "50.0411": "Game and Interactive Media Design",
+        "11.0803": "Computer Graphics",
+        "10.0304": "Animation, Interactive Technology, Video Graphics, and Special Effects"
+      }
+    },
+    "cad-drafting": {
+      "name": "CAD and drafting",
+      "group": "design-and-media",
+      "onHold": false,
+      "work": "Drafters use computer-aided design (CAD) software to make detailed drawings of buildings, machines and products.",
+      "soc": {
+        "17-3011": "Architectural and Civil Drafters",
+        "17-3013": "Mechanical Drafters",
+        "17-3012": "Electrical and Electronics Drafters"
+      },
+      "cip": {
+        "15.1301": "Drafting and Design Technology/Technician, General",
+        "15.1302": "CAD/CADD Drafting and/or Design Technology/Technician",
+        "15.1303": "Architectural Drafting and Architectural CAD/CADD",
+        "15.1304": "Civil Drafting and Civil Engineering CAD/CADD",
+        "15.1305": "Electrical/Electronics Drafting and Electrical/Electronics CAD/CADD",
+        "15.1306": "Mechanical Drafting and Mechanical Drafting CAD/CADD",
+        "15.1307": "3-D Modeling and Design Technology/Technician"
+      }
+    },
+    "film-video": {
+      "name": "Film and video production",
+      "group": "design-and-media",
+      "onHold": false,
+      "work": "People in this field film, light, record and edit video for movies, TV and events.",
+      "soc": {
+        "27-4032": "Film and Video Editors",
+        "27-4031": "Camera Operators, Television, Video, and Film",
+        "27-4011": "Audio and Video Technicians"
+      },
+      "cip": {
+        "50.0602": "Cinematography and Film/Video Production",
+        "10.0201": "Photographic and Film/Video Technology/Technician",
+        "10.0202": "Radio and Television Broadcasting Technology/Technician",
+        "10.0203": "Recording Arts Technology/Technician"
+      }
     }
   }
 }

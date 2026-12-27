@@ -1,0 +1,34 @@
+{
+  "id": "184205-1102-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Computer Programming",
+  "trades": {
+    "software": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "11.02"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Rowan College of South Jersey-Cumberland Campus",
+    "city": "Vineland",
+    "state": "NJ",
+    "zip": "08362-1500",
+    "website": "https://rcsj.edu/",
+    "ipedsUnitId": "184205"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184205-1102-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

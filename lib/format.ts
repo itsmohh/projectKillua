@@ -24,7 +24,7 @@ export const CATEGORIES: Record<Category, { label: string; meaning: string }> = 
   },
   apprenticeship: {
     label: "Apprenticeship",
-    meaning: "A paid job where you learn a trade while you work.",
+    meaning: "A paid job where you learn while you work.",
   },
   summer_trade_camp: {
     label: "Summer trade camp",

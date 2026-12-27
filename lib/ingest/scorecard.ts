@@ -20,11 +20,12 @@ const TOO_BROAD = ["15.06"];
  * the school also has to report an award in one of our exact codes.
  */
 const MIXED = [
-  "11.10", "12.05", "47.06", "51.06", "51.07", "51.08", "51.09", "51.10", "51.26", "51.39",
+  "10.02", "10.03", "11.01", "11.08", "11.10", "12.05", "30.70", "30.71", "47.06", "50.04", "50.06",
+  "51.06", "51.07", "51.08", "51.09", "51.10", "51.26", "51.39",
 ];
 
 /** Fields where a degree is a different path: paramedic or computer science. */
-const CERTIFICATES_ONLY = ["emt", "it"];
+const CERTIFICATES_ONLY = ["emt", "it", "software", "web-design", "data-analytics"];
 const CERTIFICATE = 1;
 
 export function schoolsUrl(page: number) {

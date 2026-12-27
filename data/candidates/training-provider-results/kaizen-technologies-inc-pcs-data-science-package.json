@@ -1,0 +1,34 @@
+{
+  "id": "kaizen-technologies-inc-pcs-data-science-package",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Data Science Package",
+  "trades": {
+    "software": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.0201"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Kaizen Technologies Inc. PCS",
+    "city": "Edison",
+    "state": "NJ",
+    "zip": "08820",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Kaizen Technologies Inc. PCS | Data Science Package",
+    "retrievedAt": "2026-12-27"
+  }
+}

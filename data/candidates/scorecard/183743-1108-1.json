@@ -1,0 +1,37 @@
+{
+  "id": "183743-1108-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Computer Software and Media Applications",
+  "trades": {
+    "data-analytics": [
+      "cip"
+    ],
+    "graphic-design": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "11.08"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Bergen Community College",
+    "city": "Paramus",
+    "state": "NJ",
+    "zip": "07652-1595",
+    "website": "https://www.bergen.edu/",
+    "ipedsUnitId": "183743"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183743-1108-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

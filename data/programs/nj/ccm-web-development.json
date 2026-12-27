@@ -1,0 +1,98 @@
+{
+  "slug": "ccm-web-development",
+  "status": "published",
+  "sponsored": false,
+  "title": "Web Development Certificate",
+  "providerSlug": "county-college-of-morris",
+  "category": "trade_school",
+  "trades": [
+    "web-design"
+  ],
+  "summary": "A five-course, 16-credit web development certificate you can take on campus or online.",
+  "description": "You learn to design and build web pages with HTML and JavaScript. You choose two electives, such as mobile app design or animation. The credits count toward an associate degree in information technology.",
+  "location": {
+    "format": "hybrid",
+    "city": "Randolph",
+    "county": "Morris",
+    "state": "NJ",
+    "zip": "07869"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "The college charges by the credit. Morris County residents pay $241 a credit, and people from outside the county pay more. There are also fees for each course.",
+    "perCreditUsd": 241,
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.ccm.edu/programs/web-development/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.ccm.edu/programs/web-development/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Randolph, NJ 07869"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/web-development/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The five course, 16-credit Certificate of Achievement in Web Development is designed for current or future professionals"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/web-development/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "In addition to being offered in-person on campus, this certificate program is also available for 100% online learning"
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/bursar/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Total Cost per Credit $241.00 $385.00 $511.00"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/web-development/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Enroll now"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

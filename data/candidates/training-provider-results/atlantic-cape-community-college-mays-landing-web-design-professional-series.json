@@ -1,0 +1,34 @@
+{
+  "id": "atlantic-cape-community-college-mays-landing-web-design-professional-series",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Web Design Professional Series",
+  "trades": {
+    "web-design": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1004"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Atlantic Cape Community College Mays Landing",
+    "city": "Cape May Court House",
+    "state": "NJ",
+    "zip": "08330",
+    "website": null,
+    "ipedsUnitId": "183655"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Atlantic Cape Community College Mays Landing | Web Design Professional Series",
+    "retrievedAt": "2026-12-27"
+  }
+}

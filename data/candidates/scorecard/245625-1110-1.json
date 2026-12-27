@@ -1,0 +1,34 @@
+{
+  "id": "245625-1110-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Computer/Information Technology Administration and Management",
+  "trades": {
+    "web-design": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "11.10"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Warren County Community College",
+    "city": "Washington",
+    "state": "NJ",
+    "zip": "07882-4343",
+    "website": "https://www.warren.edu/",
+    "ipedsUnitId": "245625"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "245625-1110-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

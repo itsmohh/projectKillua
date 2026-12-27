@@ -1,0 +1,34 @@
+{
+  "id": "184180-1108-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Computer Software and Media Applications",
+  "trades": {
+    "web-design": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "11.08"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 1,
+  "provider": {
+    "name": "County College of Morris",
+    "city": "Randolph",
+    "state": "NJ",
+    "zip": "07869-2086",
+    "website": "https://www.ccm.edu/",
+    "ipedsUnitId": "184180"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184180-1108-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

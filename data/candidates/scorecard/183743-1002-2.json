@@ -1,0 +1,34 @@
+{
+  "id": "183743-1002-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Audiovisual Communications Technologies/Technicians",
+  "trades": {
+    "film-video": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "10.02"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 6,
+  "provider": {
+    "name": "Bergen Community College",
+    "city": "Paramus",
+    "state": "NJ",
+    "zip": "07652-1595",
+    "website": "https://www.bergen.edu/",
+    "ipedsUnitId": "183743"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183743-1002-2",
+    "retrievedAt": "2026-12-27"
+  }
+}

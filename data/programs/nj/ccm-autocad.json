@@ -1,0 +1,189 @@
+{
+  "slug": "ccm-autocad",
+  "status": "published",
+  "sponsored": false,
+  "title": "AutoCAD",
+  "providerSlug": "county-college-of-morris",
+  "category": "trade_school",
+  "trades": [
+    "cad-drafting"
+  ],
+  "summary": "Evening AutoCAD courses for beginners and for people who know the basics.",
+  "description": "Level 1 covers drawing, editing and printing 2D plans. Level 2 adds more advanced tools. You practice on real drawings in a supervised CAD lab.",
+  "location": {
+    "format": "in_person",
+    "city": "Randolph",
+    "county": "Morris",
+    "state": "NJ",
+    "zip": "07869"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 629,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$629 is for one level. Level 2 is another $629. You also buy a textbook.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+    "steps": [
+      "Register for a class on the college's website, at least 3 business days before it begins."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "level-1",
+      "term": "Level 1, February 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-02-10",
+      "endDate": "2027-03-31",
+      "duration": null,
+      "schedule": "Wednesdays, 5:30 PM to 8:30 PM",
+      "status": "unknown"
+    },
+    {
+      "id": "level-2",
+      "term": "Level 2, April 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-04-14",
+      "endDate": "2027-06-02",
+      "duration": null,
+      "schedule": "Wednesdays, 5:30 PM to 8:30 PM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "214 Center Grove Road, Randolph NJ 07869"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "cost.costNotes",
+        "offerings.level-1.term"
+      ],
+      "excerpt": "AutoCAD Level 1: Fundamentals (CAD-231E) This course is a comprehensive introduction for new AutoCAD and AutoCAD LT software users."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "cost.costNotes",
+        "offerings.level-2.term"
+      ],
+      "excerpt": "AutoCAD Level 2: Beyond Fundamentals (CAD-232E)"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "learning all of the basic and advanced features of AutoCAD 2D drawing"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Students will learn by hands-on experience, real world drawing examples and exercises, all in a supervised CAD lab."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format",
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Location: on campus in the Advanced Manufacturing and Engineering Center, Room AME-134 8 sessions: 24 hrs, CEU 2.4 Cost: $629"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "On campus in the Advanced Manufacturing and Engineering Center, room AME-134 Cost: $629"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.level-1.term",
+        "offerings.level-1.startDate",
+        "offerings.level-1.endDate",
+        "offerings.level-1.schedule"
+      ],
+      "excerpt": "Wednesdays, February 10-March 31, 2027 from 5:30-8:30 p.m."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.level-2.term",
+        "offerings.level-2.startDate",
+        "offerings.level-2.endDate",
+        "offerings.level-2.schedule"
+      ],
+      "excerpt": "Wednesdays, April 14-June 2, 2027 from 5:30-8:30 p.m."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Registration closes 3 business days before a class begins."
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-design-cad/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "REGISTER NOW"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rutgers-center-for-continuing-professional-development-web-application-developeronline",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Web Application Developeronline",
+  "trades": {
+    "web-design": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1004"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Rutgers Center for Continuing Professional Development",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "zip": "08901",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Rutgers Center for Continuing Professional Development | Web Application Developeronline",
+    "retrievedAt": "2026-12-27"
+  }
+}

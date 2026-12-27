@@ -1,0 +1,86 @@
+{
+  "slug": "brookdale-full-stack-developer",
+  "status": "published",
+  "sponsored": false,
+  "title": "Full Stack Software Developer",
+  "providerSlug": "brookdale-community-college",
+  "category": "trade_school",
+  "trades": [
+    "software"
+  ],
+  "summary": "An online course that teaches you to build complete web applications.",
+  "description": "You learn several programming languages and tools, and how to build both the part of an app people see and the part behind it.",
+  "location": {
+    "format": "online",
+    "city": "Lincroft",
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": "07738"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 4995,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "This online course will fast track you into one of the most in demand professions worldwide: Full Stack Software Development."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "765 Newman Springs Rd, Lincroft, NJ 07738"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "Fee: $4,995 Visit https://careertraining.ed2go.com/brookdalecc/training-programs/full-stack-software-developer for more info and to register."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Full Stack Software Developer"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

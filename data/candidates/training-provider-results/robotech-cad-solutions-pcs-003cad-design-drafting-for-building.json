@@ -1,0 +1,34 @@
+{
+  "id": "robotech-cad-solutions-pcs-003cad-design-drafting-for-building",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "003CAD Design Drafting for Building",
+  "trades": {
+    "cad-drafting": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "15.1302"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Robotech CAD Solutions PCS",
+    "city": "Hoboken",
+    "state": "NJ",
+    "zip": "07030",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Robotech CAD Solutions PCS | 003CAD Design Drafting for Building",
+    "retrievedAt": "2026-12-27"
+  }
+}

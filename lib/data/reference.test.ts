@@ -22,11 +22,12 @@ describe("reference data", () => {
   it("is valid and covers the trades and the newer career fields", () => {
     expect(checkReference()).toEqual([]);
     expect(Object.keys(readTrades()).sort()).toEqual([
-      "automotive", "carpentry", "cna", "cosmetology", "culinary", "dental-assistant",
-      "ekg-technician", "electrical", "emt", "home-health-aide", "hvac", "it",
+      "automotive", "cad-drafting", "carpentry", "cna", "cosmetology", "culinary",
+      "data-analytics", "dental-assistant", "ekg-technician", "electrical", "emt",
+      "film-video", "graphic-design", "home-health-aide", "hvac", "it",
       "massage-therapy", "medical-assistant", "medical-billing", "pharmacy-technician",
-      "phlebotomy", "plumbing", "practical-nursing", "sterile-processing",
-      "surgical-technology", "veterinary-assistant", "welding",
+      "phlebotomy", "plumbing", "practical-nursing", "software", "sterile-processing",
+      "surgical-technology", "veterinary-assistant", "web-design", "welding",
     ]);
   });
 

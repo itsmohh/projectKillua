@@ -1,0 +1,34 @@
+{
+  "id": "robotech-cad-solutions-pcs-architecture-and-engineering",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Architecture and Engineering",
+  "trades": {
+    "cad-drafting": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "15.1302"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Robotech CAD Solutions PCS",
+    "city": "Hoboken",
+    "state": "NJ",
+    "zip": "07030",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Robotech CAD Solutions PCS | Architecture and Engineering",
+    "retrievedAt": "2026-12-27"
+  }
+}

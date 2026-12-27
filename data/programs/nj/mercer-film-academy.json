@@ -1,0 +1,108 @@
+{
+  "slug": "mercer-film-academy",
+  "status": "published",
+  "sponsored": false,
+  "title": "NJ Film Academy",
+  "providerSlug": "mercer-county-community-college",
+  "category": "trade_school",
+  "trades": [
+    "film-video"
+  ],
+  "summary": "Film and TV production training in West Windsor, starting with one beginning course.",
+  "description": "You start with a course on how movies and TV shows get made. Then you choose a track in production office work, locations, or hair, makeup and costumes.",
+  "location": {
+    "format": "in_person",
+    "city": "West Windsor",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 375,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$375 is for the first course. Most other courses cost $799 each.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+    "steps": [
+      "Call or email the college to register."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/workforce/information.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.format"
+      ],
+      "excerpt": "noncredit courses are scheduled at the West Windsor Campus"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "To register: Call 609-570-3311 or email"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Please note that Script to Screen is a mandatory prerequisite class for all NJ Film Academy Tracks."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "mandatory prerequisite class for all NJ Film Academy Tracks.) Cost: $375"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Introduction to Production Accounting for Film and Television Cost: $799"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "NJ Film Academy"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

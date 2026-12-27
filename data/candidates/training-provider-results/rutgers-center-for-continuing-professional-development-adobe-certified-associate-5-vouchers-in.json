@@ -1,0 +1,39 @@
+{
+  "id": "rutgers-center-for-continuing-professional-development-adobe-certified-associate-5-vouchers-in",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Adobe Certified Associate 5 Vouchers in",
+  "trades": {
+    "web-design": [
+      "cip"
+    ],
+    "graphic-design": [
+      "soc"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.0801"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "27-1024"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Rutgers Center for Continuing Professional Development",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "zip": "08901",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Rutgers Center for Continuing Professional Development | Adobe Certified Associate 5 Vouchers in",
+    "retrievedAt": "2026-12-27"
+  }
+}

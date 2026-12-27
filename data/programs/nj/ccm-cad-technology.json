@@ -1,0 +1,107 @@
+{
+  "slug": "ccm-cad-technology",
+  "status": "published",
+  "sponsored": false,
+  "title": "Computer-Aided Drafting (CAD) Technology Certificate",
+  "providerSlug": "county-college-of-morris",
+  "category": "trade_school",
+  "trades": [
+    "cad-drafting"
+  ],
+  "summary": "A college certificate that prepares you for a first job as a drafter.",
+  "description": "You learn CAD software along with materials and manufacturing. The certificate is 18 to 22 credits. Many students go on to an associate degree in mechanical engineering technology.",
+  "location": {
+    "format": "in_person",
+    "city": "Randolph",
+    "county": "Morris",
+    "state": "NJ",
+    "zip": "07869"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "The college charges by the credit. Morris County residents pay $241 a credit, and people from outside the county pay more. There are also fees for each course.",
+    "perCreditUsd": 241,
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Randolph, NJ 07869"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "prepares a person for an entry-level position as a junior drafter, drafter trainee, or drafter using CAD"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "18-22 credit core provides the training to become proficient in CAD"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "This program is available through on-campus learning between lectures and laboratory"
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/bursar/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Total Cost per Credit $241.00 $385.00 $511.00"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Enroll now"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

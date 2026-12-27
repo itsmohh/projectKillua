@@ -1,0 +1,103 @@
+{
+  "slug": "brookdale-java-python",
+  "status": "published",
+  "sponsored": false,
+  "title": "Java Programmer + Python Developer",
+  "providerSlug": "brookdale-community-college",
+  "category": "trade_school",
+  "trades": [
+    "software"
+  ],
+  "summary": "A 255-hour online course in Java and Python that beginners can take.",
+  "description": "You learn two widely used programming languages through readings, exercises and a final project. The course prepares you for a first job as a programmer.",
+  "location": {
+    "format": "online",
+    "city": "Lincroft",
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": "07738"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 1795,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "By course completion, you will have the skills you need to enter the job market as an entry-level Java or Python programmer. 255 hours."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "765 Newman Springs Rd, Lincroft, NJ 07738"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Whether you’re new to programming or just want to learn new languages, this in-depth course will teach you"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Once the program curriculum is accessed online"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "Fee: $1,795 Visit https://careertraining.ed2go.com/brookdalecc/training-programs/java-programmer-python-developer for more info and to register."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Java Programmer + Python Developer"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

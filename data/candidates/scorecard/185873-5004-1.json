@@ -1,0 +1,34 @@
+{
+  "id": "185873-5004-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Design and Applied Arts",
+  "trades": {
+    "graphic-design": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "50.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Ocean County College",
+    "city": "Toms River",
+    "state": "NJ",
+    "zip": "08754-2001",
+    "website": "https://www.ocean.edu/",
+    "ipedsUnitId": "185873"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185873-5004-1",
+    "retrievedAt": "2026-12-27"
+  }
+}
