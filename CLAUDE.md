@@ -75,7 +75,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 - Mobile-first. Most users will be on phones.
 - Accessible: WCAG 2.1 AA contrast, real labels on form fields, keyboard navigable, alt text on images.
 - Every listing page shows **Last verified [date]** and links to the program's official website. Pages don't show our `sources` (owner's decision), but every fact still needs them in the data.
-- When a fact isn't confirmed, say so and send people to the program's website. Don't leave it out silently on a program page.
+- When a fact isn't confirmed, say so and send people to the program's website. Don't leave it out silently on a program page. The owner approved three exceptions: ages when the grades are known, the diploma question on pre-college programs, and financial aid on programs that are free or pay you.
 - Present college and trade paths with equal respect. Don't imply one is better.
 
 ## When unsure
