@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { showingExamples } from "@/lib/data/repository";
+import { SITE_NAME } from "@/lib/site";
 
 export default function ListingsLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -15,7 +16,7 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
           className="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-x-5 px-4 py-2"
         >
           <Link href="/" className="py-2 font-semibold">
-            projectKillua
+            {SITE_NAME}
           </Link>
           <div className="flex gap-x-5">
             <Link href="/trades" className="py-2 underline underline-offset-4">
