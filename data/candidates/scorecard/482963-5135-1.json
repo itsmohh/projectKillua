@@ -1,0 +1,34 @@
+{
+  "id": "482963-5135-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Somatic Bodywork and Related Therapeutic Services",
+  "trades": {
+    "massage-therapy": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.35"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 23,
+  "provider": {
+    "name": "American Institute-Toms River",
+    "city": "Toms River",
+    "state": "NJ",
+    "zip": "08755",
+    "website": "https://www.americaninstitute.edu/",
+    "ipedsUnitId": "482963"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "482963-5135-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

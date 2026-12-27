@@ -1,0 +1,108 @@
+{
+  "slug": "mci-surgical-technology",
+  "status": "published",
+  "sponsored": false,
+  "title": "Surgical Technology",
+  "providerSlug": "mci-institute",
+  "category": "trade_school",
+  "trades": [
+    "surgical-technology"
+  ],
+  "summary": "A 13-month surgical technology program in Ocean, with day and evening classes.",
+  "description": "You practice in a mock operating room on campus, then train at hospitals and surgery centers. The program is 1,300 hours.",
+  "location": {
+    "format": "in_person",
+    "city": "Ocean",
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": "07712"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "The school charges tuition and fees. Check the school's website or contact the school for the current amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mcinj.edu/admissions",
+    "steps": [
+      "Fill out the admissions checklist and email it with your forms and documents.",
+      "Call the admissions office to schedule an interview."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.mcinj.edu/surgical-technology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "1300 Total Clock Hours ✔ 13 Months to Complete ✔ Day & Evening Classes Available"
+    },
+    {
+      "url": "https://www.mcinj.edu/surgical-technology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "Our program combines classroom instruction, live demonstrations, and hands-on training in our on-campus, work-simulated operating room laboratory"
+    },
+    {
+      "url": "https://www.mcinj.edu/surgical-technology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "901 West Park Avenue, Suite 201 Ocean, NJ 07712"
+    },
+    {
+      "url": "https://www.mcinj.edu/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "Information regarding financial aid, total program costs, tuition, and fees is available on our Financial Aid webpage."
+    },
+    {
+      "url": "https://www.mcinj.edu/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Complete the Admissions Checklist and email it, along with your admission forms and available required documents"
+    },
+    {
+      "url": "https://www.mcinj.edu/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Contact the Admissions Office at 732-695-1190 to schedule your admissions interview."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

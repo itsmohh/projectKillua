@@ -1,0 +1,34 @@
+{
+  "id": "490869-5106-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Dental Support Services and Allied Professions",
+  "trades": {
+    "dental-assistant": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.06"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 15,
+  "provider": {
+    "name": "American Institute-Somerset",
+    "city": "Somerset",
+    "state": "NJ",
+    "zip": "08873-1100",
+    "website": "https://www.americaninstitute.edu/",
+    "ipedsUnitId": "490869"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "490869-5106-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

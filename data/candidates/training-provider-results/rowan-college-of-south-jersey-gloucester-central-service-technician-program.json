@@ -1,0 +1,34 @@
+{
+  "id": "rowan-college-of-south-jersey-gloucester-central-service-technician-program",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Central Service Technician Program",
+  "trades": {
+    "sterile-processing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.1012"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Rowan College of South Jersey Gloucester",
+    "city": "Sewell",
+    "state": "NJ",
+    "zip": "08080",
+    "website": null,
+    "ipedsUnitId": "184791"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Rowan College of South Jersey Gloucester | Central Service Technician Program",
+    "retrievedAt": "2026-12-27"
+  }
+}

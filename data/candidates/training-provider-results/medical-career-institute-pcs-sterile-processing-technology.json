@@ -1,0 +1,34 @@
+{
+  "id": "medical-career-institute-pcs-sterile-processing-technology",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Sterile Processing Technology",
+  "trades": {
+    "sterile-processing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.1012"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Medical Career Institute PCS",
+    "city": "Ocean",
+    "state": "NJ",
+    "zip": "07712",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Medical Career Institute PCS | Sterile Processing Technology",
+    "retrievedAt": "2026-12-27"
+  }
+}

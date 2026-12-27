@@ -1,0 +1,44 @@
+{
+  "slug": "eastwick-college-ramsey",
+  "name": "Eastwick College, Ramsey",
+  "type": "private_school",
+  "website": "https://eastwick.edu/",
+  "state": "NJ",
+  "county": "Bergen",
+  "city": "Ramsey",
+  "externalIds": {
+    "ipedsUnitId": "184959"
+  },
+  "sources": [
+    {
+      "url": "https://eastwick.edu/program/surgical-technology/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name"
+      ],
+      "excerpt": "Eastwick College - Ramsey"
+    },
+    {
+      "url": "https://eastwick.edu/program/surgical-technology/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "website"
+      ],
+      "excerpt": "Eastwick College"
+    },
+    {
+      "url": "https://eastwick.edu/program/surgical-technology/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "10 South Franklin Turnpike Ramsey, NJ 07446"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

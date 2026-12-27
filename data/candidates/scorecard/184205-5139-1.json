@@ -1,0 +1,34 @@
+{
+  "id": "184205-5139-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Practical Nursing, Vocational Nursing and Nursing Assistants",
+  "trades": {
+    "practical-nursing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.39"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 10,
+  "provider": {
+    "name": "Rowan College of South Jersey-Cumberland Campus",
+    "city": "Vineland",
+    "state": "NJ",
+    "zip": "08362-1500",
+    "website": "https://rcsj.edu/",
+    "ipedsUnitId": "184205"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184205-5139-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "aci-medical-dental-school",
+  "name": "ACI Medical & Dental School",
+  "type": "private_school",
+  "website": "https://aci.edu/",
+  "state": "NJ",
+  "county": "Monmouth",
+  "city": "Eatontown",
+  "externalIds": {
+    "ipedsUnitId": "490896"
+  },
+  "sources": [
+    {
+      "url": "https://aci.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name"
+      ],
+      "excerpt": "ACI Medical & Dental School is co-educational"
+    },
+    {
+      "url": "https://aci.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "website"
+      ],
+      "excerpt": "ACI Medical & Dental School"
+    },
+    {
+      "url": "https://aci.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "215 Broad Street Eatontown, NJ 07724"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

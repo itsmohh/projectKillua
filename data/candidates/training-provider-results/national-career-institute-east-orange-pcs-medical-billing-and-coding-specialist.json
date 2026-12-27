@@ -1,0 +1,36 @@
+{
+  "id": "national-career-institute-east-orange-pcs-medical-billing-and-coding-specialist",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Medical Billing and Coding Specialist",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0713"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "43-3021"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "National Career Institute East Orange PCS",
+    "city": "East Orange",
+    "state": "NJ",
+    "zip": "07018",
+    "website": null,
+    "ipedsUnitId": "457767"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "National Career Institute East Orange PCS | Medical Billing and Coding Specialist",
+    "retrievedAt": "2026-12-27"
+  }
+}

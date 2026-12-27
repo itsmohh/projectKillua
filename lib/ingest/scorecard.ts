@@ -19,7 +19,9 @@ const TOO_BROAD = ["15.06"];
  * assistants with practical nurses, EMTs with radiology, cars with aircraft. So
  * the school also has to report an award in one of our exact codes.
  */
-const MIXED = ["11.10", "12.05", "47.06", "51.08", "51.09", "51.10", "51.39"];
+const MIXED = [
+  "11.10", "12.05", "47.06", "51.06", "51.07", "51.08", "51.09", "51.10", "51.26", "51.39",
+];
 
 /** Fields where a degree is a different path: paramedic or computer science. */
 const CERTIFICATES_ONLY = ["emt", "it"];

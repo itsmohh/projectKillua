@@ -1,0 +1,34 @@
+{
+  "id": "ace-healthcare-training-institute-inc-union-pcs-certified-home-health-aide",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Home Health Aide",
+  "trades": {
+    "home-health-aide": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.2602"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Ace Healthcare Training Institute Inc. Union PCS",
+    "city": "Union",
+    "state": "NJ",
+    "zip": "07083",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Ace Healthcare Training Institute Inc. Union PCS | Certified Home Health Aide",
+    "retrievedAt": "2026-12-27"
+  }
+}

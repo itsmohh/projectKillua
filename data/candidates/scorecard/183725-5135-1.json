@@ -1,0 +1,34 @@
+{
+  "id": "183725-5135-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Somatic Bodywork and Related Therapeutic Services",
+  "trades": {
+    "massage-therapy": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.35"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": null,
+  "provider": {
+    "name": "Fortis Institute-Wayne",
+    "city": "Wayne",
+    "state": "NJ",
+    "zip": "07470",
+    "website": "https://www.fortis.edu/",
+    "ipedsUnitId": "183725"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183725-5135-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

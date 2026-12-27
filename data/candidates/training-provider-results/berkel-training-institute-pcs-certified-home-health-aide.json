@@ -1,0 +1,36 @@
+{
+  "id": "berkel-training-institute-pcs-certified-home-health-aide",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Home Health Aide",
+  "trades": {
+    "home-health-aide": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.2602"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-1132"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Berkel Training Institute PCS",
+    "city": "Trenton",
+    "state": "NJ",
+    "zip": "08618",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Berkel Training Institute PCS | Certified Home Health Aide",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "481447-5135-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Somatic Bodywork and Related Therapeutic Services",
+  "trades": {
+    "massage-therapy": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.35"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 37,
+  "provider": {
+    "name": "Center for the Healing Arts",
+    "city": "Voorhees",
+    "state": "NJ",
+    "zip": "08043-1911",
+    "website": "https://centerforthehealingartsnj.com/",
+    "ipedsUnitId": "481447"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "481447-5135-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

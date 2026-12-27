@@ -1,0 +1,34 @@
+{
+  "id": "496645-5106-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Dental Support Services and Allied Professions",
+  "trades": {
+    "dental-assistant": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.06"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 5,
+  "provider": {
+    "name": "Burlington County Institute of Technology-Adult Education",
+    "city": "Westampton",
+    "state": "NJ",
+    "zip": "08060-3826",
+    "website": "https://www.bcit.cc/o/bcitae",
+    "ipedsUnitId": "496645"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "496645-5106-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

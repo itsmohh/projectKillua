@@ -1,0 +1,37 @@
+{
+  "id": "barberio-school-of-massage-therapy-linwood-pcs-massage-therapy",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Massage Therapy",
+  "trades": {
+    "massage-therapy": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3501"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9011"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Barberio School of Massage Therapy Linwood PCS",
+    "city": "Linwood",
+    "state": "NJ",
+    "zip": "08221",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Barberio School of Massage Therapy Linwood PCS | Massage Therapy",
+    "retrievedAt": "2026-12-27"
+  }
+}

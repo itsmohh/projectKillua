@@ -1,0 +1,34 @@
+{
+  "id": "374574-5135-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Somatic Bodywork and Related Therapeutic Services",
+  "trades": {
+    "massage-therapy": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.35"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 22,
+  "provider": {
+    "name": "Lincoln Technical Institute-Moorestown",
+    "city": "Moorestown",
+    "state": "NJ",
+    "zip": "08057",
+    "website": "https://www.lincolntech.edu/campus/moorestown-nj",
+    "ipedsUnitId": "374574"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "374574-5135-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

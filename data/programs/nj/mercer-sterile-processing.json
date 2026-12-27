@@ -1,0 +1,97 @@
+{
+  "slug": "mercer-sterile-processing",
+  "status": "published",
+  "sponsored": false,
+  "title": "Global Sterilization (Sterile Processing)",
+  "providerSlug": "mercer-county-community-college",
+  "category": "trade_school",
+  "trades": [
+    "sterile-processing"
+  ],
+  "summary": "A 36-hour evening course in cleaning and preparing medical equipment.",
+  "description": "You learn infection control and how to clean, sterilize and keep track of surgical instruments. After the course you can take a national certification exam.",
+  "location": {
+    "format": "in_person",
+    "city": "West Windsor",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Understand written and spoken English"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 1000,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/workforce/information.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.format"
+      ],
+      "excerpt": "noncredit courses are scheduled at the West Windsor Campus"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "This 36-hour program teaches students to become Sterile Processing Technicians."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.diplomaOrGedRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Prerequisites: H.S. Diploma or equivalent A clear understanding of written and spoken English. This 36-hour program"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "3.6 CEU cost: $1000 Class will be held on Monday and Wednesday evenings from 2/8-3/17"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Global Sterilization"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

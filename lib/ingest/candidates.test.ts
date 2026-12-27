@@ -169,7 +169,10 @@ describe("College Scorecard", () => {
     const nursing = { "latest.programs.cip_4_digit": [{ ...program, code: "5139" }] };
     // School 123 awards practical nursing only. School 124 awards nursing assistant.
     const found = fromSchools(school(nursing), school({ id: 124, ...nursing }));
-    expect(found.map(({ id, trades }) => [id, trades])).toEqual([["124-5139-1", { cna: ["cip"] }]]);
+    expect(found.map(({ id, trades }) => [id, trades])).toEqual([
+      ["123-5139-1", { "practical-nursing": ["cip"] }],
+      ["124-5139-1", { cna: ["cip"] }],
+    ]);
   });
 
   it("skips degrees where only certificates fit", () => {

@@ -1,0 +1,34 @@
+{
+  "id": "187198-5139-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Practical Nursing, Vocational Nursing and Nursing Assistants",
+  "trades": {
+    "practical-nursing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.39"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 57,
+  "provider": {
+    "name": "UCNJ Union College of Union County New Jersey",
+    "city": "Cranford",
+    "state": "NJ",
+    "zip": "07016-1528",
+    "website": "https://www.ucc.edu/",
+    "ipedsUnitId": "187198"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "187198-5139-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

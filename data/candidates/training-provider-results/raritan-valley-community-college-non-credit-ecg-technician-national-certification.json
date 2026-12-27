@@ -1,0 +1,36 @@
+{
+  "id": "raritan-valley-community-college-non-credit-ecg-technician-national-certification",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "ECG Technician National Certification",
+  "trades": {
+    "ekg-technician": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0902"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "29-2032"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Raritan Valley Community College Non Credit",
+    "city": "Branchburg",
+    "state": "NJ",
+    "zip": "08876",
+    "website": null,
+    "ipedsUnitId": "186645"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Raritan Valley Community College Non Credit | ECG Technician National Certification",
+    "retrievedAt": "2026-12-27"
+  }
+}

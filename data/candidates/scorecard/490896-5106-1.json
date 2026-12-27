@@ -1,0 +1,34 @@
+{
+  "id": "490896-5106-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Dental Support Services and Allied Professions",
+  "trades": {
+    "dental-assistant": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.06"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 63,
+  "provider": {
+    "name": "Advantage Career Institute",
+    "city": "Eatontown",
+    "state": "NJ",
+    "zip": "07724",
+    "website": "https://www.aci.edu/",
+    "ipedsUnitId": "490896"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "490896-5106-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "warren-county-technical-school-warren-county-technical-school-lpn-program",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Warren County Technical School LPN Program",
+  "trades": {
+    "practical-nursing": [
+      "soc"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3999"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "29-2061"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Warren County Technical School",
+    "city": "Washington",
+    "state": "NJ",
+    "zip": "07882",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Warren County Technical School | Warren County Technical School LPN Program",
+    "retrievedAt": "2026-12-27"
+  }
+}

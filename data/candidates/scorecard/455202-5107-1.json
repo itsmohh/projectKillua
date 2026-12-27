@@ -1,0 +1,34 @@
+{
+  "id": "455202-5107-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Health and Medical Administrative Services",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.07"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 27,
+  "provider": {
+    "name": "American Institute of Medical Sciences & Education",
+    "city": "Piscataway",
+    "state": "NJ",
+    "zip": "08854",
+    "website": "https://www.aimseducation.edu/",
+    "ipedsUnitId": "455202"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "455202-5107-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -6,6 +6,9 @@
   "trades": {
     "medical-assistant": [
       "soc"
+    ],
+    "medical-billing": [
+      "cip"
     ]
   },
   "codes": {
@@ -31,6 +34,6 @@
     "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "sourceType": "dataset",
     "recordId": "Atlantic Cape Community College CMCH | Certified Clinical Medical Assistant Hy",
-    "retrievedAt": "2026-12-26"
+    "retrievedAt": "2026-12-27"
   }
 }

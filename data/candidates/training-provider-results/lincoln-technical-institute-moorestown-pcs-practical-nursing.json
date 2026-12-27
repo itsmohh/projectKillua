@@ -1,0 +1,37 @@
+{
+  "id": "lincoln-technical-institute-moorestown-pcs-practical-nursing",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Practical Nursing",
+  "trades": {
+    "practical-nursing": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3901"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "29-2061"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Lincoln Technical Institute Moorestown PCS",
+    "city": "Moorestown",
+    "state": "NJ",
+    "zip": "08057",
+    "website": null,
+    "ipedsUnitId": "374574"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Lincoln Technical Institute Moorestown PCS | Practical Nursing",
+    "retrievedAt": "2026-12-27"
+  }
+}

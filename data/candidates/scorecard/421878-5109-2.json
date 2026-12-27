@@ -1,0 +1,34 @@
+{
+  "id": "421878-5109-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Allied Health Diagnostic, Intervention, and Treatment Professions",
+  "trades": {
+    "ekg-technician": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.09"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 17,
+  "provider": {
+    "name": "Eastern International College-Jersey City",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07306",
+    "website": "https://www.eicollege.edu/",
+    "ipedsUnitId": "421878"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "421878-5109-2",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "186645-5107-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Health and Medical Administrative Services",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.07"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 3,
+  "provider": {
+    "name": "Raritan Valley Community College",
+    "city": "Branchburg",
+    "state": "NJ",
+    "zip": "08876",
+    "website": "https://www.raritanval.edu/",
+    "ipedsUnitId": "186645"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "186645-5107-2",
+    "retrievedAt": "2026-12-27"
+  }
+}

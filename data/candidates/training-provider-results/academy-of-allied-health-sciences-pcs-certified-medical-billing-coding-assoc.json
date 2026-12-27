@@ -1,0 +1,36 @@
+{
+  "id": "academy-of-allied-health-sciences-pcs-certified-medical-billing-coding-assoc",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Medical Billing Coding Assoc",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0713"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "43-3021"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Academy of Allied Health Sciences PCS",
+    "city": "Newark",
+    "state": "NJ",
+    "zip": "07102",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Academy of Allied Health Sciences PCS | Certified Medical Billing Coding Assoc",
+    "retrievedAt": "2026-12-27"
+  }
+}

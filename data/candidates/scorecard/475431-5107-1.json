@@ -1,0 +1,34 @@
+{
+  "id": "475431-5107-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Health and Medical Administrative Services",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.07"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 3,
+  "provider": {
+    "name": "ASI Career Institute",
+    "city": "Turnersville",
+    "state": "NJ",
+    "zip": "08012-1043",
+    "website": "https://www.asi.edu/",
+    "ipedsUnitId": "475431"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "475431-5107-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

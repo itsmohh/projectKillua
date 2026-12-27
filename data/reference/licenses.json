@@ -440,5 +440,107 @@
     "board": null,
     "sources": [],
     "lastVerified": null
+  },
+  "pharmacy-technician": {
+    "rule": "New Jersey registers pharmacy technicians. You must work under a pharmacist.",
+    "name": "pharmacy technician registration",
+    "steps": null,
+    "board": "New Jersey State Board of Pharmacy",
+    "sources": [
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2002/PL03/280_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule",
+          "name"
+        ],
+        "excerpt": "The registration of externs, interns, pharmacy preceptors and pharmacy technicians",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2002/PL03/280_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule"
+        ],
+        "excerpt": "means an individual working in a pharmacy practice site who, under the immediate supervision of a pharmacist, assists in pharmacy activities",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2002/PL03/280_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "board"
+        ],
+        "excerpt": "means the New Jersey State Board of Pharmacy",
+        "apiRecordId": null
+      }
+    ],
+    "lastVerified": "2026-12-26"
+  },
+  "dental-assistant": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "medical-billing": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "surgical-technology": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "home-health-aide": {
+    "rule": "New Jersey certifies home health aides.",
+    "name": "home health aide certification",
+    "steps": null,
+    "board": "New Jersey Board of Nursing",
+    "sources": [
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2002/PL02/81_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule",
+          "name"
+        ],
+        "excerpt": "notification that the person is not a certified homemaker-home health aide or other health care professional whose practice is regulated",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2002/PL02/81_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "board"
+        ],
+        "excerpt": "guide to homemaker-home health aides published by the New Jersey Board of Nursing",
+        "apiRecordId": null
+      }
+    ],
+    "lastVerified": "2026-12-26"
+  },
+  "sterile-processing": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
   }
 }

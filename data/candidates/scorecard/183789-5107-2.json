@@ -1,0 +1,34 @@
+{
+  "id": "183789-5107-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Health and Medical Administrative Services",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.07"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 18,
+  "provider": {
+    "name": "Berkeley College-Woodland Park",
+    "city": "Woodland Park",
+    "state": "NJ",
+    "zip": "07424",
+    "website": "https://berkeleycollege.edu/",
+    "ipedsUnitId": "183789"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183789-5107-2",
+    "retrievedAt": "2026-12-27"
+  }
+}

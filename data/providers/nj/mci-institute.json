@@ -1,0 +1,36 @@
+{
+  "slug": "mci-institute",
+  "name": "MCI Institute",
+  "type": "private_school",
+  "website": "https://www.mcinj.edu/",
+  "state": "NJ",
+  "county": "Monmouth",
+  "city": "Ocean",
+  "externalIds": {
+    "ipedsUnitId": "479965"
+  },
+  "sources": [
+    {
+      "url": "https://www.mcinj.edu/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "MCI Institute"
+    },
+    {
+      "url": "https://www.mcinj.edu/surgical-technology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "901 West Park Avenue, Suite 201 Ocean, NJ 07712"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

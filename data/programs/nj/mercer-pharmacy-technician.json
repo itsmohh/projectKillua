@@ -1,0 +1,109 @@
+{
+  "slug": "mercer-pharmacy-technician",
+  "status": "published",
+  "sponsored": false,
+  "title": "Pharmacy Technician",
+  "providerSlug": "mercer-county-community-college",
+  "category": "trade_school",
+  "trades": [
+    "pharmacy-technician"
+  ],
+  "summary": "A 400-hour evening pharmacy technician program that includes a work placement.",
+  "description": "You study pharmacy law, medicines, dosage math and inventory for 240 hours. Then you work in a real pharmacy for 160 hours. The program prepares you for the Pharmacy Technician Certification Exam.",
+  "location": {
+    "format": "in_person",
+    "city": "West Windsor",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Understand written and spoken English"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 3500,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$3,500 is for Pharmacy Technician I. The Pharmacy Technician II work placement is another $500.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/workforce/information.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.format"
+      ],
+      "excerpt": "noncredit courses are scheduled at the West Windsor Campus"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "This comprehensive 400-hour Pharmacy Technician Certification Preparation Program is broken up into didactic hours (240) and externship hours (160)."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.diplomaOrGedRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Pharmacy Technician I Requirements: H.S Diploma or equivalent A clear understanding of written and spoken English."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Cost: $3500 Class will be held on Tuesday and Thursday evenings from 1/19-8/12"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "will be completed in-person at designated facilities. Cost: $500"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Pharmacy Technician I"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

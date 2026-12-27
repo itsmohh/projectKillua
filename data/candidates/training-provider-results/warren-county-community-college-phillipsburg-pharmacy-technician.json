@@ -1,0 +1,34 @@
+{
+  "id": "warren-county-community-college-phillipsburg-pharmacy-technician",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Pharmacy Technician",
+  "trades": {
+    "pharmacy-technician": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0805"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Warren County Community College Phillipsburg",
+    "city": "Phillipsburg",
+    "state": "NJ",
+    "zip": "08865",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Warren County Community College Phillipsburg | Pharmacy Technician",
+    "retrievedAt": "2026-12-27"
+  }
+}

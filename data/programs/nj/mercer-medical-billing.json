@@ -1,0 +1,116 @@
+{
+  "slug": "mercer-medical-billing",
+  "status": "published",
+  "sponsored": false,
+  "title": "Medical Billing and Coding",
+  "providerSlug": "mercer-county-community-college",
+  "category": "trade_school",
+  "trades": [
+    "medical-billing"
+  ],
+  "summary": "A set of courses in medical office work, billing and coding, partly online.",
+  "description": "You start with a 60-hour introduction to medical terms and office work. Later courses cover office administration, electronic health records, billing and coding. They prepare you for national certification exams.",
+  "location": {
+    "format": "hybrid",
+    "city": "West Windsor",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 900,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$900 is for the first course. The two later parts cost $1,600 each.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/workforce/information.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "noncredit courses are scheduled at the West Windsor Campus"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The topics for this 60-hour class include Medical Terminology"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Introduction to Medical Administration in Billing and Coding Requirements: High School diploma or equivalent."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format",
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Mondays in person, Wednesdays online Offered 2/8-4/14 Cost: $900"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Offered Spring Cost: $1600"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Offered Fall Cost: $1,600"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Medical Billing and Coding"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ace-healthcare-training-institute-inc-union-pcs-medical-coding-specialist",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Medical Coding Specialist",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0713"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "43-3021"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Ace Healthcare Training Institute Inc. Union PCS",
+    "city": "Union",
+    "state": "NJ",
+    "zip": "07083",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Ace Healthcare Training Institute Inc. Union PCS | Medical Coding Specialist",
+    "retrievedAt": "2026-12-27"
+  }
+}

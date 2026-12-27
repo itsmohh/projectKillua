@@ -6,6 +6,9 @@
   "trades": {
     "medical-assistant": [
       "soc"
+    ],
+    "medical-billing": [
+      "soc"
     ]
   },
   "codes": {
@@ -33,6 +36,6 @@
     "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "sourceType": "dataset",
     "recordId": "Merit Training Institute LLC | (024-MAH)Medical Assistant & Patient Care Technician Hybrid",
-    "retrievedAt": "2026-12-26"
+    "retrievedAt": "2026-12-27"
   }
 }
