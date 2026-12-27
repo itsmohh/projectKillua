@@ -2,7 +2,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
-import { HomePage, nextDeadlines } from "./home-page";
+import { HomePage, nextDeadlines, topFields } from "./home-page";
 
 const TODAY = "2027-01-01";
 const [example] = await buildSearchIndex(repository);
@@ -18,6 +18,14 @@ describe("nextDeadlines", () => {
       program("today", TODAY),
     ];
     expect(nextDeadlines(programs, TODAY).map(({ program }) => program.slug)).toEqual(["today", "two", "later"]);
+  });
+});
+
+describe("topFields", () => {
+  it("puts the fields with the most programs first", () => {
+    const [a, b] = [{ key: "a", name: "A" }, { key: "b", name: "B" }];
+    const programs = [[a, b], [b], []].map((trades) => ({ ...example, trades }));
+    expect(topFields(programs)).toEqual([{ ...b, count: 2 }, { ...a, count: 1 }]);
   });
 });
 
@@ -42,6 +50,7 @@ describe("HomePage", () => {
     expect(html).toContain("May 2030");
     expect(html).toContain("ask for a bachelor&#x27;s degree");
     expect(html).toContain("free program<");
-    expect(html).toContain("January 7, 2027");
+    expect(html).toContain("Next deadlines");
+    expect(html).toContain('href="/programs/a"');
   });
 });

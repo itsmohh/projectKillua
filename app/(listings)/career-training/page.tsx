@@ -27,8 +27,19 @@ export default async function TradesPage() {
       <p className="mt-2 text-lg">
         Compare the pay, education, license rules and training for each field in New Jersey.
       </p>
+      <nav aria-label="Career areas" className="mt-6 flex flex-wrap gap-2">
+        {Object.entries(FIELD_GROUPS).map(([group, title]) => (
+          <a
+            key={group}
+            href={`#${group}`}
+            className="inline-flex min-h-11 items-center rounded-control border border-edge px-3.5 text-sm font-medium transition-colors hover:bg-sunken"
+          >
+            {title}
+          </a>
+        ))}
+      </nav>
       {Object.entries(FIELD_GROUPS).map(([group, title]) => (
-        <Section key={group} title={title}>
+        <Section key={group} id={group} title={title}>
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {fields
               .filter(([, field]) => field.group === group)
@@ -37,24 +48,30 @@ export default async function TradesPage() {
                 const pay = job?.annualMedian ?? null;
                 const count = programs.filter((p) => p.trades.some((t) => t.key === key)).length;
                 return (
-                  <Card as="li" tappable key={key}>
-                    <h3 className="text-lg font-semibold">
+                  <Card as="li" tappable key={key} className="flex flex-col sm:p-6">
+                    <h3 className="text-xl font-medium">
                       <Link href={`/career-training/${key}`} className={cardLinkClass}>
                         {field.name}
                       </Link>
                     </h3>
                     <p className="mt-1 text-muted">{field.work}</p>
-                    <ul className="mt-3 space-y-1 text-sm">
-                      <li>
-                        Median pay: {pay === null ? NOT_CONFIRMED : `${formatUsd(pay)} a year`}
-                      </li>
-                      <li>
-                        Typical education: {job ? describeEntry(job.entry).label : NOT_CONFIRMED}
-                      </li>
-                      <li>
-                        {count} {count === 1 ? "program" : "programs"} listed
-                      </li>
-                    </ul>
+                    <p className="mt-2 text-sm font-medium text-primary">
+                      {count} {count === 1 ? "program" : "programs"}
+                    </p>
+                    <dl className="mt-auto grid grid-cols-2 gap-4 pt-6 text-sm">
+                      <div>
+                        <dt className="text-muted">Median pay</dt>
+                        <dd className="mt-0.5 font-medium">
+                          {pay === null ? NOT_CONFIRMED : `${formatUsd(pay)} a year`}
+                        </dd>
+                      </div>
+                      <div>
+                        <dt className="text-muted">Typical education</dt>
+                        <dd className="mt-0.5 font-medium">
+                          {job ? describeEntry(job.entry).label : NOT_CONFIRMED}
+                        </dd>
+                      </div>
+                    </dl>
                   </Card>
                 );
               })}

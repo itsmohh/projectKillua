@@ -40,4 +40,12 @@ describe("AidGuide", () => {
   it("leaves out facts we couldn't confirm", async () => {
     expect(await render("2026-12-27", { amount: null })).not.toContain("Amount</dt>");
   });
+
+  it("links to every part of the page", async () => {
+    const html = await render("2026-12-27");
+    const links = [...html.matchAll(/href="#([\w-]+)"/g)].map(([, id]) => id);
+    const sections = [...html.matchAll(/<section id="([\w-]+)"/g)].map(([, id]) => id);
+    expect(links.length).toBeGreaterThan(0);
+    expect(links).toEqual(sections);
+  });
 });

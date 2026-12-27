@@ -73,10 +73,11 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 
 - Write site copy in a plain, professional tone at about an 8th-grade reading level: short sentences and no jargon, but not chatty or childish. Explain terms like "apprenticeship" the first time they appear.
 - **Look:** calm and professional. White pages, thin borders, one font and one accent color (green). No bright color blocks, tilted shapes or decorative icons. Change colors, corners and the font only in `app/globals.css` and `app/layout.tsx`.
+- **Career field pages show programs first.** Pay, license rules and ways to start go on the field's "Learn more" page.
 - Mobile-first. Most users will be on phones.
 - Accessible: WCAG 2.1 AA contrast, real labels on form fields, keyboard navigable, alt text on images.
 - Every listing page shows **Last verified [date]** and links to the program's official website. Pages don't show our `sources` (owner's decision), but every fact still needs them in the data.
-- **Pay always comes with the education it takes.** Wherever we show pay for a job, show the typical entry-level education next to it, from the BLS education and training table, with BLS as the source. If a short course alone usually isn't enough for a job at that median pay, say so plainly on the field page. That's the case when BLS says the job usually takes college, related work experience, or more than a year of training or an apprenticeship. `lib/entry-education.ts` decides this, so don't write it by hand.
+- **Pay always comes with the education it takes.** Wherever we show pay for a job, show the typical entry-level education next to it, from the BLS education and training table, with BLS as the source. If a short course alone usually isn't enough for a job at that median pay, say so plainly on the field's "Learn more" page. That's the case when BLS says the job usually takes college, related work experience, or more than a year of training or an apprenticeship. `lib/entry-education.ts` decides this, so don't write it by hand.
 - When a fact isn't confirmed, say so and send people to the program's website. Don't leave it out silently on a program page. The owner approved three exceptions: ages when the grades are known, the diploma question on pre-college programs, and financial aid on programs that are free or pay you.
 - Present college and trade paths with equal respect. Don't imply one is better.
 

@@ -2,18 +2,16 @@ import Link from "next/link";
 import type { License, Occupation, Trades } from "@/lib/data/reference";
 import { SHORT_COURSE_WARNING, describeEntry } from "@/lib/entry-education";
 import { CATEGORIES, NOT_CONFIRMED, formatUsd } from "@/lib/format";
-import { NO_FILTERS, exploreUrl, type ProgramSummary } from "@/lib/search";
+import type { ProgramSummary } from "@/lib/search";
 import { describeVerified } from "@/lib/verified";
 import { WAGE_SOURCE_PAGE } from "@/lib/wages";
-import { ProgramCard } from "./program-card";
 import { VerifiedBadge } from "./verified-badge";
 import { Card } from "@/components/ui/card";
 import { FactGrid, type Fact } from "@/components/ui/fact-grid";
 import { PageTitle, Section } from "@/components/ui/section";
 import { linkClass } from "@/components/ui/styles";
 
-const SHOWN_PROGRAMS = 5;
-
+/** Pay, license rules and ways to start: a field's "Learn more" page. */
 export function TradeDetails({
   tradeKey,
   trade,
@@ -34,54 +32,32 @@ export function TradeDetails({
   today: string;
 }) {
   return (
-    <article>
+    <article data-wide>
       <p className="mb-3">
-        <Link href="/career-training" className={`${linkClass} inline-block py-1`}>
-          All career training
+        <Link href={`/career-training/${tradeKey}`} className={`${linkClass} inline-block py-1`}>
+          {trade.name} programs
         </Link>
       </p>
       <PageTitle>{trade.name}</PageTitle>
-      <p className="mt-2 text-lg">{trade.work}</p>
+      <p className="mt-3 max-w-3xl text-lg">{trade.work}</p>
 
-      <Section title="Pay in New Jersey">
-        <Pay wages={wages} year={wageYear} educationSource={educationSource} />
-      </Section>
-
-      {license.rule !== null && (
-        <Section title="License requirements">
-          <LicenseRules license={license} today={today} />
+      <div className="grid gap-x-16 lg:grid-cols-2">
+        <Section title="Pay in New Jersey">
+          <Pay wages={wages} year={wageYear} educationSource={educationSource} />
         </Section>
-      )}
 
-      <Section title="Ways to start">
-        <WaysToStart programs={programs} />
-      </Section>
+        <div>
+          {license.rule !== null && (
+            <Section title="License requirements">
+              <LicenseRules license={license} today={today} />
+            </Section>
+          )}
 
-      <Section title="Programs">
-        {programs.length === 0 ? (
-          <p>No programs are listed for this field yet.</p>
-        ) : (
-          <>
-            <ul className="space-y-4">
-              {programs.slice(0, SHOWN_PROGRAMS).map((program) => (
-                <li key={program.slug}>
-                  <ProgramCard program={program} heading="h3" />
-                </li>
-              ))}
-            </ul>
-            {programs.length > SHOWN_PROGRAMS && (
-              <p className="mt-4">
-                <Link
-                  href={exploreUrl({ ...NO_FILTERS, trade: tradeKey })}
-                  className={`${linkClass} inline-block py-2`}
-                >
-                  See all {programs.length} programs
-                </Link>
-              </p>
-            )}
-          </>
-        )}
-      </Section>
+          <Section title="Ways to start">
+            <WaysToStart programs={programs} />
+          </Section>
+        </div>
+      </div>
 
       <p className="mt-12">
         Found an error?{" "}
@@ -112,7 +88,7 @@ function Pay({
   ];
   return (
     <>
-      <p className="text-4xl font-semibold tracking-[-0.03em]">
+      <p className="text-5xl font-medium tracking-[-0.03em]">
         {annualMedian === null ? NOT_CONFIRMED : `${formatUsd(annualMedian)} a year`}
       </p>
       {annualMedian !== null && (
@@ -205,7 +181,7 @@ function WaysToStart({ programs }: { programs: ProgramSummary[] }) {
     <dl className="space-y-3">
       {kinds.map(([kind, { label, meaning }]) => (
         <div key={kind} className="sm:flex sm:gap-4">
-          <dt className="font-semibold sm:w-48 sm:shrink-0">{label}</dt>
+          <dt className="font-semibold sm:w-40 sm:shrink-0">{label}</dt>
           <dd>{meaning}</dd>
         </div>
       ))}

@@ -106,18 +106,6 @@ export function formatThousands(amount: number) {
   }).format(amount);
 }
 
-/** "2027-01-07" becomes "Jan" and "7", for date badges. */
-export function formatDayMonth(date: string) {
-  const [month, day] = new Intl.DateTimeFormat("en-US", {
-    month: "short",
-    day: "numeric",
-    timeZone: "UTC",
-  })
-    .format(new Date(date))
-    .split(" ");
-  return { month, day };
-}
-
 /** "2027-05-15" becomes "May 15, 2027". */
 export function formatDate(date: string) {
   return new Intl.DateTimeFormat("en-US", {

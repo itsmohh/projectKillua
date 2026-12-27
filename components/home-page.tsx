@@ -2,14 +2,13 @@ import { ArrowRight, BadgeCheck, CircleHelp, Search, ShieldCheck, type LucideIco
 import Form from "next/form";
 import Link from "next/link";
 import { Card, cardLinkClass } from "@/components/ui/card";
-import { Chip } from "@/components/ui/chip";
 import { Section } from "@/components/ui/section";
-import { linkClass } from "@/components/ui/styles";
+import { buttonClass, linkClass } from "@/components/ui/styles";
+import { ProgramCard } from "@/components/program-card";
 import type { EntryNeeds } from "@/lib/data/reference";
 import { describeEntry } from "@/lib/entry-education";
-import { formatDate, formatDayMonth, formatThousands } from "@/lib/format";
+import { formatThousands } from "@/lib/format";
 import {
-  AGES,
   NO_FILTERS,
   exploreUrl,
   nextDeadline,
@@ -17,7 +16,8 @@ import {
   type ProgramSummary,
 } from "@/lib/search";
 
-const SHOWN_DEADLINES = 5;
+const SHOWN_DEADLINES = 6;
+const SHOWN_FIELDS = 8;
 
 /** A trade's pay, for the featured panel. */
 export type TradePay = { href: string; job: string; annualMedian: number; year: number; entry: EntryNeeds };
@@ -35,15 +35,11 @@ export function HomePage({
     // data-wide gives this page more room. See app/(listings)/layout.tsx.
     <div data-wide>
       <Hero />
-      <div className="mt-12 grid gap-12 lg:grid-cols-[1fr_24rem]">
-        <section aria-labelledby="paths" className="flex flex-col">
-          <h2 id="paths" className="mb-4 text-xl leading-tight font-semibold sm:text-2xl">
-            Browse by path
-          </h2>
-          <Paths programs={programs} />
-        </section>
-        <Deadlines programs={programs} today={today} />
-      </div>
+      <Section title="Browse by path">
+        <Paths programs={programs} />
+      </Section>
+      <Deadlines programs={programs} today={today} />
+      <Fields programs={programs} />
       {pay && <Pay pay={pay} />}
       <Trust />
     </div>
@@ -55,15 +51,12 @@ function Hero() {
   return (
     <div
       data-hero
-      className="relative left-1/2 -mt-8 w-screen -translate-x-1/2 px-4 pt-12 pb-14 sm:-mt-10 sm:pt-20 sm:pb-24"
+      className="relative left-1/2 -mt-10 w-screen -translate-x-1/2 px-4 pt-16 pb-20 sm:-mt-14 sm:pt-28 sm:pb-32"
     >
       <div className="mx-auto max-w-3xl sm:text-center">
         <h1 className="text-[2.75rem] leading-[1.02] font-semibold tracking-[-0.045em] sm:text-7xl">
           Find your next step after high school
         </h1>
-        <p className="mt-5 text-lg text-muted sm:text-xl">
-          Career training and pre-college programs in New Jersey, for ages 14 to 21.
-        </p>
 
         <Form action="/explore" role="search" className="mt-8 sm:mt-10">
           <div className="flex items-center gap-2 rounded-card bg-white p-2 text-ink has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-primary">
@@ -82,19 +75,6 @@ function Hero() {
               Search
             </button>
           </div>
-          <fieldset className="mt-6">
-            <legend className="font-medium sm:mx-auto">Your age</legend>
-            <div className="mt-2 grid grid-cols-5 gap-2 sm:flex sm:justify-center">
-              <Chip type="radio" name="age" value="" defaultChecked className="max-sm:col-span-2">
-                Any age
-              </Chip>
-              {AGES.map((age) => (
-                <Chip key={age} type="radio" name="age" value={age}>
-                  {age}
-                </Chip>
-              ))}
-            </div>
-          </fieldset>
         </Form>
       </div>
     </div>
@@ -114,18 +94,18 @@ function Paths({ programs }: { programs: ProgramSummary[] }) {
     ["Paying for it", "Grants, paid training and other ways to cover the cost.", "See your options", "/paying-for-it", true],
   ];
   return (
-    <ul className="grid flex-1 gap-4 sm:grid-cols-2">
+    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {paths
         .filter(([, , , , shown]) => shown)
         .map(([title, text, link, href]) => (
-          <Card as="li" tappable key={title} className="flex flex-col">
-            <h3 className="text-lg font-semibold">
+          <Card as="li" tappable key={title} className="flex flex-col sm:p-6">
+            <h3 className="text-xl font-medium">
               <Link href={href} className={cardLinkClass}>
                 {title}
               </Link>
             </h3>
             <p className="mt-1 text-muted">{text}</p>
-            <p className="mt-auto flex items-center justify-between gap-2 pt-5 font-medium text-primary">
+            <p className="mt-auto flex items-center justify-between gap-2 pt-8 font-medium text-primary">
               {link}
               <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
             </p>
@@ -138,10 +118,10 @@ function Paths({ programs }: { programs: ProgramSummary[] }) {
 function Pay({ pay }: { pay: TradePay }) {
   return (
     <Section title="Know the pay before you start">
-      <div className="grid gap-6 rounded-card border border-line bg-sunken p-6 md:grid-cols-[auto_1fr] md:items-center md:gap-12 md:p-8">
+      <div className="grid gap-6 rounded-card border border-line bg-sunken p-6 md:grid-cols-[auto_1fr] md:items-center md:gap-16 md:p-12">
         <div>
           <p className="font-medium">{pay.job}</p>
-          <p className="text-5xl leading-tight font-semibold tracking-[-0.03em] sm:text-6xl">
+          <p className="text-5xl leading-tight font-medium tracking-[-0.03em] sm:text-7xl">
             {formatThousands(pay.annualMedian)}
           </p>
           <p className="text-muted">median pay in New Jersey</p>
@@ -154,7 +134,7 @@ function Pay({ pay }: { pay: TradePay }) {
           </p>
           <p className="flex flex-wrap gap-x-6">
             <Link href={pay.href} className={`${linkClass} inline-block py-2`}>
-              See this field
+              Learn more about this field
             </Link>
             <Link href="/career-training" className={`${linkClass} inline-block py-2`}>
               Compare all fields
@@ -170,46 +150,60 @@ function Deadlines({ programs, today }: { programs: ProgramSummary[]; today: str
   const deadlines = nextDeadlines(programs, today);
   if (deadlines.length === 0) return null;
   return (
-    <section aria-labelledby="deadlines" className="self-start rounded-card border border-line">
-      <h2 id="deadlines" className="border-b border-line px-5 py-4 text-lg font-semibold">
-        Next deadlines
-      </h2>
-      <ul className="divide-y divide-line">
-        {deadlines.map(({ program, date }) => {
-          const { month, day } = formatDayMonth(date);
-          return (
-            <li key={program.slug}>
-              <Link
-                href={`/programs/${program.slug}`}
-                className="flex items-center gap-4 px-5 py-3.5 transition-colors hover:bg-sunken"
-              >
-                <time dateTime={date} className="w-10 shrink-0 text-center">
-                  <span className="sr-only">{formatDate(date)}</span>
-                  <span aria-hidden="true" className="block text-xs font-medium text-muted uppercase">
-                    {month}
-                  </span>
-                  <span aria-hidden="true" className="block text-xl leading-tight font-semibold">
-                    {day}
-                  </span>
-                </time>
-                <span className="min-w-0">
-                  <span className="block leading-snug font-medium">{program.title}</span>
-                  <span className="block text-sm text-muted">
-                    {[program.provider, program.price].filter(Boolean).join(" · ")}
-                  </span>
-                </span>
-              </Link>
-            </li>
-          );
-        })}
+    <Section title="Next deadlines">
+      <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {deadlines.map(({ program }) => (
+          <li key={program.slug}>
+            <ProgramCard program={program} heading="h3" />
+          </li>
+        ))}
       </ul>
-      <p className="border-t border-line px-5 py-2">
-        <Link href="/explore" className={`${linkClass} inline-block py-2`}>
-          See all {programs.length} programs
-        </Link>
-      </p>
-    </section>
+      <SeeAll href="/explore">See all {programs.length} programs</SeeAll>
+    </Section>
   );
+}
+
+/** The career fields with the most programs. */
+function Fields({ programs }: { programs: ProgramSummary[] }) {
+  const fields = topFields(programs);
+  if (fields.length === 0) return null;
+  return (
+    <Section title="Popular career fields">
+      <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+        {fields.map(({ key, name, count }) => (
+          <Card as="li" tappable key={key}>
+            <Link href={`/career-training/${key}`} className={`${cardLinkClass} leading-snug font-medium`}>
+              {name}
+            </Link>
+            <p className="mt-1 text-sm text-muted">
+              {count} {count === 1 ? "program" : "programs"}
+            </p>
+          </Card>
+        ))}
+      </ul>
+      <SeeAll href="/career-training">See all career fields</SeeAll>
+    </Section>
+  );
+}
+
+function SeeAll({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <p className="pt-3">
+      <Link href={href} className={buttonClass("secondary")}>
+        {children}
+      </Link>
+    </p>
+  );
+}
+
+export function topFields(programs: ProgramSummary[]) {
+  const fields = new Map<string, { key: string; name: string; count: number }>();
+  for (const { key, name } of programs.flatMap(({ trades }) => trades)) {
+    fields.set(key, { key, name, count: (fields.get(key)?.count ?? 0) + 1 });
+  }
+  return [...fields.values()]
+    .toSorted((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+    .slice(0, SHOWN_FIELDS);
 }
 
 /** Programs with the soonest exact deadlines that haven't passed. Programs that

@@ -19,6 +19,7 @@ import {
 import type { ProgramSummary } from "@/lib/search";
 import { describeVerified } from "@/lib/verified";
 import { ApplyLink } from "./apply-link";
+import { ProgramCard } from "./program-card";
 import { VerifiedBadge } from "./verified-badge";
 
 export function ProgramDetails({
@@ -46,162 +47,148 @@ export function ProgramDetails({
   return (
     // On wide screens the price and the apply button sit beside the facts, and
     // stay in view. Everywhere else they come right after the title.
-    <article
-      data-wide
-      className="lg:grid lg:grid-cols-[1fr_21rem] lg:grid-rows-[auto_1fr] lg:gap-x-16"
-    >
-      <header>
-        {category && <p className="mb-1 text-muted">{CATEGORIES[category].label}</p>}
-        <PageTitle>{program.title}</PageTitle>
-        {provider && (
-          <p className="mt-2 text-lg">
-            {provider.website ? (
-              <a href={provider.website} className={linkClass}>
-                {provider.name}
-              </a>
-            ) : (
-              provider.name
-            )}
-          </p>
-        )}
-      </header>
-
-      <Card className="mt-6 lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0 lg:self-start lg:p-6">
-        <p className="text-2xl font-semibold">
-          {formatPrice(cost) ?? "Cost not confirmed"}
-          {priceNote && "."}
-        </p>
-        {priceNote && <p className="mt-1 font-semibold">{priceNote}</p>}
-        <p className="mt-1">{describeStatus(program)}</p>
-        {howToApply.url && (
-          <p className="mt-4">
-            {program.status === "closed" ? (
-              <a href={howToApply.url} className={linkClass}>
-                Visit the program&apos;s website
-              </a>
-            ) : (
-              <ApplyLink href={howToApply.url} slug={program.slug}>
-                {isOpen
-                  ? "Apply on the program's website"
-                  : "See how to apply on the program's website"}
-              </ApplyLink>
-            )}
-          </p>
-        )}
-        {program.lastVerified && (
-          <p className="mt-4">
-            <VerifiedBadge verified={describeVerified(program.lastVerified, today)} />
-          </p>
-        )}
-      </Card>
-
-      <div className="lg:col-start-1">
-        <KeyFacts program={program} />
-
-        <Section title="About">
-          <p>{program.description ?? program.summary}</p>
-          {program.credentialEarned !== null && (
-            <p>
-              <strong>Credential:</strong> {program.credentialEarned}
+    <article data-wide>
+      <div className="lg:grid lg:grid-cols-[1fr_23rem] lg:grid-rows-[auto_1fr] lg:gap-x-16">
+        <header>
+          {category && <p className="mb-1 text-muted">{CATEGORIES[category].label}</p>}
+          <PageTitle>{program.title}</PageTitle>
+          {provider && (
+            <p className="mt-2 text-lg">
+              {provider.website ? (
+                <a href={provider.website} className={linkClass}>
+                  {provider.name}
+                </a>
+              ) : (
+                provider.name
+              )}
             </p>
           )}
-          {program.outcomes !== null && (
-            <p>
-              <strong>Results:</strong> {program.outcomes}
+        </header>
+
+        <Card className="mt-6 lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0 lg:self-start lg:p-6">
+          <p className="text-3xl font-medium">
+            {formatPrice(cost) ?? "Cost not confirmed"}
+            {priceNote && "."}
+          </p>
+          {priceNote && <p className="mt-1 font-semibold">{priceNote}</p>}
+          <p className="mt-1">{describeStatus(program)}</p>
+          {howToApply.url && (
+            <p className="mt-4">
+              {program.status === "closed" ? (
+                <a href={howToApply.url} className={linkClass}>
+                  Visit the program&apos;s website
+                </a>
+              ) : (
+                <ApplyLink href={howToApply.url} slug={program.slug}>
+                  {isOpen
+                    ? "Apply on the program's website"
+                    : "See how to apply on the program's website"}
+                </ApplyLink>
+              )}
             </p>
           )}
-        </Section>
+          {program.lastVerified && (
+            <p className="mt-4">
+              <VerifiedBadge verified={describeVerified(program.lastVerified, today)} />
+            </p>
+          )}
+        </Card>
 
-        {offerings.length > 1 && (
-          <Section title="Dates">
-            <ul className="space-y-6">
-              {byStatus(offerings).map((offering) => (
-                <li key={offering.id}>
-                  <h3 className="mb-2 text-lg font-semibold">
-                    {offering.term} · {formatStatus(offering.status)}
-                  </h3>
-                  <FactGrid facts={offeringFacts(offering)} />
-                </li>
-              ))}
-            </ul>
-          </Section>
-        )}
+        <div className="lg:col-start-1">
+          <KeyFacts program={program} />
 
-        {hasCostSection && (
-          <Section title="Cost and aid">
-            {cost.stipendOrWage !== null && (
+          <Section title="About">
+            <p>{program.description ?? program.summary}</p>
+            {program.credentialEarned !== null && (
               <p>
-                <strong>Pay:</strong> {cost.stipendOrWage}
+                <strong>Credential:</strong> {program.credentialEarned}
               </p>
             )}
-            {cost.costNotes !== null && <p>{cost.costNotes}</p>}
-            {cost.financialAid !== null && (
-              <Bullets
-                items={
-                  cost.financialAid.length > 0 ? cost.financialAid : ["No financial aid offered"]
-                }
-              />
-            )}
-            {hasPrice && (
+            {program.outcomes !== null && (
               <p>
-                <Link href="/paying-for-it" className={`${linkClass} inline-block py-1`}>
-                  See ways to pay for training or college
-                </Link>
+                <strong>Results:</strong> {program.outcomes}
               </p>
             )}
           </Section>
-        )}
 
-        {requirements.length > 0 && (
-          <Section title="Requirements">
-            <Bullets items={requirements} />
-          </Section>
-        )}
+          {offerings.length > 1 && (
+            <Section title="Dates">
+              <ul className="space-y-6">
+                {byStatus(offerings).map((offering) => (
+                  <li key={offering.id}>
+                    <h3 className="mb-2 text-lg font-semibold">
+                      {offering.term} · {formatStatus(offering.status)}
+                    </h3>
+                    <FactGrid facts={offeringFacts(offering)} />
+                  </li>
+                ))}
+              </ul>
+            </Section>
+          )}
 
-        {howToApply.steps !== null && howToApply.steps.length > 0 && (
-          <Section title="How to apply">
-            <ol className="list-decimal space-y-1 pl-5">
-              {howToApply.steps.map((step) => (
-                <li key={step}>{step}</li>
-              ))}
-            </ol>
-          </Section>
-        )}
+          {hasCostSection && (
+            <Section title="Cost and aid">
+              {cost.stipendOrWage !== null && (
+                <p>
+                  <strong>Pay:</strong> {cost.stipendOrWage}
+                </p>
+              )}
+              {cost.costNotes !== null && <p>{cost.costNotes}</p>}
+              {cost.financialAid !== null && (
+                <Bullets
+                  items={
+                    cost.financialAid.length > 0 ? cost.financialAid : ["No financial aid offered"]
+                  }
+                />
+              )}
+              {hasPrice && (
+                <p>
+                  <Link href="/paying-for-it" className={`${linkClass} inline-block py-1`}>
+                    See ways to pay for training or college
+                  </Link>
+                </p>
+              )}
+            </Section>
+          )}
 
-        <NotConfirmed program={program} website={howToApply.url ?? provider?.website ?? null} />
+          {requirements.length > 0 && (
+            <Section title="Requirements">
+              <Bullets items={requirements} />
+            </Section>
+          )}
 
-        {similar.length > 0 && (
-          <Section title="Similar programs">
-            <ul className="divide-y divide-line rounded-card border border-line px-5">
-              {similar.map(({ slug, title, provider, price, priceNote }) => (
-                <li key={slug} className="relative flex items-center justify-between gap-4 py-4">
-                  <div>
-                    <Link
-                      href={`/programs/${slug}`}
-                      className="font-semibold underline-offset-4 after:absolute after:inset-0 hover:underline"
-                    >
-                      {title}
-                    </Link>
-                    {provider && <p className="text-sm text-muted">{provider}</p>}
-                  </div>
-                  {price && (
-                    <p className="max-w-[45%] shrink-0 text-right text-sm font-medium">
-                      {priceNote ? `${price}. ${priceNote}` : price}
-                    </p>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </Section>
-        )}
+          {howToApply.steps !== null && howToApply.steps.length > 0 && (
+            <Section title="How to apply">
+              <ol className="list-decimal space-y-1 pl-5">
+                {howToApply.steps.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+            </Section>
+          )}
 
-        <p className="mt-12">
-          Found an error?{" "}
-          <Link href={`/report?program=${program.slug}`} className={linkClass}>
-            Report a mistake
-          </Link>
-        </p>
+          <NotConfirmed program={program} website={howToApply.url ?? provider?.website ?? null} />
+
+          <p className="mt-12">
+            Found an error?{" "}
+            <Link href={`/report?program=${program.slug}`} className={linkClass}>
+              Report a mistake
+            </Link>
+          </p>
+        </div>
       </div>
+
+      {similar.length > 0 && (
+        <Section title="Similar programs">
+          <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {similar.map((program) => (
+              <li key={program.slug}>
+                <ProgramCard program={program} heading="h3" />
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
     </article>
   );
 }
