@@ -70,8 +70,8 @@ function Form({
       <div ref={thanks} tabIndex={-1} className="mt-6 rounded-lg bg-zinc-100 p-4 dark:bg-zinc-900">
         <h2 className="text-xl font-semibold">Thank you!</h2>
         <p className="mt-2">
-          We got your report. We can&apos;t write back, because we don&apos;t ask
-          who you are.
+          We got your report, and we&apos;ll check it. You&apos;re helping other
+          people get the right facts.
         </p>
         <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2">
           {state.program ? (
