@@ -1,0 +1,34 @@
+{
+  "id": "monmouth-county-vocational-school-adult-post-secondary-evening-education-certified-nurse-aide-cna",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Nurse Aide CNA",
+  "trades": {
+    "cna": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Monmouth County Vocational School Adult Post Secondary Evening Education",
+    "city": "Neptune",
+    "state": "NJ",
+    "zip": "07753",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Monmouth County Vocational School Adult Post Secondary Evening Education | Certified Nurse Aide CNA",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "atlantic-cape-community-college-cmch-certified-clinical-medical-assistant-hy",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Clinical Medical Assistant Hy",
+  "trades": {
+    "medical-assistant": [
+      "soc"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0710"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9092"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Atlantic Cape Community College CMCH",
+    "city": "Cape May Court House",
+    "state": "NJ",
+    "zip": "08210",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Atlantic Cape Community College CMCH | Certified Clinical Medical Assistant Hy",
+    "retrievedAt": "2026-12-26"
+  }
+}

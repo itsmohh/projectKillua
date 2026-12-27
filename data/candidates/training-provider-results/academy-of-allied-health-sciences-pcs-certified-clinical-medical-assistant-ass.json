@@ -1,0 +1,37 @@
+{
+  "id": "academy-of-allied-health-sciences-pcs-certified-clinical-medical-assistant-ass",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Clinical Medical Assistant Ass",
+  "trades": {
+    "medical-assistant": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0801"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9092"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Academy of Allied Health Sciences PCS",
+    "city": "Newark",
+    "state": "NJ",
+    "zip": "07102",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Academy of Allied Health Sciences PCS | Certified Clinical Medical Assistant Ass",
+    "retrievedAt": "2026-12-26"
+  }
+}

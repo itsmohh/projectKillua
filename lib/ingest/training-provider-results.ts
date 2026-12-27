@@ -70,7 +70,16 @@ export function findTradePrograms(
     // The file has no ID for each program, so build one from what identifies it.
     const id = slugify(`${provider} ${title}`);
 
-    if (candidates.has(id)) throw new Error(`Two rows are both "${id}"`);
+    // Some programs are in the file twice, with different codes.
+    const twin = candidates.get(id);
+    if (twin) {
+      for (const [key, by] of Object.entries(matching)) {
+        twin.trades[key] = [...new Set([...(twin.trades[key] ?? []), ...by])];
+      }
+      twin.codes.cip = [...new Set([...twin.codes.cip, ...(cip ? [cip] : [])])];
+      twin.codes.soc = [...new Set([...twin.codes.soc, ...soc])];
+      continue;
+    }
 
     candidates.set(id, {
       id,

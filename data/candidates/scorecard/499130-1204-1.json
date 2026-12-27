@@ -1,0 +1,34 @@
+{
+  "id": "499130-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 102,
+  "provider": {
+    "name": "Innovate Salon Academy",
+    "city": "Brick Township",
+    "state": "NJ",
+    "zip": "08723-3413",
+    "website": "https://www.innovatesalonacademy.com/",
+    "ipedsUnitId": "499130"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "499130-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

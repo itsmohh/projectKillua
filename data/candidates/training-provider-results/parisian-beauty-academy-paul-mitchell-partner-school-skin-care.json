@@ -1,0 +1,37 @@
+{
+  "id": "parisian-beauty-academy-paul-mitchell-partner-school-skin-care",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Skin Care",
+  "trades": {
+    "cosmetology": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "12.0499"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "39-5094"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Parisian Beauty Academy Paul Mitchell Partner School",
+    "city": "Hackensack",
+    "state": "NJ",
+    "zip": "07601",
+    "website": null,
+    "ipedsUnitId": "186016"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Parisian Beauty Academy Paul Mitchell Partner School | Skin Care",
+    "retrievedAt": "2026-12-26"
+  }
+}

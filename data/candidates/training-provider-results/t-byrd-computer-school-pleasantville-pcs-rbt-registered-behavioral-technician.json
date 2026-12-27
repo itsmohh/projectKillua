@@ -1,0 +1,34 @@
+{
+  "id": "t-byrd-computer-school-pleasantville-pcs-rbt-registered-behavioral-technician",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "RBT Registered Behavioral Technician",
+  "trades": {
+    "cna": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "T Byrd Computer School Pleasantville PCS",
+    "city": "Pleasantville",
+    "state": "NJ",
+    "zip": "08232",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "T Byrd Computer School Pleasantville PCS | RBT Registered Behavioral Technician",
+    "retrievedAt": "2026-12-26"
+  }
+}

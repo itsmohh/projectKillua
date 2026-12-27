@@ -1,0 +1,34 @@
+{
+  "id": "hudson-county-community-college-center-for-business-and-industry-fast-track-patient-care-technician-prog",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Fast Track Patient Care Technician Prog",
+  "trades": {
+    "cna": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Hudson County Community College Center for Business and Industry",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07306",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Hudson County Community College Center for Business and Industry | Fast Track Patient Care Technician Prog",
+    "retrievedAt": "2026-12-26"
+  }
+}

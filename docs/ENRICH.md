@@ -18,7 +18,7 @@ Then run `npm run health` and `npm run changes`. The second one shows which file
 
 Run `npm run leads`. A lead is worth listing if **all** of these are true:
 
-- It teaches one of the trades in `data/reference/trades.json`, or it's a pre-college program. Software or office training for a trade isn't a trade program.
+- It teaches one of the trades in `data/reference/trades.json` that isn't `onHold` (only the owner takes a field off hold), or it's a pre-college program. Software or office training for a trade isn't a trade program.
 - A person aged 14–21 can join. Skip it if it requires age 21 or older, or years of work experience.
 - It's in New Jersey.
 - It's still offered. Low or zero `recentAwards` can mean it isn't.

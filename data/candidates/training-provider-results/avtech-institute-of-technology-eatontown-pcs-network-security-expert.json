@@ -1,0 +1,34 @@
+{
+  "id": "avtech-institute-of-technology-eatontown-pcs-network-security-expert",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Network Security Expert",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1003"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Avtech Institute of Technology Eatontown PCS",
+    "city": "Eatontown",
+    "state": "NJ",
+    "zip": "07724",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Avtech Institute of Technology Eatontown PCS | Network Security Expert",
+    "retrievedAt": "2026-12-26"
+  }
+}

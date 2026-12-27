@@ -2,6 +2,7 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { writeCandidates } from "../../lib/data/candidates";
 import { todayInNewJersey } from "../../lib/data/dates";
 import { readTrades } from "../../lib/data/reference";
+import { AWARDS_URL, readAwards } from "../../lib/ingest/ipeds";
 import { run, USER_AGENT } from "../../lib/ingest/run";
 import {
   fetchSchools,
@@ -24,7 +25,17 @@ run("College Scorecard ingest", async () => {
     return response.json();
   });
 
-  const found = findTradePrograms(schools, readTrades(), todayInNewJersey());
+  const response = await fetch(AWARDS_URL, {
+    headers: { "User-Agent": USER_AGENT },
+    signal: AbortSignal.timeout(300_000),
+  });
+  if (!response.ok) throw new Error(`${AWARDS_URL} answered HTTP ${response.status}`);
+  const awards = readAwards(
+    new Uint8Array(await response.arrayBuffer()),
+    new Set(schools.map(({ id }) => String(id))),
+  );
+
+  const found = findTradePrograms(schools, readTrades(), awards, todayInNewJersey());
   console.log(`Found ${found.length} programs in ${schools.length} schools.`);
   console.log(writeCandidates("scorecard", found));
 });

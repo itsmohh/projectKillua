@@ -1,0 +1,34 @@
+{
+  "id": "ocean-county-college-continuing-professional-education-certified-clinical-medical-assistant-cer",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Clinical Medical Assistant Cer",
+  "trades": {
+    "medical-assistant": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0801"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Ocean County College Continuing Professional Education",
+    "city": "Toms River",
+    "state": "NJ",
+    "zip": "08754",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Ocean County College Continuing Professional Education | Certified Clinical Medical Assistant Cer",
+    "retrievedAt": "2026-12-26"
+  }
+}

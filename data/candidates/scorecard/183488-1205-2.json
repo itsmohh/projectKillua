@@ -1,0 +1,34 @@
+{
+  "id": "183488-1205-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Culinary Arts and Related Services",
+  "trades": {
+    "culinary": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.05"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Eastwick College-Hackensack",
+    "city": "Hackensack",
+    "state": "NJ",
+    "zip": "07601",
+    "website": "https://www.eastwickcollege.edu/",
+    "ipedsUnitId": "183488"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183488-1205-2",
+    "retrievedAt": "2026-12-26"
+  }
+}

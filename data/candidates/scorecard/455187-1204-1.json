@@ -1,0 +1,34 @@
+{
+  "id": "455187-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 304,
+  "provider": {
+    "name": "Total Image Beauty Academy",
+    "city": "Union City",
+    "state": "NJ",
+    "zip": "07087",
+    "website": "https://www.tiba.edu/",
+    "ipedsUnitId": "455187"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "455187-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

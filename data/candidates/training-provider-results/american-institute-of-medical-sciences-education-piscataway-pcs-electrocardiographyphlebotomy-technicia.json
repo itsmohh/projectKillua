@@ -1,0 +1,36 @@
+{
+  "id": "american-institute-of-medical-sciences-education-piscataway-pcs-electrocardiographyphlebotomy-technicia",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "ElectrocardiographyPhlebotomy Technicia",
+  "trades": {
+    "phlebotomy": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.1009"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "29-2012"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "American Institute of Medical Sciences Education Piscataway PCS",
+    "city": "Piscataway",
+    "state": "NJ",
+    "zip": "08854",
+    "website": null,
+    "ipedsUnitId": "455202"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "American Institute of Medical Sciences Education Piscataway PCS | ElectrocardiographyPhlebotomy Technicia",
+    "retrievedAt": "2026-12-26"
+  }
+}

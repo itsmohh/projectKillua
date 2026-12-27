@@ -1,0 +1,34 @@
+{
+  "id": "414063-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 89,
+  "provider": {
+    "name": "Artistic Academy of Hair Design",
+    "city": "Morris Plains",
+    "state": "NJ",
+    "zip": "07950",
+    "website": "https://www.artisticacademy.com/",
+    "ipedsUnitId": "414063"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "414063-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

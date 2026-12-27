@@ -1,0 +1,34 @@
+{
+  "id": "183859-1205-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Culinary Arts and Related Services",
+  "trades": {
+    "culinary": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.05"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 13,
+  "provider": {
+    "name": "Brookdale Community College",
+    "city": "Lincroft",
+    "state": "NJ",
+    "zip": "07738-1597",
+    "website": "https://www.brookdalecc.edu/",
+    "ipedsUnitId": "183859"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183859-1205-2",
+    "retrievedAt": "2026-12-26"
+  }
+}

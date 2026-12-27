@@ -1,0 +1,34 @@
+{
+  "id": "goodwill-industries-of-southern-new-jersey-and-philadelphia-comptia-certification-training-itf-a",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "CompTIA Certification Training ITF A",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1003"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Goodwill Industries of Southern New Jersey and Philadelphia",
+    "city": "Maple Shade",
+    "state": "NJ",
+    "zip": "08052",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Goodwill Industries of Southern New Jersey and Philadelphia | CompTIA Certification Training ITF A",
+    "retrievedAt": "2026-12-26"
+  }
+}

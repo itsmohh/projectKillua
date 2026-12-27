@@ -1,0 +1,34 @@
+{
+  "id": "lascomp-institute-of-it-information-systems-security-specialist-isss",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Information Systems Security Specialist (ISSS)",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1003"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "LASCOMP INSTITUTE OF IT",
+    "city": "Montvale",
+    "state": "NJ",
+    "zip": "07645",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "LASCOMP INSTITUTE OF IT | Information Systems Security Specialist (ISSS)",
+    "retrievedAt": "2026-12-26"
+  }
+}

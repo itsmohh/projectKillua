@@ -1,0 +1,34 @@
+{
+  "id": "184056-5139-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Practical Nursing, Vocational Nursing and Nursing Assistants",
+  "trades": {
+    "cna": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.39"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 167,
+  "provider": {
+    "name": "Lincoln Technical Institute-Iselin",
+    "city": "Iselin",
+    "state": "NJ",
+    "zip": "08830",
+    "website": "https://www.lincolntech.edu/campus/edison-nj",
+    "ipedsUnitId": "184056"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184056-5139-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "passaic-county-community-college-emergency-medical-technician-emt",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Emergency Medical Technician EMT",
+  "trades": {
+    "emt": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0904"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Passaic County Community College",
+    "city": "Paterson",
+    "state": "NJ",
+    "zip": "07505",
+    "website": null,
+    "ipedsUnitId": "186034"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Passaic County Community College | Emergency Medical Technician EMT",
+    "retrievedAt": "2026-12-26"
+  }
+}

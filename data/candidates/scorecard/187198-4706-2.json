@@ -1,0 +1,34 @@
+{
+  "id": "187198-4706-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Vehicle Maintenance and Repair Technologies/Technicians",
+  "trades": {
+    "automotive": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "47.06"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 7,
+  "provider": {
+    "name": "UCNJ Union College of Union County New Jersey",
+    "city": "Cranford",
+    "state": "NJ",
+    "zip": "07016-1528",
+    "website": "https://www.ucc.edu/",
+    "ipedsUnitId": "187198"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "187198-4706-2",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "avtech-institute-of-technology-south-plainfield-pcs-pclan-help-support-specialist",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "PCLAN Help Support Specialist",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.0901"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Avtech Institute of Technology South Plainfield PCS",
+    "city": "South Plainfield",
+    "state": "NJ",
+    "zip": "07080",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Avtech Institute of Technology South Plainfield PCS | PCLAN Help Support Specialist",
+    "retrievedAt": "2026-12-26"
+  }
+}

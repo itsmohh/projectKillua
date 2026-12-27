@@ -18,6 +18,11 @@ export const cipCode = z.string().regex(/^\d{2}\.\d{4}$/, "Use a code like 46.03
 
 const tradeSchema = z.strictObject({
   name: text,
+  /**
+   * True while we only collect leads for it. It has no page, its leads are left
+   * out of the updater's list, and no program may use it yet.
+   */
+  onHold: z.boolean(),
   /** What people in this trade do, in our words. From the BLS job description. */
   work: text,
   /** Job codes and their official titles. The first is the main job. */
@@ -153,6 +158,12 @@ export function staleReference(licenses: Licenses, aid: Aid[], today: string): s
 }
 
 export type Trades = z.infer<typeof tradesSchema>["trades"];
+
+/** The trades we list programs for. */
+export function openTrades(trades: Trades): Trades {
+  return Object.fromEntries(Object.entries(trades).filter(([, { onHold }]) => !onHold));
+}
+
 export type OccupationsFile = z.infer<typeof occupationsSchema>;
 export type Occupation = OccupationsFile["occupations"][number];
 
@@ -201,7 +212,7 @@ export function checkReference(referenceDir = REFERENCE_DIR): string[] {
   if (trades && licenses) {
     const fail = (message: string) => errors.push(`reference/licenses.json: ${message}`);
     for (const trade of Object.keys(trades)) {
-      if (!licenses[trade]) fail(`${trade} is missing`);
+      if (!licenses[trade] && !trades[trade].onHold) fail(`${trade} is missing`);
     }
     for (const [trade, license] of Object.entries(licenses)) {
       if (!trades[trade]) fail(`${trade} isn't in trades.json`);

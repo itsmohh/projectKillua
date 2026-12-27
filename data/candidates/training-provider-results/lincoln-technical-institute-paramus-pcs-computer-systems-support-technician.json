@@ -1,0 +1,34 @@
+{
+  "id": "lincoln-technical-institute-paramus-pcs-computer-systems-support-technician",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Computer Systems Support Technician",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1006"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Lincoln Technical Institute Paramus PCS",
+    "city": "Paramus",
+    "state": "NJ",
+    "zip": "07652",
+    "website": null,
+    "ipedsUnitId": "442073"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Lincoln Technical Institute Paramus PCS | Computer Systems Support Technician",
+    "retrievedAt": "2026-12-26"
+  }
+}

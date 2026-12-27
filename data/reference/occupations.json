@@ -83,6 +83,294 @@
         "OEUS340000000000051412113",
         "OEUS340000000000051412115"
       ]
+    },
+    {
+      "soc": "31-1131",
+      "title": "Nursing Assistants",
+      "employment": 32400,
+      "hourlyMedian": 22.52,
+      "annual10th": 38900,
+      "annualMedian": 46830,
+      "annual90th": 55140,
+      "seriesIds": [
+        "OEUS340000000000031113101",
+        "OEUS340000000000031113108",
+        "OEUS340000000000031113111",
+        "OEUS340000000000031113113",
+        "OEUS340000000000031113115"
+      ]
+    },
+    {
+      "soc": "31-9092",
+      "title": "Medical Assistants",
+      "employment": 20330,
+      "hourlyMedian": 22.7,
+      "annual10th": 37010,
+      "annualMedian": 47210,
+      "annual90th": 58070,
+      "seriesIds": [
+        "OEUS340000000000031909201",
+        "OEUS340000000000031909208",
+        "OEUS340000000000031909211",
+        "OEUS340000000000031909213",
+        "OEUS340000000000031909215"
+      ]
+    },
+    {
+      "soc": "31-9097",
+      "title": "Phlebotomists",
+      "employment": 5230,
+      "hourlyMedian": 23.39,
+      "annual10th": 39730,
+      "annualMedian": 48650,
+      "annual90th": 58520,
+      "seriesIds": [
+        "OEUS340000000000031909701",
+        "OEUS340000000000031909708",
+        "OEUS340000000000031909711",
+        "OEUS340000000000031909713",
+        "OEUS340000000000031909715"
+      ]
+    },
+    {
+      "soc": "29-2042",
+      "title": "Emergency Medical Technicians",
+      "employment": 6120,
+      "hourlyMedian": 25.78,
+      "annual10th": 45550,
+      "annualMedian": 53610,
+      "annual90th": 64740,
+      "seriesIds": [
+        "OEUS340000000000029204201",
+        "OEUS340000000000029204208",
+        "OEUS340000000000029204211",
+        "OEUS340000000000029204213",
+        "OEUS340000000000029204215"
+      ]
+    },
+    {
+      "soc": "49-3023",
+      "title": "Automotive Service Technicians and Mechanics",
+      "employment": 17640,
+      "hourlyMedian": 27.22,
+      "annual10th": 33500,
+      "annualMedian": 56610,
+      "annual90th": 91210,
+      "seriesIds": [
+        "OEUS340000000000049302301",
+        "OEUS340000000000049302308",
+        "OEUS340000000000049302311",
+        "OEUS340000000000049302313",
+        "OEUS340000000000049302315"
+      ]
+    },
+    {
+      "soc": "49-3021",
+      "title": "Automotive Body and Related Repairers",
+      "employment": 3720,
+      "hourlyMedian": 30,
+      "annual10th": 45760,
+      "annualMedian": 62400,
+      "annual90th": 83210,
+      "seriesIds": [
+        "OEUS340000000000049302101",
+        "OEUS340000000000049302108",
+        "OEUS340000000000049302111",
+        "OEUS340000000000049302113",
+        "OEUS340000000000049302115"
+      ]
+    },
+    {
+      "soc": "49-3031",
+      "title": "Bus and Truck Mechanics and Diesel Engine Specialists",
+      "employment": 8160,
+      "hourlyMedian": 34.78,
+      "annual10th": 49140,
+      "annualMedian": 72340,
+      "annual90th": 94150,
+      "seriesIds": [
+        "OEUS340000000000049303101",
+        "OEUS340000000000049303108",
+        "OEUS340000000000049303111",
+        "OEUS340000000000049303113",
+        "OEUS340000000000049303115"
+      ]
+    },
+    {
+      "soc": "35-2014",
+      "title": "Cooks, Restaurant",
+      "employment": 28800,
+      "hourlyMedian": 18.49,
+      "annual10th": 32220,
+      "annualMedian": 38460,
+      "annual90th": 50010,
+      "seriesIds": [
+        "OEUS340000000000035201401",
+        "OEUS340000000000035201408",
+        "OEUS340000000000035201411",
+        "OEUS340000000000035201413",
+        "OEUS340000000000035201415"
+      ]
+    },
+    {
+      "soc": "35-1011",
+      "title": "Chefs and Head Cooks",
+      "employment": 9100,
+      "hourlyMedian": 35.71,
+      "annual10th": 49200,
+      "annualMedian": 74280,
+      "annual90th": 100100,
+      "seriesIds": [
+        "OEUS340000000000035101101",
+        "OEUS340000000000035101108",
+        "OEUS340000000000035101111",
+        "OEUS340000000000035101113",
+        "OEUS340000000000035101115"
+      ]
+    },
+    {
+      "soc": "51-3011",
+      "title": "Bakers",
+      "employment": 8110,
+      "hourlyMedian": 17.77,
+      "annual10th": 32220,
+      "annualMedian": 36960,
+      "annual90th": 55280,
+      "seriesIds": [
+        "OEUS340000000000051301101",
+        "OEUS340000000000051301108",
+        "OEUS340000000000051301111",
+        "OEUS340000000000051301113",
+        "OEUS340000000000051301115"
+      ]
+    },
+    {
+      "soc": "39-5012",
+      "title": "Hairdressers, Hairstylists, and Cosmetologists",
+      "employment": 15500,
+      "hourlyMedian": 17.38,
+      "annual10th": 32220,
+      "annualMedian": 36150,
+      "annual90th": 92090,
+      "seriesIds": [
+        "OEUS340000000000039501201",
+        "OEUS340000000000039501208",
+        "OEUS340000000000039501211",
+        "OEUS340000000000039501213",
+        "OEUS340000000000039501215"
+      ]
+    },
+    {
+      "soc": "39-5011",
+      "title": "Barbers",
+      "employment": null,
+      "hourlyMedian": 26.37,
+      "annual10th": 32220,
+      "annualMedian": 54850,
+      "annual90th": 88440,
+      "seriesIds": [
+        "OEUS340000000000039501101",
+        "OEUS340000000000039501108",
+        "OEUS340000000000039501111",
+        "OEUS340000000000039501113",
+        "OEUS340000000000039501115"
+      ]
+    },
+    {
+      "soc": "39-5092",
+      "title": "Manicurists and Pedicurists",
+      "employment": 11520,
+      "hourlyMedian": 17.49,
+      "annual10th": 32220,
+      "annualMedian": 36370,
+      "annual90th": 39390,
+      "seriesIds": [
+        "OEUS340000000000039509201",
+        "OEUS340000000000039509208",
+        "OEUS340000000000039509211",
+        "OEUS340000000000039509213",
+        "OEUS340000000000039509215"
+      ]
+    },
+    {
+      "soc": "39-5094",
+      "title": "Skincare Specialists",
+      "employment": 2660,
+      "hourlyMedian": 22.06,
+      "annual10th": 35180,
+      "annualMedian": 45870,
+      "annual90th": 80980,
+      "seriesIds": [
+        "OEUS340000000000039509401",
+        "OEUS340000000000039509408",
+        "OEUS340000000000039509411",
+        "OEUS340000000000039509413",
+        "OEUS340000000000039509415"
+      ]
+    },
+    {
+      "soc": "15-1232",
+      "title": "Computer User Support Specialists",
+      "employment": 18200,
+      "hourlyMedian": 31,
+      "annual10th": 41830,
+      "annualMedian": 64470,
+      "annual90th": 105380,
+      "seriesIds": [
+        "OEUS340000000000015123201",
+        "OEUS340000000000015123208",
+        "OEUS340000000000015123211",
+        "OEUS340000000000015123213",
+        "OEUS340000000000015123215"
+      ]
+    },
+    {
+      "soc": "15-1231",
+      "title": "Computer Network Support Specialists",
+      "employment": 3370,
+      "hourlyMedian": 42.04,
+      "annual10th": 50830,
+      "annualMedian": 87440,
+      "annual90th": 136260,
+      "seriesIds": [
+        "OEUS340000000000015123101",
+        "OEUS340000000000015123108",
+        "OEUS340000000000015123111",
+        "OEUS340000000000015123113",
+        "OEUS340000000000015123115"
+      ]
+    },
+    {
+      "soc": "15-1244",
+      "title": "Network and Computer Systems Administrators",
+      "employment": 9280,
+      "hourlyMedian": 55.97,
+      "annual10th": 73990,
+      "annualMedian": 116420,
+      "annual90th": 166690,
+      "seriesIds": [
+        "OEUS340000000000015124401",
+        "OEUS340000000000015124408",
+        "OEUS340000000000015124411",
+        "OEUS340000000000015124413",
+        "OEUS340000000000015124415"
+      ]
+    },
+    {
+      "soc": "15-1212",
+      "title": "Information Security Analysts",
+      "employment": 4860,
+      "hourlyMedian": 64.82,
+      "annual10th": 86860,
+      "annualMedian": 134820,
+      "annual90th": 204220,
+      "seriesIds": [
+        "OEUS340000000000015121201",
+        "OEUS340000000000015121208",
+        "OEUS340000000000015121211",
+        "OEUS340000000000015121213",
+        "OEUS340000000000015121215"
+      ]
     }
   ]
 }

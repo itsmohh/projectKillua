@@ -51,7 +51,7 @@ data/
   candidates/<source>/<id>.json             # raw normalized records from ingest, not published
   candidates/decisions.json                 # leads a person ruled out, or checked for duplicates
   reference/occupations.json                # SOC codes, titles, NJ wages (from BLS)
-  reference/trades.json                     # our trade taxonomy mapped to SOC and CIP codes
+  reference/trades.json                     # our trade taxonomy mapped to SOC and CIP codes. `onHold` fields only collect leads
   reference/licenses.json                   # NJ license rules for each trade, with sources
   reference/aid.json                        # ways to pay for training or college, with sources
   state/source-state.json                   # per-URL hash, etag, last-modified, last-checked

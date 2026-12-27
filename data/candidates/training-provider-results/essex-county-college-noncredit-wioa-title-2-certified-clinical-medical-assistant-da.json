@@ -1,0 +1,37 @@
+{
+  "id": "essex-county-college-noncredit-wioa-title-2-certified-clinical-medical-assistant-da",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Clinical Medical Assistant Da",
+  "trades": {
+    "medical-assistant": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0801"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9092"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Essex County College NonCredit WIOA Title 2",
+    "city": "Newark",
+    "state": "NJ",
+    "zip": "07102",
+    "website": null,
+    "ipedsUnitId": "184481"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Essex County College NonCredit WIOA Title 2 | Certified Clinical Medical Assistant Da",
+    "retrievedAt": "2026-12-26"
+  }
+}

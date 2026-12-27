@@ -1,6 +1,7 @@
 import { z } from "zod";
 import type { Candidate } from "../data/candidates";
 import type { Trades } from "../data/reference";
+import { awardsKey, type Awards } from "./ipeds";
 
 /** Schools and their programs, from the US Department of Education. */
 export const SCORECARD_API =
@@ -12,6 +13,17 @@ const PER_PAGE = 100;
  * industrial technology in general, so it would mostly find unrelated programs.
  */
 const TOO_BROAD = ["15.06"];
+
+/**
+ * These four digits mix our programs with very different ones: nursing
+ * assistants with practical nurses, EMTs with radiology, cars with aircraft. So
+ * the school also has to report an award in one of our exact codes.
+ */
+const MIXED = ["11.10", "12.05", "47.06", "51.08", "51.09", "51.10", "51.39"];
+
+/** Fields where a degree is a different path: paramedic or computer science. */
+const CERTIFICATES_ONLY = ["emt", "it"];
+const CERTIFICATE = 1;
 
 export function schoolsUrl(page: number) {
   const params = new URLSearchParams({
@@ -73,18 +85,26 @@ export async function fetchSchools(
 export function findTradePrograms(
   schools: School[],
   trades: Trades,
+  awards: Awards,
   retrievedAt: string,
 ): Candidate[] {
   return schools.flatMap((school) =>
     (school["latest.programs.cip_4_digit"] ?? []).flatMap((program) => {
       const family = `${program.code.slice(0, 2)}.${program.code.slice(2)}`;
       if (TOO_BROAD.includes(family)) return [];
-      const matching = Object.keys(trades).filter((key) =>
-        Object.keys(trades[key].cip).some((cip) => cip.startsWith(family)),
+      const { level } = program.credential;
+      const awarded = awards.get(awardsKey(String(school.id), level)) ?? [];
+      const matching = Object.keys(trades).filter(
+        (key) =>
+          (level === CERTIFICATE || !CERTIFICATES_ONLY.includes(key)) &&
+          Object.keys(trades[key].cip).some(
+            (cip) =>
+              cip.startsWith(family) && (!MIXED.includes(family) || awarded.includes(cip)),
+          ),
       );
       if (matching.length === 0) return [];
 
-      const recordId = `${school.id}-${program.code}-${program.credential.level}`;
+      const recordId = `${school.id}-${program.code}-${level}`;
       return {
         id: recordId,
         source: "scorecard" as const,

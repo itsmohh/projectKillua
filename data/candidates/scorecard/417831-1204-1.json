@@ -1,0 +1,34 @@
+{
+  "id": "417831-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 33,
+  "provider": {
+    "name": "Union County Vocational Technical School",
+    "city": "Scotch Plains",
+    "state": "NJ",
+    "zip": "07076",
+    "website": "https://aps.ucvts.org/",
+    "ipedsUnitId": "417831"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "417831-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "493628-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 180,
+  "provider": {
+    "name": "Pro Beauty Academy",
+    "city": "Edison",
+    "state": "NJ",
+    "zip": "08820-2843",
+    "website": "https://www.probeautyacademy.com/",
+    "ipedsUnitId": "493628"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "493628-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

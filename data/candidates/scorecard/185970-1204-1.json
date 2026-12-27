@@ -1,0 +1,34 @@
+{
+  "id": "185970-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 73,
+  "provider": {
+    "name": "P B Cosmetology Education Center",
+    "city": "Gloucester",
+    "state": "NJ",
+    "zip": "08030",
+    "website": "https://pbbeautyschool.com/",
+    "ipedsUnitId": "185970"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185970-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

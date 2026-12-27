@@ -1,0 +1,34 @@
+{
+  "id": "avtech-institute-of-technology-south-plainfield-pcs-network-security-expert",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Network Security Expert",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1003"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Avtech Institute of Technology South Plainfield PCS",
+    "city": "South Plainfield",
+    "state": "NJ",
+    "zip": "07080",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Avtech Institute of Technology South Plainfield PCS | Network Security Expert",
+    "retrievedAt": "2026-12-26"
+  }
+}

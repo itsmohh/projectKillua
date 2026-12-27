@@ -2,7 +2,7 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:f
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { REFERENCE_DIR, checkReference, readAid, readLicenses, readTrades, staleReference } from "./reference";
+import { REFERENCE_DIR, checkReference, openTrades, readAid, readLicenses, readTrades, staleReference } from "./reference";
 
 let dir: string;
 beforeEach(() => {
@@ -19,9 +19,9 @@ function edit(name: string, change: (json: any) => void) {
 }
 
 describe("reference data", () => {
-  it("is valid and covers the five trades in the plan", () => {
+  it("is valid, and only the five trades in the plan are open", () => {
     expect(checkReference()).toEqual([]);
-    expect(Object.keys(readTrades()).sort()).toEqual([
+    expect(Object.keys(openTrades(readTrades())).sort()).toEqual([
       "carpentry", "electrical", "hvac", "plumbing", "welding",
     ]);
   });

@@ -2,6 +2,7 @@ import path from "node:path";
 import { todayInNewJersey } from "./dates";
 import { readDataFiles } from "./files";
 import {
+  openTrades,
   readAid,
   readLicenses,
   readOccupations,
@@ -67,7 +68,7 @@ export function createRepository(dataDir: string, today: string): Repository {
       return providers().find((provider) => provider.slug === slug) ?? null;
     },
     async getTrades() {
-      return readTrades();
+      return openTrades(readTrades());
     },
     async getOccupations() {
       return readOccupations();

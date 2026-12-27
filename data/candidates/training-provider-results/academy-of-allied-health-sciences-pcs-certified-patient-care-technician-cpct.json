@@ -1,0 +1,39 @@
+{
+  "id": "academy-of-allied-health-sciences-pcs-certified-patient-care-technician-cpct",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Patient Care Technician CPCT",
+  "trades": {
+    "cna": [
+      "cip"
+    ],
+    "medical-assistant": [
+      "soc"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9092"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Academy of Allied Health Sciences PCS",
+    "city": "Newark",
+    "state": "NJ",
+    "zip": "07102",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Academy of Allied Health Sciences PCS | Certified Patient Care Technician CPCT",
+    "retrievedAt": "2026-12-26"
+  }
+}

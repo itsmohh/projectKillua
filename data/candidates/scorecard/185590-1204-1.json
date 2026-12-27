@@ -1,0 +1,34 @@
+{
+  "id": "185590-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 1,
+  "provider": {
+    "name": "Montclair State University",
+    "city": "Montclair",
+    "state": "NJ",
+    "zip": "07043-1624",
+    "website": "https://www.montclair.edu/",
+    "ipedsUnitId": "185590"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185590-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

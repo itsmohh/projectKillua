@@ -1,0 +1,34 @@
+{
+  "id": "183655-1110-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Computer/Information Technology Administration and Management",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "11.10"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Atlantic Cape Community College",
+    "city": "Mays Landing",
+    "state": "NJ",
+    "zip": "08330-2699",
+    "website": "https://atlanticcape.edu/",
+    "ipedsUnitId": "183655"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183655-1110-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

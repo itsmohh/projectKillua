@@ -1,0 +1,34 @@
+{
+  "id": "branford-institute-elizabeth-pcs-certified-nurse-aide",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Nurse Aide",
+  "trades": {
+    "cna": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Branford Institute Elizabeth PCS",
+    "city": "Elizabeth",
+    "state": "NJ",
+    "zip": "07208",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Branford Institute Elizabeth PCS | Certified Nurse Aide",
+    "retrievedAt": "2026-12-26"
+  }
+}
