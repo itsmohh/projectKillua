@@ -45,6 +45,11 @@ run("Schedule", async () => {
   for (const { listing, reasons } of now) console.log(`  ${listing}\n    ${reasons.join("\n    ")}`);
   const later = result.queue.length - now.length;
   if (later > 0) console.log(`\n${later} more wait for the next run (the limit is ${MAX_DEEP_CHECKS}).`);
+  for (const entry of result.state.forced) {
+    if (!("aid" in entry)) continue;
+    console.log(`\nRe-check this aid too: npm run verify -- --reference ${entry.aid} --write`);
+    console.log(`    ${entry.reason}`);
+  }
   if (result.unreachable.length > 0) console.log("\nCouldn't reach these, so we'll try again next time:");
   for (const { url, reason } of result.unreachable) console.log(`  ${url}: ${reason}`);
 

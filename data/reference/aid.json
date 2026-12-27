@@ -1,0 +1,743 @@
+[
+  {
+    "id": "apprenticeship",
+    "name": "Registered apprenticeship",
+    "group": "earn",
+    "what": "You work a paid job while you train for a career. Your pay goes up as you learn.",
+    "who": null,
+    "amount": null,
+    "how": "Search for an opening on Apprenticeship.gov. Then apply to the employer or program that posted it.",
+    "deadlines": [],
+    "deadlinesUnderReview": false,
+    "url": "https://www.apprenticeship.gov/career-seekers",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/career-seekers",
+        "excerpt": "Earn as you learn with a guaranteed wage increase as you develop new skills",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "url"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/career-seekers",
+        "excerpt": "To become an apprentice, search for an opportunity using our Apprenticeship Job Finder and apply directly with the employer or the program sponsor",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "job-corps",
+    "name": "Job Corps",
+    "group": "free_training",
+    "what": "Job training where you can live on campus. You can also earn your high school diploma there.",
+    "who": "People ages 16 through 24 with a low income. There are also citizenship or residency rules and a background check. If you're under 18, a parent, guardian or other approved adult has to agree.",
+    "amount": "It's free. You also get housing, meals and a basic living allowance.",
+    "how": "Create a MyJobCorps account. An Admissions Representative will help you with the next steps.",
+    "deadlines": [],
+    "deadlinesUnderReview": false,
+    "url": "https://www.jobcorps.gov/",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.jobcorps.gov/",
+        "excerpt": "Job Corps is the nation’s largest free, residential career training and education program for low-income young adults ages 16 through 24.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "who",
+          "amount",
+          "url"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.jobcorps.gov/",
+        "excerpt": "meet citizenship, residency, or other approved status requirements",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.jobcorps.gov/faqs",
+        "excerpt": "You’ll be required to complete a background check",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://edison.jobcorps.gov/faqs",
+        "excerpt": "If you are under 18 years old, a parent or guardian (or other approved delegate) will need to provide consent",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.jobcorps.gov/faqs",
+        "excerpt": "Job Corps can also help you earn your high school diploma or the equivalent and a driver’s license",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.jobcorps.gov/faqs",
+        "excerpt": "housing, food, health and dental care, a biweekly basic living allowance",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "amount"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.jobcorps.gov/faqs",
+        "excerpt": "The first step to enroll in Job Corps is to create a MyJobCorps account.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.jobcorps.gov/faqs",
+        "excerpt": "connects you with an Admissions Representative",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "wioa-youth",
+    "name": "New Jersey youth job services",
+    "group": "free_training",
+    "what": "Tutoring, job training and other help to get you ready for work or more school. It's part of a federal law called WIOA.",
+    "who": "Ages 14 to 24, if something makes it harder for you to get a job. It focuses on people who aren't in school.",
+    "amount": null,
+    "how": "Go to your local One-Stop Career Center and ask about the WIOA youth program.",
+    "deadlines": [],
+    "deadlinesUnderReview": false,
+    "url": "https://www.nj.gov/labor/career-services/contact-us/one-stops",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/research-info/wioa/youth.shtml",
+        "excerpt": "provides services through local One-Stops Career Centers to youth, ages 14-24, who face barriers to employment, with an emphasis on serving out-of-schoolyouth",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "who",
+          "how"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/research-info/wioa/youth.shtml",
+        "excerpt": "Occupational skills training (program element 4)",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/research-info/wioa/youth.shtml",
+        "excerpt": "Tutoring, study skills, and dropout prevention (program element 1)",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/career-services/contact-us/one-stops",
+        "excerpt": "Find your local One-Stop Career Center by browsing the list below",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how",
+          "url"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "fafsa",
+    "name": "The FAFSA",
+    "group": "apply",
+    "what": "The free form most students fill out first. It's used for both federal and New Jersey aid.",
+    "who": "U.S. citizens and eligible noncitizens.",
+    "amount": null,
+    "how": "Fill it out online every year you want aid. Then make an account on NJFAMS, the state's aid website, to see your New Jersey aid.",
+    "deadlines": [
+      {
+        "label": "New Jersey aid, if you start in Spring 2027",
+        "date": "2027-02-15"
+      },
+      {
+        "label": "New Jersey aid, if you start in Fall 2027",
+        "date": "2027-09-15"
+      },
+      {
+        "label": "New Jersey aid for Fall 2027, if you already get a Tuition Aid Grant",
+        "date": "2027-04-15"
+      }
+    ],
+    "deadlinesUnderReview": true,
+    "url": "https://studentaid.gov/h/apply-for-aid/fafsa",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/financialaidhub.aspx",
+        "excerpt": "This one, free application is the way for U.S. citizens or eligible non-citizens to apply for both federal and state aid.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/financialaidhub.aspx",
+        "excerpt": "For most college-bound students, the first step for financial aid is to complete the Free Application for Federal Student Aid",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/FAFSA.aspx",
+        "excerpt": "is an online form that must be submitted annually by current and prospective college students",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/FAFSA.aspx",
+        "excerpt": "which is where you will be able to view your eligibility for any State aid",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/CCOGFAQ.aspx",
+        "excerpt": "The FAFSA can be completed at https://studentaid.gov/h/apply-for-aid/fafsa",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "url"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/FAFSA.aspx",
+        "excerpt": "Starting college in Spring 2027? Make sure to complete your 2026-2027 FAFSA by February 15, 2027 to be considered for State financial aid.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "deadlines"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/FAFSA.aspx",
+        "excerpt": "Going to college in Fall 2027? Complete your 2027-2028 FAFSA by April 15, 2027 if you are a TAG renewal student",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "deadlines"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/FAFSA.aspx",
+        "excerpt": "September 15, 2027 if you are any other student",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "deadlines"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/LoginOptions.aspx",
+        "excerpt": "NJFAMS is temporarily unavailable.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "deadlinesUnderReview"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/LoginOptions.aspx",
+        "excerpt": "HESAA will review financial aid deadlines affected by the outage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "deadlinesUnderReview"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "nj-alternative-application",
+    "name": "New Jersey Alternative Financial Aid Application",
+    "group": "apply",
+    "what": "The state aid form for New Jersey Dreamers who can't use the FAFSA. It isn't used for federal aid.",
+    "who": "People who live in New Jersey and can't use the FAFSA. You need at least 3 years at a New Jersey high school, and a diploma or the equivalent from New Jersey. You also sign a statement that you've applied to legalize your immigration status, or will as soon as you can.",
+    "amount": null,
+    "how": "Create a login on NJFAMS, the state's aid website, and apply there. A Social Security number is optional if you don't have one.",
+    "deadlines": [],
+    "deadlinesUnderReview": false,
+    "url": "https://www.hesaa.org/Pages/NJAlternativeApplication.aspx",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/NJAlternativeApplication.aspx",
+        "excerpt": "Complete this application if you live in New Jersey, are not eligible for the FAFSA, and meet all of the following criteria",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "who",
+          "url"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/NJAlternativeApplication.aspx",
+        "excerpt": "The data collected is not used for federal financial aid purposes.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/NJAlternativeApplication.aspx",
+        "excerpt": "Attended a New Jersey high school for at least three (3) years",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/NJAlternativeApplication.aspx",
+        "excerpt": "Graduated from a New Jersey high school or received the equivalent of a high school diploma in New Jersey",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/NJAlternativeApplication.aspx",
+        "excerpt": "you have filed an application to legalize your immigration status or will file an application as soon as you are eligible to do so",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/NJAlternativeApplication.aspx",
+        "excerpt": "Create a login for the NJ Financial Aid Management System (NJFAMS)",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/NJAlternativeApplication.aspx",
+        "excerpt": "do not have a Social Security number or ITIN, that information is optional",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "pell",
+    "name": "Federal Pell Grant",
+    "group": "grants",
+    "what": "Federal grant money for college.",
+    "who": "U.S. citizens and eligible noncitizens. It depends on things like your family's taxes, how many people are in your family, and where you live.",
+    "amount": "From $740 to $7,395 for the 2026–27 school year.",
+    "how": "Fill out the FAFSA.",
+    "deadlines": [],
+    "deadlinesUnderReview": false,
+    "url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2026-01-30/2026-27-federal-pell-grant-maximum-and-minimum-award-amounts",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2026-01-30/2026-27-federal-pell-grant-maximum-and-minimum-award-amounts",
+        "excerpt": "This letter contains the 2026–27 Award Year Federal Pell Grant Program maximum and minimum award amounts.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "amount",
+          "url"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2026-01-30/2026-27-federal-pell-grant-maximum-and-minimum-award-amounts",
+        "excerpt": "the maximum Pell Grant award remains fixed at $7,395",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "amount"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2026-01-30/2026-27-federal-pell-grant-maximum-and-minimum-award-amounts",
+        "excerpt": "the Pell Grant minimum award amount for 2026–27 is $740",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "amount"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2026-01-30/2026-27-federal-pell-grant-maximum-and-minimum-award-amounts",
+        "excerpt": "are determined based on tax filing requirements, family size and composition",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2026-01-30/2026-27-federal-pell-grant-maximum-and-minimum-award-amounts",
+        "excerpt": "federal poverty guidelines, and state of residence",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/financialaidhub.aspx",
+        "excerpt": "This one, free application is the way for U.S. citizens or eligible non-citizens to apply for both federal and state aid.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who",
+          "how"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "workforce-pell",
+    "name": "Workforce Pell",
+    "group": "grants",
+    "what": "New in July 2026: Pell Grant money for short job training, about 8 to 15 weeks long.",
+    "who": "U.S. citizens and eligible noncitizens with a high school diploma or GED, or who qualify another way. It only works for training that's been approved.",
+    "amount": "It usually covers tuition and fees.",
+    "how": "Fill out the FAFSA. Before you sign up for training, ask the school if that exact program is approved for Workforce Pell.",
+    "deadlines": [],
+    "deadlinesUnderReview": false,
+    "url": "https://www.nj.gov/labor/research-info/ori/coei/workforcepell-faqs.shtml",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/research-info/ori/coei/workforcepell-faqs.shtml",
+        "excerpt": "Starting July 1, 2026, federal Pell Grants are expanding to cover short-term job training programs (8–15 weeks)",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "url"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/research-info/ori/coei/workforcepell-faqs.shtml",
+        "excerpt": "Are a U.S. citizen or eligible non-citizen",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/research-info/ori/coei/workforcepell-faqs.shtml",
+        "excerpt": "Have a high school diploma, GED, or qualify through an alternative pathway",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/research-info/ori/coei/workforcepell-faqs.shtml",
+        "excerpt": "Enroll in an approved Workforce Pell program",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who",
+          "how"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/research-info/ori/coei/workforcepell-faqs.shtml",
+        "excerpt": "Workforce Pell typically covers:",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "amount"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/research-info/ori/coei/workforcepell-faqs.shtml",
+        "excerpt": "Complete the FAFSA (Free Application for Federal Student Aid)",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "ccog",
+    "name": "Community College Opportunity Grant",
+    "group": "grants",
+    "what": "Free tuition at a New Jersey community college while you earn your first associate degree (a two-year degree).",
+    "who": "New Jersey residents with a family income (adjusted gross income) from $0 to $65,000. You need to take at least 6 credits a semester.",
+    "amount": "It pays the tuition and approved fees that your other grants and scholarships don't, for up to 18 credits a term. If you go to a college outside your county, you may have to pay extra.",
+    "how": "Fill out the FAFSA or the New Jersey Alternative Financial Aid Application by the state deadline.",
+    "deadlines": [],
+    "deadlinesUnderReview": false,
+    "url": "https://www.hesaa.org/Pages/ccog.aspx",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/ccog.aspx",
+        "excerpt": "eligible New Jersey residents can pursue their first associate degree tuition-free at a New Jersey community college",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "url"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/ccog.aspx",
+        "excerpt": "Be a New Jersey resident with an Adjusted Gross Income (AGI) between $0 - $65,000",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/ccog.aspx",
+        "excerpt": "Enroll in at least six (6) credits per semester",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/ccog.aspx",
+        "excerpt": "CCOG covers the cost of any remaining tuition (up to 18 credits per term) and approved education fees for eligible students",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "amount"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/ccog.aspx",
+        "excerpt": "any additional tuition and fees charged to out-of-county students will not be covered",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "amount"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/ccog.aspx",
+        "excerpt": "Complete the FAFSA or NJ Alternative Financial Aid Application each year by the applicable State deadline",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "tag",
+    "name": "Tuition Aid Grant (TAG)",
+    "group": "grants",
+    "what": "State grant money that pays part of your tuition at an approved New Jersey college.",
+    "who": "New Jersey students who need help paying. You (and your parent, if you're a dependent student) must have lived in New Jersey for the last 12 months. There's another way in if you went to a New Jersey high school for at least 3 years and graduated here.",
+    "amount": "It depends on the kind of college you go to.",
+    "how": "Fill out the FAFSA or the New Jersey Alternative Financial Aid Application by the state deadline.",
+    "deadlines": [],
+    "deadlinesUnderReview": false,
+    "url": "https://www.hesaa.org/Pages/TAG.aspx",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/TAG.aspx",
+        "excerpt": "offers need-based assistance to New Jersey students enrolled at approved New Jersey higher education institutions, covering a portion of tuition",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "who",
+          "url"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/TAG.aspx",
+        "excerpt": "parent must reside in New Jersey for a period of not less than 12 consecutive months",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/TAG.aspx",
+        "excerpt": "Attended a New Jersey high school for at least three years",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/TAG.aspx",
+        "excerpt": "TAG award amounts vary based on the type of institution at which students enroll",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "amount"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/CCOGFAQ.aspx",
+        "excerpt": "must complete and file the FAFSA or New Jersey Alternative Application according to agency deadlines",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "gsg",
+    "name": "Garden State Guarantee",
+    "group": "grants",
+    "what": "Free tuition and fees for your third and fourth years at a public four-year college in New Jersey.",
+    "who": "New Jersey residents with a family income (adjusted gross income) from $0 to $65,000. You need to be a full-time student, with at least 12 credits a semester, working on your first bachelor's degree.",
+    "amount": "It pays the tuition and fees that your other aid doesn't, for up to 4 semesters.",
+    "how": "Fill out the FAFSA or the New Jersey Alternative Financial Aid Application by the state deadline.",
+    "deadlines": [],
+    "deadlinesUnderReview": false,
+    "url": "https://www.hesaa.org/Pages/gsg.aspx",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/gsg.aspx",
+        "excerpt": "will pay a net price of $0 for tuition and fees during their third and fourth years of study",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "url"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/gsg.aspx",
+        "excerpt": "New Jersey residents who attend an in-state, public, four-year institution",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "what",
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/gsg.aspx",
+        "excerpt": "Only AGIs between $0-$65,000 are eligible.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/gsg.aspx",
+        "excerpt": "Students must be enrolled full time (at least 12 credits per semester) and must be working toward completing their first Bachelor’s degree.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "who"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/gsg.aspx",
+        "excerpt": "GSG covers the cost of tuition and fees that are not already covered by federal and state financial aid",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "amount"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/gsg.aspx",
+        "excerpt": "may receive GSG up to the overall cap of 4 semesters",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "amount"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/gsg.aspx",
+        "excerpt": "You will automatically be considered for the GSG when you complete the Free Application for Federal Student Aid (FAFSA)",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/gsg.aspx",
+        "excerpt": "You must file your application by established deadline dates.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "how"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  }
+]

@@ -194,6 +194,13 @@ describe("runSchedule", () => {
     expect(done.state.forced).toEqual([]);
   });
 
+  it("keeps aid re-checks until a person removes them", async () => {
+    const forced = [{ aid: "fafsa", reason: "Deadlines may change." }];
+    const result = await go([program()], { state: { ...empty(), forced } });
+    expect(result.state.forced).toEqual(forced);
+    expect(result.queue).toEqual([]);
+  });
+
   it("leaves drafts and archived programs alone", async () => {
     const result = await go([
       program("a", { status: "draft" }),

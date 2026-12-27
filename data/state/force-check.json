@@ -8,5 +8,9 @@
     "program": "governors-school-sciences",
     "checkBy": "2027-01-05",
     "reason": "Find the exact 2027 application deadline. The program's page only says mid-January. The state's notice for the 2026 program gave January 8, 2026."
+  },
+  {
+    "aid": "fafsa",
+    "reason": "The state's aid website (NJFAMS) is down, and the state may change its February 15, April 15 and September 15, 2027 deadlines. Read hesaa.org's deadline pages every run. Once the website is back, update the dates, set deadlinesUnderReview to false, remove its sources, and remove this entry."
   }
 ]

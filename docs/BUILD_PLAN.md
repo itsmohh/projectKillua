@@ -53,6 +53,7 @@ data/
   reference/occupations.json                # SOC codes, titles, NJ wages (from BLS)
   reference/trades.json                     # our trade taxonomy mapped to SOC and CIP codes
   reference/licenses.json                   # NJ license rules for each trade, with sources
+  reference/aid.json                        # ways to pay for training or college, with sources
   state/source-state.json                   # per-URL hash, etag, last-modified, last-checked
 ```
 
@@ -207,7 +208,7 @@ Each run (`npm run schedule`):
 
 **`apply_clicks`:** `program_slug, program_type, clicked_on` (a date in New Jersey, with no time). RLS on, `anon` can insert only, nothing about the visitor.
 
-**`error_reports`:** `id, created_at, program_slug (nullable), page_url (nullable), message (≤2000 chars), status (new | reviewed | fixed)`. RLS on, `anon` can insert only, no personal fields. In v1, the owner reads reports in the Supabase dashboard and can add a program slug to `data/state/force-check.json`. Each entry is `{ program, checkBy, reason }`. The scheduler treats a listed program as due for a deep check in time for its `checkBy` day, or on the next run if that's `null`, and removes the entry once it's done. (Letting the updater read reports directly would need privileged database access, so it waits until there's a secure server-side design the owner approves.)
+**`error_reports`:** `id, created_at, program_slug (nullable), page_url (nullable), message (≤2000 chars), status (new | reviewed | fixed)`. RLS on, `anon` can insert only, no personal fields. In v1, the owner reads reports in the Supabase dashboard and can add a program slug to `data/state/force-check.json`. Each entry is `{ program, checkBy, reason }`. The scheduler treats a listed program as due for a deep check in time for its `checkBy` day, or on the next run if that's `null`, and removes the entry once it's done. An entry can also be `{ aid, reason }`, for something in `reference/aid.json` that needs re-checking every run. That one stays until its reason is settled. (Letting the updater read reports directly would need privileged database access, so it waits until there's a secure server-side design the owner approves.)
 
 ---
 

@@ -30,6 +30,13 @@ const FACT_NAMES: [RegExp, string][] = [
   [/^rule$/, "License rules"],
   [/^(name|steps)$/, "Steps to a license"],
   [/^board$/, "State board"],
+  // The guide to paying
+  [/^what$/, "What it is"],
+  [/^who$/, "Who can get it"],
+  [/^amount$/, "What it pays"],
+  [/^how$/, "How to get it"],
+  [/^deadlines/, "Deadlines"],
+  [/^url$/, "Official page"],
 ];
 
 /** ["cost.type", "cost.tuitionUsd"] becomes ["Cost"]. */

@@ -1,9 +1,10 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
+import { formatDate } from "../format";
 import { daysBetween } from "./dates";
 import { FRESH_DAYS } from "./limits";
-import { sourceSchema } from "./schema";
+import { sourceSchema, type Source } from "./schema";
 
 /** Shared by real and example listings, so there's one copy. */
 export const REFERENCE_DIR = path.join(process.cwd(), "data", "reference");
@@ -91,16 +92,62 @@ export type Licenses = z.infer<typeof licensesSchema>;
 
 /** The facts we have about a license, as its sources must list in `supports`. */
 export function licenseFacts({ rule, name, steps, board }: License) {
-  return Object.entries({ rule, name, steps, board })
-    .filter(([, value]) => value !== null)
-    .map(([fact]) => fact);
+  return filled({ rule, name, steps, board });
 }
 
-/** License rules that nobody has checked for a while, as messages. */
-export function staleLicenses(licenses: Licenses, today: string): string[] {
-  return Object.entries(licenses).flatMap(([trade, { lastVerified }]) =>
+export const AID_GROUPS = ["earn", "free_training", "apply", "grants"] as const;
+
+/** A way to pay for training or college. Null means we couldn't confirm it. */
+const aidSchema = z.strictObject({
+  id: tradeKey,
+  name: text,
+  group: z.enum(AID_GROUPS),
+  what: text,
+  who: text.nullable(),
+  amount: text.nullable(),
+  how: text.nullable(),
+  /** The guide stops showing each one once it has passed. */
+  deadlines: z.array(z.strictObject({ label: text, date: z.iso.date() })),
+  /** True while the state says its deadlines may change. The guide then says so. */
+  deadlinesUnderReview: z.boolean(),
+  /** The official page about it. */
+  url: z.url({ protocol: /^https$/ }),
+  sources: z.array(sourceSchema).min(1),
+  lastVerified: z.iso.date(),
+});
+
+export type Aid = z.infer<typeof aidSchema>;
+
+export function aidFacts(aid: Aid) {
+  const { what, who, amount, how, deadlines, url } = aid;
+  const dates = deadlines.map(({ label, date }) => `${label}: ${formatDate(date)}`);
+  return filled({
+    what,
+    who,
+    amount,
+    how,
+    deadlines: dates.length > 0 ? dates : null,
+    deadlinesUnderReview: aid.deadlinesUnderReview || null,
+    url,
+  });
+}
+
+function filled(fields: Record<string, unknown>) {
+  return Object.fromEntries(Object.entries(fields).filter(([, value]) => value !== null));
+}
+
+/** License rules and aid that nobody has checked for a while, as messages. */
+export function staleReference(licenses: Licenses, aid: Aid[], today: string): string[] {
+  const records: [string, string | null][] = [
+    ...Object.entries(licenses).map(([trade, { lastVerified }]): [string, string | null] => [
+      `licenses.json: ${trade}`,
+      lastVerified,
+    ]),
+    ...aid.map(({ id, lastVerified }): [string, string] => [`aid.json: ${id}`, lastVerified]),
+  ];
+  return records.flatMap(([name, lastVerified]) =>
     lastVerified !== null && daysBetween(lastVerified, today) > FRESH_DAYS
-      ? [`reference/licenses.json: ${trade} was last verified on ${lastVerified}`]
+      ? [`reference/${name} was last verified on ${lastVerified}`]
       : [],
   );
 }
@@ -121,6 +168,10 @@ export function readLicenses(referenceDir = REFERENCE_DIR): Licenses {
   return licensesSchema.parse(readJson(referenceDir, "licenses.json"));
 }
 
+export function readAid(referenceDir = REFERENCE_DIR): Aid[] {
+  return z.array(aidSchema).parse(readJson(referenceDir, "aid.json"));
+}
+
 /** Problems with the reference files, as messages. */
 export function checkReference(referenceDir = REFERENCE_DIR): string[] {
   const errors: string[] = [];
@@ -139,6 +190,13 @@ export function checkReference(referenceDir = REFERENCE_DIR): string[] {
 
   const trades = check("trades.json", tradesSchema)?.trades;
   const occupations = check("occupations.json", occupationsSchema)?.occupations;
+  const aid = check("aid.json", z.array(aidSchema)) ?? [];
+  for (const item of aid) {
+    const fail = (message: string) => errors.push(`reference/aid.json: ${item.id}: ${message}`);
+    checkSupports(Object.keys(aidFacts(item)), item, fail);
+    if (aid.filter(({ id }) => id === item.id).length > 1) fail("used more than once");
+  }
+
   const licenses = check("licenses.json", licensesSchema);
   if (trades && licenses) {
     const fail = (message: string) => errors.push(`reference/licenses.json: ${message}`);
@@ -147,14 +205,8 @@ export function checkReference(referenceDir = REFERENCE_DIR): string[] {
     }
     for (const [trade, license] of Object.entries(licenses)) {
       if (!trades[trade]) fail(`${trade} isn't in trades.json`);
-      const facts = licenseFacts(license);
-      const supported = new Set(license.sources.flatMap(({ supports }) => supports));
-      for (const fact of facts) {
-        if (!supported.has(fact)) fail(`${trade}: ${fact} has no source`);
-      }
-      for (const fact of supported) {
-        if (!facts.includes(fact)) fail(`${trade}: a source supports "${fact}", which isn't filled in`);
-      }
+      const facts = Object.keys(licenseFacts(license));
+      checkSupports(facts, license, (message) => fail(`${trade}: ${message}`));
       if (facts.length > 0 && license.lastVerified === null) fail(`${trade}: lastVerified is missing`);
     }
   }
@@ -175,6 +227,21 @@ export function checkReference(referenceDir = REFERENCE_DIR): string[] {
     }
   }
   return errors;
+}
+
+/** Every fact needs a source, and every source must point at a real fact. */
+function checkSupports(
+  facts: string[],
+  { sources }: { sources: Source[] },
+  fail: (message: string) => void,
+) {
+  const supported = new Set(sources.flatMap(({ supports }) => supports));
+  for (const fact of facts) {
+    if (!supported.has(fact)) fail(`${fact} has no source`);
+  }
+  for (const fact of supported) {
+    if (!facts.includes(fact)) fail(`a source supports "${fact}", which isn't filled in`);
+  }
 }
 
 /** Every job code the trades use, with its title. */

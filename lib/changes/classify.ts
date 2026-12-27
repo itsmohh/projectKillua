@@ -15,7 +15,16 @@ export type FileChange = {
 const ROUTINE_FILES =
   /^data\/(state\/(pages|schedule)\.json|reference\/occupations\.json|candidates\/(training-provider-results|scorecard)\/[^/]+\.json)$/;
 
+/** Facts shown on the site. Only the days we checked them are routine. */
+const REFERENCE_FACTS = /^data\/reference\/(licenses|aid)\.json$/;
+
 type Json = Record<string, unknown>;
+
+/** A removed date still counts as a change. */
+const withoutDates = (json: string) =>
+  JSON.stringify(JSON.parse(json), (key, value) =>
+    ["lastVerified", "retrievedAt"].includes(key) && value !== null ? "date" : value,
+  );
 
 /**
  * Decides whether a change needs the owner. It's routine only if it's on the
@@ -35,6 +44,9 @@ export function classifyFile(
     kind: "review",
     changes: [{ what, before: was, after: now, sources: [] }],
   });
+  if (REFERENCE_FACTS.test(path) && before !== null && after !== null) {
+    if (withoutDates(before) === withoutDates(after)) return { path, kind: "routine", changes: [] };
+  }
   const kind = path.match(/^data\/(programs|providers)\//)?.[1];
   if (!kind) return review(after === null ? "File deleted" : "File changed");
   if (before === null) return review(kind === "programs" ? "New program" : "New provider");
