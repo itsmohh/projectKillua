@@ -31,6 +31,7 @@
     "type": "paid",
     "tuitionUsd": null,
     "perCreditUsd": 496,
+    "hasHigherPrices": true,
     "stipendOrWage": null,
     "financialAid": [
       "Payment plans"
@@ -166,7 +167,8 @@
       "sourceType": "webpage",
       "retrievedAt": "2026-12-26",
       "supports": [
-        "cost.costNotes"
+        "cost.costNotes",
+        "cost.hasHigherPrices"
       ],
       "excerpt": "SEBS (11) $567.00"
     },

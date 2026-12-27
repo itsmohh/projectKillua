@@ -5,10 +5,10 @@ import {
   formatCost,
   formatDate,
   formatDayMonth,
+  formatKeyFact,
   formatLocation,
   formatPrice,
   formatThousands,
-  formatTiming,
   formatUsd,
 } from "./format";
 
@@ -33,8 +33,10 @@ describe("formatting", () => {
     [{ type: "paid_to_learn", tuitionUsd: 0 }, "Get paid to learn"],
     [{ type: "paid", tuitionUsd: 1200 }, "$1,200 tuition"],
     [{ type: "low_cost", perCreditUsd: 60 }, "$60/credit"],
-    [{ type: "paid" }, "Costs money"],
-    [{}, "Cost not confirmed yet"],
+    [{ type: "paid" }, "Charges tuition"],
+    [{ type: "paid", tuitionUsd: 2097, hasHigherPrices: true }, "From $2,097"],
+    [{ type: "paid", perCreditUsd: 496, hasHigherPrices: true }, "From $496/credit"],
+    [{}, null],
   ])("price %o", (cost, expected) => {
     expect(formatPrice(program({ cost }).cost)).toBe(expected);
   });
@@ -73,16 +75,16 @@ describe("formatting", () => {
     expect(formatLocation(program({}).location)).toBe("Location not confirmed yet");
   });
 
+  const offering = (fields: object) => ({ offerings: [{ id: "a", term: "A", ...fields }] });
   it.each([
-    ["closed", { status: "closed" }, "Closed right now"],
-    ["no offerings", {}, "Check with the program for dates"],
-    ["open", { offerings: [{ id: "a", term: "A", status: "open", applicationDeadline: "2027-05-15" }] }, "Open now · Apply by May 15, 2027"],
-    ["upcoming", { offerings: [{ id: "a", term: "A", status: "upcoming", applicationOpens: "2027-02-01" }] }, "Opens February 1, 2027"],
-    ["upcoming with a deadline", { offerings: [{ id: "a", term: "A", status: "upcoming", applicationOpens: "2027-02-01", applicationDeadline: "2027-03-01" }] }, "Opens February 1, 2027 · Apply by March 1, 2027"],
-    ["unknown", { offerings: [{ id: "a", term: "A", status: "unknown" }] }, "Check the program's site for application status"],
-    ["rough deadline", { offerings: [{ id: "a", term: "A", status: "unknown", applicationDeadlineApprox: "mid-January (exact date not posted)" }] }, "Check the program's site for application status · Apply by mid-January (exact date not posted)"],
-    ["open beats upcoming", { offerings: [{ id: "a", term: "A", status: "upcoming" }, { id: "b", term: "B", status: "open" }] }, "Open now"],
-  ])("timing: %s", (_name, changes, expected) => {
-    expect(formatTiming(program(changes))).toBe(expected);
+    ["closed", { status: "closed" }, null, "Closed right now"],
+    ["nothing known", {}, null, null],
+    ["unknown status", offering({ status: "unknown" }), null, null],
+    ["a deadline", offering({ status: "open" }), "2027-05-15", "Apply by May 15, 2027"],
+    ["open", offering({ status: "open" }), null, "Open now"],
+    ["upcoming", offering({ status: "upcoming", applicationOpens: "2027-02-01" }), null, "Opens Feb 1, 2027"],
+    ["a rough deadline", offering({ status: "unknown", applicationDeadlineApprox: "mid-January (exact date not posted)" }), null, "Apply by mid-January (exact date not posted)"],
+  ])("key fact: %s", (_name, changes, deadline, expected) => {
+    expect(formatKeyFact(program(changes), deadline)).toBe(expected);
   });
 });

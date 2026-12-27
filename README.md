@@ -110,7 +110,7 @@ No visits are recorded until Web Analytics is turned on in the Vercel dashboard.
 
 ## Design
 
-Colors, fonts, corners and shadows are set in `app/globals.css`, and shared pieces like buttons, chips, tags and cards are in `components/ui/`. Each path's color and icon is in `components/ui/paths.ts`. `npm run test` fails if a text color gets too hard to read.
+Colors, fonts, corners and shadows are set in `app/globals.css`, and shared pieces like buttons, chips, tags and cards are in `components/ui/`. Each path's color and icon is in `components/ui/paths.ts`. Keep pages calm: outside the home page's tiles, use a path's color only for one small icon or tag on a card, and leave the rest neutral. `npm run test` fails if a text color gets too hard to read.
 
 To rename the site, change `SITE_NAME` in `lib/site.ts`. To replace the logo, edit `components/ui/logo.tsx`. The browser icon is `lib/icon.tsx`.
 

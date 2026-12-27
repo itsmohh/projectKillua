@@ -4,11 +4,10 @@ import {
   CATEGORIES,
   COST_LABELS,
   FORMAT_LABELS,
-  formatAges,
-  formatCost,
+  comparablePrice,
+  formatKeyFact,
   formatLocation,
   formatPrice,
-  formatTiming,
 } from "./format";
 import { describeVerified, type Verified } from "./verified";
 
@@ -27,19 +26,20 @@ export type ProgramSummary = Pick<
   trades: { key: string; name: string }[];
   provider: string | null;
   cost: Program["cost"]["type"];
-  costLabel: string;
-  /** The actual price if we know it, like "$60/credit". */
-  price: string;
   format: Program["location"]["format"];
   county: string | null;
   minAge: number | null;
   maxAge: number | null;
+  /** For sorting. See comparablePrice. */
+  priceUsd: number | null;
   /** Deadlines of offerings that aren't closed, as YYYY-MM-DD. */
   deadlines: string[];
   // Ready-to-show text for the card.
-  ages: string;
+  /** The actual price if we know it, like "$60/credit". */
+  price: string | null;
+  /** The next deadline, or "Open now". */
+  keyFact: string | null;
   location: string;
-  timing: string;
   verified: Verified | null;
 };
 
@@ -50,6 +50,11 @@ export function summarize(
   today: string,
 ): ProgramSummary {
   const { slug, title, summary, category, eligibility } = program;
+  const deadlines = program.offerings.flatMap((offering) =>
+    offering.status !== "closed" && offering.applicationDeadline !== null
+      ? [offering.applicationDeadline]
+      : [],
+  );
   return {
     slug,
     title,
@@ -58,20 +63,15 @@ export function summarize(
     trades: program.trades.map((key) => ({ key, name: trades[key].name })),
     provider: provider?.name ?? null,
     cost: program.cost.type,
-    costLabel: formatCost(program.cost),
-    price: formatPrice(program.cost),
     format: program.location.format,
     county: program.location.county,
     minAge: eligibility.minAge,
     maxAge: eligibility.maxAge,
-    deadlines: program.offerings.flatMap((offering) =>
-      offering.status !== "closed" && offering.applicationDeadline !== null
-        ? [offering.applicationDeadline]
-        : [],
-    ),
-    ages: formatAges(eligibility),
+    priceUsd: comparablePrice(program.cost),
+    deadlines,
+    price: formatPrice(program.cost),
+    keyFact: formatKeyFact(program, nextDeadline(deadlines, today)),
     location: formatLocation(program.location),
-    timing: formatTiming(program),
     verified:
       program.lastVerified === null
         ? null
@@ -79,7 +79,21 @@ export function summarize(
   };
 }
 
+/** The soonest deadline that hasn't passed. */
+export function nextDeadline(deadlines: string[], today: string): string | null {
+  return deadlines.filter((date) => date >= today).toSorted()[0] ?? null;
+}
+
 export type Option = { value: string; label: string };
+
+/** The value of the "path" filter that means every kind of trade training. */
+export const ALL_TRADES = "trades";
+const TRADE_CATEGORIES: ProgramSummary["category"][] = [
+  "trade_school",
+  "pre_apprenticeship",
+  "apprenticeship",
+  "summer_trade_camp",
+];
 
 /** The choices for each filter, limited to ones that match some program. */
 export type FilterOptions = Record<
@@ -103,10 +117,15 @@ export function filterOptions(programs: ProgramSummary[]): FilterOptions {
   );
 
   return {
-    path: labeled(
-      mapValues(CATEGORIES, ({ label }) => label),
-      programs.map((p) => p.category),
-    ),
+    path: [
+      ...(programs.some((p) => TRADE_CATEGORIES.includes(p.category))
+        ? [{ value: ALL_TRADES, label: "All trade training" }]
+        : []),
+      ...labeled(
+        mapValues(CATEGORIES, ({ label }) => label),
+        programs.map((p) => p.category),
+      ),
+    ],
     trade: [...trades]
       .map(([value, label]) => ({ value, label }))
       .sort((a, b) => a.label.localeCompare(b.label)),
@@ -174,16 +193,44 @@ export function readFilters(
   };
 }
 
+export const SORTS = {
+  deadline: "Soonest deadline",
+  price: "Lowest cost",
+  name: "A–Z",
+};
+export type Sort = keyof typeof SORTS;
+export const DEFAULT_SORT: Sort = "deadline";
+
+export function readSort(value: string | null): Sort {
+  return value !== null && Object.hasOwn(SORTS, value) ? (value as Sort) : DEFAULT_SORT;
+}
+
+/** Programs we can't place, like ones with no known price, keep their order at the end. */
+export function sortPrograms(programs: ProgramSummary[], sort: Sort, today: string) {
+  if (sort === "name") {
+    return programs.toSorted((a, b) => a.title.localeCompare(b.title));
+  }
+  const rank = (program: ProgramSummary) =>
+    sort === "price"
+      ? (program.priceUsd ?? Infinity)
+      : Date.parse(nextDeadline(program.deadlines, today) ?? "") || Infinity;
+  return programs
+    .map((program) => ({ program, rank: rank(program) }))
+    .toSorted((a, b) => (a.rank === b.rank ? 0 : a.rank - b.rank))
+    .map(({ program }) => program);
+}
+
 export function readPage(value: string | null) {
   const page = Number(value);
   return Number.isInteger(page) && page > 0 ? page : 1;
 }
 
 /** The /explore address for these filters, leaving out anything not set. */
-export function exploreUrl(filters: Filters, page = 1) {
+export function exploreUrl(filters: Filters, sort: Sort = DEFAULT_SORT, page = 1) {
   const params = new URLSearchParams(
     Object.entries(filters).filter(([, value]) => value !== ""),
   );
+  if (sort !== DEFAULT_SORT) params.set("sort", sort);
   if (page > 1) params.set("page", String(page));
   const query = params.toString();
   return query ? `/explore?${query}` : "/explore";
@@ -205,13 +252,15 @@ export function searchPrograms(
 
   return programs.filter((program) => {
     const { path, trade, cost, county, format, deadline } = filters;
-    if (path && program.category !== path) return false;
+    if (path === ALL_TRADES) {
+      if (!TRADE_CATEGORIES.includes(program.category)) return false;
+    } else if (path && program.category !== path) return false;
     if (trade && !program.trades.some(({ key }) => key === trade)) return false;
     if (cost && program.cost !== cost) return false;
     if (county && program.county !== county) return false;
     if (format && program.format !== format) return false;
-    // Unknown age limits stay in, so we don't hide a program that may fit. The
-    // card says the ages aren't confirmed.
+    // Unknown age limits stay in, so we don't hide a program that may fit. A
+    // note above the results says so.
     if (age !== null && program.minAge !== null && age < program.minAge) return false;
     if (age !== null && program.maxAge !== null && age > program.maxAge) return false;
     if (

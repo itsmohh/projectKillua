@@ -5,7 +5,7 @@ import { Explorer } from "@/components/explorer";
 import { FilterForm } from "@/components/filter-form";
 import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
-import { NO_FILTERS, filterOptions } from "@/lib/search";
+import { DEFAULT_SORT, NO_FILTERS, filterOptions, sortPrograms } from "@/lib/search";
 import { PageTitle } from "@/components/ui/section";
 
 export const metadata: Metadata = {
@@ -18,15 +18,17 @@ export default async function ExplorePage() {
   const programs = await buildSearchIndex(repository);
   const options = filterOptions(programs);
   const firstPage = (
-    <ExploreResults results={programs} filters={NO_FILTERS} page={1} />
+    <ExploreResults
+      results={sortPrograms(programs, DEFAULT_SORT, repository.today)}
+      filters={NO_FILTERS}
+      sort={DEFAULT_SORT}
+      page={1}
+    />
   );
 
   return (
-    <>
+    <div data-wide>
       <PageTitle>Explore programs</PageTitle>
-      <p className="mt-2 text-lg">
-        Find your next step after high school in New Jersey.
-      </p>
       {programs.length === 0 ? (
         <p className="mt-8">
           No programs yet. We&apos;re checking our first ones now, so please come
@@ -37,15 +39,14 @@ export default async function ExplorePage() {
         // over from there, because only it knows the filters in the URL.
         <Suspense
           fallback={
-            <>
-              <FilterForm filters={NO_FILTERS} options={options} />
+            <FilterForm filters={NO_FILTERS} sort={DEFAULT_SORT} options={options}>
               {firstPage}
-            </>
+            </FilterForm>
           }
         >
           <Explorer options={options} firstPage={firstPage} />
         </Suspense>
       )}
-    </>
+    </div>
   );
 }

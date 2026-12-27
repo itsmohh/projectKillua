@@ -73,7 +73,7 @@ data/
   summary, description,             // plain-language text; must not state facts absent from the fields
   location: { format, city, county, state, zip? },
   eligibility: { minAge, maxAge, gradeLevels, diplomaOrGedRequired, residencyRequired, otherRequirements[] },
-  cost: { type: "paid_to_learn" | "free" | "low_cost" | "paid", tuitionUsd (whole program), perCreditUsd, stipendOrWage, financialAid[], costNotes },
+  cost: { type: "paid_to_learn" | "free" | "low_cost" | "paid", tuitionUsd (whole program), perCreditUsd, hasHigherPrices, stipendOrWage, financialAid[], costNotes },
   credentialEarned, outcomes,       // outcomes only from official data
   howToApply: { url, steps[] },
   offerings: Offering[],            // yearly or seasonal cycles
