@@ -2,6 +2,8 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } f
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { addDays } from "./dates";
+import { readAid } from "./reference";
 import { createRepository, shouldShowExamples } from "./repository";
 import { validateData } from "./validate";
 
@@ -116,6 +118,18 @@ describe("validateData", () => {
     expect(validateData(dir, TODAY).overdue).toHaveLength(1);
     save("nobody", null);
     expect(validateData(dir, TODAY).errors.join()).toContain('program "nobody" doesn\'t exist');
+  });
+
+  it("reminds us to re-check aid when a run was missed", () => {
+    mkdirSync(path.join(dir, "state"));
+    const save = (aid: string) =>
+      writeFileSync(path.join(dir, "state/force-check.json"), JSON.stringify([{ aid, reason: "x" }]));
+    const { lastVerified } = readAid().find(({ id }) => id === "fafsa")!;
+    save("fafsa");
+    expect(validateData(dir, addDays(lastVerified, 3)).overdue.join()).not.toContain("fafsa");
+    expect(validateData(dir, addDays(lastVerified, 4)).overdue.join()).toContain("re-check fafsa");
+    save("nothing");
+    expect(validateData(dir, TODAY).errors.join()).toContain('aid "nothing" doesn\'t exist');
   });
 
   it("reports a passed deadline as overdue, not as an error", () => {

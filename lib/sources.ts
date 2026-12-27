@@ -35,7 +35,7 @@ const FACT_NAMES: [RegExp, string][] = [
   [/^who$/, "Who can get it"],
   [/^amount$/, "What it pays"],
   [/^how$/, "How to get it"],
-  [/^deadlines$/, "Deadlines"],
+  [/^deadlines/, "Deadlines"],
   [/^url$/, "Official page"],
 ];
 

@@ -11,7 +11,7 @@ import { verifyReference } from "../lib/verify/reference";
 import { applyVerification, verifyRecord } from "../lib/verify/verify";
 
 // npm run verify -- [slug ...] [--write]
-// npm run verify -- --reference [--write]   license rules and ways to pay
+// npm run verify -- --reference [aid-id ...] [--write]   license rules and ways to pay
 const args = process.argv.slice(2);
 const write = args.includes("--write");
 const slugs = args.filter((arg) => !arg.startsWith("--"));
@@ -70,13 +70,18 @@ async function verifyReferenceData(today: string) {
   };
 
   const licenses = readLicenses();
+  const aid = readAid();
+  const missing = slugs.filter((slug) => !aid.some(({ id }) => id === slug));
+  if (missing.length > 0) throw new Error(`No aid called ${missing.join(", ")}`);
+
   for (const [trade, license] of Object.entries(licenses)) {
+    if (slugs.length > 0) break;
     const { problems, record } = await verifyReference(license, licenseFacts(license), getPage, today);
     report(`license for ${trade}`, problems);
     licenses[trade] = record;
   }
-  const aid = readAid();
   for (const [i, item] of aid.entries()) {
+    if (slugs.length > 0 && !slugs.includes(item.id)) continue;
     const { problems, record } = await verifyReference(item, aidFacts(item), getPage, today);
     report(item.id, problems);
     aid[i] = record;

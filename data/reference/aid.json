@@ -8,6 +8,7 @@
     "amount": null,
     "how": "Search for an opening on Apprenticeship.gov. Then apply to the employer or program that posted it.",
     "deadlines": [],
+    "deadlinesUnderReview": false,
     "url": "https://www.apprenticeship.gov/career-seekers",
     "sources": [
       {
@@ -41,6 +42,7 @@
     "amount": "It's free. You also get housing, meals and a basic living allowance.",
     "how": "Create a MyJobCorps account. An Admissions Representative will help you with the next steps.",
     "deadlines": [],
+    "deadlinesUnderReview": false,
     "url": "https://www.jobcorps.gov/",
     "sources": [
       {
@@ -130,6 +132,7 @@
     "amount": null,
     "how": "Go to your local One-Stop Career Center and ask about the WIOA youth program.",
     "deadlines": [],
+    "deadlinesUnderReview": false,
     "url": "https://www.nj.gov/labor/career-services/contact-us/one-stops",
     "sources": [
       {
@@ -196,6 +199,7 @@
         "date": "2027-04-15"
       }
     ],
+    "deadlinesUnderReview": true,
     "url": "https://studentaid.gov/h/apply-for-aid/fafsa",
     "sources": [
       {
@@ -270,6 +274,24 @@
         "supports": [
           "deadlines"
         ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/LoginOptions.aspx",
+        "excerpt": "NJFAMS is temporarily unavailable.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "deadlinesUnderReview"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/LoginOptions.aspx",
+        "excerpt": "HESAA will review financial aid deadlines affected by the outage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "deadlinesUnderReview"
+        ]
       }
     ],
     "lastVerified": "2026-12-27"
@@ -283,6 +305,7 @@
     "amount": null,
     "how": "Create a login on NJFAMS, the state's aid website, and apply there. A Social Security number is optional if you don't have one.",
     "deadlines": [],
+    "deadlinesUnderReview": false,
     "url": "https://www.hesaa.org/Pages/NJAlternativeApplication.aspx",
     "sources": [
       {
@@ -362,6 +385,7 @@
     "amount": "From $740 to $7,395 for the 2026–27 school year.",
     "how": "Fill out the FAFSA.",
     "deadlines": [],
+    "deadlinesUnderReview": false,
     "url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2026-01-30/2026-27-federal-pell-grant-maximum-and-minimum-award-amounts",
     "sources": [
       {
@@ -433,6 +457,7 @@
     "amount": "It usually covers tuition and fees.",
     "how": "Fill out the FAFSA. Before you sign up for training, ask the school if that exact program is approved for Workforce Pell.",
     "deadlines": [],
+    "deadlinesUnderReview": false,
     "url": "https://www.nj.gov/labor/research-info/ori/coei/workforcepell-faqs.shtml",
     "sources": [
       {
@@ -503,6 +528,7 @@
     "amount": "It pays the tuition and approved fees that your other grants and scholarships don't, for up to 18 credits a term. If you go to a college outside your county, you may have to pay extra.",
     "how": "Fill out the FAFSA or the New Jersey Alternative Financial Aid Application by the state deadline.",
     "deadlines": [],
+    "deadlinesUnderReview": false,
     "url": "https://www.hesaa.org/Pages/ccog.aspx",
     "sources": [
       {
@@ -572,6 +598,7 @@
     "amount": "It depends on the kind of college you go to.",
     "how": "Fill out the FAFSA or the New Jersey Alternative Financial Aid Application by the state deadline.",
     "deadlines": [],
+    "deadlinesUnderReview": false,
     "url": "https://www.hesaa.org/Pages/TAG.aspx",
     "sources": [
       {
@@ -633,6 +660,7 @@
     "amount": "It pays the tuition and fees that your other aid doesn't, for up to 4 semesters.",
     "how": "Fill out the FAFSA or the New Jersey Alternative Financial Aid Application by the state deadline.",
     "deadlines": [],
+    "deadlinesUnderReview": false,
     "url": "https://www.hesaa.org/Pages/gsg.aspx",
     "sources": [
       {

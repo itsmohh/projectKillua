@@ -119,6 +119,19 @@ function AidCard({ item, today }: { item: Aid; today: string }) {
                 {label}: <strong>{formatDate(date)}</strong>
               </dd>
             ))}
+            {item.deadlinesUnderReview && (
+              <dd className="mt-2 rounded-lg bg-amber-200 p-3 text-amber-950 dark:bg-amber-950 dark:text-amber-200">
+                These are the dates the state posted as of {formatDate(item.lastVerified)}. The
+                state says it may review deadlines because its aid website is down, so check{" "}
+                <a
+                  href="https://www.hesaa.org/Pages/StateApplicationDeadlines.aspx"
+                  className="underline underline-offset-4"
+                >
+                  hesaa.org
+                </a>{" "}
+                before you apply.
+              </dd>
+            )}
           </div>
         )}
       </dl>

@@ -39,6 +39,15 @@ describe("classifyFile", () => {
     expect(edit(change).kind).toBe("review");
   });
 
+  it("lets through new check dates on aid, but not a new fact", () => {
+    const file = "data/reference/aid.json";
+    const aid = (what: string, lastVerified: string | null) => JSON.stringify([{ what, lastVerified }]);
+    const kind = (after: string) => classifyFile(file, aid("a", "2027-01-01"), after).kind;
+    expect(kind(aid("a", "2027-01-04"))).toBe("routine");
+    expect(kind(aid("b", "2027-01-04"))).toBe("review");
+    expect(kind(aid("a", null))).toBe("review");
+  });
+
   it("shows before, after and the source", () => {
     const result = edit((p) => {
       p.eligibility.diplomaOrGedRequired = false;

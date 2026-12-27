@@ -99,6 +99,8 @@ For each one, in the order given, follow "Refreshing a listing the scheduler fla
 - If two official sources disagree, use the more official one and list both under **Needs your decision**.
 - When you've done what a `force-check.json` entry asks, leave the entry. The scheduler removes it once your change is merged. Add a new one if a date still isn't posted.
 
+**Aid in `force-check.json`:** an entry with `aid` instead of `program` means something on `/paying-for-it` may change soon. Every run, read the official pages its reason names, then run `npm run verify -- --reference <aid> --write`. If a quote fails, that may be the change we're waiting for. The scheduler never removes these entries. Remove one yourself when its reason is settled, in the review pull request.
+
 **License rules and ways to pay:** if a `lastVerified` in `data/reference/licenses.json` or `aid.json` is over 30 days old, run `npm run verify -- --reference --write`. If a quote fails, read the official page or law again, and look for anything newer that changes it. Leave out any rule you can't confirm is in effect now. These changes go in the review pull request.
 
 ## 5. Look into new programs

@@ -236,14 +236,18 @@ export const programSchema = z
     message: "Archived programs need a reason",
   });
 
-/** data/state/force-check.json: programs to re-check, whatever the schedule says. */
+/** data/state/force-check.json: what to re-check, whatever the schedule says. */
 export const forceCheckSchema = z.array(
-  z.strictObject({
-    program: slug,
-    /** The last day to do it. Null means on the next run. */
-    checkBy: unknownable(date),
-    reason: text,
-  }),
+  z.union([
+    z.strictObject({
+      program: slug,
+      /** The last day to do it. Null means on the next run. */
+      checkBy: unknownable(date),
+      reason: text,
+    }),
+    /** An id in data/reference/aid.json, re-checked every run until this is removed. */
+    z.strictObject({ aid: slug, reason: text }),
+  ]),
 );
 
 export type Source = z.infer<typeof sourceSchema>;

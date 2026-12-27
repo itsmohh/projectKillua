@@ -10,7 +10,8 @@ import {
   STALE_DAYS,
   TYPICAL_COURSE_CREDITS,
 } from "./limits";
-import { REFERENCE_DIR, checkReference, readTrades } from "./reference";
+import { RUN_EVERY } from "../schedule/tiers";
+import { REFERENCE_DIR, checkReference, readAid, readTrades, type Aid } from "./reference";
 import {
   forceCheckSchema,
   programSchema,
@@ -43,6 +44,7 @@ export function validateData(
   const errors = checkReference(referenceDir);
   // Skip trade checks if the list itself is broken, which is reported already.
   const trades = errors.length > 0 ? null : readTrades(referenceDir);
+  const aid = errors.length > 0 ? null : readAid(referenceDir);
   const warnings: string[] = [];
   const overdue: string[] = [];
 
@@ -103,7 +105,7 @@ export function validateData(
     }
   }
 
-  checkForced(dataDir, today, new Set(programFiles.map((f) => f.slug)), rechecked, errors, overdue);
+  checkForced(dataDir, today, new Set(programFiles.map((f) => f.slug)), aid, rechecked, errors, overdue);
 
   return {
     programs: programFiles.length,
@@ -236,11 +238,12 @@ function checkDeadlines(
   }
 }
 
-/** Programs someone asked us to re-check by a certain day. */
+/** Programs someone asked us to re-check by a certain day, and aid to re-check every run. */
 function checkForced(
   dataDir: string,
   today: string,
   programSlugs: Set<string>,
+  aid: Aid[] | null,
   rechecked: ReadonlySet<string>,
   errors: string[],
   overdue: string[],
@@ -263,7 +266,16 @@ function checkForced(
     }
     return;
   }
-  for (const { program, checkBy, reason } of result.data) {
+  for (const entry of result.data) {
+    if ("aid" in entry) {
+      const item = aid?.find(({ id }) => id === entry.aid);
+      if (aid && !item) errors.push(`${name}: aid "${entry.aid}" doesn't exist`);
+      if (item && daysBetween(item.lastVerified, today) > RUN_EVERY) {
+        overdue.push(`${name}: re-check ${entry.aid} (last done ${item.lastVerified}): ${entry.reason}`);
+      }
+      continue;
+    }
+    const { program, checkBy, reason } = entry;
     if (!programSlugs.has(program)) {
       errors.push(`${name}: program "${program}" doesn't exist`);
     } else if (!rechecked.has(program) && (checkBy === null || checkBy <= today)) {

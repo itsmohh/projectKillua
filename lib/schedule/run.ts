@@ -63,11 +63,17 @@ export async function runSchedule(input: Input): Promise<RunResult> {
   };
 
   // Requests in force-check.json that have been dealt with.
+  // Aid isn't a listing, so its entries stay until a person removes them.
   const forced = state.forced.filter(
-    ({ program, reason }) =>
-      !finished.some((item) => item.listing === program && item.reasons.includes(asked(reason))),
+    (entry) =>
+      "aid" in entry ||
+      !finished.some(
+        (item) => item.listing === entry.program && item.reasons.includes(asked(entry.reason)),
+      ),
   );
-  for (const { program, checkBy, reason } of forced) {
+  for (const entry of forced) {
+    if ("aid" in entry) continue;
+    const { program, checkBy, reason } = entry;
     const listing = listings.get(program);
     if (listing && (checkBy === null || checkBy <= addDays(today, RUN_EVERY))) {
       enqueue(listing, asked(reason));
@@ -198,7 +204,9 @@ export function byPriority(
             .filter((o) => o.status !== "closed" && o.applicationDeadline !== null)
             .map((o) => o.applicationDeadline!)
         : [];
-    const asks = forced.filter((f) => f.program === listing).map((f) => f.checkBy ?? today);
+    const asks = forced.flatMap((f) =>
+      "program" in f && f.program === listing ? [f.checkBy ?? today] : [],
+    );
     return [...deadlines, ...asks, LATER].sort()[0];
   };
   const key = (item: QueueItem) => [urgent(item), item.lastVerified ?? "", item.listing].join(" ");

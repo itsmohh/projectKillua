@@ -108,6 +108,8 @@ const aidSchema = z.strictObject({
   how: text.nullable(),
   /** The guide stops showing each one once it has passed. */
   deadlines: z.array(z.strictObject({ label: text, date: z.iso.date() })),
+  /** True while the state says its deadlines may change. The guide then says so. */
+  deadlinesUnderReview: z.boolean(),
   /** The official page about it. */
   url: z.url({ protocol: /^https$/ }),
   sources: z.array(sourceSchema).min(1),
@@ -116,9 +118,18 @@ const aidSchema = z.strictObject({
 
 export type Aid = z.infer<typeof aidSchema>;
 
-export function aidFacts({ what, who, amount, how, deadlines, url }: Aid) {
+export function aidFacts(aid: Aid) {
+  const { what, who, amount, how, deadlines, url } = aid;
   const dates = deadlines.map(({ label, date }) => `${label}: ${formatDate(date)}`);
-  return filled({ what, who, amount, how, deadlines: dates.length > 0 ? dates : null, url });
+  return filled({
+    what,
+    who,
+    amount,
+    how,
+    deadlines: dates.length > 0 ? dates : null,
+    deadlinesUnderReview: aid.deadlinesUnderReview || null,
+    url,
+  });
 }
 
 function filled(fields: Record<string, unknown>) {

@@ -31,6 +31,13 @@ describe("AidGuide", () => {
     expect(await render("2027-02-16", { deadlines })).not.toContain("Deadlines</dt>");
   });
 
+  it("says when the state may change its deadlines, with the day we checked", async () => {
+    const change = { deadlinesUnderReview: true, lastVerified: "2027-01-02" };
+    const note = "These are the dates the state posted as of January 2, 2027.";
+    expect(await render("2027-01-03", change)).toContain(note);
+    expect(await render("2027-01-03", { ...change, deadlinesUnderReview: false })).not.toContain(note);
+  });
+
   it("leaves out facts we couldn't confirm", async () => {
     expect(await render("2026-12-27", { amount: null })).not.toContain("What it pays</dt>");
   });
