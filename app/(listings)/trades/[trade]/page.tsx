@@ -24,7 +24,7 @@ export async function generateMetadata({
   if (!trade) return { title: "Trade not found" };
   return {
     title: `${trade.name} in New Jersey`,
-    description: `${trade.work} See the pay, the license rules and programs in New Jersey.`,
+    description: `${trade.work} See the pay, how to start, and programs in New Jersey.`,
   };
 }
 

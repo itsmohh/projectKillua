@@ -67,7 +67,10 @@ export const occupationsSchema = z.strictObject({
   occupations: z.array(occupationSchema).min(1),
 });
 
-/** New Jersey's license rules for one trade. Null means we couldn't confirm it. */
+/**
+ * New Jersey's license rules for one trade. Null means we couldn't confirm it.
+ * With no rule, the trade page leaves out the whole section.
+ */
 const licenseSchema = z.strictObject({
   /** Whether you need a license, and for what. */
   rule: text.nullable(),

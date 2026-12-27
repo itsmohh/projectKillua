@@ -1,24 +1,14 @@
 {
   "electrical": {
-    "rule": "State law says you need a license for most electrical work, even as an apprentice. We couldn't confirm when the state starts enforcing this, so ask your program. To run your own electrical business, you need an electrical contractor license.",
+    "rule": "To run your own electrical business, you need an electrical contractor license.",
     "name": "contractor license",
     "steps": [
       "Finish a 4-year electrical apprenticeship that the U.S. Department of Labor has approved.",
-      "Work for 1 year as a licensed Class A journeyman electrician. That's the level after apprentice.",
+      "Work for 1 year as a Class A journeyman electrician. That's the level after apprentice.",
       "Pass the state's exam for electrical contractors."
     ],
     "board": "Board of Examiners of Electrical Contractors",
     "sources": [
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/479_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "rule"
-        ],
-        "excerpt": "no person shall perform electrical work who is not licensed as an electrical contractor, Class A journeyman electrician, Class A electrical apprentice",
-        "apiRecordId": null
-      },
       {
         "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/479_.HTM",
         "sourceType": "webpage",
@@ -247,128 +237,12 @@
     "lastVerified": "2026-12-26"
   },
   "carpentry": {
-    "rule": "In 2024, New Jersey passed a law about home improvement work, like remodeling a house. You'll need a license, or you'll have to work under someone who has one. This part starts only after a new state board makes its rules. We couldn't confirm if it has started. The law doesn't cover building new homes.",
-    "name": "home improvement contractor license",
-    "steps": [
-      "Be at least 18.",
-      "Finish an apprenticeship that the U.S. Department of Labor has approved, or a similar trade school program. Or work under a home improvement contractor for at least 2 years.",
-      "Finish the classes that the board asks for, and pass its exam."
-    ],
-    "board": "New Jersey State Board of Home Improvement and Home Elevation Contractors",
-    "sources": [
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2024/PL25/323_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "rule",
-          "name"
-        ],
-        "excerpt": "unless licensed by the board or working under the direction or supervision of an individual licensed by the board",
-        "apiRecordId": null
-      },
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "rule"
-        ],
-        "excerpt": "shall remain inoperative until the first day of the sixth month next following the promulgation by the board of the rules and regulations",
-        "apiRecordId": null
-      },
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "rule"
-        ],
-        "excerpt": "Home improvement shall not include the construction of a new residential property",
-        "apiRecordId": null
-      },
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "rule"
-        ],
-        "excerpt": "Approved January 8, 2024",
-        "apiRecordId": null
-      },
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "name"
-        ],
-        "excerpt": "To be eligible for licensure as a home improvement contractor or as a home elevation contractor",
-        "apiRecordId": null
-      },
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "steps"
-        ],
-        "excerpt": "be at least 18 years of age",
-        "apiRecordId": null
-      },
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "steps"
-        ],
-        "excerpt": "an apprenticeship program registered with or approved by the United States Department of Labor, or similar program as provided by a trade school",
-        "apiRecordId": null
-      },
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "steps"
-        ],
-        "excerpt": "at least two years of experience performing home improvement services subject to the direct oversight of a home improvement contractor",
-        "apiRecordId": null
-      },
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "steps"
-        ],
-        "excerpt": "completion of educational requirements",
-        "apiRecordId": null
-      },
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "steps"
-        ],
-        "excerpt": "passage of an examination",
-        "apiRecordId": null
-      },
-      {
-        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
-        "sourceType": "webpage",
-        "retrievedAt": "2026-12-26",
-        "supports": [
-          "board"
-        ],
-        "excerpt": "New Jersey State Board of Home Improvement and Home Elevation Contractors",
-        "apiRecordId": null
-      }
-    ],
-    "lastVerified": "2026-12-26"
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
   },
   "welding": {
     "rule": null,

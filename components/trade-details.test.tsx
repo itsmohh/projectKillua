@@ -34,9 +34,9 @@ describe("TradeDetails", () => {
     expect(html).toContain("Used for: License rules, Steps to a license");
   });
 
-  it("says so when the license rules or a wage aren't confirmed", async () => {
+  it("leaves out license rules we couldn't confirm, and says when a wage is missing", async () => {
     const html = await render("welding", { annual10th: null });
-    expect(html).toContain("We couldn&#x27;t confirm the rules for this trade.");
+    expect(html).not.toContain("License rules");
     expect(html).toMatch(/Lower pay<\/dt><dd[^>]*>Not confirmed yet/);
   });
 });

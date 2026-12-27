@@ -43,9 +43,11 @@ export function TradeDetails({
         <Pay wages={wages} year={wageYear} />
       </Section>
 
-      <Section title="License rules">
-        <LicenseRules license={license} today={today} />
-      </Section>
+      {license.rule !== null && (
+        <Section title="License rules">
+          <LicenseRules license={license} today={today} />
+        </Section>
+      )}
 
       <Section title="Ways to start">
         <WaysToStart programs={programs} />
@@ -138,10 +140,7 @@ function LicenseRules({ license, today }: { license: License; today: string }) {
   const { rule, name, steps, board, lastVerified } = license;
   return (
     <>
-      <p>
-        {rule ??
-          "We couldn't confirm the rules for this trade. Ask the training program if you'll need a license or certificate."}
-      </p>
+      <p>{rule}</p>
       {steps !== null && (
         <>
           <h3 className="mt-4 font-semibold">Steps to {name ? `a ${name}` : "the license"}</h3>

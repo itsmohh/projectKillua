@@ -99,7 +99,7 @@ For each one, in the order given, follow "Refreshing a listing the scheduler fla
 - If two official sources disagree, use the more official one and list both under **Needs your decision**.
 - When you've done what a `force-check.json` entry asks, leave the entry. The scheduler removes it once your change is merged. Add a new one if a date still isn't posted.
 
-**License rules on the trade pages:** if a `lastVerified` in `data/reference/licenses.json` is over 30 days old, run `npm run verify -- --licenses --write`. If a quote fails, read the law again and look for newer laws that change it. Never turn an unconfirmed start date into a sure one. These changes go in the review pull request.
+**License rules on the trade pages:** if a `lastVerified` in `data/reference/licenses.json` is over 30 days old, run `npm run verify -- --licenses --write`. If a quote fails, read the law again and look for newer laws that change it. Leave out any rule you can't confirm is in effect now. These changes go in the review pull request.
 
 ## 5. Look into new programs
 
