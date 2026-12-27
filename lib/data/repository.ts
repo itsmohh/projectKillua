@@ -4,10 +4,12 @@ import { readDataFiles } from "./files";
 import {
   openTrades,
   readAid,
+  readGuide,
   readLicenses,
   readOccupations,
   readTrades,
   type Aid,
+  type GuideFact,
   type Licenses,
   type OccupationsFile,
   type Trades,
@@ -43,6 +45,8 @@ export type Repository = {
   getLicenses(): Promise<Licenses>;
   /** Ways to pay for training or college. */
   getAid(): Promise<Aid[]>;
+  /** What the "Apprenticeships explained" page says. */
+  getApprenticeshipFacts(): Promise<GuideFact[]>;
 };
 
 export function createRepository(dataDir: string, today: string): Repository {
@@ -78,6 +82,9 @@ export function createRepository(dataDir: string, today: string): Repository {
     },
     async getAid() {
       return readAid();
+    },
+    async getApprenticeshipFacts() {
+      return readGuide();
     },
   };
 }

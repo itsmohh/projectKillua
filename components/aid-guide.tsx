@@ -69,6 +69,11 @@ export function AidGuide({
           <Section id="paid-training" title="Paid training">
             {cards("earn")}
             <ProgramsLink type="paid_to_learn" programs={programs} />
+            <p>
+              <Link href="/apprenticeships" className={`${linkClass} inline-block py-2`}>
+                How apprenticeships work
+              </Link>
+            </p>
           </Section>
 
           <Section id="free-training" title="Free training">

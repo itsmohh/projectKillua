@@ -100,6 +100,7 @@ describe("validateData", () => {
       "reference/trades.json: file is missing",
       "reference/occupations.json: file is missing",
       "reference/aid.json: file is missing",
+      "reference/apprenticeships.json: file is missing",
       "reference/licenses.json: file is missing",
     ]);
   });

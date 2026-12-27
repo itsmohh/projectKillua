@@ -2,7 +2,7 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:f
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { REFERENCE_DIR, checkReference, openTrades, readAid, readLicenses, readTrades, staleReference } from "./reference";
+import { REFERENCE_DIR, checkReference, openTrades, readAid, readGuide, readLicenses, readTrades, staleReference } from "./reference";
 
 let dir: string;
 beforeEach(() => {
@@ -17,6 +17,9 @@ function edit(name: string, change: (json: any) => void) {
   change(json);
   writeFileSync(path.join(dir, name), JSON.stringify(json));
 }
+
+const stale = (records: Partial<Parameters<typeof staleReference>[0]>, today: string) =>
+  staleReference({ licenses: {}, aid: [], guide: [], ...records }, today);
 
 describe("reference data", () => {
   it("is valid and covers the trades and the newer career fields", () => {
@@ -59,8 +62,8 @@ describe("reference data", () => {
   it("warns about license rules checked over 30 days ago", () => {
     edit("licenses.json", (json) => (json.electrical.lastVerified = "2027-01-01"));
     const { electrical } = readLicenses(dir);
-    expect(staleReference({ electrical }, [], "2027-01-31")).toEqual([]);
-    expect(staleReference({ electrical }, [], "2027-02-01")).toHaveLength(1);
+    expect(stale({ licenses: { electrical } }, "2027-01-31")).toEqual([]);
+    expect(stale({ licenses: { electrical } }, "2027-02-01")).toHaveLength(1);
   });
 
   it("notices an aid fact with no source, and one listed twice", () => {
@@ -76,8 +79,16 @@ describe("reference data", () => {
   it("warns about aid checked over 30 days ago", () => {
     const [aid] = readAid(dir);
     const old = { ...aid, lastVerified: "2027-01-01" };
-    expect(staleReference({}, [old], "2027-01-31")).toEqual([]);
-    expect(staleReference({}, [old], "2027-02-01")).toHaveLength(1);
+    expect(stale({ aid: [old] }, "2027-01-31")).toEqual([]);
+    expect(stale({ aid: [old] }, "2027-02-01")).toHaveLength(1);
+  });
+
+  it("notices an apprenticeship fact with no source, and warns about an old one", () => {
+    edit("apprenticeships.json", (json) => (json[0].sources[0].supports = ["other"]));
+    expect(checkReference(dir).join()).toContain("what: text has no source");
+    const old = { ...readGuide()[0], lastVerified: "2027-01-01" };
+    expect(stale({ guide: [old] }, "2027-01-31")).toEqual([]);
+    expect(stale({ guide: [old] }, "2027-02-01")).toHaveLength(1);
   });
 
   it("rejects a badly formed code", () => {

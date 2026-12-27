@@ -1,0 +1,440 @@
+[
+  {
+    "id": "what",
+    "text": "An apprenticeship is a paid job with training built in. You learn from an experienced worker on the job, and you also take classes.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+        "excerpt": "individuals can obtain paid work experience with a mentor, receive progressive wage increases, classroom instruction, and a portable, nationally-recognized credential",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "registered",
+    "text": "A registered apprenticeship has been approved by the U.S. Department of Labor or a state agency. You finish with a credential that's recognized across the country.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+        "excerpt": "approved and validated by the U.S. Department of Labor or a State Apprenticeship Agency",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/career-seekers",
+        "excerpt": "Receive an industry-recognized and nationally-portable credential",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "fields",
+    "text": "They aren't only in construction. There are apprenticeships in health care, cybersecurity, energy and other fields.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/faqs",
+        "excerpt": "Apprenticeship spans more than 1,000 occupations including careers in health care, cybersecurity, information technology, and energy.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "cost",
+    "text": "The program may cover your training costs, or pay you back for part of them. Ask before you sign up.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/career-services/apprenticeship/findaprogram.shtml",
+        "excerpt": "the sponsor may also choose to cover training expenses, or provide reimbursement to apprentices for a portion of the cost",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "pay",
+    "text": "You're paid from the start, and your pay goes up as you learn.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/career-seekers",
+        "excerpt": "Earn a competitive wage from day one",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/career-seekers",
+        "excerpt": "Earn as you learn with a guaranteed wage increase as you develop new skills",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "length",
+    "text": "It depends on the job. For example, a union plumbing apprenticeship in Monmouth County takes 5 years.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/faqs",
+        "excerpt": "The length of an apprenticeship program can vary depending on the employer, complexity of the occupation, industry, and the type of program.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.ualocal9.org/training/apprenticeship",
+        "excerpt": "All apprentices receive FREE 5 years of related instruction at the Local 9 Training Center",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "result",
+    "text": "A national credential. Some programs also lead to a college degree.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/career-seekers",
+        "excerpt": "Receive an industry-recognized and nationally-portable credential",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/career-services/apprenticeship/findaprogram.shtml",
+        "excerpt": "some apprentices will earn a degree and/or nationally recognized industry credential",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "training-length",
+    "text": "It depends on the program. For example, an HVAC certificate at one school in Mahwah takes about 52 weeks.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.lincolntech.edu/campus/mahwah-nj/programs/hvac/hvac-technician-certificate",
+        "excerpt": "Completion Time: Approximately 52 weeks",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "college-cost",
+    "text": "Tuition depends on the college. A New Jersey community college can be tuition-free if your family's income is $65,000 or less.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/ccog.aspx",
+        "excerpt": "eligible New Jersey residents can pursue their first associate degree tuition-free at a New Jersey community college",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.hesaa.org/Pages/ccog.aspx",
+        "excerpt": "Be a New Jersey resident with an Adjusted Gross Income (AGI) between $0 - $65,000",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "college",
+    "text": "A certificate, an associate degree or a bachelor's degree. You can start at a county college and finish a bachelor's degree at another college.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.warren.edu/",
+        "excerpt": "31 associate degree programs and 9 credit certificate programs",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.warren.edu/",
+        "excerpt": "affordable alternatives for the first two years of a Bachelor’s degree program",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "college-length",
+    "text": "An associate degree is a 2-year degree. A bachelor's is a 4-year degree.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+        "excerpt": "can lead to college credit or even a 2- or 4-year degree",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "pre",
+    "text": "A pre-apprenticeship gets you ready for an apprenticeship. In a good one, you can move straight into an apprenticeship when you finish.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/employers/explore-pre-apprenticeship",
+        "excerpt": "designed to prepare individuals to enter and succeed in a Registered Apprenticeship Program (RAP)",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+        "excerpt": "enables participants who have successfully completed their pre-apprenticeship to enter directly into a Registered Apprenticeship",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "pre-school",
+    "text": "You can do some while you're in high school. The classes can count toward your diploma, and the on-the-job part can start at age 16.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+        "excerpt": "in addition to their required high school coursework, which counts towards high school graduation",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+        "excerpt": "They participate in on-the-job learning activities, beginning at age 16",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "needs",
+    "text": [
+      "Age 18 or older",
+      "High school diploma or GED",
+      "Driver's license",
+      "Drug test",
+      "Aptitude test or a full year of algebra"
+    ],
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.ualocal9.org/training/apprenticeship",
+        "excerpt": "All applicants must be at least 18 years of age.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.ualocal9.org/training/apprenticeship",
+        "excerpt": "High School Diploma with official Transcripts or Equivalency (GED) with official Transcripts",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.ualocal9.org/training/apprenticeship",
+        "excerpt": "Valid Drivers License",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.ualocal9.org/training/apprenticeship",
+        "excerpt": "Successful applicants will be required to pass a drug screening test.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://ibew164.org/training-faq.aspx",
+        "excerpt": "If I fail the aptitude test can I re-take it?",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://ibew164.org/training-faq.aspx",
+        "excerpt": "APPLICANT MUST COMPLETE A MINIMUM OF ONE FULL YEAR OF ALGEBRA WITH A PASSING GRADE.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "apply",
+    "text": "You apply to the employer, union or other group that runs the program. There isn't one application for all of them.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/career-seekers",
+        "excerpt": "search for an opportunity using our Apprenticeship Job Finder and apply directly with the employer or the program sponsor",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "dates",
+    "text": "Union programs often open for a short time. One in Monmouth County usually takes applications once a year. One in Bergen County uses a lottery to decide who can apply.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.ualocal9.org/training/apprenticeship",
+        "excerpt": "one of the three apprenticeship programs (Plumbing, Pipefitting, and HVAC Service) are generally accepted once a year",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://ibew164.org/training.aspx",
+        "excerpt": "Winter 2027 Apprentice Application Voucher & Broadcast",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://ibew164.org/training.aspx",
+        "excerpt": "OPENS AT NOON ON JANUARY 4, 2027 AND CLOSES AT NOON ON JANUARY 8, 2027.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "algebra",
+    "text": "Take algebra and keep your grades up. Some programs ask for a full year of algebra.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://ibew164.org/training-faq.aspx",
+        "excerpt": "APPLICANT MUST COMPLETE A MINIMUM OF ONE FULL YEAR OF ALGEBRA WITH A PASSING GRADE.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "id": "help",
+    "text": "One-Stop Career Centers can help you look for an apprenticeship. You can walk into any of them.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.apprenticeship.gov/career-seekers",
+        "excerpt": "They help businesses find qualified workers and can help you obtain an apprenticeship to enhance your career.",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/career-services/apprenticeship/",
+        "excerpt": "Walk into any One-Stop Career Center",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  }
+]
