@@ -7,7 +7,7 @@ This is the product and technical plan. Build it phase by phase, one PR per numb
 2. **Only re-check what changed.** Cheap checks (hashes, HTTP headers, API diffs) decide what needs a deep AI re-check. Nothing gets re-read without a reason.
 3. **Prove every fact mechanically.** Every extracted fact carries an excerpt, and a script confirms the excerpt really appears on the fetched page. The AI can't "verify" its own work.
 4. **Built to grow.** Shared codes (CIP, SOC, provider IDs), separate providers, programs and yearly cycles, multi-state ready, and one data-access layer, so storage can move from files to Postgres without rewriting pages.
-5. **Owner time scales sublinearly.** Low-risk changes can auto-merge once checks pass. Only risky changes (cost, deadline, eligibility, status, new listings) need the owner.
+5. **Owner time scales sublinearly.** Low-risk changes come in one routine PR the owner can merge at a glance once checks pass. Only risky changes (cost, deadline, eligibility, status, new listings) need a careful review.
 
 ---
 
@@ -149,7 +149,7 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 - Any other failure → the field is set to `null` and the program is flagged under **Needs your decision**. It's never published on a failed check.
 
 **D. Propose (PRs)**
-- **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. Checks must pass. If the owner enables GitHub auto-merge for this label, these merge on their own.
+- **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. Checks must pass. The owner merges these too: nothing goes live without a person, as `/how-we-verify` promises. The label means "quick to review".
 - **Review PR** (`label: needs-review`): any change to cost, deadlines, eligibility or status, new or archived programs, source conflicts, and verifier failures. Each item shows before → after values and the source link.
 - `npm run changes` sorts the files and writes the before → after tables. A file with any change that needs review goes in the Review PR as a whole. Anything the script doesn't recognize goes to review.
 - CI fails a PR labeled `auto-merge-ok` if it contains anything that isn't routine.
@@ -249,7 +249,7 @@ Each run (`npm run schedule`):
 - [ ] Create the Vercel **deploy hook** for `main` and save its URL as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL` (steps in `README.md`)
 - [ ] Turn on **Web Analytics** in the Vercel dashboard (Analytics → Enable). Nothing is recorded until then.
 - [ ] Optional: email **TrainingEvaluationUnit@dol.nj.gov** to ask for an NJ ETPL data export
-- [ ] In GitHub: require CI checks on `main`, and turn on **auto-merge** if you want routine PRs to merge themselves
+- [ ] In GitHub: require CI checks on `main`. Leave **auto-merge** off
 - [ ] Create the Claude scheduled task once step 14 is merged
 - [ ] **Before the site grows, have a lawyer review `/privacy`.** Ask about users under 18, New Jersey and US children's privacy rules, and whether the site needs terms of use
 
