@@ -88,4 +88,13 @@ describe("valuesCoverage", () => {
     const text = valuesCoverage([program({}), program({}, { diplomaOrGedRequired: true })]).join("\n");
     expect(text).toContain("1 more don't give either");
   });
+
+  it("lists the ones with no age or grade, longest since checked first", () => {
+    const text = valuesCoverage([
+      program({ slug: "newer", lastVerified: "2026-12-26" }),
+      program({ slug: "older", lastVerified: "2026-12-01" }),
+      program({ slug: "has-age" }, { minAge: 16 }),
+    ]).join("\n");
+    expect(text).toContain("longest since checked first: older, newer.");
+  });
 });

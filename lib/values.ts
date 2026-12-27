@@ -50,7 +50,11 @@ export function valuesCoverage(programs: Program[]): string[] {
   }));
   const fewest = Math.min(...rows.map(({ listed }) => listed));
   const weakest = rows.filter(({ listed }) => listed === fewest).map(({ name }) => name);
-  const noAges = published.filter(hasNoAges).length;
+  // Oldest check first, so the updater works through all of them.
+  const noAges = published
+    .filter(hasNoAges)
+    .toSorted((a, b) => (a.lastVerified ?? "").localeCompare(b.lastVerified ?? ""))
+    .map(({ slug }) => slug);
   const dual = published.filter(isDualEnrollment).map(({ slug }) => slug);
 
   return [
@@ -64,7 +68,8 @@ export function valuesCoverage(programs: Program[]): string[] {
     "",
     "A program can count in more than one row.",
     "",
-    `- Ages 14–17 counts only programs whose listing gives an age or grade that fits. ${noAges} more don't give either.`,
+    `- Ages 14–17 counts only programs whose listing gives an age or grade that fits. ${noAges.length} more don't give either.`,
+    `- Missing an age or grade, longest since checked first: ${noAges.join(", ") || "none"}.`,
     `- Dual enrollment goes by wording, so check it: ${dual.join(", ") || "none"}.`,
   ];
 }
