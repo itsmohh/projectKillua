@@ -1,0 +1,220 @@
+{
+  "slug": "hti-medical-assistant",
+  "status": "published",
+  "sponsored": false,
+  "title": "Medical Assistant Technician",
+  "providerSlug": "healthcare-training-institute",
+  "category": "trade_school",
+  "trades": [
+    "medical-assistant"
+  ],
+  "summary": "A 900-hour medical assistant program in Union with day and evening classes.",
+  "description": "You learn clinical and office skills, such as taking vital signs, drawing blood and keeping health records. The program includes 180 hours of practice in a real medical setting.",
+  "location": {
+    "format": "in_person",
+    "city": "Union",
+    "county": "Union",
+    "state": "NJ",
+    "zip": "07083"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "ID, such as a driver's license, birth certificate or passport",
+      "Interview with the school"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Federal grants and loans, if you qualify",
+      "School payment plans"
+    ],
+    "costNotes": "The school charges tuition. It also charges a $25 application fee and a $75 registration fee. Check the school's website or contact the school for the current amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.htinj.edu/request-information/",
+    "steps": [
+      "Call the school or fill out its Request Information form.",
+      "Meet with the school for an interview, tour and forms, and pay the $25 application fee.",
+      "Pay the $75 registration fee once you meet the program's requirements."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "next-classes",
+      "term": "Next classes",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": "10 to 11 months (day) or 14 to 15 months (evening)",
+      "schedule": "Day or evening",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.htinj.edu/medical-assistant-technician/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Medical Assistant Technician Program Outline"
+    },
+    {
+      "url": "https://www.htinj.edu/medical-assistant-technician/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Externship 180 TOTAL HOURS 900"
+    },
+    {
+      "url": "https://www.htinj.edu/medical-assistant-technician/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "You receive 180 hours of practical experience in a real medical setting."
+    },
+    {
+      "url": "https://www.htinj.edu/medical-assistant-technician/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "1969 Morris Avenue Union, NJ 07083"
+    },
+    {
+      "url": "https://www.htinj.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "All students must be at least eighteen (18) year of age before the first day of class."
+    },
+    {
+      "url": "https://www.htinj.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "All students must have ONE of the following credentials; either High School Diploma or GED, or higher."
+    },
+    {
+      "url": "https://www.htinj.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Identification (driver’s license or birth certificate or passport or social security card)"
+    },
+    {
+      "url": "https://www.htinj.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "required to meet with an authorized representative of the institution for a personal interview"
+    },
+    {
+      "url": "https://www.htinj.edu/financial-aid/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "In a lot of cases grants and loans will cover the cost of the program. In other cases a balance remains"
+    },
+    {
+      "url": "https://www.htinj.edu/financial-aid/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Title IV funding is Federal Financial Aid, including Pell grants, Stafford and Plus loans."
+    },
+    {
+      "url": "https://www.htinj.edu/financial-aid/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "offering numerous payment plans to help its students"
+    },
+    {
+      "url": "https://www.htinj.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "tour the facilities and pay the $25 application fee. The $75 registration fee will be paid once the applicant meets all prerequisites"
+    },
+    {
+      "url": "https://www.htinj.edu/medical-assistant-technician/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Or fill out our Request Information form and we’ll get in touch with you shortly."
+    },
+    {
+      "url": "https://www.htinj.edu/medical-assistant-technician/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.next-classes.term"
+      ],
+      "excerpt": "New Classes Start Soon!"
+    },
+    {
+      "url": "https://www.htinj.edu/medical-assistant-technician/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.next-classes.schedule"
+      ],
+      "excerpt": "Choose either our AM or PM schedule."
+    },
+    {
+      "url": "https://www.htinj.edu/medical-assistant-technician/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.next-classes.duration"
+      ],
+      "excerpt": "AM Classes – 10-11 months PM Classes – 14-15 months"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null
+}

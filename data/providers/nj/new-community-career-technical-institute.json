@@ -1,0 +1,36 @@
+{
+  "slug": "new-community-career-technical-institute",
+  "name": "New Community Career & Technical Institute",
+  "type": "private_school",
+  "website": "https://newcommunitytech.edu/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Newark",
+  "externalIds": {
+    "ipedsUnitId": "437723"
+  },
+  "sources": [
+    {
+      "url": "https://newcommunitytech.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Choose New Community Career & Technical Institute to support your career goals."
+    },
+    {
+      "url": "https://newcommunitytech.edu/programs/medical-assistant-clinical/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "274 South Orange Avenue Newark, NJ 07103"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

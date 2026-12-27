@@ -1,0 +1,160 @@
+{
+  "slug": "nccti-medical-assistant",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Medical Assistant Clinical",
+  "providerSlug": "new-community-career-technical-institute",
+  "category": "trade_school",
+  "trades": [
+    "medical-assistant"
+  ],
+  "summary": "A 790-hour medical assistant program in Newark.",
+  "description": "You learn to help doctors with exams, take vital signs, draw blood and keep medical records.",
+  "location": {
+    "format": "in_person",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07103"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "State ID"
+    ]
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Federal financial aid, if you qualify"
+    ],
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://newcommunitytech.edu/admissions/",
+    "steps": [
+      "Fill out the school's form to ask for information."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "rolling",
+      "term": "Any time",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": true,
+      "startDate": null,
+      "endDate": null,
+      "duration": "6 months",
+      "schedule": null,
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://newcommunitytech.edu/programs/medical-assistant-clinical/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The Medical Assistant Clinical students are qualified to provide clinical and administrative health care services under the supervision of a physician."
+    },
+    {
+      "url": "https://newcommunitytech.edu/programs/medical-assistant-clinical/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "offerings.rolling.duration"
+      ],
+      "excerpt": "Length of Program: 790 hours (6 months)"
+    },
+    {
+      "url": "https://newcommunitytech.edu/programs/medical-assistant-clinical/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Practical hands-on assignments"
+    },
+    {
+      "url": "https://newcommunitytech.edu/programs/medical-assistant-clinical/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Have a valid state ID."
+    },
+    {
+      "url": "https://newcommunitytech.edu/programs/medical-assistant-clinical/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "274 South Orange Avenue Newark, NJ 07103"
+    },
+    {
+      "url": "https://newcommunitytech.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Students must be 18 years old or older prior to the first day of class."
+    },
+    {
+      "url": "https://newcommunitytech.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Students must have a high school diploma or equivalent."
+    },
+    {
+      "url": "https://newcommunitytech.edu/admissions/financial-aid/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "approved to administer U.S. Department of Education Title IV financial aid assistance for qualified applicants"
+    },
+    {
+      "url": "https://newcommunitytech.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "The first step in the admissions process is filling out this form to request information."
+    },
+    {
+      "url": "https://newcommunitytech.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.rolling.term",
+        "offerings.rolling.rollingAdmission"
+      ],
+      "excerpt": "We offer open enrollment, so please reach out to us at any time."
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null
+}
