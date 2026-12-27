@@ -1,0 +1,124 @@
+{
+  "slug": "atlantic-cape-dual-credit",
+  "status": "closed",
+  "sponsored": false,
+  "title": "Dual Credit",
+  "providerSlug": "atlantic-cape-community-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Earn Atlantic Cape college credits in classes at your own high school for $73 a credit.",
+  "description": "Your high school teachers teach the classes. You need a C or better to get the college credits. For 2026-27, you had to apply by November 30, 2026. If you did, sign up for your classes between January 15 and March 15, 2027.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": null,
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to a high school that takes part"
+    ]
+  },
+  "cost": {
+    "type": "low_cost",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null,
+    "perCreditUsd": 73
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://atlanticcape.edu/one-stop/student-types/high-school/dual-enrollment.php",
+    "steps": [
+      "Apply online as an Early College student.",
+      "Sign up for your dual credit classes in the student portal.",
+      "Pay for the classes."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "2026-27",
+      "term": "2026-27 school year",
+      "applicationOpens": null,
+      "applicationDeadline": "2026-11-30",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://atlanticcape.edu/one-stop/student-types/high-school/dual-enrollment.php",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.format",
+        "howToApply.url",
+        "credentialEarned"
+      ],
+      "excerpt": "Atlantic Cape’s Dual Credit program allows you to take college-level courses right at your high school while earning credit toward both your diploma"
+    },
+    {
+      "url": "https://atlanticcape.edu/one-stop/student-types/high-school/dual-enrollment.php",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd"
+      ],
+      "excerpt": "Through Atlantic Cape’s Dual Enrollment program students only pay $73 per credit"
+    },
+    {
+      "url": "https://atlanticcape.edu/one-stop/student-types/high-school/dual-enrollment.php",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.2026-27.term",
+        "offerings.2026-27.applicationDeadline",
+        "howToApply.steps"
+      ],
+      "excerpt": "The deadline to apply for the Early College program in the 2026-27 academic year is November 30, 2026."
+    },
+    {
+      "url": "https://atlanticcape.edu/one-stop/student-types/high-school/dual-enrollment.php",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Registration for 2026-27 academic year dual credit courses will be open from January 15-March 15, 2027."
+    },
+    {
+      "url": "https://atlanticcape.edu/one-stop/student-types/high-school/dual-enrollment.php",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "There you will find a list of courses eligible for dual credit at your high school."
+    },
+    {
+      "url": "https://atlanticcape.edu/one-stop/student-types/high-school/dual-enrollment.php",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "Mays Landing, NJ 08330"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "dualEnrollment": true
+}

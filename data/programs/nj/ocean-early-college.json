@@ -1,0 +1,163 @@
+{
+  "slug": "ocean-early-college",
+  "status": "published",
+  "sponsored": false,
+  "title": "Early College for High School Students",
+  "providerSlug": "ocean-county-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take Ocean County College classes at your high school, on campus or online for $133 a credit.",
+  "description": "You can earn college credits that may also count toward your high school diploma. Classes at your high school depend on whether it partners with the college.",
+  "location": {
+    "format": "hybrid",
+    "city": "Toms River",
+    "county": "Ocean",
+    "state": "NJ",
+    "zip": "08754"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Enrolled in high school now",
+      "A parent or guardian's consent every year"
+    ]
+  },
+  "cost": {
+    "type": "low_cost",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "A college foundation grant of up to $250 a year for Ocean County residents. You have to write a short essay."
+    ],
+    "costNotes": "$133 per credit for high school students. Classes at your high school have no extra course fees. Classes on campus or online can have them.",
+    "perCreditUsd": 133
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
+    "steps": [
+      "Ask your school which classes it offers.",
+      "Apply to the college online. It's free.",
+      "Sign up for your classes.",
+      "Have a parent or guardian fill out the consent form.",
+      "Pay, or set up a payment plan."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Early College for High School Students - Ocean County College"
+    },
+    {
+      "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "credentialEarned",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Early College allows students the opportunity to earn college credits while in high school"
+    },
+    {
+      "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "If you are looking to register for On-campus or Online classes at OCC as an Early College Student (not at your high school)"
+    },
+    {
+      "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Complete the Required Parental Consent Form (Required Annually)"
+    },
+    {
+      "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "This grant provides up to $250 per student per calendar year to help cover the cost of one early college course."
+    },
+    {
+      "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "students must submit a brief essay and respond to a few short-answer questions"
+    },
+    {
+      "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Your first step towards enrolling at OCC is going to be submitting a FREE application!"
+    },
+    {
+      "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Payment or setting up a payment plan is due upon registration for courses."
+    },
+    {
+      "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "1 College Drive Toms River, NJ 08754"
+    },
+    {
+      "url": "https://www.ocean.edu/how-to-pay/tuition-and-fees/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "High School Students: $133.00/semester hour (after applying Trustee Discount of $83.00)."
+    },
+    {
+      "url": "https://www.ocean.edu/how-to-pay/tuition-and-fees/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Courses taught at the high school do not include additional course fees."
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "dualEnrollment": true
+}

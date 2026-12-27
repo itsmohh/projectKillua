@@ -1,0 +1,99 @@
+{
+  "slug": "warren-dual-enrollment",
+  "status": "published",
+  "sponsored": false,
+  "title": "Dual Enrollment, Warren County Community College",
+  "providerSlug": "warren-county-community-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Earn college credits for free in classes at your own high school, if you go to school in Warren County.",
+  "description": "You take classes marked \"dual enrollment\" during the regular school day at your high school. They count for high school and college. You need a C or better to get the college credits.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": "Warren",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Go to a Warren County public high school"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Free for Warren County high school students."
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.warren.edu/academics/dual-enrollment/",
+    "steps": [
+      "Ask your school counselor which classes count and how to sign up."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.warren.edu/academics/dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.county"
+      ],
+      "excerpt": "Dual Enrollment - Warren County Community College"
+    },
+    {
+      "url": "https://www.warren.edu/academics/dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.costNotes",
+        "eligibility.residencyRequired"
+      ],
+      "excerpt": "The program is free to Warren County high school students!"
+    },
+    {
+      "url": "https://www.warren.edu/academics/dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements",
+        "location.state"
+      ],
+      "excerpt": "The dual enrollment partnership between Warren County’s five public high schools and Warren County Community College"
+    },
+    {
+      "url": "https://www.warren.edu/academics/dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format",
+        "credentialEarned"
+      ],
+      "excerpt": "Dual enrollment students earn high school and college credit simultaneously during regular school hours at their high school"
+    },
+    {
+      "url": "https://www.warren.edu/academics/dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps",
+        "howToApply.url"
+      ],
+      "excerpt": "For more information about WCCC’s Dual Enrollment at your high school, contact your high school guidance counselor."
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "dualEnrollment": true
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "raritan-valley-early-college-credit",
+  "status": "published",
+  "sponsored": false,
+  "title": "Early College Credit",
+  "providerSlug": "raritan-valley-community-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take regular Raritan Valley college classes on campus or online while you're in high school.",
+  "description": "You can choose from all of the college's classes if you meet their requirements. You take them outside your high school schedule. Turn in your forms about two weeks before the semester starts.",
+  "location": {
+    "format": "hybrid",
+    "city": "Branchburg",
+    "county": "Somerset",
+    "state": "NJ",
+    "zip": "08876"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "GPA of 3.0, or a counselor's recommendation if yours is lower"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [],
+    "costNotes": "$198 per credit if you live in Somerset or Hunterdon County, or $278 if you don't. There is also a $65 fee per credit.",
+    "perCreditUsd": 198,
+    "hasHigherPrices": true
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
+    "steps": [
+      "Apply online and choose \"College Classes While in High School\".",
+      "Pick your classes.",
+      "Meet with an admissions coach to get the agreement form.",
+      "Send in all your paperwork."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "howToApply.steps",
+        "howToApply.url",
+        "credentialEarned"
+      ],
+      "excerpt": "select “College Classes While in High School” to begin your Early College journey. Choose the Early College Credit option"
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "these courses are taken on-campus or online outside of a student’s high school schedule"
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Obtain high school transcript showing a cumulative GPA of 3.0."
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Request a counselor recommendation letter if your GPA is below 3.0."
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Early College Credit students are not eligible for financial aid"
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Branchburg, NJ 08876"
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Complete the Early College Registration and Agreement Form and submit all required documents."
+    },
+    {
+      "url": "https://www.raritanval.edu/paying-for-college/tuition-fees/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Somerset and Hunterdon County Residents $198 per credit"
+    },
+    {
+      "url": "https://www.raritanval.edu/paying-for-college/tuition-fees/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Students who live outside Somerset or Hunterdon counties $278 per credit"
+    },
+    {
+      "url": "https://www.raritanval.edu/paying-for-college/tuition-fees/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "A General Services Fee of $65 per credit hour is charged each semester"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "dualEnrollment": true
+}

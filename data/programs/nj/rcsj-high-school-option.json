@@ -1,0 +1,148 @@
+{
+  "slug": "rcsj-high-school-option",
+  "status": "published",
+  "sponsored": false,
+  "title": "High School Option Program",
+  "providerSlug": "rowan-college-south-jersey",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take Rowan College of South Jersey classes for $85 a credit while you're in high school.",
+  "description": "You can take one class or start working toward a degree. Classes are in person or online, in any semester. Campuses are in Sewell and Vineland. You can join from any county, and from public, private or home school.",
+  "location": {
+    "format": "hybrid",
+    "city": "Sewell",
+    "county": "Gloucester",
+    "state": "NJ",
+    "zip": "08080"
+  },
+  "eligibility": {
+    "minAge": 14,
+    "maxAge": 18,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": false,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "low_cost",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$85 per credit for tuition, with no course or lab fees. There is also a $23 fee per credit for books and materials. Ask the college if other fees apply.",
+    "perCreditUsd": 85
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+    "steps": [
+      "Apply online as a dual enrollment student.",
+      "Send your test scores and a permission form.",
+      "Take the placement test if your scores aren't high enough.",
+      "Meet with an advisor to pick classes."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "credentialEarned",
+        "howToApply.url"
+      ],
+      "excerpt": "High School Option Program (HSOP). Earn affordable college credits while in high school"
+    },
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge"
+      ],
+      "excerpt": "Students 14 to 18 years of age"
+    },
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.residencyRequired"
+      ],
+      "excerpt": "In-county & out-of-county residents"
+    },
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "All methods of delivery. Course types include: Lecture, Hybrid, Live Online & Online"
+    },
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "1400 Tanyard Rd Sewell, NJ 08080"
+    },
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "a $23 per credit fee is charged forFirst Day Complete, RCSJ's textbook and course material program"
+    },
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Submit a Dual Enrollment application for the Non-Matriculating program"
+    },
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Standardized test Scores (see step 2) Permission to Enroll Form"
+    },
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Visit www.rcsj.edu/hsop/appointments to schedule with the advisor assigned to your school."
+    },
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/paying-for-college/tuition-fees/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "High School Option (HSOP) (no course fees for an unlimited # of courses) $85.00"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "dualEnrollment": true
+}

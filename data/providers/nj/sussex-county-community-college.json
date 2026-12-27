@@ -1,0 +1,33 @@
+{
+  "slug": "sussex-county-community-college",
+  "name": "Sussex County Community College",
+  "type": "community_college",
+  "website": "https://www.sussex.edu/",
+  "state": "NJ",
+  "county": "Sussex",
+  "city": "Newton",
+  "sources": [
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "©2026 Sussex County Community College"
+    },
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "One College Hill Road Newton, New Jersey 07860"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

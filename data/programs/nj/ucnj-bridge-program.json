@@ -1,0 +1,164 @@
+{
+  "slug": "ucnj-bridge-program",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Bridge Program",
+  "providerSlug": "ucnj-union-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take up to two college classes a semester at UCNJ in your junior or senior year.",
+  "description": "You join regular classes with other college students. You need a B average and test scores good enough to skip the basic courses.",
+  "location": {
+    "format": null,
+    "city": "Cranford",
+    "county": "Union",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": null,
+    "gradeLevels": [
+      11,
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "B average or GPA of 3.0",
+      "Permission from your counselor and a parent or guardian",
+      "Placement test, unless your SAT scores are high enough"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [],
+    "costNotes": "$225 per credit for New Jersey residents, or $425 for everyone else. Some fees are extra.",
+    "perCreditUsd": 225,
+    "hasHigherPrices": true
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+    "steps": [
+      "Send in the college application and the Bridge Program application.",
+      "Take the placement test.",
+      "Sign up for classes."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "eligibility.minAge",
+        "howToApply.url",
+        "credentialEarned"
+      ],
+      "excerpt": "at least 16 years of age, may apply for the Bridge Program to begin earning college credits"
+    },
+    {
+      "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "High school students in their Junior or Senior year"
+    },
+    {
+      "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Have a cumulative ‘B’ average or 3.0 grade point average in your high school studies"
+    },
+    {
+      "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Obtain permission from your guidance counselor and parent/guardian to participate in the program"
+    },
+    {
+      "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "necessary to waive the Placement Test"
+    },
+    {
+      "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type"
+      ],
+      "excerpt": "Bridge students attend classes with other UCNJ students and pay the same tuition rates."
+    },
+    {
+      "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Financial aid is not available for students in the Bridge Program."
+    },
+    {
+      "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Submit admissions application and the Bridge Program application"
+    },
+    {
+      "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Union County, NJ Campuses in Cranford, Elizabeth, Plainfield, & Scotch Plains, NJ"
+    },
+    {
+      "url": "https://www.ucc.edu/admissions/paying-for-college/tuition-and-fees/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.perCreditUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "In-State Residents $225 per credit/hour"
+    },
+    {
+      "url": "https://www.ucc.edu/admissions/paying-for-college/tuition-and-fees/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Out of State/International $425 per credit/hour"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "Draft: the page doesn't say if classes are in person or online.",
+  "dualEnrollment": true
+}

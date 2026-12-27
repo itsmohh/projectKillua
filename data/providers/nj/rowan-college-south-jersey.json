@@ -1,0 +1,33 @@
+{
+  "slug": "rowan-college-south-jersey",
+  "name": "Rowan College of South Jersey",
+  "type": "community_college",
+  "website": "https://www.rcsj.edu/",
+  "state": "NJ",
+  "county": "Gloucester",
+  "city": "Sewell",
+  "sources": [
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Copyright © 2026 Rowan College of South Jersey. All rights reserved."
+    },
+    {
+      "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "1400 Tanyard Rd Sewell, NJ 08080"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}
