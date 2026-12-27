@@ -29,6 +29,7 @@
   "cost": {
     "type": "paid",
     "tuitionUsd": 2600,
+    "hasHigherPrices": true,
     "stipendOrWage": null,
     "financialAid": null,
     "costNotes": "$2,600 is for mornings only, with breakfast and textbooks. Full days cost $2,900. Staying overnight costs $3,700, or $3,900 with the weekend."
@@ -98,7 +99,8 @@
       "sourceType": "webpage",
       "retrievedAt": "2026-12-26",
       "supports": [
-        "cost.costNotes"
+        "cost.costNotes",
+        "cost.hasHigherPrices"
       ],
       "excerpt": "Breakfast and lunch are included. Price: $2,900"
     },

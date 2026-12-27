@@ -1,3 +1,4 @@
+import { TYPICAL_COURSE_CREDITS } from "./data/limits";
 import type { Offering, Program } from "./data/schema";
 
 type Category = NonNullable<Program["category"]>;
@@ -38,7 +39,7 @@ export const COST_LABELS: Record<CostType, string> = {
   paid_to_learn: "Get paid to learn",
   free: "Free",
   low_cost: "Low cost",
-  paid: "Costs money",
+  paid: "Tuition required",
 };
 
 export const FORMAT_LABELS: Record<Format, string> = {
@@ -62,19 +63,25 @@ export function formatCost(cost: Program["cost"]) {
   return cost.type === "low_cost" && price ? `${label} · ${price}` : label;
 }
 
-export function formatTuition({ tuitionUsd, perCreditUsd }: Program["cost"]) {
-  if (tuitionUsd !== null) return formatUsd(tuitionUsd);
-  return perCreditUsd === null ? null : `${formatUsd(perCreditUsd)} per credit`;
+export function formatTuition({ tuitionUsd, perCreditUsd, hasHigherPrices }: Program["cost"]) {
+  const from = hasHigherPrices ? "From " : "";
+  if (tuitionUsd !== null) return `${from}${formatUsd(tuitionUsd)}`;
+  return perCreditUsd === null ? null : `${from}${formatUsd(perCreditUsd)} per credit`;
 }
 
-/** The shortest true answer to "how much?", for cards. */
+/** The shortest true answer to "how much?", for cards. Null if we don't know. */
 export function formatPrice(cost: Program["cost"]) {
-  if (!cost.type) return "Cost not confirmed yet";
-  if (cost.type !== "free" && cost.type !== "paid_to_learn") {
-    if (cost.tuitionUsd !== null) return `${formatUsd(cost.tuitionUsd)} tuition`;
-    if (cost.perCreditUsd !== null) return `${formatUsd(cost.perCreditUsd)}/credit`;
-  }
-  return COST_LABELS[cost.type];
+  if (!cost.type) return null;
+  if (cost.type === "free" || cost.type === "paid_to_learn") return COST_LABELS[cost.type];
+  const price = formatTuition(cost)?.replace(" per credit", "/credit");
+  if (!price) return COST_LABELS[cost.type];
+  return cost.tuitionUsd !== null && !cost.hasHigherPrices ? `${price} tuition` : price;
+}
+
+/** One number to compare prices by. A price per credit counts as one typical course. */
+export function comparablePrice({ type, tuitionUsd, perCreditUsd }: Program["cost"]) {
+  if (type === "free" || type === "paid_to_learn") return 0;
+  return tuitionUsd ?? (perCreditUsd === null ? null : perCreditUsd * TYPICAL_COURSE_CREDITS);
 }
 
 export function formatStatus(status: Offering["status"]) {
@@ -162,17 +169,18 @@ export function currentOffering(program: Program): Offering | null {
   );
 }
 
-/** One line on when to apply, for the program list. */
-export function formatTiming(program: Program) {
+/**
+ * The one date fact a card shows: the next deadline, or else whether it's open.
+ * Null if we don't know. `deadline` is the next exact one, as YYYY-MM-DD.
+ */
+export function formatKeyFact(program: Program, deadline: string | null) {
   if (program.status === "closed") return "Closed right now";
+  if (deadline) return `Apply by ${formatShortDate(deadline)}`;
 
   const offering = currentOffering(program);
-  if (!offering) return "Check with the program for dates";
-
-  const label =
-    offering.status === "upcoming" && offering.applicationOpens
-      ? `Opens ${formatDate(offering.applicationOpens)}`
-      : formatStatus(offering.status);
-  const deadline = formatDeadline(offering);
-  return deadline ? `${label} · Apply by ${deadline}` : label;
+  if (offering?.applicationDeadlineApprox) return `Apply by ${offering.applicationDeadlineApprox}`;
+  if (offering?.status === "open") return formatStatus("open");
+  return offering?.status === "upcoming" && offering.applicationOpens
+    ? `Opens ${formatShortDate(offering.applicationOpens)}`
+    : null;
 }

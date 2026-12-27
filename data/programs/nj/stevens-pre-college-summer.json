@@ -28,6 +28,7 @@
   "cost": {
     "type": "paid",
     "tuitionUsd": 3550,
+    "hasHigherPrices": true,
     "stipendOrWage": null,
     "financialAid": [
       "A small number of scholarships based on need. Apply by March 5 to be considered."
@@ -98,7 +99,8 @@
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
-        "cost.costNotes"
+        "cost.costNotes",
+        "cost.hasHigherPrices"
       ],
       "excerpt": "One Week Programs: $3,550 Two Week Programs: $5,200"
     },

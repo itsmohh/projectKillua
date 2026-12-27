@@ -31,9 +31,10 @@
   "cost": {
     "type": "paid",
     "tuitionUsd": 799,
+    "hasHigherPrices": true,
     "stipendOrWage": null,
     "financialAid": null,
-    "costNotes": "$799 is for one week and includes lunch and materials. There is also a $70 application fee."
+    "costNotes": "$799 is for one week and includes lunch and materials. You can take more than one week. There is also a $70 application fee."
   },
   "credentialEarned": null,
   "howToApply": {
@@ -111,6 +112,15 @@
         "howToApply.steps"
       ],
       "excerpt": "$70 non-refundable application fee $799 per week (includes lunch and academic materials)"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.hasHigherPrices"
+      ],
+      "excerpt": "Students can participate in one or more weeks and can choose one of two topics each week."
     },
     {
       "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",

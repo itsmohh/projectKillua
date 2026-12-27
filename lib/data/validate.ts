@@ -8,8 +8,8 @@ import {
   FRESH_DAYS,
   LOW_COST_MAX_USD,
   STALE_DAYS,
-  TYPICAL_COURSE_CREDITS,
 } from "./limits";
+import { comparablePrice } from "../format";
 import { RUN_EVERY } from "../schedule/tiers";
 import { REFERENCE_DIR, checkReference, readAid, readTrades, type Aid } from "./reference";
 import {
@@ -202,9 +202,8 @@ function checkPublicProgram(
 
 /** "Low cost" means $500 or less, and the listing has to give the price. */
 function checkLowCost({ status, cost }: Program, fail: (message: string) => void) {
-  const { type, tuitionUsd, perCreditUsd } = cost;
-  const price =
-    tuitionUsd ?? (perCreditUsd === null ? null : perCreditUsd * TYPICAL_COURSE_CREDITS);
+  const { type } = cost;
+  const price = comparablePrice(cost);
 
   if (type === "low_cost" && price === null && status !== "draft") {
     fail("cost.type is low_cost, so it needs cost.tuitionUsd or cost.perCreditUsd");

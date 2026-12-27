@@ -32,6 +32,7 @@
   "cost": {
     "type": "paid",
     "tuitionUsd": 2097,
+    "hasHigherPrices": true,
     "stipendOrWage": null,
     "financialAid": [
       "Scholarships might be available. Email the program to ask."
@@ -140,7 +141,8 @@
       "sourceType": "webpage",
       "retrievedAt": "2026-12-26",
       "supports": [
-        "cost.costNotes"
+        "cost.costNotes",
+        "cost.hasHigherPrices"
       ],
       "excerpt": "MATH 111 - Calculus I (4 credits / $2,796.00)"
     },

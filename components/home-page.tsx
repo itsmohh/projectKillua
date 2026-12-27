@@ -11,6 +11,7 @@ import {
   AGES,
   NO_FILTERS,
   exploreUrl,
+  nextDeadline,
   type Filters,
   type ProgramSummary,
 } from "@/lib/search";
@@ -219,7 +220,7 @@ function Deadlines({ programs, today }: { programs: ProgramSummary[]; today: str
                 </time>
                 <span className="flex flex-col items-start gap-2 lg:h-full lg:justify-between">
                   <span className="leading-tight font-bold">{program.title}</span>
-                  <Tag path={costPath(program.cost)}>{program.price}</Tag>
+                  {program.price && <Tag path={costPath(program.cost)}>{program.price}</Tag>}
                 </span>
               </Link>
             </li>
@@ -240,7 +241,7 @@ function Deadlines({ programs, today }: { programs: ProgramSummary[]; today: str
 export function nextDeadlines(programs: ProgramSummary[], today: string) {
   return programs
     .flatMap((program) => {
-      const date = program.deadlines.filter((deadline) => deadline >= today).toSorted()[0];
+      const date = nextDeadline(program.deadlines, today);
       return date ? [{ program, date }] : [];
     })
     .toSorted((a, b) => a.date.localeCompare(b.date))

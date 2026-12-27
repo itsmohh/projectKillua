@@ -206,6 +206,8 @@ export const programSchema = z
         tuitionUsd: unknownable(z.number().nonnegative()),
         /** For programs priced by the college credit. */
         perCreditUsd: unknownable(z.number().positive()),
+        /** True if other options cost more, so the price is a starting price. */
+        hasHigherPrices: unknownable(z.boolean()),
         stipendOrWage: unknownable(text),
         financialAid: unknownable(z.array(text)),
         costNotes: unknownable(text),

@@ -4,11 +4,14 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { todayInNewJersey } from "@/lib/data/dates";
 import {
+  DEFAULT_SORT,
   countFilters,
   exploreUrl,
   readFilters,
   readPage,
+  readSort,
   searchPrograms,
+  sortPrograms,
   type FilterOptions,
   type ProgramSummary,
 } from "@/lib/search";
@@ -32,8 +35,10 @@ export function Explorer({
 }) {
   const params = useSearchParams();
   const filters = readFilters(params, options);
+  const sort = readSort(params.get("sort"));
   const page = readPage(params.get("page"));
-  const isFirstPage = countFilters(filters) === 0 && page === 1;
+  const isFirstPage =
+    countFilters(filters) === 0 && sort === DEFAULT_SORT && page === 1;
   const [index, setIndex] = useState<Index>({ state: "loading" });
   const [attempt, setAttempt] = useState(0);
 
@@ -53,26 +58,32 @@ export function Explorer({
     return () => controller.abort();
   }, [attempt]);
 
+  const results =
+    index.state === "ready"
+      ? sortPrograms(searchPrograms(index.programs, filters, index.today), sort, index.today)
+      : null;
+
   return (
-    <>
-      <FilterForm
-        filters={filters}
-        options={options}
-        onChange={(next) =>
-          window.history.pushState(null, "", exploreUrl(next))
-        }
-      />
+    <FilterForm
+      filters={filters}
+      sort={sort}
+      options={options}
+      count={results?.length}
+      onChange={(nextFilters, nextSort) =>
+        window.history.pushState(null, "", exploreUrl(nextFilters, nextSort))
+      }
+    >
       {index.state === "loading" &&
         (isFirstPage ? (
           firstPage
         ) : (
-          <p role="status" className="mt-6">
+          <p role="status" className="mt-4">
             Loading programs…
           </p>
         ))}
       {index.state === "failed" && (
-        <div role="alert" className="mt-6">
-          <p>We couldn&apos;t load the programs. Check your connection.</p>
+        <div role="alert" className="mt-4">
+          <p>Programs couldn&apos;t be loaded. Check your connection and try again.</p>
           <button
             type="button"
             onClick={() => {
@@ -85,13 +96,9 @@ export function Explorer({
           </button>
         </div>
       )}
-      {index.state === "ready" && (
-        <ExploreResults
-          results={searchPrograms(index.programs, filters, index.today)}
-          filters={filters}
-          page={page}
-        />
+      {results && (
+        <ExploreResults results={results} filters={filters} sort={sort} page={page} />
       )}
-    </>
+    </FilterForm>
   );
 }

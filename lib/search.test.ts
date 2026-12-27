@@ -10,7 +10,9 @@ import {
   paginate,
   readFilters,
   readPage,
+  readSort,
   searchPrograms,
+  sortPrograms,
   type Filters,
   type ProgramSummary,
 } from "./search";
@@ -25,16 +27,15 @@ const base: ProgramSummary = {
   trades: [{ key: "welding", name: "Welding" }],
   provider: "Peña Trade School",
   cost: "free",
-  costLabel: "Free",
-  price: "Free",
+  priceUsd: 0,
   format: "in_person",
   county: "Essex",
   minAge: 16,
   maxAge: 19,
   deadlines: ["2027-05-15"],
-  ages: "16 to 19",
+  price: "Free",
+  keyFact: "Open now",
   location: "Newark, NJ · In person",
-  timing: "Open now",
   verified: null,
 };
 
@@ -44,6 +45,7 @@ const matches = (filters: Partial<Filters>, changes: Partial<ProgramSummary> = {
 describe("searchPrograms", () => {
   it.each<[Partial<Filters>, Partial<Filters>]>([
     [{ path: "trade_school" }, { path: "pre_college" }],
+    [{ path: "trades" }, { path: "apprenticeship" }],
     [{ trade: "welding" }, { trade: "electrical" }],
     [{ cost: "free" }, { cost: "paid" }],
     [{ county: "Essex" }, { county: "Bergen" }],
@@ -84,6 +86,23 @@ describe("searchPrograms", () => {
   });
 });
 
+describe("sortPrograms", () => {
+  const programs = [
+    { ...base, slug: "a", title: "Welding", deadlines: [], priceUsd: null },
+    { ...base, slug: "b", title: "Plumbing", deadlines: ["2027-06-01"], priceUsd: 900 },
+    { ...base, slug: "c", title: "Carpentry", deadlines: ["2027-04-01", "2027-05-02"], priceUsd: 0 },
+    { ...base, slug: "d", title: "Heating", deadlines: ["2027-04-30"], priceUsd: null },
+  ];
+
+  it.each([
+    ["deadline", "cbad"], // passed and missing deadlines come last, in their old order
+    ["price", "cbad"],
+    ["name", "cdba"],
+  ] as const)("by %s", (sort, order) => {
+    expect(sortPrograms(programs, sort, TODAY).map(({ slug }) => slug).join("")).toBe(order);
+  });
+});
+
 describe("URLs", () => {
   const options = filterOptions([base]);
 
@@ -92,9 +111,11 @@ describe("URLs", () => {
       q: "a & b", path: "trade_school", trade: "welding", cost: "free",
       age: "16", county: "Essex", format: "in_person", deadline: "soon",
     };
-    const url = new URL(exploreUrl(filters, 3), "https://example.com");
+    const url = new URL(exploreUrl(filters, "price", 3), "https://example.com");
     expect(readFilters(url.searchParams, options)).toEqual(filters);
     expect(readPage(url.searchParams.get("page"))).toBe(3);
+    expect(readSort(url.searchParams.get("sort"))).toBe("price");
+    expect(readSort("toString")).toBe("deadline");
   });
 
   it("leaves out anything not set", () => {

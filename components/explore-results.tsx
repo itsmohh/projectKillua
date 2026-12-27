@@ -1,52 +1,47 @@
 import Link from "next/link";
-import {
-  NO_FILTERS,
-  countFilters,
-  exploreUrl,
-  paginate,
-  type Filters,
-  type ProgramSummary,
-} from "@/lib/search";
+import { exploreUrl, paginate, type Filters, type ProgramSummary, type Sort } from "@/lib/search";
+import { buttonClass } from "@/components/ui/styles";
 import { ProgramCard } from "./program-card";
-import { linkClass } from "@/components/ui/styles";
 
 /** The count, one page of cards, and page links. */
 export function ExploreResults({
   results,
   filters,
+  sort,
   page: requestedPage,
 }: {
   results: ProgramSummary[];
   filters: Filters;
+  sort: Sort;
   page: number;
 }) {
   const { items, page, pageCount } = paginate(results, requestedPage);
   const count = results.length;
+  const unknownAges = results.filter((p) => p.minAge === null && p.maxAge === null).length;
+  const unknownPrices = results.filter((p) => p.priceUsd === null).length;
 
   return (
     <>
-      <div className="mt-6 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <p role="status">
-          {count === 0
-            ? "No programs match."
-            : `${count} ${count === 1 ? "program" : "programs"}`}
-          {pageCount > 1 && ` · Page ${page} of ${pageCount}`}
+      <p role="status" className="mt-4 text-muted">
+        {count === 0
+          ? "No programs match."
+          : `${count} ${count === 1 ? "program" : "programs"}`}
+        {pageCount > 1 && ` · Page ${page} of ${pageCount}`}
+      </p>
+      {count === 0 && <p className="mt-2">Try removing a filter or searching for something else.</p>}
+      {filters.age !== "" && unknownAges > 0 && (
+        <p className="mt-1 text-sm">
+          Age requirements aren&apos;t confirmed for {unknownAges} of these programs.
+          Check the program&apos;s website before you apply.
         </p>
-        {countFilters(filters) > 0 && (
-          <Link href={exploreUrl(NO_FILTERS)} scroll={false} className={linkClass}>
-            Clear all
-          </Link>
-        )}
-      </div>
-      {count === 0 && <p className="mt-2">Try removing a filter or two.</p>}
-      {filters.age !== "" && count > 0 && (
-        <p className="mt-2 text-sm">
-          This includes programs whose age rules aren&apos;t confirmed yet. Check
-          with them before you apply.
+      )}
+      {sort === "price" && unknownPrices > 0 && (
+        <p className="mt-1 text-sm">
+          Programs without a confirmed price ({unknownPrices}) are listed last.
         </p>
       )}
 
-      <ul className="mt-4 space-y-4">
+      <ul className="mt-4 grid gap-4 md:grid-cols-2">
         {items.map((program) => (
           <li key={program.slug}>
             <ProgramCard program={program} />
@@ -57,15 +52,15 @@ export function ExploreResults({
       {pageCount > 1 && (
         <nav aria-label="Pages" className="mt-8 flex justify-between">
           {page > 1 ? (
-            <Link href={exploreUrl(filters, page - 1)} className={`${linkClass} py-2`}>
-              Previous page
+            <Link href={exploreUrl(filters, sort, page - 1)} className={buttonClass("secondary")}>
+              Previous
             </Link>
           ) : (
             <span />
           )}
           {page < pageCount && (
-            <Link href={exploreUrl(filters, page + 1)} className={`${linkClass} py-2`}>
-              Next page
+            <Link href={exploreUrl(filters, sort, page + 1)} className={buttonClass("secondary")}>
+              Next
             </Link>
           )}
         </nav>

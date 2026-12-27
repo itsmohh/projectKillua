@@ -31,6 +31,7 @@
   "cost": {
     "type": "paid",
     "tuitionUsd": 2899,
+    "hasHigherPrices": true,
     "stipendOrWage": null,
     "financialAid": null,
     "costNotes": "$2,899 is for one week without college credit. A topic with credit costs $3,911.50 if you live in New Jersey. You pay a $500 deposit when you get in, and you can’t get it back."
@@ -137,7 +138,8 @@
       "sourceType": "webpage",
       "retrievedAt": "2026-12-26",
       "supports": [
-        "cost.costNotes"
+        "cost.costNotes",
+        "cost.hasHigherPrices"
       ],
       "excerpt": "Building Leadership Strategies Credit $3,911.50"
     },
