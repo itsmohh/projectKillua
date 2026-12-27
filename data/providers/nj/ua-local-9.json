@@ -1,0 +1,33 @@
+{
+  "slug": "ua-local-9",
+  "name": "Plumbers and Pipefitters UA Local 9",
+  "type": "union",
+  "website": "https://www.ualocal9.org/",
+  "state": "NJ",
+  "county": "Monmouth",
+  "city": "Englishtown",
+  "sources": [
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Plumbers and Pipefitters UA Local 9"
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "450 Rt. 33 & Iron Ore Road Englishtown, NJ 07726"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

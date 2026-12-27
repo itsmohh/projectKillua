@@ -1,0 +1,107 @@
+{
+  "slug": "cement-masons-local-592-apprenticeship",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Cement Mason and Plasterer Apprenticeship, Local 592",
+  "providerSlug": "opcmia-local-592",
+  "category": "apprenticeship",
+  "trades": [],
+  "summary": "A union apprenticeship in cement masonry or plastering. The union covers most of central and southern New Jersey.",
+  "description": "You train on the job and at the union's center in Philadelphia. It takes at least three years.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": null,
+    "state": null,
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Legal working age",
+      "Driver's license and your own transportation",
+      "Interview",
+      "Drug test"
+    ]
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://opcmia592.com/training-center/apprenticeship-program/",
+    "steps": [
+      "Send in the application with all the documents and fees between February 1 and March 15."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://opcmia592.com/training-center/apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Local 592 2024. All Rights Reserved."
+    },
+    {
+      "url": "https://opcmia592.com/training-center/apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "Terms of Apprenticeship for Cement Masons: Minimum of 3 years and 3,000 hours. Must complete all in-house related instruction."
+    },
+    {
+      "url": "https://opcmia592.com/training-center/apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Terms of Apprenticeship for Plasterers: Minimum of 3 years and 6,000 hours."
+    },
+    {
+      "url": "https://opcmia592.com/training-center/apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.diplomaOrGedRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Legal working age. • High School graduate or equivalent."
+    },
+    {
+      "url": "https://opcmia592.com/training-center/apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Personal interview • Must have valid driver’s license and own transportation • Must pass drug test"
+    },
+    {
+      "url": "https://opcmia592.com/training-center/apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "we will not accept any applications prior to February 1st or after March 15th"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "Draft: no page on the union's site says apprentices are paid, so the cost type is unknown. location.state is blank because training is in Philadelphia."
+}

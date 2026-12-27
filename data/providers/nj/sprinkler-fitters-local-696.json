@@ -1,0 +1,33 @@
+{
+  "slug": "sprinkler-fitters-local-696",
+  "name": "Sprinkler Fitters Local 696",
+  "type": "union",
+  "website": "https://www.sprinklerfitters696.org/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Millburn",
+  "sources": [
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Sprinkler Fitters and Apprentices Local 696 is dedicated to the education and training of its members."
+    },
+    {
+      "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "41-43 East Willow Street, Millburn, NJ 07041"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

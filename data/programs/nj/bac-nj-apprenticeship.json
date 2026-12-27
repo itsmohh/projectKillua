@@ -1,0 +1,176 @@
+{
+  "slug": "bac-nj-apprenticeship",
+  "status": "published",
+  "sponsored": false,
+  "title": "Bricklayers Apprenticeship",
+  "providerSlug": "bac-nj",
+  "category": "apprenticeship",
+  "trades": [],
+  "summary": "A union apprenticeship in bricklaying and related trades that pays you after 12 weeks of unpaid training.",
+  "description": "You start with a free 12-week training program, Monday to Friday, that isn't paid. After that you're paid to work while you take classes. The apprenticeship lasts two to four years. The union reviews applications three or four times a year.",
+  "location": {
+    "format": "in_person",
+    "city": "Bordentown",
+    "county": "Burlington",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "New Jersey driver's license and a reliable car",
+      "Social Security number",
+      "Drug test",
+      "Able to lift up to 100 pounds"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "A percentage of the full union wage, with raises as you pass skill tests",
+    "financialAid": null,
+    "costNotes": "The first 12 weeks are free training with no pay."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.bacnj.com/become-an-apprentice",
+    "steps": [
+      "Get the application on the union's website or at its office in Fairfield or Bordentown.",
+      "Bring all the paperwork to the office in person.",
+      "If you qualify, go to an interview.",
+      "Finish the 12-week training to enter the apprenticeship."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "the apprenticeship program begins and offers the combination of classroom instruction with on-the-job training"
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "The application to the Apprenticeship Program of the New Jersey Bricklayers and Allied Craft Workers"
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "howToApply.steps"
+      ],
+      "excerpt": "3281 Route 206 Bordentown, NJ"
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Have obtained a high school diploma or GED"
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Have a valid NJ Driver’s license Must have reliable motor vehicle"
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Must sign a drug testing agreement and pass a drug screening test Must have a Social Security card and number"
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Lift and move up to 100 pounds of heavy equipment and supplies"
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.residencyRequired"
+      ],
+      "excerpt": "Must live in the Local 4 jurisdiction which includes the counties of Bergen, Essex, Hudson"
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Apprentices earn while they learn, starting at a percentage of journey worker wages and receiving increases as they progress"
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "The apprenticeship program follows a mandatory 12 week non-paid pre-training program (Monday-Friday)."
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "12 week pre-apprenticeship program (480 hours) is provided free"
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "For an application to be considered as submitted, all paperwork must be presented in person to the office."
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Upon successful completion of the 12 week pre-training program, candidates will enter the formal apprenticeship program."
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "The page has a wage table for May 2024 to April 2025. It's out of date, so we left the amounts out."
+}

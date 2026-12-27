@@ -1,0 +1,33 @@
+{
+  "slug": "nj-laborers",
+  "name": "New Jersey Laborers' Union (LIUNA)",
+  "type": "union",
+  "website": "https://www.njlaborers.org/",
+  "state": "NJ",
+  "county": "Middlesex",
+  "city": "East Brunswick",
+  "sources": [
+    {
+      "url": "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "All Rights Reserved — New Jersey Laborers ©2025"
+    },
+    {
+      "url": "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "1 Tower Center Blvd. 24th Floor East Brunswick, NJ 08816"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

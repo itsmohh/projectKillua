@@ -1,0 +1,33 @@
+{
+  "slug": "bac-nj",
+  "name": "Bricklayers and Allied Craftworkers of New Jersey",
+  "type": "union",
+  "website": "https://www.bacnj.com/",
+  "state": "NJ",
+  "county": "Burlington",
+  "city": "Bordentown",
+  "sources": [
+    {
+      "url": "https://www.bacnj.com/current-rates",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "The Bricklayers and Allied Craftworkers Union of New Jersey, or BACNJ"
+    },
+    {
+      "url": "https://www.bacnj.com/current-rates",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Bordentown, NJ 08505"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

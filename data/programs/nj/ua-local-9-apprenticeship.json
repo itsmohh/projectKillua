@@ -1,0 +1,160 @@
+{
+  "slug": "ua-local-9-apprenticeship",
+  "status": "published",
+  "sponsored": false,
+  "title": "Plumbing, Pipefitting and HVAC Apprenticeship, UA Local 9",
+  "providerSlug": "ua-local-9",
+  "category": "apprenticeship",
+  "trades": [
+    "plumbing",
+    "hvac"
+  ],
+  "summary": "A five-year union apprenticeship in central New Jersey that pays you while you learn plumbing, pipefitting or HVAC service.",
+  "description": "You pick one of three programs: plumbing, pipefitting or HVAC service. You work for local contractors and take free classes at the union's training center. The union usually takes applications once a year and posts the dates on its website.",
+  "location": {
+    "format": "in_person",
+    "city": "Englishtown",
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": "07726"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Driver's license",
+      "Drug test"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Starts at thirty-five percent of the full union wage, with yearly raises",
+    "financialAid": null,
+    "costNotes": "Classes are free."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.ualocal9.org/training/apprenticeship",
+    "steps": [
+      "Check the union's website for the next application dates.",
+      "Go to the training center in person to fill out the application.",
+      "Bring copies of your birth certificate, Social Security card, driver's license, and diploma or GED with transcripts."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "All apprentices receive FREE 5 years of related instruction at the Local 9 Training Center"
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "one of the three apprenticeship programs (Plumbing, Pipefitting, and HVAC Service) are generally accepted once a year"
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "450 Rt. 33 & Iron Ore Road Englishtown, NJ 07726"
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format",
+        "howToApply.steps"
+      ],
+      "excerpt": "Applications must be completed in-person by the applicant at the Local #9 Training Center"
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "All applicants must be at least 18 years of age."
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.diplomaOrGedRequired",
+        "howToApply.steps"
+      ],
+      "excerpt": "High School Diploma with official Transcripts or Equivalency (GED) with official Transcripts"
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Successful applicants will be required to pass a drug screening test."
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Apprentices in Local 9 start by earning thirty-five percent of the journeyman worker's wage and receive yearly increases"
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "All apprentices receive FREE 5 years of related instruction at the Local 9 Training Center"
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Visit this page regularly for updates on when applications are being accepted."
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Valid Drivers License"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null
+}

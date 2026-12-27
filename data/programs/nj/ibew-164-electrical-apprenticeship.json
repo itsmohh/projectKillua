@@ -1,0 +1,188 @@
+{
+  "slug": "ibew-164-electrical-apprenticeship",
+  "status": "published",
+  "sponsored": false,
+  "title": "Electrical Apprenticeship, IBEW Local 164",
+  "providerSlug": "ibew-local-164",
+  "category": "apprenticeship",
+  "trades": [
+    "electrical"
+  ],
+  "summary": "A five-year union apprenticeship in northern New Jersey that pays you while you learn electrical work.",
+  "description": "You work with experienced electricians and go to class during the day, on paid time. The union covers Bergen, Essex and Hudson counties. A lottery decides who gets to apply. You can choose this program or telecommunications, not both.",
+  "location": {
+    "format": "in_person",
+    "city": "Paramus",
+    "county": "Bergen",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "One full year of algebra with a passing grade",
+      "Aptitude test"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Paid, including class time",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://ibew164.org/training.aspx",
+    "steps": [
+      "Sign up on the union's website for a lottery number between noon on January 4 and noon on January 8, 2027. Signing up first gives no advantage.",
+      "Watch the drawing on January 11, 2027 to see if your number is picked.",
+      "If it is, send in the application and your documents."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "winter-2027",
+      "term": "Winter 2027",
+      "applicationOpens": "2027-01-04",
+      "applicationDeadline": "2027-01-08",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": "Five years",
+      "schedule": null,
+      "status": "upcoming"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ibew164.org/training.aspx?zone=training&pID=5151",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "IBEW Local 164 offers a five-year apprenticeship training program"
+    },
+    {
+      "url": "https://ibew164.org/training.aspx?zone=training&pID=5151",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Electrical apprentices in Local 164 attend school during the day on a full time, paid basis"
+    },
+    {
+      "url": "https://ibew164.org/training.aspx?zone=training&pID=5151",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.winter-2027.duration"
+      ],
+      "excerpt": "a five-year apprenticeship training program"
+    },
+    {
+      "url": "https://ibew164.org/training.aspx?zone=training&pID=5150",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Classes are held at its 40,000-square-foot Training Academy in Paramus."
+    },
+    {
+      "url": "https://ibew164.org/training.aspx?zone=training&pID=5150",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "classroom lectures and labs with on-the-job, supervised training"
+    },
+    {
+      "url": "https://ibew164.org/training.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "205 Robin Road, Suite 315, Paramus, NJ 07652"
+    },
+    {
+      "url": "https://ibew164.org/training.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.winter-2027.applicationOpens",
+        "offerings.winter-2027.applicationDeadline",
+        "howToApply.steps"
+      ],
+      "excerpt": "OPENS AT NOON ON JANUARY 4, 2027 AND CLOSES AT NOON ON JANUARY 8, 2027."
+    },
+    {
+      "url": "https://ibew164.org/training.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.winter-2027.term",
+        "howToApply.url"
+      ],
+      "excerpt": "Winter 2027 Apprentice Application Voucher & Broadcast"
+    },
+    {
+      "url": "https://ibew164.org/training.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "THE VOUCHER SELECTION SHOW WHICH IS BEING HELD ON MONDAY JANUARY 11, 2027"
+    },
+    {
+      "url": "https://ibew164.org/training-faq.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Applicants must be a minimum of 18 years of age."
+    },
+    {
+      "url": "https://ibew164.org/training-faq.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "HIGH SCHOOL DIPLOMA OR G.E.D. If you are submitting a GED"
+    },
+    {
+      "url": "https://ibew164.org/training-faq.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "APPLICANT MUST COMPLETE A MINIMUM OF ONE FULL YEAR OF ALGEBRA WITH A PASSING GRADE."
+    },
+    {
+      "url": "https://ibew164.org/training-faq.aspx",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "If I fail the aptitude test can I re-take it?"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "The January dates are for a lottery number, not the full application. The union's FAQ gives a starting wage, but it's undated and other parts of it are out of date, so we left the amount out."
+}

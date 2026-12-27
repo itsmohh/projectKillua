@@ -1,0 +1,103 @@
+{
+  "slug": "sheet-metal-local-19-apprenticeship",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Sheet Metal Apprenticeship, Local 19",
+  "providerSlug": "smart-local-19",
+  "category": "apprenticeship",
+  "trades": [],
+  "summary": "A union apprenticeship that pays you while you learn sheet metal work.",
+  "description": "You train on the job and in class for four to five years. The union covers parts of New Jersey, Pennsylvania and Delaware.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": null,
+    "state": null,
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "High school transcript or GED scores",
+      "Birth certificate and two forms of ID"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "A salary that goes up as you learn",
+    "financialAid": null,
+    "costNotes": "$50 application fee"
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.smartlu19.org/apprenticeship/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.smartlu19.org/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The Training Program for Local 19 instructs apprentices in the skills they need"
+    },
+    {
+      "url": "https://www.smartlu19.org/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "you agree to work in an on-the-job training program and attend specialized classes for between four and five years"
+    },
+    {
+      "url": "https://www.smartlu19.org/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Earn a good salary while learning your trade – a salary that increases as your skills and knowledge increase."
+    },
+    {
+      "url": "https://www.smartlu19.org/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes",
+        "howToApply.url"
+      ],
+      "excerpt": "A $50.00 application fee is required."
+    },
+    {
+      "url": "https://www.smartlu19.org/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "A copy of your High School Transcript* or GED Certificate* with scores."
+    },
+    {
+      "url": "https://www.smartlu19.org/apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Provide a birth certificate and two forms of identification"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "Draft: the page lists training centers for Pennsylvania and Delaware only, so we can't tell where people in New Jersey apply."
+}
