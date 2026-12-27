@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ContactLink } from "@/components/contact-link";
 import { CONTACT_EMAIL } from "@/lib/contact";
+import { PageTitle, Section } from "@/components/ui/section";
+import { linkClass } from "@/components/ui/styles";
 
 // Needs a legal review before the site grows (see docs/BUILD_PLAN.md, section
 // 11). When what we collect changes, update this page and its date in the same PR.
@@ -12,14 +14,11 @@ export const metadata: Metadata = {
   description: "What we count, what we save, and what we never ask for.",
 };
 
-const linkClass =
-  "text-blue-700 underline underline-offset-4 dark:text-blue-400";
-
 export default function PrivacyPage() {
   return (
-    <article className="space-y-10 leading-7">
+    <article className="leading-7">
       <header>
-        <h1 className="text-3xl font-semibold tracking-tight">Privacy</h1>
+        <PageTitle>Privacy</PageTitle>
         <p className="mt-2 text-lg">
           You can use this whole site without telling us who you are.
         </p>
@@ -119,14 +118,5 @@ export default function PrivacyPage() {
         </p>
       </Section>
     </article>
-  );
-}
-
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <section className="space-y-3">
-      <h2 className="text-xl font-semibold">{title}</h2>
-      {children}
-    </section>
   );
 }

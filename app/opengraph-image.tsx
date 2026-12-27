@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { SITE_NAME } from "@/lib/site";
+import { BRAND, SITE_NAME } from "@/lib/site";
 
 export const alt = `${SITE_NAME}: find your next step after high school in New Jersey`;
 export const size = { width: 1200, height: 630 };
@@ -17,8 +17,8 @@ export default function Image() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#1447e6",
-          color: "white",
+          background: BRAND.accent,
+          color: BRAND.ink,
         }}
       >
         <div style={{ fontSize: 40 }}>{SITE_NAME}</div>

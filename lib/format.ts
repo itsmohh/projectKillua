@@ -87,6 +87,14 @@ export function formatDate(date: string) {
   }).format(new Date(date));
 }
 
+/** "2026-12-26" becomes "Dec 26, 2026". */
+export function formatShortDate(date: string) {
+  return new Intl.DateTimeFormat("en-US", {
+    dateStyle: "medium",
+    timeZone: "UTC",
+  }).format(new Date(date));
+}
+
 export function formatAges({ minAge, maxAge }: Program["eligibility"]) {
   if (minAge !== null && maxAge !== null) {
     return minAge === maxAge ? `${minAge}` : `${minAge} to ${maxAge}`;

@@ -7,9 +7,9 @@ import { WAGE_SOURCE_PAGE } from "@/lib/wages";
 import { ProgramCard } from "./program-card";
 import { SourceList } from "./source-list";
 import { VerifiedBadge } from "./verified-badge";
+import { PageTitle, Section } from "@/components/ui/section";
+import { linkClass } from "@/components/ui/styles";
 
-const linkClass =
-  "text-blue-700 underline underline-offset-4 dark:text-blue-400";
 const SHOWN_PROGRAMS = 5;
 
 export function TradeDetails({
@@ -36,7 +36,7 @@ export function TradeDetails({
           All trades
         </Link>
       </p>
-      <h1 className="mt-2 text-3xl font-semibold tracking-tight">{trade.name}</h1>
+      <PageTitle path="trades">{trade.name}</PageTitle>
       <p className="mt-2 text-lg">{trade.work}</p>
 
       <Section title="What it pays in New Jersey">
@@ -104,7 +104,7 @@ function Pay({ wages, year }: { wages: Occupation | null; year: number }) {
   ];
   return (
     <>
-      <p className="text-2xl font-semibold">
+      <p className="font-display text-3xl font-extrabold">
         {annualMedian === null ? NOT_CONFIRMED : `${formatUsd(annualMedian)} a year`}
       </p>
       {annualMedian !== null && (
@@ -116,7 +116,7 @@ function Pay({ wages, year }: { wages: Occupation | null; year: number }) {
       <dl className="mt-3 space-y-2">
         {rows.map(([label, value]) => (
           <div key={label} className="sm:flex sm:gap-4">
-            <dt className="font-medium sm:w-48 sm:shrink-0">{label}</dt>
+            <dt className="font-bold sm:w-48 sm:shrink-0">{label}</dt>
             <dd>{value ?? NOT_CONFIRMED}</dd>
           </div>
         ))}
@@ -176,19 +176,10 @@ function WaysToStart({ programs }: { programs: ProgramSummary[] }) {
     <dl className="space-y-3">
       {kinds.map(([kind, { label, meaning }]) => (
         <div key={kind} className="sm:flex sm:gap-4">
-          <dt className="font-medium sm:w-48 sm:shrink-0">{label}</dt>
+          <dt className="font-bold sm:w-48 sm:shrink-0">{label}</dt>
           <dd>{meaning}</dd>
         </div>
       ))}
     </dl>
-  );
-}
-
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <section className="mt-8 border-t border-zinc-200 pt-6 dark:border-zinc-800">
-      <h2 className="mb-3 text-xl font-semibold">{title}</h2>
-      {children}
-    </section>
   );
 }

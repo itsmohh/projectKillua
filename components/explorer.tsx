@@ -14,6 +14,7 @@ import {
 } from "@/lib/search";
 import { ExploreResults } from "./explore-results";
 import { FilterForm } from "./filter-form";
+import { buttonClass } from "@/components/ui/styles";
 
 type Index =
   | { state: "loading" }
@@ -78,7 +79,7 @@ export function Explorer({
               setIndex({ state: "loading" });
               setAttempt(attempt + 1);
             }}
-            className="mt-3 rounded-lg bg-blue-700 px-4 py-2.5 font-semibold text-white hover:bg-blue-800"
+            className={`${buttonClass()} mt-3`}
           >
             Try again
           </button>

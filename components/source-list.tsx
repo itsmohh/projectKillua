@@ -2,10 +2,9 @@ import Link from "next/link";
 import type { Source } from "@/lib/data/schema";
 import { formatDate } from "@/lib/format";
 import { confirmations, factNames, sourcePages } from "@/lib/sources";
+import { linkClass } from "@/components/ui/styles";
 
-const linkClass =
-  "text-blue-700 underline underline-offset-4 dark:text-blue-400";
-const itemClass = "rounded-lg border border-zinc-300 p-4 dark:border-zinc-700";
+const itemClass = "rounded-control border-2 border-line p-4";
 
 /** Where each fact on a program page came from, with the words that back it up. */
 export function SourceList({

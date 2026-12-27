@@ -108,6 +108,12 @@ All of it goes through `lib/analytics.ts`, which removes query parameters and th
 
 No visits are recorded until Web Analytics is turned on in the Vercel dashboard. Until then, and when you run the site locally, the browser console says the script failed to load.
 
+## Design
+
+Colors, fonts, corners and shadows are set in `app/globals.css`, and shared pieces like buttons, chips, tags and cards are in `components/ui/`. Each path's color and icon is in `components/ui/paths.ts`. `npm run test` fails if a text color gets too hard to read.
+
+To rename the site, change `SITE_NAME` in `lib/site.ts`. To replace the logo, edit `components/ui/logo.tsx`. The browser icon is `lib/icon.tsx`.
+
 ## Project structure
 
 - `app/page.tsx`: home page

@@ -5,13 +5,9 @@ import { useSearchParams } from "next/navigation";
 import { Suspense, useActionState, useEffect, useRef, useState } from "react";
 import { sendReport, type ReportState } from "@/app/(listings)/report/actions";
 import { MAX_MESSAGE_LENGTH, TRAP_FIELD } from "@/lib/reports";
+import { buttonClass, fieldClass, linkClass } from "@/components/ui/styles";
 
 type Option = { slug: string; label: string };
-
-const fieldClass =
-  "mt-1 block w-full rounded-lg border border-zinc-500 bg-background px-3 py-2.5 text-base";
-const linkClass =
-  "text-blue-700 underline underline-offset-4 dark:text-blue-400";
 
 export function ReportForm({ options }: { options: Option[] }) {
   const [program, setProgram] = useState("");
@@ -67,8 +63,8 @@ function Form({
 
   if (state.status === "sent") {
     return (
-      <div ref={thanks} tabIndex={-1} className="mt-6 rounded-lg bg-zinc-100 p-4 dark:bg-zinc-900">
-        <h2 className="text-xl font-semibold">Thank you!</h2>
+      <div ref={thanks} tabIndex={-1} className="mt-6 rounded-control bg-sunken p-4">
+        <h2 className="text-2xl font-extrabold">Thank you!</h2>
         <p className="mt-2">
           We got your report, and we&apos;ll check it. You&apos;re helping other
           people get the right facts.
@@ -136,7 +132,7 @@ function Form({
           className={fieldClass}
         />
         {failed && (
-          <p id="message-error" className="mt-2 font-medium text-red-700 dark:text-red-400">
+          <p id="message-error" className="mt-2 font-medium text-danger">
             {failed.error}
           </p>
         )}
@@ -151,7 +147,7 @@ function Form({
       <button
         type="submit"
         disabled={isSending}
-        className="w-full rounded-lg bg-blue-700 px-6 py-3 font-semibold text-white hover:bg-blue-800 disabled:opacity-70 sm:w-auto"
+        className={`${buttonClass()} w-full sm:w-auto`}
       >
         {isSending ? "Sending…" : "Send report"}
       </button>

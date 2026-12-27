@@ -13,15 +13,14 @@ import { repository } from "@/lib/data/repository";
 import { COST_LABELS, NOT_CONFIRMED, formatStatus, formatUsd } from "@/lib/format";
 import { CRAWLER_NAME } from "@/lib/site";
 import { describeVerified } from "@/lib/verified";
+import { PageTitle, Section } from "@/components/ui/section";
+import { linkClass } from "@/components/ui/styles";
 
 export const metadata: Metadata = {
   title: "How we verify",
   description:
     "Where our program facts come from, how we check them, what our labels mean, and how our web crawler works.",
 };
-
-const linkClass =
-  "text-blue-700 underline underline-offset-4 dark:text-blue-400";
 
 export default async function HowWeVerifyPage() {
   const programs = await repository.listPrograms();
@@ -32,15 +31,15 @@ export default async function HowWeVerifyPage() {
   );
 
   return (
-    <article className="space-y-10 leading-7">
+    <article className="leading-7">
       <header>
-        <h1 className="text-3xl font-semibold tracking-tight">How we verify</h1>
+        <PageTitle>How we verify</PageTitle>
         <p className="mt-2 text-lg">
           Choosing what to do after high school is a big deal. You should be able
           to trust the facts you use, and check them yourself.
         </p>
         {programs.length > 0 && (
-          <p className="mt-4 rounded-lg bg-zinc-100 p-4 font-medium dark:bg-zinc-900">
+          <p className="mt-4 rounded-control bg-sunken p-4 font-medium">
             {fresh.length} of our {programs.length} programs were checked in the
             last {FRESH_DAYS} days.
           </p>
@@ -241,7 +240,7 @@ export default async function HowWeVerifyPage() {
           <li>It doesn&apos;t log in, fill out forms or collect personal information.</li>
         </ul>
         <p>To keep it off your site, add this to your robots.txt file:</p>
-        <pre className="overflow-x-auto rounded-lg bg-zinc-100 p-4 text-sm dark:bg-zinc-900">
+        <pre className="overflow-x-auto rounded-control bg-sunken p-4 text-sm">
           {`User-agent: ${CRAWLER_NAME}\nDisallow: /`}
         </pre>
         {CONTACT_EMAIL && (
@@ -252,23 +251,6 @@ export default async function HowWeVerifyPage() {
         )}
       </Section>
     </article>
-  );
-}
-
-function Section({
-  title,
-  id,
-  children,
-}: {
-  title: string;
-  id?: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <section id={id} className="scroll-mt-4 space-y-3">
-      <h2 className="text-xl font-semibold">{title}</h2>
-      {children}
-    </section>
   );
 }
 
@@ -296,7 +278,7 @@ function Terms({ rows }: { rows: [string, string][] }) {
     <dl className="space-y-3">
       {rows.map(([term, meaning]) => (
         <div key={term} className="sm:flex sm:gap-4">
-          <dt className="font-medium sm:w-48 sm:shrink-0">{term}</dt>
+          <dt className="font-bold sm:w-48 sm:shrink-0">{term}</dt>
           <dd>{meaning}</dd>
         </div>
       ))}
