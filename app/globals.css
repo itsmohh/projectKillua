@@ -1,26 +1,114 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* The design system. Change a color, font or corner here and every page follows.
+   lib/theme.test.ts checks that text stays readable in light and dark mode. */
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+:root {
+  color-scheme: light dark;
+
+  --background: #fff3ea;
+  --surface: #ffffff;
+  --sunken: #ffe6d6;
+  --foreground: #2b1422;
+  --muted: #6b4a5a;
+  /* line only separates things. edge outlines something you can use. */
+  --line: #f3d9c8;
+  --edge: #8a6677;
+
+  --primary: #c2360f;
+  --primary-hover: #9c2a0a;
+  --on-primary: #ffffff;
+
+  --good: #d3f5e2;
+  --on-good: #0b4a2b;
+  --danger: #a8101c;
+
+  --shadow: 0 1px 2px rgb(43 20 34 / 0.06), 0 6px 20px rgb(43 20 34 / 0.07);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #1d0e17;
+    --surface: #2e1a26;
+    --sunken: #3d2534;
+    --foreground: #ffefe4;
+    --muted: #d0aebb;
+    --line: #4a2f3f;
+    --edge: #a37f90;
+
+    --primary: #ff8a5c;
+    --primary-hover: #ffa782;
+    --on-primary: #2b1422;
+
+    --good: #143f2b;
+    --on-good: #a9f0cb;
+    --danger: #ffa3a3;
+
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 6px 20px rgb(0 0 0 / 0.25);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-edge: var(--edge);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-good: var(--good);
+  --color-on-good: var(--on-good);
+  --color-danger: var(--danger);
+
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-headline), var(--font-body), ui-sans-serif, sans-serif;
+  --shadow-card: var(--shadow);
+}
+
+/* The same in light and dark mode. Text on a path color is always ink. */
+@theme {
+  --color-ink: #2b1422;
+  --color-trades: #ff9250;
+  --color-college: #bba4ff;
+  --color-free: #5fd39a;
+  --color-earn: #ffcf4a;
+  --color-aid: #ff9db2;
+
+  --radius-control: 1rem;
+  --radius-card: 1.375rem;
+}
+
+@layer base {
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--foreground);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
 }

@@ -16,9 +16,8 @@ import { describeVerified } from "@/lib/verified";
 import { ApplyLink } from "./apply-link";
 import { SourceList } from "./source-list";
 import { VerifiedBadge } from "./verified-badge";
-
-const linkClass =
-  "text-blue-700 underline underline-offset-4 dark:text-blue-400";
+import { PageTitle, Section } from "@/components/ui/section";
+import { linkClass } from "@/components/ui/styles";
 
 export function ProgramDetails({
   program,
@@ -35,7 +34,7 @@ export function ProgramDetails({
 
   return (
     <article>
-      <h1 className="text-3xl font-semibold tracking-tight">{program.title}</h1>
+      <PageTitle>{program.title}</PageTitle>
       {provider && (
         <p className="mt-1 text-lg">
           {provider.website ? (
@@ -57,13 +56,13 @@ export function ProgramDetails({
         </p>
       )}
       {isClosed && (
-        <p className="mt-4 rounded-lg bg-zinc-200 p-3 font-medium dark:bg-zinc-800">
+        <p className="mt-4 rounded-control bg-sunken p-4 font-medium">
           This program isn&apos;t taking applications right now.
         </p>
       )}
 
       <Section title="Cost">
-        <p className="text-2xl font-semibold">
+        <p className="font-display text-3xl font-extrabold">
           {formatCost(cost)}
         </p>
         <Facts
@@ -175,21 +174,6 @@ export function ProgramDetails({
   );
 }
 
-function Section({
-  title,
-  children,
-}: {
-  title: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <section className="mt-8 border-t border-zinc-200 pt-6 dark:border-zinc-800">
-      <h2 className="mb-3 text-xl font-semibold">{title}</h2>
-      {children}
-    </section>
-  );
-}
-
 function Facts({ rows }: { rows: ([string, string] | false)[] }) {
   const shown = rows.filter((row) => row !== false);
   if (shown.length === 0) return null;
@@ -197,7 +181,7 @@ function Facts({ rows }: { rows: ([string, string] | false)[] }) {
     <dl className="mt-3 space-y-2">
       {shown.map(([label, value]) => (
         <div key={label} className="sm:flex sm:gap-4">
-          <dt className="font-medium sm:w-48 sm:shrink-0">{label}</dt>
+          <dt className="font-bold sm:w-48 sm:shrink-0">{label}</dt>
           <dd>{value}</dd>
         </div>
       ))}

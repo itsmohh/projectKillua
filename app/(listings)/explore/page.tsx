@@ -6,6 +6,7 @@ import { FilterForm } from "@/components/filter-form";
 import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
 import { NO_FILTERS, filterOptions } from "@/lib/search";
+import { PageTitle } from "@/components/ui/section";
 
 export const metadata: Metadata = {
   title: "Explore programs",
@@ -22,7 +23,7 @@ export default async function ExplorePage() {
 
   return (
     <>
-      <h1 className="text-3xl font-semibold tracking-tight">Explore programs</h1>
+      <PageTitle>Explore programs</PageTitle>
       <p className="mt-2 text-lg">
         Find your next step after high school in New Jersey.
       </p>

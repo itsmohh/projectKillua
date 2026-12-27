@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ReportForm } from "@/components/report-form";
 import { repository } from "@/lib/data/repository";
+import { PageTitle } from "@/components/ui/section";
 
 export const metadata: Metadata = {
   title: "Report a mistake",
@@ -19,7 +20,7 @@ export default async function ReportPage() {
 
   return (
     <>
-      <h1 className="text-3xl font-semibold tracking-tight">Report a mistake</h1>
+      <PageTitle>Report a mistake</PageTitle>
       <p className="mt-2 text-lg">
         Is a cost, date or link wrong? Tell us, and we&apos;ll check it against
         the program&apos;s official source.

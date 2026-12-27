@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { ICON_LETTER } from "./site";
+import { BRAND, LOGO_LETTER } from "./site";
 
 /** The site's icon, for browser tabs and phone home screens. */
 export function drawIcon(size: number, borderRadius = 0) {
@@ -12,15 +12,15 @@ export function drawIcon(size: number, borderRadius = 0) {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#1447e6",
-          color: "white",
+          background: BRAND.accent,
+          color: BRAND.ink,
           fontSize: size * 0.75,
           // The built-in font has no bold, so thicken the letter's edges.
-          WebkitTextStroke: `${size * 0.03}px white`,
+          WebkitTextStroke: `${size * 0.03}px ${BRAND.ink}`,
           borderRadius,
         }}
       >
-        {ICON_LETTER}
+        {LOGO_LETTER}
       </div>
     ),
     { width: size, height: size },

@@ -8,11 +8,12 @@ import {
   type ProgramSummary,
 } from "@/lib/search";
 import { ProgramCard } from "./program-card";
+import { Card, cardLinkClass } from "@/components/ui/card";
+import type { Path } from "@/components/ui/paths";
+import { PathIcon } from "@/components/ui/tag";
+import { PageTitle, Section } from "@/components/ui/section";
+import { buttonClass, fieldClass, linkClass } from "@/components/ui/styles";
 
-const linkClass =
-  "text-blue-700 underline underline-offset-4 dark:text-blue-400";
-const fieldClass =
-  "mt-1 block w-full rounded-lg border border-zinc-500 bg-background px-3 py-2.5 text-base placeholder:text-zinc-600 dark:placeholder:text-zinc-400";
 const SHOWN_DEADLINES = 3;
 
 export function HomePage({
@@ -29,9 +30,9 @@ export function HomePage({
 
   return (
     <>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
+      <PageTitle>
         Find your next step after high school
-      </h1>
+      </PageTitle>
       <p className="mt-3 text-lg">
         Trade training and pre-college programs in New Jersey for ages 14 to 21.
         See the cost, who can apply, and where every fact comes from.
@@ -67,7 +68,7 @@ export function HomePage({
         </div>
         <button
           type="submit"
-          className="rounded-lg bg-blue-700 px-5 py-2.5 font-semibold text-white hover:bg-blue-800"
+          className={buttonClass()}
         >
           Find programs
         </button>
@@ -75,24 +76,24 @@ export function HomePage({
 
       <Section title="Where do you want to start?">
         <ul className="grid gap-4 sm:grid-cols-2">
-          <PathCard href="/trades" title="Learn a trade">
+          <PathCard path="trades" href="/trades" title="Learn a trade">
             Train for hands-on work, like wiring homes or welding. See what each
             job pays in New Jersey and how to start.
           </PathCard>
           {college > 0 && (
-            <PathCard href={see({ path: "pre_college" })} title="Try out college">
+            <PathCard path="college" href={see({ path: "pre_college" })} title="Try out college">
               Take college classes or see campus life while you&apos;re still in
               high school. We list {college}{" "}
               {college === 1 ? "program" : "programs"}.
             </PathCard>
           )}
           {free > 0 && (
-            <PathCard href={see({ cost: "free" })} title="Find something free">
+            <PathCard path="free" href={see({ cost: "free" })} title="Find something free">
               {free === 1 ? "1 program doesn't" : `${free} programs don't`} charge
               tuition.
             </PathCard>
           )}
-          <PathCard href="/paying-for-it" title="Pay for it">
+          <PathCard path="aid" href="/paying-for-it" title="Pay for it">
             Get paid while you train, or find grants that help with the cost.
           </PathCard>
         </ul>
@@ -150,31 +151,25 @@ export function nextDeadlines(programs: ProgramSummary[], today: string) {
 }
 
 function PathCard({
+  path,
   href,
   title,
   children,
 }: {
+  path: Path;
   href: string;
   title: string;
   children: React.ReactNode;
 }) {
   return (
-    <li className="relative rounded-xl border border-zinc-300 p-4 focus-within:border-blue-700 hover:border-blue-700 dark:border-zinc-700 dark:focus-within:border-blue-400 dark:hover:border-blue-400">
-      <h3 className="text-lg font-semibold">
-        <Link href={href} className="after:absolute after:inset-0 after:rounded-xl">
+    <Card as="li" tappable>
+      <PathIcon path={path} />
+      <h3 className="mt-3 text-xl font-extrabold">
+        <Link href={href} className={cardLinkClass}>
           {title}
         </Link>
       </h3>
       <p className="mt-1">{children}</p>
-    </li>
-  );
-}
-
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <section className="mt-10">
-      <h2 className="mb-3 text-xl font-semibold">{title}</h2>
-      {children}
-    </section>
+    </Card>
   );
 }

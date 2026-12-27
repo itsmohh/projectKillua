@@ -8,9 +8,7 @@ import {
   type ProgramSummary,
 } from "@/lib/search";
 import { ProgramCard } from "./program-card";
-
-const linkClass =
-  "text-blue-700 underline underline-offset-4 dark:text-blue-400";
+import { linkClass } from "@/components/ui/styles";
 
 /** The count, one page of cards, and page links. */
 export function ExploreResults({
