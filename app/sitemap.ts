@@ -17,7 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const programs = await repository.listPrograms();
   return [
     ...PAGES,
-    ...trades.map((trade) => `/career-training/${trade}`),
+    ...trades.flatMap((trade) => [`/career-training/${trade}`, `/career-training/${trade}/learn-more`]),
     ...programs.map(({ slug }) => `/programs/${slug}`),
   ].map((page) => ({ url: new URL(page, SITE_URL).href }));
 }

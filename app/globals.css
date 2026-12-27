@@ -44,8 +44,9 @@
   }
 }
 
-/* The dark band at the top of the home page, and the site header above it. */
+/* The dark green parts: the top of the home page with its header, and the footer. */
 [data-hero],
+body > footer,
 body:has([data-hero]) > header {
   --background: #0a3f32;
   --surface: #0a3f32;

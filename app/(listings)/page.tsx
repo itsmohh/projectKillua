@@ -28,7 +28,7 @@ async function featuredPay(): Promise<TradePay | null> {
   const wages = trade && wagesFor(trade, occupations);
   if (!wages || wages.annualMedian === null) return null;
   return {
-    href: `/career-training/${FEATURED_TRADE}`,
+    href: `/career-training/${FEATURED_TRADE}/learn-more`,
     job: wages.title,
     annualMedian: wages.annualMedian,
     year: occupations.year,

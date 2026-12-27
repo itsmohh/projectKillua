@@ -1,6 +1,32 @@
 import Link from "next/link";
 import { showingExamples } from "@/lib/data/repository";
+import { NO_FILTERS, exploreUrl } from "@/lib/search";
 import { Logo } from "@/components/ui/logo";
+
+const FOOTER: [title: string, links: [label: string, href: string][]][] = [
+  [
+    "Programs",
+    [
+      ["All programs", "/explore"],
+      ["Career training", "/career-training"],
+      ["Pre-college", exploreUrl({ ...NO_FILTERS, path: "pre_college" })],
+    ],
+  ],
+  [
+    "Cost",
+    [
+      ["Paying for it", "/paying-for-it"],
+      ["Free programs", exploreUrl({ ...NO_FILTERS, cost: "free" })],
+    ],
+  ],
+  [
+    "Support",
+    [
+      ["Report a mistake", "/report"],
+      ["Privacy", "/privacy"],
+    ],
+  ],
+];
 
 export default function ListingsLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -13,7 +39,7 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
         )}
         <nav
           aria-label="Main"
-          className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-3 px-4 py-2"
+          className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-3 px-4 py-2 sm:px-6 sm:py-3 lg:px-8"
         >
           <Link href="/" className="py-2">
             <Logo />
@@ -32,30 +58,39 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
           </div>
         </nav>
       </header>
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:py-10">
+      <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
         <div className="max-w-3xl has-data-wide:max-w-none">{children}</div>
       </main>
-      <footer className="mt-12 border-t border-line bg-sunken">
-        <div className="mx-auto max-w-6xl px-4 py-10">
-          <Logo />
-          <p className="mt-3 max-w-md text-muted">
-            We help New Jersey teens and young adults find their next step, with
-            facts you can check.
-          </p>
-          <div className="mt-4 flex flex-wrap gap-x-6">
-            <FooterLink href="/report">Report a mistake</FooterLink>
-            <FooterLink href="/privacy">Privacy</FooterLink>
+      <footer className="mt-12">
+        <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 sm:py-16 md:grid-cols-[2fr_3fr] lg:px-8">
+          <div>
+            <Logo />
+            <p className="mt-4 max-w-xs text-muted">
+              We help New Jersey teens and young adults find their next step, with
+              facts you can check.
+            </p>
           </div>
+          <nav aria-label="Footer" className="grid grid-cols-2 gap-8 sm:grid-cols-3">
+            {FOOTER.map(([title, links]) => (
+              <div key={title}>
+                <h2 className="mb-1 text-sm text-muted">{title}</h2>
+                <ul>
+                  {links.map(([label, href]) => (
+                    <li key={href}>
+                      <Link
+                        href={href}
+                        className="inline-block py-1.5 font-medium underline-offset-4 hover:text-primary hover:underline"
+                      >
+                        {label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </nav>
         </div>
       </footer>
     </>
-  );
-}
-
-function FooterLink({ href, children }: { href: string; children: React.ReactNode }) {
-  return (
-    <Link href={href} className="inline-block py-2 font-medium underline-offset-4 hover:text-primary hover:underline">
-      {children}
-    </Link>
   );
 }

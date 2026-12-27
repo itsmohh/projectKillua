@@ -16,7 +16,7 @@ import { describeVerified, type Verified } from "./verified";
 // This runs in the browser, so it must not import the schemas or repository
 // (types are fine).
 
-export const PAGE_SIZE = 20;
+export const PAGE_SIZE = 18;
 export const AGES = [14, 15, 16, 17, 18, 19, 20, 21];
 const DEADLINE_DAYS = 30;
 

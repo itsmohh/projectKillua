@@ -66,6 +66,20 @@ export function FilterForm({
   const change = (changes: Partial<Filters>) =>
     onChange?.({ ...filters, q: searchBox.current?.value.trim() ?? "", ...changes }, sort);
   const fields = <Fields filters={filters} options={options} change={change} />;
+  const sortBox = (
+    <select
+      aria-label="Sort by"
+      value={sort}
+      onChange={(event) => onChange?.(filters, readSort(event.target.value))}
+      className={fieldClass}
+    >
+      {Object.entries(SORTS).map(([value, label]) => (
+        <option key={value} value={value}>
+          {label}
+        </option>
+      ))}
+    </select>
+  );
   const clear = active > 0 && (
     <button
       type="button"
@@ -101,7 +115,7 @@ export function FilterForm({
         </button>
       </form>
 
-      <fieldset className="mt-3 flex flex-wrap gap-2">
+      <fieldset className="mt-3 flex flex-wrap gap-2 lg:hidden">
         <legend className="sr-only">Quick filters</legend>
         {QUICK.filter(({ name, value }) =>
           options[name].some((option) => option.value === value),
@@ -117,42 +131,33 @@ export function FilterForm({
         ))}
       </fieldset>
 
-      <div className="mt-6 lg:grid lg:grid-cols-[15rem_1fr] lg:gap-10">
-        <section aria-label="Filters" className="hidden lg:block">
-          <h2 className="mb-3 text-xl font-semibold">Filters</h2>
+      <section aria-label="Filters" className="mt-6 hidden lg:block">
+        <div className="grid grid-cols-4 gap-x-4 gap-y-5">
           {fields}
-          {clear}
-        </section>
-
-        <div>
-          <div className="flex items-center justify-between gap-3">
-            <button
-              type="button"
-              aria-haspopup="dialog"
-              onClick={() => sheet.current?.showModal()}
-              className={`${buttonClass("secondary")} lg:hidden`}
-            >
-              <SlidersHorizontal aria-hidden="true" className="size-5" />
-              Filters{active > 0 && ` (${active})`}
-            </button>
-            <label className="flex items-center gap-2 lg:ml-auto">
-              <span className="shrink-0 text-sm font-medium max-lg:sr-only">Sort by</span>
-              <select
-                value={sort}
-                onChange={(event) => onChange?.(filters, readSort(event.target.value))}
-                className={fieldClass}
-              >
-                {Object.entries(SORTS).map(([value, label]) => (
-                  <option key={value} value={value}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </label>
+          <div>
+            <span aria-hidden="true" className="text-sm font-medium">
+              Sort by
+            </span>
+            <div className="mt-1">{sortBox}</div>
           </div>
-          {children}
         </div>
+        {active > 0 && <div className="mt-2">{clear}</div>}
+      </section>
+
+      <div className="mt-6 flex items-center justify-between gap-3 lg:hidden">
+        <button
+          type="button"
+          aria-haspopup="dialog"
+          onClick={() => sheet.current?.showModal()}
+          className={buttonClass("secondary")}
+        >
+          <SlidersHorizontal aria-hidden="true" className="size-5" />
+          Filters{active > 0 && ` (${active})`}
+        </button>
+        <div>{sortBox}</div>
       </div>
+
+      <div className="lg:mt-10 lg:border-t lg:border-line lg:pt-4">{children}</div>
 
       <dialog
         ref={sheet}
@@ -174,7 +179,7 @@ export function FilterForm({
             <X aria-hidden="true" className="size-6" />
           </button>
         </div>
-        <div className="overflow-y-auto px-5 py-4">{fields}</div>
+        <div className="space-y-4 overflow-y-auto px-5 py-4">{fields}</div>
         <div className="flex items-center justify-between gap-4 border-t border-line px-5 py-3">
           {clear}
           <button
@@ -211,7 +216,7 @@ function Fields({
     ["deadline", "Deadline", "Any time", [{ value: "soon", label: "In the next 30 days" }]],
   ];
   return (
-    <div className="space-y-4">
+    <>
       {rows.map(([name, label, any, choices]) => (
         <label key={name} className="block">
           <span className="text-sm font-medium">{label}</span>
@@ -229,6 +234,6 @@ function Fields({
           </select>
         </label>
       ))}
-    </div>
+    </>
   );
 }

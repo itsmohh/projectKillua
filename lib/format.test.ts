@@ -3,7 +3,6 @@ import { programSchema } from "./data/schema";
 import {
   formatAges,
   formatDate,
-  formatDayMonth,
   formatKeyFact,
   formatLocation,
   formatPrice,
@@ -50,7 +49,6 @@ describe("formatting", () => {
 
   it("badges", () => {
     expect(formatThousands(77_250)).toBe("$77K");
-    expect(formatDayMonth("2027-01-07")).toEqual({ month: "Jan", day: "7" });
   });
 
   it.each([

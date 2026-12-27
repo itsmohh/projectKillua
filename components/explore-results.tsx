@@ -41,7 +41,7 @@ export function ExploreResults({
         </p>
       )}
 
-      <ul className="mt-4 grid gap-4 md:grid-cols-2">
+      <ul className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         {items.map((program) => (
           <li key={program.slug}>
             <ProgramCard program={program} />
