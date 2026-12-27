@@ -251,5 +251,194 @@
     "board": null,
     "sources": [],
     "lastVerified": null
+  },
+  "cna": {
+    "rule": "New Jersey certifies nurse aides who work in long-term care, such as nursing homes.",
+    "name": "nurse aide certification",
+    "steps": [
+      "Finish a state-approved training course. It has 50 classroom hours and 40 clinical hours.",
+      "Pass a skills evaluation and a written or oral exam.",
+      "Pass a criminal background check."
+    ],
+    "board": "New Jersey Department of Health",
+    "sources": [
+      {
+        "url": "https://www.nj.gov/health/healthfacilities/certification-licensing/nurse-aide-pc-assistant/apply/index.shtml",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule",
+          "name",
+          "steps"
+        ],
+        "excerpt": "Certification candidates must successfully complete the Nurse Aide in Long Term Care Facilities Training and Competency Evaluation Program (NATCEP).",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://www.nj.gov/health/healthfacilities/certification-licensing/nurse-aide-pc-assistant/apply/index.shtml",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "The training course is 90 hours, consisting of 50 classroom hours and 40 clinical hours.",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://www.nj.gov/health/healthfacilities/certification-licensing/nurse-aide-pc-assistant/apply/index.shtml",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "Nurse aide certification involves training, practical skills evaluation, a written/oral exam and a criminal background check",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://www.nj.gov/health/healthfacilities/certification-licensing/nurse-aide-pc-assistant/apply/index.shtml",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "board"
+        ],
+        "excerpt": "State of New Jersey Department of Health",
+        "apiRecordId": null
+      }
+    ],
+    "lastVerified": "2026-12-26"
+  },
+  "emt": {
+    "rule": "New Jersey certifies EMTs. New EMTs take the National Registry exam.",
+    "name": null,
+    "steps": null,
+    "board": "New Jersey Office of Emergency Medical Services",
+    "sources": [
+      {
+        "url": "https://www.nj.gov/health/ems/",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule",
+          "board"
+        ],
+        "excerpt": "The Office of Emergency Medical Services (OEMS) certifies more than 20,000 Emergency Medical Technician (EMTs)",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://www.nj.gov/health/ems/education/",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule"
+        ],
+        "excerpt": "shift to the National Registry of EMTs Test for NEW EMTs",
+        "apiRecordId": null
+      }
+    ],
+    "lastVerified": "2026-12-26"
+  },
+  "cosmetology": {
+    "rule": "You need a state license to do cosmetology, barbering, nails or skin care.",
+    "name": "cosmetology license",
+    "steps": [
+      "Be at least 17.",
+      "Finish high school or pass the GED test.",
+      "Get the training the board requires."
+    ],
+    "board": "New Jersey State Board of Cosmetology and Hairstyling",
+    "sources": [
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2018/PL18/126_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule",
+          "name"
+        ],
+        "excerpt": "No person shall render any of the services encompassed within the definition of cosmetology and hairstyling, beauty culture, barbering, manicuring, hair braiding",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2018/PL18/126_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "Is at least 17 years of age",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2018/PL18/126_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "Has successfully completed high school or has successfully passed an examination developed by the General Education Development (GED) Testing Service",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2018/PL18/126_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "Establish criteria and standards for education and experience required for licensure",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2018/PL18/126_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "board"
+        ],
+        "excerpt": "the New Jersey State Board of Cosmetology and Hairstyling",
+        "apiRecordId": null
+      }
+    ],
+    "lastVerified": "2026-12-26"
+  },
+  "medical-assistant": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "phlebotomy": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "automotive": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "culinary": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "it": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
   }
 }

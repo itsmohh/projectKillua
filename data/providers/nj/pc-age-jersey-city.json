@@ -1,0 +1,36 @@
+{
+  "slug": "pc-age-jersey-city",
+  "name": "PC AGE – Jersey City",
+  "type": "private_school",
+  "website": "https://www.pcage.edu/",
+  "state": "NJ",
+  "county": "Hudson",
+  "city": "Jersey City",
+  "externalIds": {
+    "ipedsUnitId": "443216"
+  },
+  "sources": [
+    {
+      "url": "https://www.pcage.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "IT Training School in New Jersey | PC Age IT School"
+    },
+    {
+      "url": "https://www.pcage.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "2815 Kennedy Boulevard, 3rd Floor Jersey City, NJ 07306"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

@@ -19,11 +19,17 @@ function edit(name: string, change: (json: any) => void) {
 }
 
 describe("reference data", () => {
-  it("is valid, and only the five trades in the plan are open", () => {
+  it("is valid and covers the trades and the newer career fields", () => {
     expect(checkReference()).toEqual([]);
-    expect(Object.keys(openTrades(readTrades())).sort()).toEqual([
-      "carpentry", "electrical", "hvac", "plumbing", "welding",
+    expect(Object.keys(readTrades()).sort()).toEqual([
+      "automotive", "carpentry", "cna", "cosmetology", "culinary", "electrical", "emt",
+      "hvac", "it", "medical-assistant", "phlebotomy", "plumbing", "welding",
     ]);
+  });
+
+  it("leaves out fields on hold", () => {
+    const { welding, cna } = readTrades();
+    expect(openTrades({ welding, cna: { ...cna, onHold: true } })).toEqual({ welding });
   });
 
   it("notices a job with no wages", () => {

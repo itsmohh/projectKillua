@@ -150,9 +150,9 @@ function LicenseRules({ license, today }: { license: License; today: string }) {
           {law && (
             <>
               {" "}
-              or read the{" "}
+              or {law.includes("njleg.state.nj.us") ? "read the" : "see the"}{" "}
               <a href={law} className={linkClass}>
-                state law
+                {law.includes("njleg.state.nj.us") ? "state law" : "state website"}
               </a>
             </>
           )}

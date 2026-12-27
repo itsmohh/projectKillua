@@ -88,8 +88,11 @@ describe("validateData", () => {
   });
 
   it("rejects a trade that's on hold", () => {
+    const reference = path.join(dir, "reference");
+    cpSync(path.join(__dirname, "../../data/reference"), reference, { recursive: true });
+    edit("reference/trades.json", ({ trades }) => (trades.cna.onHold = true));
     edit(PUBLISHED, (p) => (p.trades = ["cna"]));
-    expect(validateData(dir, TODAY).errors).toEqual([`${PUBLISHED}: trade "cna" is on hold`]);
+    expect(validateData(dir, TODAY, reference).errors).toEqual([`${PUBLISHED}: trade "cna" is on hold`]);
   });
 
   it("reports missing reference files", () => {

@@ -1,0 +1,94 @@
+{
+  "slug": "rizzieri-barbering",
+  "status": "published",
+  "sponsored": false,
+  "title": "Barbering",
+  "providerSlug": "rizzieri-school",
+  "category": "trade_school",
+  "trades": [
+    "cosmetology"
+  ],
+  "summary": "A 900-hour barbering program in Voorhees.",
+  "description": "You learn cutting, grooming and clipper techniques, and practice on real guests with an instructor. The program prepares you for the state license.",
+  "location": {
+    "format": "in_person",
+    "city": "Voorhees",
+    "county": "Camden",
+    "state": "NJ",
+    "zip": "08043"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 16000,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://rizzierischools.com/apply-now/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://rizzierischools.com/programs/barbering/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Our Barber program in Voorhees Township, NJ"
+    },
+    {
+      "url": "https://rizzierischools.com/programs/barbering/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Classroom theory, demonstrations, and treatment-room practice"
+    },
+    {
+      "url": "https://rizzierischools.com/apply-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "8200 Town Center Blvd, Voorhees Township, NJ 08043"
+    },
+    {
+      "url": "https://rizzierischools.com/programs/barbering/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "$16,000 Duration 900 hours"
+    },
+    {
+      "url": "https://rizzierischools.com/apply-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Apply Now | Rizzieri School"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

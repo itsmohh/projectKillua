@@ -1,0 +1,107 @@
+{
+  "slug": "pc-age-it-training",
+  "status": "published",
+  "sponsored": false,
+  "title": "IT and Cybersecurity Training",
+  "providerSlug": "pc-age-jersey-city",
+  "category": "trade_school",
+  "trades": [
+    "it"
+  ],
+  "summary": "A 9-month IT program that prepares you for several certifications.",
+  "description": "You learn computer support, networking, cloud and cybersecurity. The program prepares you for certifications such as CompTIA A+, Network+ and Security+. The school says you do not need computer experience. You can also take the program live online.",
+  "location": {
+    "format": "in_person",
+    "city": "Jersey City",
+    "county": "Hudson",
+    "state": "NJ",
+    "zip": "07306"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Federal financial aid, if you qualify",
+      "$200 a month if you qualify for a Pell Grant"
+    ],
+    "costNotes": "The school charges tuition. Check the school's website or contact the school for the current amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.pcage.edu/contact-us",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.pcage.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Our 9-month (FT) computer training NJ program gives you the practical skills, knowledge, and preparation to get the certifications"
+    },
+    {
+      "url": "https://www.pcage.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "2815 Kennedy Boulevard, 3rd Floor Jersey City, NJ 07306"
+    },
+    {
+      "url": "https://www.pcage.edu/live-online-faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "programs are also available as In-Class Delivery at our campuses in Jersey City"
+    },
+    {
+      "url": "https://www.pcage.edu/financing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.financialAid",
+        "cost.costNotes"
+      ],
+      "excerpt": "Federal financial aid can help cover most of your tuition if you qualify."
+    },
+    {
+      "url": "https://www.pcage.edu/stipend",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "PC AGE now offers a $200/month stipend to students who qualify for Pell Grants."
+    },
+    {
+      "url": "https://www.pcage.edu/contact-us",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Jersey City Campus"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

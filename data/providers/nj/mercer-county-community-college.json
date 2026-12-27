@@ -1,0 +1,36 @@
+{
+  "slug": "mercer-county-community-college",
+  "name": "Mercer County Community College",
+  "type": "community_college",
+  "website": "https://www.mccc.edu/",
+  "state": "NJ",
+  "county": "Mercer",
+  "city": "West Windsor",
+  "externalIds": {
+    "ipedsUnitId": "185509"
+  },
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Mercer County Community College"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/information.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "West Windsor"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

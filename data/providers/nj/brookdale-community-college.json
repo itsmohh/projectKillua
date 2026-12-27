@@ -1,0 +1,44 @@
+{
+  "slug": "brookdale-community-college",
+  "name": "Brookdale Community College",
+  "type": "community_college",
+  "website": "https://www.brookdalecc.edu/",
+  "state": "NJ",
+  "county": "Monmouth",
+  "city": "Lincroft",
+  "externalIds": {
+    "ipedsUnitId": "183859"
+  },
+  "sources": [
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/information-technology/it-cloud-cybersecurity/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name"
+      ],
+      "excerpt": "IT, Cybersecurity & Cloud Computing - Brookdale Community College"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "website"
+      ],
+      "excerpt": "Brookdale Community College"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/information-technology/it-cloud-cybersecurity/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "765 Newman Springs Rd, Lincroft, NJ 07738"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}
