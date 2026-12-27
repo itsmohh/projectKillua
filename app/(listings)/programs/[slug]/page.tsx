@@ -33,5 +33,11 @@ export default async function ProgramPage({
   if (!program) notFound();
 
   const provider = await repository.getProvider(program.providerSlug);
-  return <ProgramDetails program={program} provider={provider} />;
+  return (
+    <ProgramDetails
+      program={program}
+      provider={provider}
+      today={repository.today}
+    />
+  );
 }

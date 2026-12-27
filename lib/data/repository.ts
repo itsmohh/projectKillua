@@ -20,6 +20,8 @@ import { withCurrentStatus } from "./status";
  * async so storage can move to Postgres without changing any callers.
  */
 export type Repository = {
+  /** The date listings are shown for, as YYYY-MM-DD. */
+  today: string;
   /**
    * Published and closed programs, with open/closed worked out from their dates.
    * Drafts and archived ones are never returned.
@@ -46,6 +48,7 @@ export function createRepository(dataDir: string, today: string): Repository {
     );
 
   return {
+    today,
     async listPrograms() {
       return programs();
     },

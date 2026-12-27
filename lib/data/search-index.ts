@@ -17,6 +17,7 @@ export async function buildSearchIndex(
         program,
         await repository.getProvider(program.providerSlug),
         trades,
+        repository.today,
       ),
     ),
   );

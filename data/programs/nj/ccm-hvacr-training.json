@@ -187,18 +187,10 @@
       "sourceType": "webpage",
       "retrievedAt": "2026-12-26",
       "supports": [
-        "offerings.january-2027.status"
-      ],
-      "excerpt": "Course ID: 28401 Instructor: Giordano Location: AME-129 REGISTER NOW"
-    },
-    {
-      "url": "https://www.ccm.edu/programs/hvacr-training-program/",
-      "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
-      "supports": [
+        "offerings.january-2027.status",
         "offerings.april-2027.status"
       ],
-      "excerpt": "Course ID: 28402 Instructor: Giordano Location: AME-129 REGISTER NOW"
+      "excerpt": "Location: AME-129 REGISTER NOW"
     }
   ],
   "lastVerified": "2026-12-26",

@@ -34,6 +34,7 @@ const base: ProgramSummary = {
   ages: "16 to 19",
   location: "Newark, NJ · In person",
   timing: "Open now",
+  verified: null,
 };
 
 const matches = (filters: Partial<Filters>, changes: Partial<ProgramSummary> = {}) =>
@@ -135,6 +136,13 @@ describe("buildSearchIndex", () => {
   it("drops deadlines that have passed", async () => {
     expect((await examples("2027-05-15"))[0].deadlines).toEqual(["2027-05-15"]);
     expect((await examples("2027-05-16")).flatMap((p) => p.deadlines)).toEqual([]);
+  });
+
+  it("shows how long ago each program was verified", async () => {
+    const levels = async (today: string) =>
+      (await examples(today)).map((p) => p.verified?.level);
+    expect(await levels("2026-12-27")).toEqual(["fresh", "fresh"]);
+    expect(await levels("2027-03-01")).toEqual(["stale", "stale"]);
   });
 
   it("offers only choices that match a program", async () => {

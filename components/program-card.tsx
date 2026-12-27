@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CATEGORIES } from "@/lib/format";
 import type { ProgramSummary } from "@/lib/search";
+import { VerifiedBadge } from "./verified-badge";
 
 export function ProgramCard({ program }: { program: ProgramSummary }) {
   return (
@@ -23,6 +24,11 @@ export function ProgramCard({ program }: { program: ProgramSummary }) {
         <li>Ages: {program.ages}</li>
         <li>{program.timing}</li>
       </ul>
+      {program.verified && (
+        <p className="mt-3">
+          <VerifiedBadge verified={program.verified} />
+        </p>
+      )}
     </article>
   );
 }
