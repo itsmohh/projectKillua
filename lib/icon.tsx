@@ -13,10 +13,10 @@ export function drawIcon(size: number, borderRadius = 0) {
           alignItems: "center",
           justifyContent: "center",
           background: BRAND.accent,
-          color: BRAND.ink,
+          color: BRAND.onAccent,
           fontSize: size * 0.75,
           // The built-in font has no bold, so thicken the letter's edges.
-          WebkitTextStroke: `${size * 0.03}px ${BRAND.ink}`,
+          WebkitTextStroke: `${size * 0.03}px ${BRAND.onAccent}`,
           borderRadius,
         }}
       >

@@ -72,6 +72,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 ## Writing and design rules
 
 - Write site copy in a plain, professional tone at about an 8th-grade reading level: short sentences and no jargon, but not chatty or childish. Explain terms like "apprenticeship" the first time they appear.
+- **Look:** calm and professional. White pages, thin borders, one font and one accent color (green). No bright color blocks, tilted shapes or decorative icons. Change colors, corners and the font only in `app/globals.css` and `app/layout.tsx`.
 - Mobile-first. Most users will be on phones.
 - Accessible: WCAG 2.1 AA contrast, real labels on form fields, keyboard navigable, alt text on images.
 - Every listing page shows **Last verified [date]** and links to the program's official website. Pages don't show our `sources` (owner's decision), but every fact still needs them in the data.

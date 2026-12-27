@@ -22,14 +22,14 @@ export default async function TradesPage() {
   const programs = await buildSearchIndex(repository);
 
   return (
-    <>
-      <PageTitle path="trades">Career training</PageTitle>
+    <div data-wide>
+      <PageTitle>Career training</PageTitle>
       <p className="mt-2 text-lg">
         Compare the pay, education, license rules and training for each field in New Jersey.
       </p>
       {Object.entries(FIELD_GROUPS).map(([group, title]) => (
         <Section key={group} title={title}>
-          <ul className="grid gap-4 sm:grid-cols-2">
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {fields
               .filter(([, field]) => field.group === group)
               .map(([key, field]) => {
@@ -38,13 +38,13 @@ export default async function TradesPage() {
                 const count = programs.filter((p) => p.trades.some((t) => t.key === key)).length;
                 return (
                   <Card as="li" tappable key={key}>
-                    <h3 className="text-xl font-extrabold">
+                    <h3 className="text-lg font-semibold">
                       <Link href={`/career-training/${key}`} className={cardLinkClass}>
                         {field.name}
                       </Link>
                     </h3>
-                    <p className="mt-1">{field.work}</p>
-                    <ul className="mt-3 space-y-1 text-sm text-muted">
+                    <p className="mt-1 text-muted">{field.work}</p>
+                    <ul className="mt-3 space-y-1 text-sm">
                       <li>
                         Median pay: {pay === null ? NOT_CONFIRMED : `${formatUsd(pay)} a year`}
                       </li>
@@ -77,6 +77,6 @@ export default async function TradesPage() {
         </a>
         , {wages.educationYear}.
       </p>
-    </>
+    </div>
   );
 }

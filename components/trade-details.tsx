@@ -40,7 +40,7 @@ export function TradeDetails({
           All career training
         </Link>
       </p>
-      <PageTitle path="trades">{trade.name}</PageTitle>
+      <PageTitle>{trade.name}</PageTitle>
       <p className="mt-2 text-lg">{trade.work}</p>
 
       <Section title="Pay in New Jersey">
@@ -112,7 +112,7 @@ function Pay({
   ];
   return (
     <>
-      <p className="font-display text-3xl font-extrabold">
+      <p className="text-4xl font-semibold tracking-[-0.03em]">
         {annualMedian === null ? NOT_CONFIRMED : `${formatUsd(annualMedian)} a year`}
       </p>
       {annualMedian !== null && (
@@ -121,7 +121,7 @@ function Pay({
           {hourlyMedian !== null && ` This is about ${formatUsd(hourlyMedian)} an hour.`}
         </p>
       )}
-      <h3 className="mt-5 font-bold">Education and training to start</h3>
+      <h3 className="mt-5 font-semibold">Education and training to start</h3>
       <p>
         {entry.text}
         {!entry.courseIsEnough && (
@@ -205,7 +205,7 @@ function WaysToStart({ programs }: { programs: ProgramSummary[] }) {
     <dl className="space-y-3">
       {kinds.map(([kind, { label, meaning }]) => (
         <div key={kind} className="sm:flex sm:gap-4">
-          <dt className="font-bold sm:w-48 sm:shrink-0">{label}</dt>
+          <dt className="font-semibold sm:w-48 sm:shrink-0">{label}</dt>
           <dd>{meaning}</dd>
         </div>
       ))}

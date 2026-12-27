@@ -1,12 +1,6 @@
-import { PathIcon } from "./tag";
-import type { Path } from "./paths";
-
-export function PageTitle({ path, children }: { path?: Path; children: React.ReactNode }) {
+export function PageTitle({ children }: { children: React.ReactNode }) {
   return (
-    <div className="flex items-center gap-3">
-      {path && <PathIcon path={path} />}
-      <h1 className="text-4xl leading-[1.05] font-extrabold sm:text-5xl">{children}</h1>
-    </div>
+    <h1 className="text-3xl leading-tight font-semibold sm:text-4xl">{children}</h1>
   );
 }
 
@@ -22,7 +16,7 @@ export function Section({
 }) {
   return (
     <section id={id} className="mt-12 scroll-mt-4">
-      <h2 className="mb-4 text-2xl leading-tight font-extrabold sm:text-3xl">{title}</h2>
+      <h2 className="mb-4 text-xl leading-tight font-semibold sm:text-2xl">{title}</h2>
       <div className="space-y-3">{children}</div>
     </section>
   );

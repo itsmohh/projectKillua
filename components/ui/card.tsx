@@ -1,4 +1,4 @@
-import { pressClass } from "./styles";
+import { tappableClass } from "./styles";
 
 /** A panel. With `tappable`, put a `cardLinkClass` link inside to fill it. */
 export function Card({
@@ -14,7 +14,7 @@ export function Card({
 }) {
   return (
     <Element
-      className={`rounded-card border-2 bg-surface p-5 shadow-card ${tappable ? `relative border-transparent ${pressClass} focus-within:border-foreground hover:border-foreground` : "border-transparent"} ${className}`}
+      className={`rounded-card border border-line bg-surface p-5 ${tappable ? `relative ${tappableClass}` : ""} ${className}`}
     >
       {children}
     </Element>

@@ -119,7 +119,7 @@ export function FilterForm({
 
       <div className="mt-6 lg:grid lg:grid-cols-[15rem_1fr] lg:gap-10">
         <section aria-label="Filters" className="hidden lg:block">
-          <h2 className="mb-3 text-xl font-extrabold">Filters</h2>
+          <h2 className="mb-3 text-xl font-semibold">Filters</h2>
           {fields}
           {clear}
         </section>
@@ -162,7 +162,7 @@ export function FilterForm({
         className="mx-auto mt-auto mb-0 max-h-[88dvh] w-full max-w-xl translate-y-0 flex-col rounded-t-card bg-background text-foreground transition-transform duration-200 backdrop:bg-black/50 open:flex starting:open:translate-y-full"
       >
         <div className="flex items-center justify-between border-b border-line px-5 py-3">
-          <h2 id={sheetTitle} className="text-xl font-extrabold">
+          <h2 id={sheetTitle} className="text-xl font-semibold">
             Filters
           </h2>
           <button

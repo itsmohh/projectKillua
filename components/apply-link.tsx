@@ -18,7 +18,7 @@ export function ApplyLink({
       href={href}
       // A beacon still arrives after the browser leaves for the other site.
       onClick={() => navigator.sendBeacon?.(APPLY_CLICK_PATH, slug)}
-      className={`${buttonClass()} w-full sm:w-auto`}
+      className={`${buttonClass()} w-full sm:w-auto lg:w-full`}
     >
       {children}
     </a>
