@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CONTACT_EMAIL } from "@/lib/site";
+import { ContactLink } from "@/components/contact-link";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 // Needs a legal review before the site grows (see docs/BUILD_PLAN.md, section
 // 11). When what we collect changes, update this page and its date in the same PR.
@@ -106,11 +107,7 @@ export default function PrivacyPage() {
       <Section title="Questions">
         {CONTACT_EMAIL ? (
           <p>
-            Email us at{" "}
-            <a href={`mailto:${CONTACT_EMAIL}`} className={`${linkClass} break-words`}>
-              {CONTACT_EMAIL}
-            </a>
-            . If you&apos;re under 18, a parent or guardian can write to us too.
+            Email us at <ContactLink email={CONTACT_EMAIL} />. If you&apos;re under 18, a parent or guardian can write to us too.
             We&apos;ll use your email address only to answer you.
           </p>
         ) : (
