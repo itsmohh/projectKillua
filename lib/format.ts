@@ -67,6 +67,16 @@ export function formatTuition({ tuitionUsd, perCreditUsd }: Program["cost"]) {
   return perCreditUsd === null ? null : `${formatUsd(perCreditUsd)} per credit`;
 }
 
+/** The shortest true answer to "how much?", for cards. */
+export function formatPrice(cost: Program["cost"]) {
+  if (!cost.type) return "Cost not confirmed yet";
+  if (cost.type !== "free" && cost.type !== "paid_to_learn") {
+    if (cost.tuitionUsd !== null) return `${formatUsd(cost.tuitionUsd)} tuition`;
+    if (cost.perCreditUsd !== null) return `${formatUsd(cost.perCreditUsd)}/credit`;
+  }
+  return COST_LABELS[cost.type];
+}
+
 export function formatStatus(status: Offering["status"]) {
   return STATUS_LABELS[status];
 }
@@ -77,6 +87,28 @@ export function formatUsd(amount: number) {
     currency: "USD",
     minimumFractionDigits: Number.isInteger(amount) ? 0 : 2,
   }).format(amount);
+}
+
+/** 77250 becomes "$77K". */
+export function formatThousands(amount: number) {
+  return new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    notation: "compact",
+    maximumFractionDigits: 0,
+  }).format(amount);
+}
+
+/** "2027-01-07" becomes "Jan" and "7", for date badges. */
+export function formatDayMonth(date: string) {
+  const [month, day] = new Intl.DateTimeFormat("en-US", {
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC",
+  })
+    .format(new Date(date))
+    .split(" ");
+  return { month, day };
 }
 
 /** "2027-05-15" becomes "May 15, 2027". */

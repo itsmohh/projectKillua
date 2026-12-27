@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
-import { HomePage } from "@/components/home-page";
+import { HomePage, type TradePay } from "@/components/home-page";
 import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
 import { SITE_NAME } from "@/lib/site";
+import { wagesFor } from "@/lib/wages";
+
+/** The trade whose pay is in the big tile: a key in data/reference/trades.json. */
+const FEATURED_TRADE = "electrical";
 
 export const metadata: Metadata = {
   title: { absolute: `Trade training and pre-college programs in New Jersey | ${SITE_NAME}` },
@@ -10,6 +14,23 @@ export const metadata: Metadata = {
 
 export default async function Home() {
   return (
-    <HomePage programs={await buildSearchIndex(repository)} today={repository.today} />
+    <HomePage
+      programs={await buildSearchIndex(repository)}
+      pay={await featuredPay()}
+      today={repository.today}
+    />
   );
+}
+
+async function featuredPay(): Promise<TradePay | null> {
+  const trade = (await repository.getTrades())[FEATURED_TRADE];
+  const occupations = await repository.getOccupations();
+  const wages = trade && wagesFor(trade, occupations);
+  if (!wages || wages.annualMedian === null) return null;
+  return {
+    href: `/trades/${FEATURED_TRADE}`,
+    job: wages.title,
+    annualMedian: wages.annualMedian,
+    year: occupations.year,
+  };
 }
