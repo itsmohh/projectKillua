@@ -12,7 +12,7 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
         )}
         <nav
           aria-label="Main"
-          className="mx-auto flex max-w-3xl items-center justify-between px-4 py-2"
+          className="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-x-5 px-4 py-2"
         >
           <Link href="/" className="py-2 font-semibold">
             projectKillua
@@ -22,7 +22,10 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
               Trades
             </Link>
             <Link href="/explore" className="py-2 underline underline-offset-4">
-              Explore programs
+              Explore<span className="max-sm:sr-only"> programs</span>
+            </Link>
+            <Link href="/paying-for-it" className="py-2 underline underline-offset-4">
+              Paying for it
             </Link>
           </div>
         </nav>

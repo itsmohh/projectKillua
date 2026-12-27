@@ -47,7 +47,7 @@ npm run dev
 | `npm run ingest:scorecard` | Find New Jersey trade programs in College Scorecard (needs a key) |
 | `npm run leads` | List the programs those two found that we haven't listed yet |
 | `npm run page -- <address>` | Print a provider's web page the way the verifier reads it |
-| `npm run verify` | Check every listing against its sources. Add slugs to check only those, and `--write` to blank what fails. `-- --licenses` checks the license rules on the trade pages |
+| `npm run verify` | Check every listing against its sources. Add slugs to check only those, and `--write` to blank what fails. `-- --reference` checks the license rules on the trade pages and the aid on `/paying-for-it` |
 | `npm run schedule` | Check the listings that are due. Unchanged ones get today's date, and the rest are listed to read again. Add `-- --dry-run` to save nothing |
 | `npm run health` | The data health report for updater runs. Out-of-date listings are errors here |
 | `npm run changes` | Sort your changes into the routine and review pull requests. Add `-- --commit` to save each as its own branch |

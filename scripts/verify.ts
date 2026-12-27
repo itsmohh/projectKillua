@@ -5,20 +5,20 @@ import { todayInNewJersey } from "../lib/data/dates";
 import { readDataFiles } from "../lib/data/files";
 import { programSchema, providerSchema } from "../lib/data/schema";
 import { run } from "../lib/ingest/run";
-import { REFERENCE_DIR, readLicenses } from "../lib/data/reference";
+import { REFERENCE_DIR, aidFacts, licenseFacts, readAid, readLicenses } from "../lib/data/reference";
 import { createCrawler } from "../lib/verify/crawler";
-import { verifyLicense } from "../lib/verify/license";
+import { verifyReference } from "../lib/verify/reference";
 import { applyVerification, verifyRecord } from "../lib/verify/verify";
 
 // npm run verify -- [slug ...] [--write]
-// npm run verify -- --licenses [--write]   the license rules on the trade pages
+// npm run verify -- --reference [--write]   license rules and ways to pay
 const args = process.argv.slice(2);
 const write = args.includes("--write");
 const slugs = args.filter((arg) => !arg.startsWith("--"));
 
 run("Verification", async () => {
   const today = todayInNewJersey();
-  if (args.includes("--licenses")) return verifyLicenses(today);
+  if (args.includes("--reference")) return verifyReferenceData(today);
 
   const dataDir = path.join(process.cwd(), "data");
   const files = [
@@ -61,20 +61,29 @@ run("Verification", async () => {
   console.log(`\n${passed} of ${files.length} records passed.`);
 });
 
-async function verifyLicenses(today: string) {
+async function verifyReferenceData(today: string) {
   const getPage = createCrawler();
+  const report = (name: string, problems: { fact: string; reason: string }[]) => {
+    console.log(`${name}: ${problems.length === 0 ? "passed" : ""}`);
+    for (const { fact, reason } of problems) console.log(`  FAILED     ${fact}: ${reason}`);
+    if (problems.length > 0) process.exitCode = 1;
+  };
+
   const licenses = readLicenses();
   for (const [trade, license] of Object.entries(licenses)) {
-    const result = await verifyLicense(license, getPage, today);
-    console.log(`${trade}: ${result.problems.length === 0 ? "passed" : ""}`);
-    for (const { fact, reason } of result.problems) console.log(`  FAILED     ${fact}: ${reason}`);
-    if (result.problems.length > 0) process.exitCode = 1;
-    licenses[trade] = result.license;
+    const { problems, record } = await verifyReference(license, licenseFacts(license), getPage, today);
+    report(`license for ${trade}`, problems);
+    licenses[trade] = record;
   }
-  if (write) {
-    writeFileSync(
-      path.join(REFERENCE_DIR, "licenses.json"),
-      `${JSON.stringify(licenses, null, 2)}\n`,
-    );
+  const aid = readAid();
+  for (const [i, item] of aid.entries()) {
+    const { problems, record } = await verifyReference(item, aidFacts(item), getPage, today);
+    report(item.id, problems);
+    aid[i] = record;
+  }
+
+  if (!write) return;
+  for (const [name, data] of Object.entries({ "licenses.json": licenses, "aid.json": aid })) {
+    writeFileSync(path.join(REFERENCE_DIR, name), `${JSON.stringify(data, null, 2)}\n`);
   }
 }

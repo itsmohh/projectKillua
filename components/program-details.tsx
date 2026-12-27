@@ -74,6 +74,13 @@ export function ProgramDetails({
             cost.costNotes !== null && ["Good to know", cost.costNotes],
           ]}
         />
+        {(cost.type === "paid" || cost.type === "low_cost") && (
+          <p className="mt-3">
+            <Link href="/paying-for-it" className={`${linkClass} inline-block py-1`}>
+              See ways to pay for training or college
+            </Link>
+          </p>
+        )}
       </Section>
 
       <Section title="Who can apply">

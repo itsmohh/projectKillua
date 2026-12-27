@@ -2,7 +2,7 @@ import path from "node:path";
 import { readCandidates, readDecisions } from "../lib/data/candidates";
 import { todayInNewJersey } from "../lib/data/dates";
 import { readDataFiles } from "../lib/data/files";
-import { readLicenses, staleLicenses } from "../lib/data/reference";
+import { readAid, readLicenses, staleReference } from "../lib/data/reference";
 import { programSchema, providerSchema } from "../lib/data/schema";
 import { validateData } from "../lib/data/validate";
 import { healthReport, recheckedListings } from "../lib/health";
@@ -33,7 +33,7 @@ if (basics.errors.length > 0) {
     undefined,
     recheckedListings(state, listings),
   );
-  validation.warnings.push(...staleLicenses(readLicenses(), today));
+  validation.warnings.push(...staleReference(readLicenses(), readAid(), today));
   const { text, failed } = healthReport({
     programs,
     providers,

@@ -2,7 +2,7 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:f
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { REFERENCE_DIR, checkReference, readLicenses, readTrades, staleLicenses } from "./reference";
+import { REFERENCE_DIR, checkReference, readAid, readLicenses, readTrades, staleReference } from "./reference";
 
 let dir: string;
 beforeEach(() => {
@@ -49,8 +49,25 @@ describe("reference data", () => {
   it("warns about license rules checked over 30 days ago", () => {
     edit("licenses.json", (json) => (json.electrical.lastVerified = "2027-01-01"));
     const { electrical } = readLicenses(dir);
-    expect(staleLicenses({ electrical }, "2027-01-31")).toEqual([]);
-    expect(staleLicenses({ electrical }, "2027-02-01")).toHaveLength(1);
+    expect(staleReference({ electrical }, [], "2027-01-31")).toEqual([]);
+    expect(staleReference({ electrical }, [], "2027-02-01")).toHaveLength(1);
+  });
+
+  it("notices an aid fact with no source, and one listed twice", () => {
+    edit("aid.json", (json) => {
+      json[0].amount = "$5";
+      json.push(json[1]);
+    });
+    const errors = checkReference(dir).join();
+    expect(errors).toContain("amount has no source");
+    expect(errors).toContain("used more than once");
+  });
+
+  it("warns about aid checked over 30 days ago", () => {
+    const [aid] = readAid(dir);
+    const old = { ...aid, lastVerified: "2027-01-01" };
+    expect(staleReference({}, [old], "2027-01-31")).toEqual([]);
+    expect(staleReference({}, [old], "2027-02-01")).toHaveLength(1);
   });
 
   it("rejects a badly formed code", () => {

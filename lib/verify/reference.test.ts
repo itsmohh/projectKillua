@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import type { License } from "../data/reference";
+import { licenseFacts, type License } from "../data/reference";
 import type { GetPage } from "./crawler";
-import { verifyLicense } from "./license";
+import { verifyReference } from "./reference";
 
 const license: License = {
   rule: "You need a license.",
@@ -29,23 +29,23 @@ const page =
   });
 const LAW = "The person shall be 21 or more years of age and employed.";
 
-describe("verifyLicense", () => {
+describe("verifyReference", () => {
   it("updates the dates when every quote is still there", async () => {
-    const result = await verifyLicense(license, page(LAW), "2027-01-15");
+    const result = await verifyReference(license, licenseFacts(license), page(LAW), "2027-01-15");
     expect(result.problems).toEqual([]);
-    expect(result.license.lastVerified).toBe("2027-01-15");
-    expect(result.license.sources[0]).toMatchObject({ retrievedAt: "2027-01-15" });
+    expect(result.record.lastVerified).toBe("2027-01-15");
+    expect(result.record.sources[0]).toMatchObject({ retrievedAt: "2027-01-15" });
   });
 
   it("changes nothing when the law's words change", async () => {
-    const result = await verifyLicense(license, page("The person shall be 18."), "2027-01-15");
+    const result = await verifyReference(license, licenseFacts(license), page("The person shall be 18."), "2027-01-15");
     expect(result.problems.map(({ fact }) => fact)).toContain("rule, steps");
-    expect(result.license).toBe(license);
+    expect(result.record).toBe(license);
   });
 
   it("notices a number the quote doesn't give", async () => {
     const wrong = { ...license, steps: ["Be at least 18."] };
-    const { problems } = await verifyLicense(wrong, page(LAW), "2027-01-15");
+    const { problems } = await verifyReference(wrong, licenseFacts(wrong), page(LAW), "2027-01-15");
     expect(problems).toEqual([{ fact: "steps", reason: "the source doesn't give 18" }]);
   });
 });
