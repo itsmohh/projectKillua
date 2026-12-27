@@ -5,6 +5,20 @@
       "city": "Hoboken",
       "reason": "Software training, not a trade program",
       "decidedOn": "2026-12-26"
+    },
+    {
+      "provider": "T Byrd Computer School",
+      "city": "Pleasantville",
+      "trade": "cna",
+      "reason": "Behavior technician course, not nurse aide training",
+      "decidedOn": "2026-12-26"
+    },
+    {
+      "provider": "Montclair State University",
+      "city": "Montclair",
+      "trade": "cosmetology",
+      "reason": "College makeup courses, not training for a cosmetology license",
+      "decidedOn": "2026-12-26"
     }
   ],
   "notDuplicates": [
