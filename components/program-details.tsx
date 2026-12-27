@@ -205,7 +205,7 @@ function Facts({
 }
 
 function NotConfirmed({ what, website }: { what: string[]; website: string | null }) {
-  const names = what.map((name) => (name.startsWith("Diploma") ? name : name.toLowerCase()));
+  const names = what.map((name) => name[0].toLowerCase() + name.slice(1));
   return (
     <p className="mt-3 text-muted">
       {NOT_CONFIRMED}: {names.join(", ")}. Check{" "}
