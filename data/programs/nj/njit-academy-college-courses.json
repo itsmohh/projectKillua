@@ -5,6 +5,7 @@
   "title": "Academy College Credit Courses",
   "providerSlug": "njit",
   "category": "pre_college",
+  "dualEnrollment": true,
   "trades": [],
   "summary": "Earn NJIT college credits on Saturdays while you are in 11th or 12th grade.",
   "description": "Classes are small and designed for high school students. In spring 2027 you can take intro to computing or calculus. NJIT may cancel a class if too few people sign up.",

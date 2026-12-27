@@ -1,6 +1,6 @@
 import { CalendarDays } from "lucide-react";
 import Link from "next/link";
-import { CATEGORIES } from "@/lib/format";
+import { formatKind } from "@/lib/format";
 import type { ProgramSummary } from "@/lib/search";
 import { Card, cardLinkClass } from "./ui/card";
 import { VerifiedBadge } from "./verified-badge";
@@ -13,7 +13,7 @@ export function ProgramCard({
   program: ProgramSummary;
   heading?: "h2" | "h3";
 }) {
-  const { category, price, priceNote, keyFact, verified, location, provider } = program;
+  const { price, priceNote, keyFact, verified, location, provider } = program;
   return (
     <Card as="article" tappable className="flex h-full flex-col sm:p-6">
       {provider && <p className="text-sm">{provider}</p>}
@@ -27,7 +27,7 @@ export function ProgramCard({
         {price && <p className="font-semibold">{priceNote ? `${price}.` : price}</p>}
         {priceNote && <p className="text-sm">{priceNote}</p>}
         <p className="mt-1 text-sm text-muted">
-          {[category && CATEGORIES[category].label, location].filter(Boolean).join(" · ")}
+          {[formatKind(program), location].filter(Boolean).join(" · ")}
         </p>
         <div className="mt-4 flex flex-wrap items-center justify-between gap-x-2 gap-y-1 border-t border-line pt-3 text-sm">
           {keyFact && (

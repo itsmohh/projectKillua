@@ -55,6 +55,7 @@ describe("programSchema", () => {
     ["a script link", { howToApply: { url: "javascript:alert(1)" } }],
     ["an impossible date", { lastVerified: "2026-02-30" }],
     ["an archived program with no reason", { status: "archived" }],
+    ["dual enrollment that isn't pre-college", { dualEnrollment: true, category: "trade_school" }],
   ])("rejects %s", (_name, change) => {
     expect(accepts(program)).toBe(true);
     expect(accepts({ ...program, ...change })).toBe(false);

@@ -25,6 +25,7 @@ const base: ProgramSummary = {
   title: "Welding Basics",
   summary: "Learn to weld.",
   category: "trade_school",
+  dualEnrollment: false,
   trades: [{ key: "welding", name: "Welding" }],
   provider: "Peña Institute",
   cost: "free",
@@ -65,6 +66,18 @@ describe("searchPrograms", () => {
     "finds %j",
     (q) => expect(matches({ q })).toBe(true),
   );
+
+  it("filters and finds dual enrollment, which is also pre-college", () => {
+    const dual = { category: "pre_college", dualEnrollment: true } as const;
+    expect(matches({ path: "dual_enrollment" }, dual)).toBe(true);
+    expect(matches({ path: "pre_college" }, dual)).toBe(true);
+    expect(matches({ q: "concurrent enrollment" }, dual)).toBe(true);
+    expect(matches({ path: "dual_enrollment" }, { category: "pre_college" })).toBe(false);
+    const paths = (changes: Partial<ProgramSummary>) =>
+      filterOptions([{ ...base, ...changes }]).path.map(({ value }) => value);
+    expect(paths(dual)).toEqual(["pre_college", "dual_enrollment"]);
+    expect(paths({ category: "pre_college" })).toEqual(["pre_college"]);
+  });
 
   it("needs every word to match", () => {
     expect(matches({ q: "welding camden" })).toBe(false);

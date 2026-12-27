@@ -5,13 +5,13 @@ import { PageTitle, Section } from "@/components/ui/section";
 import { linkClass } from "@/components/ui/styles";
 import type { Offering, Program, Provider } from "@/lib/data/schema";
 import {
-  CATEGORIES,
   FORMAT_LABELS,
   NOT_CONFIRMED,
   currentOffering,
   formatAges,
   formatDate,
   formatDeadline,
+  formatKind,
   formatPrice,
   formatPriceNote,
   formatStatus,
@@ -33,7 +33,8 @@ export function ProgramDetails({
   similar: ProgramSummary[];
   today: string;
 }) {
-  const { category, cost, howToApply, offerings } = program;
+  const { cost, howToApply, offerings } = program;
+  const kind = formatKind(program);
   const isOpen = program.status !== "closed" && currentOffering(program)?.status === "open";
   const hasPrice = cost.type === "paid" || cost.type === "low_cost";
   const hasCostSection =
@@ -50,7 +51,7 @@ export function ProgramDetails({
     <article data-wide>
       <div className="lg:grid lg:grid-cols-[1fr_23rem] lg:grid-rows-[auto_1fr] lg:gap-x-16">
         <header>
-          {category && <p className="mb-1 text-muted">{CATEGORIES[category].label}</p>}
+          {kind && <p className="mb-1 text-muted">{kind}</p>}
           <PageTitle>{program.title}</PageTitle>
           {provider && (
             <p className="mt-2 text-lg">
