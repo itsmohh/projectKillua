@@ -3,7 +3,6 @@ import type { Aid } from "@/lib/data/reference";
 import { COST_LABELS, formatDate } from "@/lib/format";
 import { NO_FILTERS, exploreUrl, type ProgramSummary } from "@/lib/search";
 import { describeVerified } from "@/lib/verified";
-import { SourceList } from "./source-list";
 import { VerifiedBadge } from "./verified-badge";
 import { Card } from "@/components/ui/card";
 import { PageTitle, Section } from "@/components/ui/section";
@@ -34,51 +33,51 @@ export function AidGuide({
     <>
       <PageTitle path="aid">Paying for it</PageTitle>
       <p className="mt-2 text-lg">
-        Some training is free, and some even pays you. For the rest, there&apos;s
-        aid. Start at the top and work your way down.
+        Compare the ways to pay for training or college in New Jersey, starting
+        with the options that cost the least.
       </p>
 
-      <Section path="earn" title="1. Get paid while you learn">
+      <Section path="earn" title="1. Paid training">
         {cards("earn")}
         <ProgramsLink type="paid_to_learn" programs={programs} />
       </Section>
 
-      <Section path="free" title="2. Look for free training">
+      <Section path="free" title="2. Free training">
         {cards("free_training")}
         <ProgramsLink type="free" programs={programs} />
       </Section>
 
-      <Section title="3. Fill out one aid form">
+      <Section title="3. Financial aid applications">
         <p>
-          Most grants start with the FAFSA. If you can&apos;t use it, look at the
-          state&apos;s form below it.
+          Most grants start with the FAFSA. If you aren&apos;t eligible to file it,
+          see the state application below.
         </p>
         {cards("apply")}
       </Section>
 
-      <Section title="4. See which grants you could get">
+      <Section title="4. Grants">
         {cards("grants")}
       </Section>
 
-      <Section title="5. Think hard before you borrow">
+      <Section title="5. Loans">
         <p>
-          You have to pay a loan back, even if you don&apos;t finish the program.
-          Use free training and grants first. Then ask the school these questions:
+          Loans must be repaid, even if you don&apos;t finish the program. Consider
+          free training and grants first, and ask the school:
         </p>
         <ul className="mt-3 list-disc space-y-1 pl-5">
-          <li>What&apos;s the full price, with fees, books and tools?</li>
-          <li>Which grants can I use here? Not every school takes every grant.</li>
-          <li>How much would I still owe after grants?</li>
-          <li>What do I owe if I leave early?</li>
+          <li>What is the full price, including fees, books and tools?</li>
+          <li>Which grants does the school accept?</li>
+          <li>How much is left to pay after grants?</li>
+          <li>What would I owe if I leave early?</li>
         </ul>
       </Section>
 
       <p className="mt-8">
-        We&apos;re not a financial aid office, and rules change. Check the official
-        page or ask a school counselor before you make plans.
+        This page is general information, not financial aid advice. Rules change,
+        so confirm the details on the official page or with a school counselor.
       </p>
       <p className="mt-3">
-        See something wrong?{" "}
+        Found an error?{" "}
         <Link href="/report" className={linkClass}>
           Report a mistake
         </Link>
@@ -89,9 +88,9 @@ export function AidGuide({
 
 function AidCard({ item, today }: { item: Aid; today: string }) {
   const rows: [string, string | null][] = [
-    ["Who can get it", item.who],
-    ["What it pays", item.amount],
-    ["How to get it", item.how],
+    ["Eligibility", item.who],
+    ["Amount", item.amount],
+    ["How to apply", item.how],
   ];
   const deadlines = item.deadlines
     .filter(({ date }) => date >= today)
@@ -143,12 +142,6 @@ function AidCard({ item, today }: { item: Aid; today: string }) {
       <p className="mt-2">
         <VerifiedBadge verified={describeVerified(item.lastVerified, today)} />
       </p>
-      <details className="mt-2">
-        <summary className="cursor-pointer py-2 font-medium">
-          Sources<span className="sr-only"> for {item.name}</span>
-        </summary>
-        <SourceList sources={item.sources} about="These facts" />
-      </details>
     </Card>
   );
 }
@@ -168,7 +161,7 @@ function ProgramsLink({
         href={exploreUrl({ ...NO_FILTERS, cost: type })}
         className={`${linkClass} inline-block py-2`}
       >
-        See {count} &ldquo;{COST_LABELS[type]}&rdquo; {count === 1 ? "program" : "programs"} on our site
+        See {count} &ldquo;{COST_LABELS[type]}&rdquo; {count === 1 ? "program" : "programs"}
       </Link>
     </p>
   );

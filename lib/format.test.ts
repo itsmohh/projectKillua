@@ -51,7 +51,7 @@ describe("formatting", () => {
     [{ minAge: 18 }, "18 and older"],
     [{ maxAge: 19 }, "19 and younger"],
     [{ minAge: 0 }, "0 and older"],
-    [{}, "Not confirmed yet"],
+    [{}, "Not confirmed"],
   ])("ages %o", (eligibility, expected) => {
     expect(formatAges(program({ eligibility }).eligibility)).toBe(expected);
   });
@@ -72,7 +72,7 @@ describe("formatting", () => {
   });
 
   it("never guesses a missing location", () => {
-    expect(formatLocation(program({}).location)).toBe("Location not confirmed yet");
+    expect(formatLocation(program({}).location)).toBe("Location not confirmed");
   });
 
   const offering = (fields: object) => ({ offerings: [{ id: "a", term: "A", ...fields }] });

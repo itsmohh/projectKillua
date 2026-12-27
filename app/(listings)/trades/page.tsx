@@ -23,8 +23,8 @@ export default async function TradesPage() {
     <>
       <PageTitle path="trades">Skilled trades</PageTitle>
       <p className="mt-2 text-lg">
-        A trade is a hands-on job you train for. Pick one to see what it pays in
-        New Jersey and how to start.
+        Skilled trades are hands-on careers you train for. Compare pay, licensing
+        and training in New Jersey.
       </p>
       <ul className="mt-6 space-y-4">
         {trades.map(([key, trade]) => {
@@ -43,10 +43,10 @@ export default async function TradesPage() {
               <p className="mt-1">{trade.work}</p>
               <ul className="mt-3 space-y-1 text-sm text-muted">
                 <li>
-                  Middle pay: {pay === null ? NOT_CONFIRMED : `${formatUsd(pay)} a year`}
+                  Median pay: {pay === null ? NOT_CONFIRMED : `${formatUsd(pay)} a year`}
                 </li>
                 <li>
-                  {count} {count === 1 ? "program" : "programs"} on our site
+                  {count} {count === 1 ? "program" : "programs"} listed
                 </li>
               </ul>
             </Card>
@@ -54,8 +54,8 @@ export default async function TradesPage() {
         })}
       </ul>
       <p className="mt-6 text-sm">
-        &ldquo;Middle pay&rdquo; means half of the people in that job in New Jersey
-        earn more and half earn less. It isn&apos;t starting pay. From the{" "}
+        Median pay means half of workers in that job in New Jersey earn more and
+        half earn less. It is not starting pay. Source:{" "}
         <a href={WAGE_SOURCE_PAGE} className={linkClass}>
           U.S. Bureau of Labor Statistics
         </a>

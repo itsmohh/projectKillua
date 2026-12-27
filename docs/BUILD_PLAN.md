@@ -115,9 +115,9 @@ Or a written answer from the program: `{ sourceType: "provider_confirmation", co
 |---|---|
 | `/` | Headline, paths (college / trades), featured free and paid-to-learn options |
 | `/explore` | Search and filters: path, trade, cost type, age, county, format, "deadline in next 30 days." Filters live in the URL. Paginated, 20 per page. The age filter keeps programs whose age rules are unknown, and says so. |
-| `/programs/[slug]` | Cost first, then eligibility, open offerings and deadlines, an apply button, a "Last verified" badge, sources with the words we used, and a report link |
+| `/programs/[slug]` | Cost first, then eligibility, open offerings and deadlines, an apply button, a "Last verified" badge, links to the program's website for anything unconfirmed, and a report link. Sources stay in the data and are not shown |
 | `/trades`, `/trades/[trade]` | Trade explainers with NJ wages from `reference/occupations.json` (BLS), the path to licensure, and related programs |
-| `/paying-for-it` | A guide to free, paid-to-learn and aid options, with sources |
+| `/paying-for-it` | A guide to free, paid-to-learn and aid options, with links to official pages |
 | `/how-we-verify`, `/report`, `/privacy` | Trust, feedback and policy pages |
 
 **"Last verified" badge** (cards and program pages): green up to 30 days, gray from 31 to 60, amber with "May be out of date" after 60. The day limits and the low-cost limit live in `lib/data/limits.ts`, which the validator, the badge and `/how-we-verify` all use.

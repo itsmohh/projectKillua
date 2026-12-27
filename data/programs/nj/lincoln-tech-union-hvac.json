@@ -32,13 +32,13 @@
     "financialAid": [
       "Federal student aid at most campuses, if you qualify"
     ],
-    "costNotes": "The school charges tuition. We could not confirm the amount."
+    "costNotes": "The school charges tuition. Check the school's website or contact the school for the current amount."
   },
   "credentialEarned": "Certificate",
   "howToApply": {
     "url": "https://www.lincolntech.edu/admissions/process",
     "steps": [
-      "Talk with an admissions representative, who will walk you through it."
+      "Speak with an admissions representative."
     ]
   },
   "offerings": [],

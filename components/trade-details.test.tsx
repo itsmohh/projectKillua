@@ -24,19 +24,19 @@ describe("TradeDetails", () => {
   it("says the pay isn't starting pay, and links where it came from", async () => {
     const html = await render("electrical");
     expect(html).toMatch(/\$[\d,]+ a year/);
-    expect(html).toContain("This isn&#x27;t starting pay.");
+    expect(html).toContain("This is not starting pay.");
     expect(html).toContain("bls.gov");
   });
 
-  it("shows the license steps with their sources", async () => {
+  it("shows the license steps and links to the law", async () => {
     const html = await render("plumbing");
     expect(html).toContain("Steps to a master plumber license");
-    expect(html).toContain("Used for: License rules, Steps to a license");
+    expect(html).toMatch(/<a href="https:[^>]*>state law<\/a>/);
   });
 
   it("leaves out license rules we couldn't confirm, and says when a wage is missing", async () => {
     const html = await render("welding", { annual10th: null });
-    expect(html).not.toContain("License rules");
-    expect(html).toMatch(/Lower pay<\/dt><dd[^>]*>Not confirmed yet/);
+    expect(html).not.toContain("License requirements");
+    expect(html).toMatch(/Lower pay<\/dt><dd[^>]*>Not confirmed/);
   });
 });

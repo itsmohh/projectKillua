@@ -9,7 +9,7 @@
     "welding"
   ],
   "summary": "A welding certificate program in South Plainfield that takes about 42 weeks.",
-  "description": "You start with basic welding and cutting, then move on to harder skills, including pipe. There are day, afternoon and evening classes, with some work online.",
+  "description": "You start with basic welding and cutting, then move on to advanced skills, including pipe. There are day, afternoon and evening classes, with some work online.",
   "location": {
     "format": "hybrid",
     "city": "South Plainfield",
@@ -32,13 +32,13 @@
     "financialAid": [
       "Federal student aid at most campuses, if you qualify"
     ],
-    "costNotes": "The school charges tuition. We could not confirm the amount."
+    "costNotes": "The school charges tuition. Check the school's website or contact the school for the current amount."
   },
   "credentialEarned": "Certificate",
   "howToApply": {
     "url": "https://www.lincolntech.edu/admissions/process",
     "steps": [
-      "Talk with an admissions representative, who will walk you through it."
+      "Speak with an admissions representative."
     ]
   },
   "offerings": [],

@@ -22,8 +22,8 @@ export default async function ReportPage() {
     <>
       <PageTitle>Report a mistake</PageTitle>
       <p className="mt-2 text-lg">
-        Is a cost, date or link wrong? Tell us, and we&apos;ll check it against
-        the program&apos;s official source.
+        If a cost, date or link is incorrect, let us know. We&apos;ll check it
+        against the program&apos;s official source.
       </p>
       <ReportForm options={options} />
     </>

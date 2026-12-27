@@ -9,13 +9,12 @@ async function render(today: string, change: object = {}) {
 }
 
 describe("AidGuide", () => {
-  it("shows every kind of aid with its official page and sources", async () => {
+  it("shows every kind of aid with its official page", async () => {
     const html = await render("2026-12-27");
     for (const { name, url } of await repository.getAid()) {
       expect(html).toContain(`>${name}</h3>`);
       expect(html).toContain(`href="${url}"`);
     }
-    expect(html).toContain("Used for: What it is");
   });
 
   it("puts paid and free training before grants", async () => {
@@ -39,6 +38,6 @@ describe("AidGuide", () => {
   });
 
   it("leaves out facts we couldn't confirm", async () => {
-    expect(await render("2026-12-27", { amount: null })).not.toContain("What it pays</dt>");
+    expect(await render("2026-12-27", { amount: null })).not.toContain("Amount</dt>");
   });
 });

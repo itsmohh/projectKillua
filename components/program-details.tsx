@@ -14,7 +14,6 @@ import {
 } from "@/lib/format";
 import { describeVerified } from "@/lib/verified";
 import { ApplyLink } from "./apply-link";
-import { SourceList } from "./source-list";
 import { VerifiedBadge } from "./verified-badge";
 import { PageTitle, Section } from "@/components/ui/section";
 import { linkClass } from "@/components/ui/styles";
@@ -29,6 +28,8 @@ export function ProgramDetails({
   today: string;
 }) {
   const { category, cost, eligibility, howToApply, location } = program;
+  /** Where to look for anything we couldn't confirm. */
+  const website = howToApply.url ?? provider?.website ?? null;
   const isClosed = program.status === "closed";
   const isOpen = currentOffering(program)?.status === "open";
 
@@ -57,7 +58,7 @@ export function ProgramDetails({
       )}
       {isClosed && (
         <p className="mt-4 rounded-control bg-sunken p-4 font-medium">
-          This program isn&apos;t taking applications right now.
+          This program is not accepting applications.
         </p>
       )}
 
@@ -66,11 +67,13 @@ export function ProgramDetails({
           {formatCost(cost)}
         </p>
         <Facts
+          website={website}
           rows={[
-            ["Tuition", formatTuition(cost) ?? NOT_CONFIRMED],
-            cost.stipendOrWage !== null && ["You earn", cost.stipendOrWage],
+            // The cost note already covers a missing price.
+            (formatTuition(cost) !== null || cost.costNotes === null) && ["Tuition", formatTuition(cost)],
+            cost.stipendOrWage !== null && ["Pay", cost.stipendOrWage],
             ["Financial aid", list(cost.financialAid, "None offered")],
-            cost.costNotes !== null && ["Good to know", cost.costNotes],
+            cost.costNotes !== null && ["Details", cost.costNotes],
           ]}
         />
         {(cost.type === "paid" || cost.type === "low_cost") && (
@@ -82,10 +85,11 @@ export function ProgramDetails({
         )}
       </Section>
 
-      <Section title="Who can apply">
+      <Section title="Eligibility">
         <Facts
+          website={website}
           rows={[
-            ["Ages", formatAges(eligibility)],
+            ["Ages", knownAges(eligibility)],
             eligibility.gradeLevels !== null && [
               "Grades",
               list(eligibility.gradeLevels.map(String), "Any grade"),
@@ -95,11 +99,11 @@ export function ProgramDetails({
               yesNo(eligibility.diplomaOrGedRequired, "Required", "Not required"),
             ],
             [
-              "Must live in the area",
-              yesNo(eligibility.residencyRequired, "Yes", "No"),
+              "Local residency",
+              yesNo(eligibility.residencyRequired, "Required", "Not required"),
             ],
             eligibility.otherRequirements !== null && [
-              "Other rules",
+              "Other requirements",
               list(eligibility.otherRequirements, "None"),
             ],
           ]}
@@ -108,12 +112,12 @@ export function ProgramDetails({
 
       <Section title="Dates">
         {program.offerings.length === 0 ? (
-          <p>We don&apos;t have confirmed dates. Check with the program.</p>
+          <NotConfirmed what={["application and start dates"]} website={website} />
         ) : (
           <ul className="space-y-4">
             {byStatus(program.offerings).map((offering) => (
               <li key={offering.id}>
-                <OfferingDates offering={offering} />
+                <OfferingDates offering={offering} website={website} />
               </li>
             ))}
           </ul>
@@ -151,6 +155,7 @@ export function ProgramDetails({
         )}
         <p className="mt-3">{program.description ?? program.summary}</p>
         <Facts
+          website={website}
           rows={[
             program.credentialEarned !== null && [
               "Certificate or credential",
@@ -161,35 +166,62 @@ export function ProgramDetails({
         />
       </Section>
 
-      <Section title="Sources">
-        <SourceList sources={program.sources} />
-        <p className="mt-6">
-          See something wrong?{" "}
-          <Link href={`/report?program=${program.slug}`} className={linkClass}>
-            Report a mistake
-          </Link>
-        </p>
-      </Section>
+      <p className="mt-12">
+        Found an error?{" "}
+        <Link href={`/report?program=${program.slug}`} className={linkClass}>
+          Report a mistake
+        </Link>
+      </p>
     </article>
   );
 }
 
-function Facts({ rows }: { rows: ([string, string] | false)[] }) {
+/** A null value means we don't know. Those facts are listed together below the rest. */
+function Facts({
+  rows,
+  website,
+}: {
+  rows: ([string, string | null] | false)[];
+  website: string | null;
+}) {
   const shown = rows.filter((row) => row !== false);
-  if (shown.length === 0) return null;
+  const unknown = shown.filter(([, value]) => value === null).map(([label]) => label);
+  const known = shown.filter(([, value]) => value !== null);
   return (
-    <dl className="mt-3 space-y-2">
-      {shown.map(([label, value]) => (
-        <div key={label} className="sm:flex sm:gap-4">
-          <dt className="font-bold sm:w-48 sm:shrink-0">{label}</dt>
-          <dd>{value}</dd>
-        </div>
-      ))}
-    </dl>
+    <>
+      {known.length > 0 && (
+        <dl className="mt-3 space-y-2">
+          {known.map(([label, value]) => (
+            <div key={label} className="sm:flex sm:gap-4">
+              <dt className="font-bold sm:w-48 sm:shrink-0">{label}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      {unknown.length > 0 && <NotConfirmed what={unknown} website={website} />}
+    </>
   );
 }
 
-function OfferingDates({ offering }: { offering: Offering }) {
+function NotConfirmed({ what, website }: { what: string[]; website: string | null }) {
+  const names = what.map((name) => name[0].toLowerCase() + name.slice(1));
+  return (
+    <p className="mt-3 text-muted">
+      {NOT_CONFIRMED}: {names.join(", ")}. Check{" "}
+      {website ? (
+        <a href={website} className={linkClass}>
+          the program&apos;s website
+        </a>
+      ) : (
+        "with the program"
+      )}
+      .
+    </p>
+  );
+}
+
+function OfferingDates({ offering, website }: { offering: Offering; website: string | null }) {
   const { applicationOpens, startDate, endDate } = offering;
   return (
     <>
@@ -197,6 +229,7 @@ function OfferingDates({ offering }: { offering: Offering }) {
         {offering.term}: {formatStatus(offering.status)}
       </h3>
       <Facts
+        website={website}
         rows={[
           applicationOpens !== null && [
             "Applications open",
@@ -205,7 +238,7 @@ function OfferingDates({ offering }: { offering: Offering }) {
           [
             "Apply by",
             formatDeadline(offering) ??
-              (offering.rollingAdmission ? "No set deadline" : NOT_CONFIRMED),
+              (offering.rollingAdmission ? "No set deadline" : null),
           ],
           startDate !== null && ["Starts", formatDate(startDate)],
           endDate !== null && ["Ends", formatDate(endDate)],
@@ -219,13 +252,17 @@ function OfferingDates({ offering }: { offering: Offering }) {
 
 /** Null means we don't know. An empty list means a source says there are none. */
 function list(values: string[] | null, whenEmpty: string) {
-  if (values === null) return NOT_CONFIRMED;
-  return values.length > 0 ? values.join(", ") : whenEmpty;
+  if (values === null) return null;
+  return values.length > 0 ? values.join(values.some((value) => value.includes(",")) ? "; " : ", ") : whenEmpty;
 }
 
 function yesNo(value: boolean | null, yes: string, no: string) {
-  if (value === null) return NOT_CONFIRMED;
+  if (value === null) return null;
   return value ? yes : no;
+}
+
+function knownAges(eligibility: Program["eligibility"]) {
+  return eligibility.minAge === null && eligibility.maxAge === null ? null : formatAges(eligibility);
 }
 
 function byStatus(offerings: Offering[]) {

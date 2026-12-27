@@ -64,10 +64,10 @@ function Form({
   if (state.status === "sent") {
     return (
       <div ref={thanks} tabIndex={-1} className="mt-6 rounded-control bg-sunken p-4">
-        <h2 className="text-2xl font-extrabold">Thank you!</h2>
+        <h2 className="text-2xl font-extrabold">Thank you</h2>
         <p className="mt-2">
-          We got your report, and we&apos;ll check it. You&apos;re helping other
-          people get the right facts.
+          Your report was received, and we&apos;ll review it. Thank you for helping
+          keep our listings accurate.
         </p>
         <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2">
           {state.program ? (
@@ -112,12 +112,12 @@ function Form({
 
       <div>
         <label htmlFor="message" className="font-medium">
-          What&apos;s wrong?
+          What is incorrect?
         </label>
         <p id="message-help" className="text-sm">
-          If you can, tell us where you saw the right information. Please
-          don&apos;t include your name, email, phone number or anything else
-          about you.
+          If possible, include where you found the correct information. Please
+          don&apos;t include your name, email, phone number or other personal
+          details.
         </p>
         <textarea
           ref={messageBox}
