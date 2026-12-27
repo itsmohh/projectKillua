@@ -36,7 +36,7 @@ describe("TradeDetails", () => {
 
   it("leaves out license rules we couldn't confirm, and says when a wage is missing", async () => {
     const html = await render("welding", { annual10th: null });
-    expect(html).not.toContain("License rules");
+    expect(html).not.toContain("License requirements");
     expect(html).toMatch(/Lower pay<\/dt><dd[^>]*>Not confirmed/);
   });
 });

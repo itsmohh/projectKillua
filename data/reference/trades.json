@@ -20,7 +20,7 @@
   "trades": {
     "electrical": {
       "name": "Electrical",
-      "work": "Electricians put in, take care of and fix wiring, lights and other electrical equipment. They make sure the work follows the safety code.",
+      "work": "Electricians install, maintain and repair wiring, lighting and other electrical equipment. They make sure the work meets the safety code.",
       "soc": {
         "47-2111": "Electricians"
       },
@@ -30,7 +30,7 @@
     },
     "hvac": {
       "name": "HVAC (heating and cooling)",
-      "work": "HVAC technicians install and fix heating, air conditioning and refrigeration systems.",
+      "work": "HVAC technicians install and repair heating, air conditioning and refrigeration systems.",
       "soc": {
         "49-9021": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers"
       },
@@ -41,7 +41,7 @@
     },
     "plumbing": {
       "name": "Plumbing",
-      "work": "Plumbers, pipefitters and steamfitters put in and fix the pipes that carry water, steam, air, and other liquids and gases.",
+      "work": "Plumbers, pipefitters and steamfitters install and repair the pipes that carry water, steam, air, and other liquids and gases.",
       "soc": {
         "47-2152": "Plumbers, Pipefitters, and Steamfitters"
       },
@@ -53,7 +53,7 @@
     },
     "carpentry": {
       "name": "Carpentry",
-      "work": "Carpenters build, install and fix things made of wood and similar materials, like walls, stairs, floors, and door and window frames.",
+      "work": "Carpenters build, install and repair structures made of wood and similar materials, like walls, stairs, floors, and door and window frames.",
       "soc": {
         "47-2031": "Carpenters"
       },

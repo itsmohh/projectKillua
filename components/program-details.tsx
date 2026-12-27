@@ -71,7 +71,7 @@ export function ProgramDetails({
           rows={[
             // The cost note already covers a missing price.
             (formatTuition(cost) !== null || cost.costNotes === null) && ["Tuition", formatTuition(cost)],
-            cost.stipendOrWage !== null && ["You earn", cost.stipendOrWage],
+            cost.stipendOrWage !== null && ["Pay", cost.stipendOrWage],
             ["Financial aid", list(cost.financialAid, "None offered")],
             cost.costNotes !== null && ["Details", cost.costNotes],
           ]}
@@ -85,7 +85,7 @@ export function ProgramDetails({
         )}
       </Section>
 
-      <Section title="Who can apply">
+      <Section title="Eligibility">
         <Facts
           website={website}
           rows={[
@@ -99,11 +99,11 @@ export function ProgramDetails({
               yesNo(eligibility.diplomaOrGedRequired, "Required", "Not required"),
             ],
             [
-              "Must live in the area",
-              yesNo(eligibility.residencyRequired, "Yes", "No"),
+              "Local residency",
+              yesNo(eligibility.residencyRequired, "Required", "Not required"),
             ],
             eligibility.otherRequirements !== null && [
-              "Other rules",
+              "Other requirements",
               list(eligibility.otherRequirements, "None"),
             ],
           ]}
@@ -112,7 +112,7 @@ export function ProgramDetails({
 
       <Section title="Dates">
         {program.offerings.length === 0 ? (
-          <NotConfirmed what={["dates"]} website={website} />
+          <NotConfirmed what={["application and start dates"]} website={website} />
         ) : (
           <ul className="space-y-4">
             {byStatus(program.offerings).map((offering) => (
@@ -253,7 +253,7 @@ function OfferingDates({ offering, website }: { offering: Offering; website: str
 /** Null means we don't know. An empty list means a source says there are none. */
 function list(values: string[] | null, whenEmpty: string) {
   if (values === null) return null;
-  return values.length > 0 ? values.join(", ") : whenEmpty;
+  return values.length > 0 ? values.join(values.some((value) => value.includes(",")) ? "; " : ", ") : whenEmpty;
 }
 
 function yesNo(value: boolean | null, yes: string, no: string) {

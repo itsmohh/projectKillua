@@ -38,12 +38,12 @@ export function TradeDetails({
       <PageTitle path="trades">{trade.name}</PageTitle>
       <p className="mt-2 text-lg">{trade.work}</p>
 
-      <Section title="What it pays in New Jersey">
+      <Section title="Pay in New Jersey">
         <Pay wages={wages} year={wageYear} />
       </Section>
 
       {license.rule !== null && (
-        <Section title="License rules">
+        <Section title="License requirements">
           <LicenseRules license={license} today={today} />
         </Section>
       )}
