@@ -81,12 +81,14 @@ describe("refreshSummary", () => {
     const newer = structuredClone(occupations);
     newer.year++;
     newer.occupations[0].annualMedian = 81234;
+    newer.occupations[0].entry.education = "Bachelor's degree";
     const text = summarize([old], {
       after: { candidates: [old], occupations: newer },
       failed: ["College Scorecard"],
     });
     expect(text).toContain("**College Scorecard.** We kept last week's data.");
     expect(text).toContain("$81,234");
+    expect(text).toContain("now usually needs: Bachelor's degree");
   });
 
   it("doesn't let a name from outside act as Markdown", () => {

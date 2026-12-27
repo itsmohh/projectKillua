@@ -135,7 +135,7 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 - `training-provider-results.ts`: NJ training programs filtered to our trade SOC or CIP codes, noting which matched → `data/candidates/training-provider-results/`. Discovery only: nothing from it is published without checking the provider's own site. Its website links are often another provider's, so links and costs aren't saved.
 - `careeronestop.ts`: paused, add if registrations reopen.
 - `scorecard.ts`: NJ institutions and fields of study for our CIP codes → `data/candidates/scorecard/`. Scorecard has only 4-digit codes, so a match may turn out to be a related program.
-- `bls-oews.ts` (`npm run ingest:bls`): NJ wages for our SOC codes → `data/reference/occupations.json`. Reads the bulk file, not the API, whose daily limit without a key is easy to hit.
+- `bls-oews.ts` (`npm run ingest:bls`): NJ wages for our SOC codes → `data/reference/occupations.json`. Reads the bulk file, not the API, whose daily limit without a key is easy to hit. It also reads the typical entry-level education, experience and training for each job from the BLS education table (national).
 - Each record is normalized to a common candidate shape with automatic provenance (`sourceType: "api"`, the record ID, and the retrieval date).
 - Dedupe and match against existing providers and programs using `externalIds`, then a normalized name plus city. TrainingProviderResults.gov has no federal school IDs, so its providers are looked up in the federal school directory (IPEDS). Any that aren't clear are listed for a person to check, never guessed. `npm run leads` shows the result: one line per provider and trade that isn't listed yet.
 

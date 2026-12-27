@@ -34,12 +34,13 @@ describe("HomePage", () => {
     const html = renderToStaticMarkup(
       <HomePage
         programs={[{ ...program("a", "2027-01-07"), cost: "free", price: "Free" }]}
-        pay={{ href: "/career-training/x", job: "Testers", annualMedian: 51_600, year: 2030 }}
+        pay={{ href: "/career-training/x", job: "Testers", annualMedian: 51_600, year: 2030, entry: { education: "Bachelor's degree", experience: "None", training: "None" } }}
         today={TODAY}
       />,
     );
     expect(html).toContain("$52K");
     expect(html).toContain("May 2030");
+    expect(html).toContain("ask for a bachelor&#x27;s degree");
     expect(html).toContain("free program<");
     expect(html).toContain("January 7, 2027");
   });

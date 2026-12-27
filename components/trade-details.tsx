@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { License, Occupation, Trades } from "@/lib/data/reference";
+import { SHORT_COURSE_WARNING, describeEntry } from "@/lib/entry-education";
 import { CATEGORIES, NOT_CONFIRMED, formatUsd } from "@/lib/format";
 import { NO_FILTERS, exploreUrl, type ProgramSummary } from "@/lib/search";
 import { describeVerified } from "@/lib/verified";
@@ -18,6 +19,7 @@ export function TradeDetails({
   trade,
   wages,
   wageYear,
+  educationSource,
   license,
   programs,
   today,
@@ -26,6 +28,7 @@ export function TradeDetails({
   trade: Trades[string];
   wages: Occupation | null;
   wageYear: number;
+  educationSource: { url: string; year: number };
   license: License;
   programs: ProgramSummary[];
   today: string;
@@ -41,7 +44,7 @@ export function TradeDetails({
       <p className="mt-2 text-lg">{trade.work}</p>
 
       <Section title="Pay in New Jersey">
-        <Pay wages={wages} year={wageYear} />
+        <Pay wages={wages} year={wageYear} educationSource={educationSource} />
       </Section>
 
       {license.rule !== null && (
@@ -90,9 +93,18 @@ export function TradeDetails({
   );
 }
 
-function Pay({ wages, year }: { wages: Occupation | null; year: number }) {
+function Pay({
+  wages,
+  year,
+  educationSource,
+}: {
+  wages: Occupation | null;
+  year: number;
+  educationSource: { url: string; year: number };
+}) {
   if (!wages) return <p>{NOT_CONFIRMED}</p>;
   const { annualMedian, hourlyMedian, annual10th, annual90th, employment } = wages;
+  const entry = describeEntry(wages.entry);
   const facts: Fact[] = [
     ["Lower pay", annual10th === null ? NOT_CONFIRMED : `1 in 10 earns less than ${formatUsd(annual10th)}`],
     ["Higher pay", annual90th === null ? NOT_CONFIRMED : `1 in 10 earns more than ${formatUsd(annual90th)}`],
@@ -109,7 +121,17 @@ function Pay({ wages, year }: { wages: Occupation | null; year: number }) {
           {hourlyMedian !== null && ` This is about ${formatUsd(hourlyMedian)} an hour.`}
         </p>
       )}
-      <Card className="mt-3">
+      <h3 className="mt-5 font-bold">Education and training to start</h3>
+      <p>
+        {entry.text}
+        {!entry.courseIsEnough && (
+          <>
+            {" "}
+            <strong>{SHORT_COURSE_WARNING}</strong>
+          </>
+        )}
+      </p>
+      <Card className="mt-5">
         <FactGrid facts={facts} />
       </Card>
       <p className="mt-3">
@@ -117,11 +139,16 @@ function Pay({ wages, year }: { wages: Occupation | null; year: number }) {
         experienced workers, but not people who are self-employed.
       </p>
       <p className="mt-2 text-sm">
-        Source:{" "}
+        Pay source:{" "}
         <a href={WAGE_SOURCE_PAGE} className={linkClass}>
           U.S. Bureau of Labor Statistics
         </a>
         , May {year}, for &ldquo;{wages.title}.&rdquo;
+        Education source:{" "}
+        <a href={educationSource.url} className={linkClass}>
+          U.S. Bureau of Labor Statistics
+        </a>
+        , {educationSource.year}, for the whole country.
       </p>
     </>
   );

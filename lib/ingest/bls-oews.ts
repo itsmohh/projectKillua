@@ -3,6 +3,7 @@ import {
   type Occupation,
   type OccupationsFile,
 } from "../data/reference";
+import { BLS_EDUCATION_PAGE, parseEducation } from "./bls-education";
 
 /**
  * New Jersey wages from the BLS Occupational Employment and Wage Statistics
@@ -39,6 +40,7 @@ const measures = Object.keys(MEASURES) as Measure[];
 export async function parseFile(
   lines: AsyncIterable<string> | Iterable<string>,
   titles: Map<string, string>,
+  education: ReturnType<typeof parseEducation>,
   retrievedAt: string,
 ): Promise<OccupationsFile> {
   const wanted = new Set(
@@ -82,6 +84,7 @@ export async function parseFile(
       annual10th: read("annual10th"),
       annualMedian: read("annualMedian"),
       annual90th: read("annual90th"),
+      entry: education.needs.get(soc)!,
       seriesIds: measures.map((measure) => seriesId(soc, measure)),
     };
   });
@@ -94,6 +97,8 @@ export async function parseFile(
     state: "NJ",
     year: Number([...years][0]),
     sourceUrl: BLS_FILE,
+    educationSourceUrl: BLS_EDUCATION_PAGE,
+    educationYear: education.year,
     retrievedAt,
     occupations,
   });

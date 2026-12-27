@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { parseEducation } from "./bls-education";
 import { parseFile, seriesId } from "./bls-oews";
 
 const SOC = "47-2111";
@@ -28,7 +29,10 @@ function lines(changes: Values = {}) {
     line("OEUS340000000000051412101", "999999"),
   ];
 }
-const parse = (file: string[]) => parseFile(file, titles, "2026-12-26");
+const ROW = ["Electricians", SOC, "High school diploma or equivalent", "None", "Apprenticeship"];
+const table = (row = ROW, year = "2025") =>
+  ["Table 5.4 Education and training assignments by detailed occupation, " + year, ...row, "OOH Content"].join("\n");
+const parse = (file: string[]) => parseFile(file, titles, parseEducation(table(), titles), "2026-12-26");
 
 describe("BLS ingest", () => {
   it("builds 25-character series IDs", () => {
@@ -47,7 +51,13 @@ describe("BLS ingest", () => {
       annual10th: 40000,
       annualMedian: 63440,
       annual90th: 100000,
+      entry: {
+        education: "High school diploma or equivalent",
+        experience: "None",
+        training: "Apprenticeship",
+      },
     });
+    expect(file.educationYear).toBe(2025);
   });
 
   it("uses null when BLS doesn't publish a figure", async () => {
@@ -60,6 +70,14 @@ describe("BLS ingest", () => {
     const file = await parse([...lines(), ...old]);
     expect(file.year).toBe(2025);
     expect(file.occupations[0].employment).toBe(1000);
+  });
+
+  it("stops when the education table isn't what we expect", () => {
+    const read = (text: string) => () => parseEducation(text, titles);
+    expect(read("Access Denied")).toThrow("title changed");
+    expect(read(table(["Glaziers", "47-2121", ...ROW.slice(2)]))).toThrow("no row");
+    expect(read(table(["Glaziers", ...ROW.slice(1)]))).toThrow('calls 47-2111 "Glaziers"');
+    expect(read(table([...ROW.slice(0, 2), "A course", ...ROW.slice(3)]))).toThrow('has "A course"');
   });
 
   it("stops on missing data, mixed years, odd values or new columns", async () => {

@@ -48,6 +48,34 @@ export const tradesSchema = z.strictObject({
   trades: z.record(tradeKey, tradeSchema),
 });
 
+/** The levels BLS uses for what a job usually takes, in its own words. */
+export const ENTRY_EDUCATION = [
+  "Doctoral or professional degree",
+  "Master's degree",
+  "Bachelor's degree",
+  "Associate's degree",
+  "Postsecondary nondegree award",
+  "Some college, no degree",
+  "High school diploma or equivalent",
+  "No formal educational credential",
+] as const;
+export const ENTRY_EXPERIENCE = ["5 years or more", "Less than 5 years", "None"] as const;
+export const ENTRY_TRAINING = [
+  "Internship/residency",
+  "Apprenticeship",
+  "Long-term on-the-job training",
+  "Moderate-term on-the-job training",
+  "Short-term on-the-job training",
+  "None",
+] as const;
+
+const entryNeedsSchema = z.strictObject({
+  education: z.enum(ENTRY_EDUCATION),
+  experience: z.enum(ENTRY_EXPERIENCE),
+  training: z.enum(ENTRY_TRAINING),
+});
+export type EntryNeeds = z.infer<typeof entryNeedsSchema>;
+
 const wage = z.number().positive().nullable();
 
 const occupationSchema = z
@@ -62,6 +90,8 @@ const occupationSchema = z
     annualMedian: wage,
     /** One in ten workers earns more than this. */
     annual90th: wage,
+    /** What people usually need to start in this job, across the country. */
+    entry: entryNeedsSchema,
     /** The BLS series IDs these figures came from. */
     seriesIds: z.array(text).min(1),
   })
@@ -80,6 +110,9 @@ export const occupationsSchema = z.strictObject({
   /** BLS estimates are for May of this year. */
   year: z.int().min(2020),
   sourceUrl: z.url({ protocol: /^https$/ }),
+  /** Where each job's `entry` comes from, and the year it describes. */
+  educationSourceUrl: z.url({ protocol: /^https$/ }),
+  educationYear: z.int().min(2020),
   retrievedAt: z.iso.date(),
   occupations: z.array(occupationSchema).min(1),
 });
