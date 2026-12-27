@@ -5,6 +5,7 @@ import {
   COST_LABELS,
   FORMAT_LABELS,
   formatAges,
+  formatCost,
   formatLocation,
   formatTiming,
 } from "./format";
@@ -24,6 +25,7 @@ export type ProgramSummary = Pick<
   trades: { key: string; name: string }[];
   provider: string | null;
   cost: Program["cost"]["type"];
+  costLabel: string;
   format: Program["location"]["format"];
   county: string | null;
   minAge: number | null;
@@ -50,6 +52,7 @@ export function summarize(
     trades: program.trades.map((key) => ({ key, name: trades[key].name })),
     provider: provider?.name ?? null,
     cost: program.cost.type,
+    costLabel: formatCost(program.cost),
     format: program.location.format,
     county: program.location.county,
     minAge: eligibility.minAge,

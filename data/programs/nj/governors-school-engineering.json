@@ -1,0 +1,183 @@
+{
+  "slug": "governors-school-engineering",
+  "status": "published",
+  "sponsored": false,
+  "title": "Governor’s School of Engineering & Technology",
+  "providerSlug": "rutgers-new-brunswick",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "A free summer program at Rutgers where high school juniors live on campus and study engineering.",
+  "description": "You take college-style classes, do a research project with a team and visit companies. There are no grades and no college credit. It is hard to get in: fewer than 100 students are chosen, and your high school has to nominate you first. Ask your school counselor right away.",
+  "location": {
+    "format": "in_person",
+    "city": "Piscataway",
+    "county": "Middlesex",
+    "state": "NJ",
+    "zip": "08854"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      11
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Nominated by your high school"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Tuition, room and meals are covered. You leave a $65 check as a key deposit and get it back at the end."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://soe.rutgers.edu/gset",
+    "steps": [
+      "Ask your school counselor to nominate you. They fill out a short form online.",
+      "Watch your email for a link to the student application.",
+      "Write two essays and three short answers, and get two recommendation letters.",
+      "Make sure you and your counselor send in all the forms by January 7, 2027."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "summer-2027",
+      "term": "Summer 2027",
+      "applicationDeadline": "2027-01-07",
+      "startDate": "2027-07-05",
+      "endDate": "2027-07-30",
+      "schedule": "Online the first week. You move into the dorms on July 10.",
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.nj.gov/govschool/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Governor's School of Engineering & Technology Rutgers, the State University of New Jersey 98 Brett Road, Room B114A Piscataway, NJ 08854"
+    },
+    {
+      "url": "https://soe.rutgers.edu/gset",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format",
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "students spend part of the summer following their junior year studying on the campus of the Rutgers University School of Engineering"
+    },
+    {
+      "url": "https://www.nj.gov/govschool/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.residencyRequired",
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "who are New Jersey residents and who have completed their junior year"
+    },
+    {
+      "url": "https://soe.rutgers.edu/gset",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps",
+        "howToApply.url"
+      ],
+      "excerpt": "To be considered for the program, applicants must be nominated through their high school."
+    },
+    {
+      "url": "https://soe.rutgers.edu/gset",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "offering admission to fewer than 100 students"
+    },
+    {
+      "url": "https://soe.rutgers.edu/gset",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "There is no cost to students or their families."
+    },
+    {
+      "url": "https://soe.rutgers.edu/gset",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "students present a $65 check as a key deposit, which is returned (uncashed)"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.status",
+        "offerings.summer-2027.applicationDeadline",
+        "offerings.summer-2027.term"
+      ],
+      "excerpt": "may be submitted at any time before the application deadline of January 7, 2027"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "all three forms must be submitted by January 7, 2027"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.startDate",
+        "offerings.summer-2027.endDate",
+        "offerings.summer-2027.term"
+      ],
+      "excerpt": "Mon July 5 - Fri July 30, 2027: The Governor’s School will be held on the campus of Rutgers University School of Engineering."
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.schedule"
+      ],
+      "excerpt": "The students will move into the dorms on Saturday, July 10, 2027"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "asked to write and upload two essays and three short response compositions in the Student Application form"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": "The 2027 dates come from the Google Doc that the program's page links to as \"2027 Application and Instructions\"."
+}

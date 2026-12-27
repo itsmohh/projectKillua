@@ -53,6 +53,12 @@ describe("validateData", () => {
     ["a program in the wrong state folder", PUBLISHED, (p) => (p.location.state = "NY"), "location.state is NY"],
     ["a repeated offering id", CLOSED, (p) => p.offerings.push(p.offerings[0]), "used more than once"],
     ["a published program with only closed offerings", CLOSED, (p) => (p.status = "published"), "every offering is closed"],
+    ["low cost over the limit", CLOSED, (p) => Object.assign(p.cost, { type: "low_cost", tuitionUsd: 501 }), "over the $500 limit"],
+    ["low cost over the limit per course", CLOSED, (p) => Object.assign(p.cost, { type: "low_cost", tuitionUsd: null, perCreditUsd: 170 }), "it costs $510"],
+    ["low cost with no price", CLOSED, (p) => Object.assign(p.cost, { type: "low_cost", tuitionUsd: null }), "needs cost.tuitionUsd or cost.perCreditUsd"],
+    ["a cheap program marked as costing money", CLOSED, (p) => (p.cost.type = "paid"), "should be low_cost"],
+    ["open with nothing that says so", PUBLISHED, (p) => Object.assign(p.offerings[0], { status: "open", applicationOpens: null }), "offerings.summer-2027.status has no source"],
+    ["both an exact and a rough deadline", PUBLISHED, (p) => (p.offerings[0].applicationDeadlineApprox = "mid-May"), "not both"],
     ["a schema error", PUBLISHED, (p) => (p.cost.type = "cheap"), "cost.type"],
   ])("rejects %s", (_name, file, change, message) => {
     edit(file, change);
@@ -84,6 +90,30 @@ describe("validateData", () => {
       "reference/trades.json: file is missing",
       "reference/occupations.json: file is missing",
     ]);
+  });
+
+  it("accepts low cost up to the limit", () => {
+    for (const cost of [{ tuitionUsd: 500 }, { tuitionUsd: null, perCreditUsd: 166 }]) {
+      edit(CLOSED, (p) => Object.assign(p.cost, { type: "low_cost", ...cost }));
+      expect(validateData(dir, TODAY).errors.join()).not.toMatch(/low_cost/);
+    }
+  });
+
+  it("reminds us of forced checks on the day they're due", () => {
+    mkdirSync(path.join(dir, "state"));
+    const save = (program: string, checkBy: string | null) =>
+      writeFileSync(
+        path.join(dir, "state/force-check.json"),
+        JSON.stringify([{ program, checkBy, reason: "Deadline not posted" }]),
+      );
+    const slug = "example-electrical-pre-apprenticeship";
+    save(slug, "2026-12-27");
+    expect(validateData(dir, TODAY).overdue).toEqual([]);
+    expect(validateData(dir, "2026-12-27").overdue.join()).toContain(`re-check ${slug}`);
+    save(slug, null);
+    expect(validateData(dir, TODAY).overdue).toHaveLength(1);
+    save("nobody", null);
+    expect(validateData(dir, TODAY).errors.join()).toContain('program "nobody" doesn\'t exist');
   });
 
   it("reports a passed deadline as overdue, not as an error", () => {

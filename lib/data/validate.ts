@@ -1,9 +1,12 @@
+import { existsSync, readFileSync } from "node:fs";
+import path from "node:path";
 import { z } from "zod";
 import { confirmationExpires } from "./dates";
 import { programFacts, providerFacts } from "./facts";
 import { readDataFiles, type DataFile } from "./files";
 import { REFERENCE_DIR, checkReference, readTrades } from "./reference";
 import {
+  forceCheckSchema,
   programSchema,
   providerSchema,
   type Program,
@@ -22,6 +25,10 @@ export type ValidationResult = {
    */
   overdue: string[];
 };
+
+/** The most a "low cost" program can cost. See the listing rules in CLAUDE.md. */
+const LOW_COST_MAX_USD = 500;
+const TYPICAL_COURSE_CREDITS = 3;
 
 const WARN_AFTER_DAYS = 30;
 const OVERDUE_AFTER_DAYS = 60;
@@ -78,6 +85,7 @@ export function validateData(
     }
 
     checkSources(record.sources, programFacts(record), fail);
+    checkLowCost(record, fail);
     checkPublicProgram(record, fail);
     checkAge(
       record.lastVerified,
@@ -93,6 +101,8 @@ export function validateData(
       checkConfirmations(record.sources, today, file, errors, isPublic ? overdue : warnings);
     }
   }
+
+  checkForced(dataDir, today, new Set(programFiles.map((f) => f.slug)), errors, overdue);
 
   return {
     programs: programFiles.length,
@@ -187,6 +197,23 @@ function checkPublicProgram(
   }
 }
 
+/** "Low cost" means $500 or less, and the listing has to give the price. */
+function checkLowCost({ status, cost }: Program, fail: (message: string) => void) {
+  const { type, tuitionUsd, perCreditUsd } = cost;
+  const price =
+    tuitionUsd ?? (perCreditUsd === null ? null : perCreditUsd * TYPICAL_COURSE_CREDITS);
+
+  if (type === "low_cost" && price === null && status !== "draft") {
+    fail("cost.type is low_cost, so it needs cost.tuitionUsd or cost.perCreditUsd");
+  }
+  if (type === "low_cost" && price !== null && price > LOW_COST_MAX_USD) {
+    fail(`cost.type is low_cost but it costs $${price}, over the $${LOW_COST_MAX_USD} limit`);
+  }
+  if (type === "paid" && price !== null && price > 0 && price <= LOW_COST_MAX_USD) {
+    fail(`cost.type is paid but it costs $${price}, so it should be low_cost`);
+  }
+}
+
 function checkDeadlines(
   program: Program,
   today: string,
@@ -203,6 +230,43 @@ function checkDeadlines(
     ) {
       overdue.push(
         `${file.path}: offering "${id}" is marked ${status} but its deadline (${applicationDeadline}) has passed`,
+      );
+    }
+  }
+}
+
+/** Programs someone asked us to re-check by a certain day. */
+function checkForced(
+  dataDir: string,
+  today: string,
+  programSlugs: Set<string>,
+  errors: string[],
+  overdue: string[],
+) {
+  const name = "state/force-check.json";
+  const file = path.join(dataDir, name);
+  if (!existsSync(file)) return;
+
+  let json: unknown;
+  try {
+    json = JSON.parse(readFileSync(file, "utf8"));
+  } catch (error) {
+    errors.push(`${name}: not valid JSON (${(error as Error).message})`);
+    return;
+  }
+  const result = forceCheckSchema.safeParse(json);
+  if (!result.success) {
+    for (const issue of result.error.issues) {
+      errors.push(`${name}: ${issue.path.join(".") || "file"}: ${issue.message}`);
+    }
+    return;
+  }
+  for (const { program, checkBy, reason } of result.data) {
+    if (!programSlugs.has(program)) {
+      errors.push(`${name}: program "${program}" doesn't exist`);
+    } else if (checkBy === null || checkBy <= today) {
+      overdue.push(
+        `${name}: re-check ${program}${checkBy ? ` (due ${checkBy})` : ""}: ${reason}`,
       );
     }
   }

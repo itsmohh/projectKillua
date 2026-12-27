@@ -71,7 +71,7 @@ data/
   summary, description,             // plain-language text; must not state facts absent from the fields
   location: { format, city, county, state, zip? },
   eligibility: { minAge, maxAge, gradeLevels, diplomaOrGedRequired, residencyRequired, otherRequirements[] },
-  cost: { type: "paid_to_learn" | "free" | "low_cost" | "paid", tuitionUsd, stipendOrWage, financialAid[], costNotes },
+  cost: { type: "paid_to_learn" | "free" | "low_cost" | "paid", tuitionUsd (whole program), perCreditUsd, stipendOrWage, financialAid[], costNotes },
   credentialEarned, outcomes,       // outcomes only from official data
   howToApply: { url, steps[] },
   offerings: Offering[],            // yearly or seasonal cycles
@@ -82,7 +82,9 @@ data/
 ```
 
 ### Offering (one cycle; changes yearly)
-`{ id, term (e.g. "Summer 2027"), applicationOpens?, applicationDeadline?, rollingAdmission?, startDate?, endDate?, duration?, schedule?, status: "upcoming" | "open" | "closed" }`
+`{ id, term (e.g. "Summer 2027"), applicationOpens?, applicationDeadline? or applicationDeadlineApprox? (when no exact day is posted), rollingAdmission?, startDate?, endDate?, duration?, schedule?, status: "upcoming" | "open" | "closed" | "unknown" }`
+
+`unknown` shows as "Check the program's site for application status". We use it whenever a page doesn't clearly say applications are open. `open` needs a source that says so, or an opening date.
 
 The stored `status` is what the source last showed. **Pages show a status worked out from the dates at build time** (`lib/data/status.ts`, using New Jersey's date), so a passed deadline is never shown as open even if the data is stale. The stored value is used only when the dates don't settle it, or when it's `closed` (a program can fill up early). When every offering is closed, the program shows as closed.
 
@@ -98,8 +100,9 @@ Or a written answer from the program: `{ sourceType: "provider_confirmation", co
 - `reference/occupations.json` covers exactly the jobs in `reference/trades.json`.
 - A `published` program has: title, provider, category, summary, location.format, cost.type, howToApply.url, at least one source, and lastVerified.
 - Every non-null factual field appears in some source's `supports` list.
-- Time-based checks are **warnings** here, so an out-of-date listing never blocks an unrelated PR: an offering still marked open or upcoming after its deadline, `lastVerified` older than 30 days, and a program's written answer older than 6 months.
-- In the updater's health report (`npm run health`), these become **errors**: a passed deadline not marked closed, `lastVerified` older than 60 days on a `published` program, and a written answer older than 6 months on a public one.
+- `low_cost` means $500 or less for the whole program, or for a 3-credit course if it's priced per credit, and it needs the actual price. A `paid` program that cheap has to be `low_cost`.
+- Time-based checks are **warnings** here, so an out-of-date listing never blocks an unrelated PR: an offering still marked open or upcoming after its deadline, `lastVerified` older than 30 days, a program's written answer older than 6 months, and a program in `force-check.json` whose `checkBy` day has come.
+- In the updater's health report (`npm run health`), these become **errors**: a passed deadline not marked closed, `lastVerified` older than 60 days on a `published` program, a written answer older than 6 months on a public one, and a `force-check.json` program that's due.
 - Every number in `cost` and every date in an offering must appear in its supporting excerpt or API record (checked by the verifier, section 5).
 
 ---
@@ -193,7 +196,7 @@ Each run:
 
 ## 9. Supabase (user-created data only in v1)
 
-**`error_reports`:** `id, created_at, program_slug (nullable), page_url, message (≤2000 chars), status (new | reviewed | fixed)`. RLS on, `anon` can insert only, no personal fields. In v1, the owner reads reports in the Supabase dashboard and can add a program slug to `data/state/force-check.json`. The scheduler treats listed slugs as due for a deep check on the next run. (Letting the updater read reports directly would need privileged database access, so it waits until there's a secure server-side design the owner approves.)
+**`error_reports`:** `id, created_at, program_slug (nullable), page_url, message (≤2000 chars), status (new | reviewed | fixed)`. RLS on, `anon` can insert only, no personal fields. In v1, the owner reads reports in the Supabase dashboard and can add a program slug to `data/state/force-check.json`. Each entry is `{ program, checkBy, reason }`. The scheduler treats a listed program as due for a deep check in time for its `checkBy` day, or on the next run if that's `null`, and removes the entry once it's done. (Letting the updater read reports directly would need privileged database access, so it waits until there's a secure server-side design the owner approves.)
 
 ---
 

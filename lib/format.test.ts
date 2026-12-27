@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { programSchema } from "./data/schema";
-import { formatAges, formatDate, formatLocation, formatTiming, formatUsd } from "./format";
+import { formatAges, formatCost, formatDate, formatLocation, formatTiming, formatUsd } from "./format";
 
 const program = (changes: object) =>
   programSchema.parse({
@@ -36,6 +36,13 @@ describe("formatting", () => {
     expect([formatUsd(0), formatUsd(1500), formatUsd(99.5)]).toEqual(["$0", "$1,500", "$99.50"]);
   });
 
+  it("always gives the price of a low-cost program", () => {
+    const label = (cost: object) => formatCost(program({ cost }).cost);
+    expect(label({ type: "low_cost", perCreditUsd: 60 })).toBe("Low cost · $60 per credit");
+    expect(label({ type: "low_cost", tuitionUsd: 450 })).toBe("Low cost · $450");
+    expect(label({ type: "paid", tuitionUsd: 2150 })).toBe("Costs money");
+  });
+
   it("never guesses a missing location", () => {
     expect(formatLocation(program({}).location)).toBe("Location not confirmed yet");
   });
@@ -45,6 +52,8 @@ describe("formatting", () => {
     ["no offerings", {}, "Check with the program for dates"],
     ["open", { offerings: [{ id: "a", term: "A", status: "open", applicationDeadline: "2027-05-15" }] }, "Open now · Apply by May 15, 2027"],
     ["upcoming", { offerings: [{ id: "a", term: "A", status: "upcoming", applicationOpens: "2027-02-01" }] }, "Opens February 1, 2027"],
+    ["unknown", { offerings: [{ id: "a", term: "A", status: "unknown" }] }, "Check the program's site for application status"],
+    ["rough deadline", { offerings: [{ id: "a", term: "A", status: "unknown", applicationDeadlineApprox: "mid-January (exact date not posted)" }] }, "Check the program's site for application status · Apply by mid-January (exact date not posted)"],
     ["open beats upcoming", { offerings: [{ id: "a", term: "A", status: "upcoming" }, { id: "b", term: "B", status: "open" }] }, "Open now"],
   ])("timing: %s", (_name, changes, expected) => {
     expect(formatTiming(program(changes))).toBe(expected);

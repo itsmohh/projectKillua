@@ -11,6 +11,8 @@ import {
   hasNumber,
   missingNumbers,
   normalize,
+  sameMonths,
+  saysOpen,
 } from "./match";
 import type { Page } from "./page";
 
@@ -164,7 +166,12 @@ function checkValue(fact: string, value: unknown, good: Good[]): string | null {
     case "gradeLevels":
       return hasGrades(evidence, value as number[]) ? null : no(`grades ${value}`);
     case "tuitionUsd":
+    case "perCreditUsd":
       return hasAmount(evidence, value as number) ? null : no(`the amount $${value}`);
+    case "applicationDeadlineApprox":
+      return sameMonths(evidence, value as string) ? null : no(`"${value}"`);
+    case "status":
+      return saysOpen(evidence) ? null : "the source doesn't clearly say applications are open";
     case "url":
     case "website":
       return good.some((c) => backsUrl(c, value as string))
@@ -255,9 +262,15 @@ export function applyVerification(json: Json, result: Verification, today: strin
       continue;
     }
     const { parent, key } = locate(record, fact);
-    parent[key] = null;
+    parent[key] = key === "status" ? "unknown" : null;
     blanked.add(fact);
-    needsPerson ||= NEEDED_TO_PUBLISH.includes(fact);
+    needsPerson ||=
+      NEEDED_TO_PUBLISH.includes(fact) ||
+      // A low-cost listing has to show its price.
+      (/^cost\.(tuitionUsd|perCreditUsd)$/.test(fact) &&
+        (record.cost as Json).type === "low_cost");
+    // It was open because of this date, so now we don't know.
+    if (key === "applicationOpens" && parent.status === "open") parent.status = "unknown";
   }
 
   const failedFacts = new Set(result.failed.map(({ fact }) => fact));

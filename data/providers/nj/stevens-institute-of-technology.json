@@ -1,0 +1,36 @@
+{
+  "slug": "stevens-institute-of-technology",
+  "name": "Stevens Institute of Technology",
+  "type": "university",
+  "website": "https://www.stevens.edu/",
+  "state": "NJ",
+  "county": "Hudson",
+  "city": "Hoboken",
+  "externalIds": {
+    "ipedsUnitId": "186867"
+  },
+  "sources": [
+    {
+      "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Stevens Institute of Technology"
+    },
+    {
+      "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "1 Castle Point Terrace, Hoboken, NJ 07030"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

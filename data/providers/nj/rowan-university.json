@@ -1,0 +1,28 @@
+{
+  "slug": "rowan-university",
+  "name": "Rowan University",
+  "type": "university",
+  "website": "https://www.rowan.edu/",
+  "state": "NJ",
+  "county": "Gloucester",
+  "city": "Glassboro",
+  "externalIds": {
+    "ipedsUnitId": "184782"
+  },
+  "sources": [
+    {
+      "url": "https://sites.rowan.edu/steam/programs/navigators.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website",
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Rowan University • 201 Mullica Hill Road • Glassboro, New Jersey 08028"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

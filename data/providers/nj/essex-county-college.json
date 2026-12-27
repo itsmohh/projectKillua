@@ -1,0 +1,36 @@
+{
+  "slug": "essex-county-college",
+  "name": "Essex County College",
+  "type": "community_college",
+  "website": "https://www.essex.edu/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Newark",
+  "externalIds": {
+    "ipedsUnitId": "184481"
+  },
+  "sources": [
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Essex County College"
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "303 University Ave, Newark, NJ 07102"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

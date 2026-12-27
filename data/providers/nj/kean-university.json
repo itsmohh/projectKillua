@@ -1,0 +1,36 @@
+{
+  "slug": "kean-university",
+  "name": "Kean University",
+  "type": "university",
+  "website": "https://www.kean.edu/",
+  "state": "NJ",
+  "county": "Union",
+  "city": "Union",
+  "externalIds": {
+    "ipedsUnitId": "185262"
+  },
+  "sources": [
+    {
+      "url": "https://www.kean.edu/upwardbound",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Kean University"
+    },
+    {
+      "url": "https://www.kean.edu/upwardbound",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "1000 Morris Avenue Union, New Jersey 07083"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

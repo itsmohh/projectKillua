@@ -115,13 +115,22 @@ export const offeringSchema = z
     term: text,
     applicationOpens: unknownable(date),
     applicationDeadline: unknownable(date),
+    /** When the source gives no exact day, like "mid-January (exact date not posted)". */
+    applicationDeadlineApprox: unknownable(text),
     rollingAdmission: unknownable(z.boolean()),
     startDate: unknownable(date),
     endDate: unknownable(date),
     duration: unknownable(text),
     schedule: unknownable(text),
-    /** As last seen on the source. Pages show the status from status.ts. */
-    status: z.enum(["upcoming", "open", "closed"]),
+    /**
+     * As last seen on the source. Pages show the status from status.ts. Use
+     * "unknown" unless the source clearly says. "open" needs a source, see facts.ts.
+     */
+    status: z.enum(["upcoming", "open", "closed", "unknown"]),
+  })
+  .refine((o) => !o.applicationDeadline || !o.applicationDeadlineApprox, {
+    path: ["applicationDeadlineApprox"],
+    message: "Use either an exact or an approximate deadline, not both",
   })
   .refine((o) => inOrder(o.applicationOpens, o.applicationDeadline), {
     path: ["applicationDeadline"],
@@ -193,7 +202,10 @@ export const programSchema = z
         type: unknownable(
           z.enum(["paid_to_learn", "free", "low_cost", "paid"]),
         ),
+        /** For the whole program. */
         tuitionUsd: unknownable(z.number().nonnegative()),
+        /** For programs priced by the college credit. */
+        perCreditUsd: unknownable(z.number().positive()),
         stipendOrWage: unknownable(text),
         financialAid: unknownable(z.array(text)),
         costNotes: unknownable(text),
@@ -223,6 +235,16 @@ export const programSchema = z
     path: ["archivedReason"],
     message: "Archived programs need a reason",
   });
+
+/** data/state/force-check.json: programs to re-check, whatever the schedule says. */
+export const forceCheckSchema = z.array(
+  z.strictObject({
+    program: slug,
+    /** The last day to do it. Null means on the next run. */
+    checkBy: unknownable(date),
+    reason: text,
+  }),
+);
 
 export type Source = z.infer<typeof sourceSchema>;
 export type Provider = z.infer<typeof providerSchema>;

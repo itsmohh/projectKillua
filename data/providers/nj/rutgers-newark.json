@@ -1,0 +1,44 @@
+{
+  "slug": "rutgers-newark",
+  "name": "Rutgers University–Newark",
+  "type": "university",
+  "website": "https://www.newark.rutgers.edu/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Newark",
+  "externalIds": {
+    "ipedsUnitId": "186399"
+  },
+  "sources": [
+    {
+      "url": "https://centerforprecollege.newark.rutgers.edu/upward-bound/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name"
+      ],
+      "excerpt": "The Rutgers University-Newark Upward Bound Program"
+    },
+    {
+      "url": "https://centerforprecollege.newark.rutgers.edu/precollege-academy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "110 Warren St. Newark, NJ 07102"
+    },
+    {
+      "url": "https://centerforprecollege.newark.rutgers.edu/precollege-academy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "website"
+      ],
+      "excerpt": "Center for PreCollege Programs"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "kean-upward-bound",
+  "status": "published",
+  "sponsored": false,
+  "title": "Upward Bound at Kean University",
+  "providerSlug": "kean-university",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "A free program that helps students from Elizabeth and East Orange finish high school and get into college.",
+  "description": "During the school year you go to Saturday sessions at Kean for classes, tutoring and test prep. In the summer you live on campus for six weeks and take classes. You also get help with college and financial aid forms.",
+  "location": {
+    "format": "in_person",
+    "city": "Union",
+    "county": "Union",
+    "state": "NJ",
+    "zip": "07083"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to a high school in Elizabeth or East Orange",
+      "U.S. citizen or permanent resident",
+      "First in your family to go to college, or meet income rules"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.kean.edu/upwardbound",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.kean.edu/upwardbound",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "cost.type",
+        "cost.tuitionUsd",
+        "howToApply.url"
+      ],
+      "excerpt": "Upward Bound is a FREE federally funded program that helps eligible high school students"
+    },
+    {
+      "url": "https://www.kean.edu/upwardbound",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "1000 Morris Avenue Union, New Jersey 07083"
+    },
+    {
+      "url": "https://www.kean.edu/upwardbound",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "students attend approximately 20 bi-monthly Saturday meetings at Kean University"
+    },
+    {
+      "url": "https://www.kean.edu/upwardbound",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.gradeLevels",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "You are a ninth or tenth grader at any high school in Elizabeth or East Orange, New Jersey"
+    },
+    {
+      "url": "https://www.kean.edu/upwardbound",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "You are a U.S. citizen or permanent resident"
+    },
+    {
+      "url": "https://www.kean.edu/upwardbound",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "You are a first-generation college student (neither parent has a bachelor's degree) You meet income eligibility requirements"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

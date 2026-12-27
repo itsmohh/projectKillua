@@ -1,0 +1,28 @@
+{
+  "slug": "drew-university",
+  "name": "Drew University",
+  "type": "university",
+  "website": "https://drew.edu/",
+  "state": "NJ",
+  "county": "Morris",
+  "city": "Madison",
+  "externalIds": {
+    "ipedsUnitId": "184348"
+  },
+  "sources": [
+    {
+      "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website",
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Drew University 36 Madison Avenue Madison, NJ 07940"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

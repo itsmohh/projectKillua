@@ -1,0 +1,157 @@
+{
+  "slug": "njit-summer-stemx",
+  "status": "published",
+  "sponsored": false,
+  "title": "Summer STEMx High School Program",
+  "providerSlug": "njit",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "One-week summer classes at NJIT in topics like AI and cybersecurity, for 10th and 11th graders.",
+  "description": "You pick a topic and spend a week on it with NJIT teachers. You can sign up for one, two or three weeks. You go home each day, and lunch is included. Other topics include fluid dynamics and starting a tech business.",
+  "location": {
+    "format": "in_person",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07102"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      10,
+      11
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "B average or higher"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 799,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$799 is for one week and includes lunch and materials. There is also a $70 application fee."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+    "steps": [
+      "Apply online and pay the $70 fee.",
+      "Write a short statement about why you want to join."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "summer-2027",
+      "term": "Summer 2027",
+      "applicationOpens": null,
+      "applicationDeadline": "2027-04-12",
+      "rollingAdmission": null,
+      "startDate": "2027-07-06",
+      "endDate": "2027-07-23",
+      "duration": "One week for each topic",
+      "schedule": "9:00 am to 3:30 pm",
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "eligibility.gradeLevels",
+        "howToApply.url"
+      ],
+      "excerpt": "The STEMx High School Program is designed to provide current 10th and 11th grade students"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "University Heights, Newark, New Jersey 07102 USA"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Students will commute daily to the New Jersey Institute of Technology campus in Newark, NJ."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Maintain a B or higher grade average Provide a personal statement of interest for selected program(s)"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "$70 non-refundable application fee $799 per week (includes lunch and academic materials)"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.term",
+        "offerings.summer-2027.status"
+      ],
+      "excerpt": "SUMMER 2027 APPLICATIONS NOW OPEN!"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.applicationDeadline"
+      ],
+      "excerpt": "Regular Admission: Applications received between March 1, 2027 and April 12, 2027"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.startDate",
+        "offerings.summer-2027.schedule",
+        "offerings.summer-2027.duration"
+      ],
+      "excerpt": "Week 1: Tuesday, July 6, 2027 - Saturday, July 10, 2027, 9:00 am to 3:30 pm"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-high-school-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.summer-2027.endDate"
+      ],
+      "excerpt": "Week 3: Monday, July 19, 2027 - Friday, July 23, 2027, 9:00 am to 3:30 pm"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

@@ -1,0 +1,198 @@
+{
+  "slug": "njit-academy-college-courses",
+  "status": "published",
+  "sponsored": false,
+  "title": "Academy College Credit Courses",
+  "providerSlug": "njit",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Earn NJIT college credits on Saturdays while you are in 11th or 12th grade.",
+  "description": "Classes are small and made for high school students. In spring 2027 you can take intro to computing or calculus. NJIT may cancel a class if too few people sign up.",
+  "location": {
+    "format": "in_person",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07102"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      11,
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "GPA of 3.0 or higher",
+      "Recommendation from your school counselor"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 2097,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Scholarships might be available. Email the program to ask."
+    ],
+    "costNotes": "$2,097 is for the 3-credit computing class. The 4-credit calculus class is $2,796. There is also a $60 application fee, and textbooks cost extra."
+  },
+  "credentialEarned": "NJIT college credits",
+  "howToApply": {
+    "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+    "steps": [
+      "Apply online and pay the $60 application fee.",
+      "Send your high school transcript.",
+      "Get a recommendation from your school counselor.",
+      "Go to the orientation."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "spring-2027",
+      "term": "Spring 2027",
+      "applicationOpens": null,
+      "applicationDeadline": "2027-01-08",
+      "rollingAdmission": null,
+      "startDate": "2027-01-23",
+      "endDate": "2027-05-08",
+      "duration": null,
+      "schedule": "Saturdays, 9:00 am to 12:00 pm",
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "eligibility.gradeLevels",
+        "howToApply.url"
+      ],
+      "excerpt": "Academy College Credit Courses for High School Students at NJIT are designed for high-achieving 11th and 12th graders"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "University Heights, Newark, New Jersey 07102 USA"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Courses are in-person at the NJIT Newark Campus."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "credentialEarned"
+      ],
+      "excerpt": "Participants earn NJIT college credits in small, customized classes"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Academic Requirement: Maintain a 3.0 (\"B\") GPA or higher."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps",
+        "cost.costNotes"
+      ],
+      "excerpt": "A recommendation from a school guidance counselor. Fill out all required program forms within the application. A non-refundable $60.00 application fee."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "CS 100 - Roadmap to Computing (3 credits / $2,097.00)"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "MATH 111 - Calculus I (4 credits / $2,796.00)"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Textbooks: Costs depend on the course(s) taken."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Scholarships might be available, please email for more details."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.spring-2027.term",
+        "offerings.spring-2027.status"
+      ],
+      "excerpt": "SPRING 2027 Semester: Apply Now!"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.spring-2027.schedule",
+        "offerings.spring-2027.startDate",
+        "offerings.spring-2027.endDate"
+      ],
+      "excerpt": "Schedule: Saturdays, from 09:00 am to 12:00 pm. START DATE: Saturday, January 23, 2027 END DATE: Saturday, May 8, 2027"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.spring-2027.applicationDeadline"
+      ],
+      "excerpt": "Application Deadline 2nd Wave: January 8, 2027"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

@@ -25,6 +25,7 @@ const base: ProgramSummary = {
   trades: [{ key: "welding", name: "Welding" }],
   provider: "Peña Trade School",
   cost: "free",
+  costLabel: "Free",
   format: "in_person",
   county: "Essex",
   minAge: 16,
@@ -139,6 +140,6 @@ describe("buildSearchIndex", () => {
   it("offers only choices that match a program", async () => {
     const options = filterOptions(await examples(TODAY));
     expect(options.trade).toEqual([{ value: "electrical", label: "Electrical" }]);
-    expect(options.cost.map((o) => o.label)).toEqual(["Get paid to learn", "Costs money"]);
+    expect(options.cost.map((o) => o.label)).toEqual(["Get paid to learn", "Low cost"]);
   });
 });

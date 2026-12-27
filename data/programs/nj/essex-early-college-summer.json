@@ -1,0 +1,97 @@
+{
+  "slug": "essex-early-college-summer",
+  "status": "published",
+  "sponsored": false,
+  "title": "Early College Summer Program",
+  "providerSlug": "essex-county-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "A free six-week summer program in Newark where Essex County students can earn college credits.",
+  "description": "You take college English and a college success class, and go to workshops on careers and life skills. Lunch is included. The page still shows dates that match last summer, July 13 to August 20, so ask when the next one starts.",
+  "location": {
+    "format": "in_person",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07102"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Going into your junior or senior year"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Lunch is included."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.essex.edu/pre-college-readiness/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Early College Summer Program"
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "303 University Ave, Newark, NJ 07102"
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Offered to rising high school juniors and seniors residing in Essex county."
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "The program is held at Newark Campus, July 13 – August 20, Monday through Thursday, 9am to 2:30pm."
+    },
+    {
+      "url": "https://www.essex.edu/pre-college-readiness/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "NO COST to eligible participants. Lunch included."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": "The page gives July 13 to August 20 with no year. Those weekdays fit 2026, and the application file is named 2026, so no dates are listed."
+}
