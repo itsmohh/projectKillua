@@ -185,14 +185,32 @@ function filled(fields: Record<string, unknown>) {
   return Object.fromEntries(Object.entries(fields).filter(([, value]) => value !== null));
 }
 
-/** License rules and aid that nobody has checked for a while, as messages. */
-export function staleReference(licenses: Licenses, aid: Aid[], today: string): string[] {
+/** One thing the "Apprenticeships explained" page says. */
+const guideFactSchema = z.strictObject({
+  id: tradeKey,
+  /** A list when the page shows it as bullets. */
+  text: z.union([text, z.array(text).min(1)]),
+  sources: z.array(sourceSchema).min(1),
+  lastVerified: z.iso.date(),
+});
+
+export type GuideFact = z.infer<typeof guideFactSchema>;
+
+/** Reference records nobody has checked for a while, as messages. */
+export function staleReference(
+  { licenses, aid, guide }: { licenses: Licenses; aid: Aid[]; guide: GuideFact[] },
+  today: string,
+): string[] {
   const records: [string, string | null][] = [
     ...Object.entries(licenses).map(([trade, { lastVerified }]): [string, string | null] => [
       `licenses.json: ${trade}`,
       lastVerified,
     ]),
     ...aid.map(({ id, lastVerified }): [string, string] => [`aid.json: ${id}`, lastVerified]),
+    ...guide.map(({ id, lastVerified }): [string, string] => [
+      `apprenticeships.json: ${id}`,
+      lastVerified,
+    ]),
   ];
   return records.flatMap(([name, lastVerified]) =>
     lastVerified !== null && daysBetween(lastVerified, today) > FRESH_DAYS
@@ -227,6 +245,10 @@ export function readAid(referenceDir = REFERENCE_DIR): Aid[] {
   return z.array(aidSchema).parse(readJson(referenceDir, "aid.json"));
 }
 
+export function readGuide(referenceDir = REFERENCE_DIR): GuideFact[] {
+  return z.array(guideFactSchema).parse(readJson(referenceDir, "apprenticeships.json"));
+}
+
 /** Problems with the reference files, as messages. */
 export function checkReference(referenceDir = REFERENCE_DIR): string[] {
   const errors: string[] = [];
@@ -250,6 +272,14 @@ export function checkReference(referenceDir = REFERENCE_DIR): string[] {
     const fail = (message: string) => errors.push(`reference/aid.json: ${item.id}: ${message}`);
     checkSupports(Object.keys(aidFacts(item)), item, fail);
     if (aid.filter(({ id }) => id === item.id).length > 1) fail("used more than once");
+  }
+
+  const guide = check("apprenticeships.json", z.array(guideFactSchema)) ?? [];
+  for (const item of guide) {
+    const fail = (message: string) =>
+      errors.push(`reference/apprenticeships.json: ${item.id}: ${message}`);
+    checkSupports(["text"], item, fail);
+    if (guide.filter(({ id }) => id === item.id).length > 1) fail("used more than once");
   }
 
   const licenses = check("licenses.json", licensesSchema);

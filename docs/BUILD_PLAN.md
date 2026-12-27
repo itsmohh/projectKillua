@@ -56,6 +56,7 @@ data/
   reference/trades.json                     # our trade taxonomy mapped to SOC and CIP codes. `onHold` fields only collect leads
   reference/licenses.json                   # NJ license rules for each trade, with sources
   reference/aid.json                        # ways to pay for training or college, with sources
+  reference/apprenticeships.json            # what the Apprenticeships explained page says, with sources
   state/source-state.json                   # per-URL hash, etag, last-modified, last-checked
 ```
 
@@ -119,6 +120,7 @@ Or a written answer from the program: `{ sourceType: "provider_confirmation", co
 | `/` | Headline, paths (college / trades), featured free and paid-to-learn options |
 | `/explore` | Search and filters: path, trade, cost type, age, county, format, "deadline in next 30 days." Filters live in the URL. Paginated, 20 per page. The age filter keeps programs whose age rules are unknown, and says so. |
 | `/programs/[slug]` | Cost first, then eligibility, open offerings and deadlines, an apply button, a "Last verified" badge, links to the program's website for anything unconfirmed, and a report link. Sources stay in the data and are not shown |
+| `/apprenticeships` | What an apprenticeship is, how it compares with career training and college, what you need, and what to do at each age. Its facts are in `reference/apprenticeships.json` |
 | `/career-training`, `/career-training/[field]` | Career field explainers, grouped by `group` in `reference/trades.json`, with NJ wages from `reference/occupations.json` (BLS), the path to licensure, and related programs |
 | `/paying-for-it` | A guide to free, paid-to-learn and aid options, with links to official pages |
 | `/report`, `/privacy` | Feedback and policy pages |

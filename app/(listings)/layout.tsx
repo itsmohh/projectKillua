@@ -9,6 +9,7 @@ const FOOTER: [title: string, links: [label: string, href: string][]][] = [
     [
       ["All programs", "/explore"],
       ["Career training", "/career-training"],
+      ["Apprenticeships explained", "/apprenticeships"],
       ["Pre-college", exploreUrl({ ...NO_FILTERS, path: "pre_college" })],
     ],
   ],
