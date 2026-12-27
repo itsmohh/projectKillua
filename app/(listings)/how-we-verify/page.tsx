@@ -47,10 +47,17 @@ export default async function HowWeVerifyPage() {
 
       <Section title="The short version">
         <ul className="list-disc space-y-2 pl-5">
-          <li>Every fact has a source, and you can see it.</li>
+          <li>
+            Every fact is checked against its official source, and a person
+            reviews before anything goes live.
+          </li>
+          <li>You can see the source of every fact.</li>
           <li>If we can&apos;t confirm something, we say so. We don&apos;t guess.</li>
           <li>Every program shows the date we last checked it.</li>
-          <li>A person approves every program before it goes on the site.</li>
+          <li>
+            A person approves every new program and every change to cost,
+            deadlines or eligibility.
+          </li>
         </ul>
       </Section>
 
@@ -71,26 +78,26 @@ export default async function HowWeVerifyPage() {
       <Section title="How we check a program">
         <ol className="list-decimal space-y-2 pl-5">
           <li>
-            <strong>We read the official page.</strong> An AI tool helps us read
-            pages and fill in the facts.
+            <strong>Automated tools read the official page</strong> and pull out
+            the facts.
           </li>
           <li>
-            <strong>We save the exact words.</strong> Each fact needs a short
+            <strong>The exact words are saved.</strong> Each fact needs a short
             quote that backs it up. You can read the quotes under
             &ldquo;Sources&rdquo; on each program page.
           </li>
           <li>
             <strong>A separate computer check opens the page again.</strong> It
             makes sure the quote is really there, and that costs, ages and
-            deadlines match it. This check doesn&apos;t use AI.
+            deadlines match it.
           </li>
           <li>
             <strong>Facts that fail are taken out.</strong> If a program loses
             something important, like its cost, we don&apos;t list it.
           </li>
           <li>
-            <strong>A person looks it over</strong> before a new program goes on
-            the site.
+            <strong>A person approves it.</strong> That goes for every new
+            program and every change to cost, deadlines or eligibility.
           </li>
         </ol>
         <p>
@@ -163,7 +170,7 @@ export default async function HowWeVerifyPage() {
           rows={[
             [
               NOT_CONFIRMED,
-              "We looked, but couldn't find it on an official source. Ask the program.",
+              "It isn't on the official sources we checked. Ask the program.",
             ],
           ]}
         />
@@ -192,9 +199,8 @@ export default async function HowWeVerifyPage() {
 
       <Section title="Who pays us">
         <p>
-          No program can pay to be listed, or to change what we say about it. If
-          we ever show paid listings, we&apos;ll label them clearly, and the facts
-          will be checked the same way.
+          Programs can&apos;t pay to be listed or to change what we say about
+          them. Any sponsored placement will always be clearly labeled.
         </p>
         <p>
           <Link href="/explore" className={linkClass}>
