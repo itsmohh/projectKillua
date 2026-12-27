@@ -143,6 +143,16 @@
         "howToApply.steps"
       ],
       "excerpt": "Visit this page regularly for updates on when applications are being accepted."
+    },
+    {
+      "url": "https://www.ualocal9.org/training/apprenticeship",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Valid Drivers License"
     }
   ],
   "lastVerified": "2026-12-27",
