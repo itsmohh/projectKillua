@@ -20,7 +20,7 @@ import {
 const QUICK: { label: string; name: "cost" | "path"; value: string }[] = [
   { label: "Free", name: "cost", value: "free" },
   { label: "Get paid", name: "cost", value: "paid_to_learn" },
-  { label: "Trades", name: "path", value: ALL_TRADES },
+  { label: "Career training", name: "path", value: ALL_TRADES },
   { label: "College", name: "path", value: "pre_college" },
 ];
 
@@ -203,7 +203,7 @@ function Fields({
 }) {
   const rows: [keyof Filters, string, string, Option[]][] = [
     ["path", "Type of program", "Any type", options.path],
-    ["trade", "Trade", "Any trade", options.trade],
+    ["trade", "Career field", "Any field", options.trade],
     ["cost", "Cost", "Any cost", options.cost],
     ["age", "Your age", "Any age", AGES.map((age) => ({ value: `${age}`, label: `${age}` }))],
     ["county", "County", "Any county", options.county],

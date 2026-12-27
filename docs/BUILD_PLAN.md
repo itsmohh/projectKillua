@@ -116,7 +116,7 @@ Or a written answer from the program: `{ sourceType: "provider_confirmation", co
 | `/` | Headline, paths (college / trades), featured free and paid-to-learn options |
 | `/explore` | Search and filters: path, trade, cost type, age, county, format, "deadline in next 30 days." Filters live in the URL. Paginated, 20 per page. The age filter keeps programs whose age rules are unknown, and says so. |
 | `/programs/[slug]` | Cost first, then eligibility, open offerings and deadlines, an apply button, a "Last verified" badge, links to the program's website for anything unconfirmed, and a report link. Sources stay in the data and are not shown |
-| `/trades`, `/trades/[trade]` | Trade explainers with NJ wages from `reference/occupations.json` (BLS), the path to licensure, and related programs |
+| `/career-training`, `/career-training/[field]` | Career field explainers, grouped by `group` in `reference/trades.json`, with NJ wages from `reference/occupations.json` (BLS), the path to licensure, and related programs |
 | `/paying-for-it` | A guide to free, paid-to-learn and aid options, with links to official pages |
 | `/report`, `/privacy` | Feedback and policy pages |
 | `/crawler` | For website owners who see our crawler. It must stay live, or the crawler stops |
@@ -238,7 +238,7 @@ Each run (`npm run schedule`):
 14. `docs/UPDATER.md`, the exact prompt and setup steps for the owner's every-3-days scheduled task
 
 ### Phase 5: Guides and content
-15. The `/trades` and `/trades/[trade]` pages (5 trades)
+15. The career training pages (they started as `/trades`, with 5 trades)
 16. The `/paying-for-it` guide
 17. Home page polish and SEO (metadata, sitemap, Open Graph)
 

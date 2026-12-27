@@ -33,8 +33,8 @@ export function TradeDetails({
   return (
     <article>
       <p className="mb-3">
-        <Link href="/trades" className={`${linkClass} inline-block py-1`}>
-          All trades
+        <Link href="/career-training" className={`${linkClass} inline-block py-1`}>
+          All career training
         </Link>
       </p>
       <PageTitle path="trades">{trade.name}</PageTitle>
@@ -56,7 +56,7 @@ export function TradeDetails({
 
       <Section title="Programs">
         {programs.length === 0 ? (
-          <p>No programs are listed for this trade yet.</p>
+          <p>No programs are listed for this field yet.</p>
         ) : (
           <>
             <ul className="space-y-4">
@@ -168,12 +168,12 @@ function LicenseRules({ license, today }: { license: License; today: string }) {
   );
 }
 
-/** Only the kinds of programs we list for this trade. */
+/** Only the kinds of programs we list for this field. */
 function WaysToStart({ programs }: { programs: ProgramSummary[] }) {
   const kinds = Object.entries(CATEGORIES).filter(([kind]) =>
     programs.some(({ category }) => category === kind),
   );
-  if (kinds.length === 0) return <p>No programs are listed for this trade yet.</p>;
+  if (kinds.length === 0) return <p>No programs are listed for this field yet.</p>;
   return (
     <dl className="space-y-3">
       {kinds.map(([kind, { label, meaning }]) => (

@@ -9,6 +9,7 @@ import {
   formatKeyFact,
   formatLocation,
   formatPrice,
+  formatPriceNote,
 } from "./format";
 import { describeVerified, type Verified } from "./verified";
 
@@ -38,6 +39,8 @@ export type ProgramSummary = Pick<
   // Ready-to-show text for the card.
   /** The actual price if we know it, like "$60/credit". */
   price: string | null;
+  /** What to add when the price is missing. */
+  priceNote: string | null;
   /** The next deadline, or "Open now". */
   keyFact: string | null;
   location: string;
@@ -71,6 +74,7 @@ export function summarize(
     priceUsd: comparablePrice(program.cost),
     deadlines,
     price: formatPrice(program.cost),
+    priceNote: formatPriceNote(program.cost),
     keyFact: formatKeyFact(program, nextDeadline(deadlines, today)),
     location: formatLocation(program.location),
     verified:
@@ -87,7 +91,7 @@ export function nextDeadline(deadlines: string[], today: string): string | null 
 
 export type Option = { value: string; label: string };
 
-/** The value of the "path" filter that means every kind of trade training. */
+/** The value of the "path" filter that means career training and apprenticeships. */
 export const ALL_TRADES = "trades";
 const TRADE_CATEGORIES: ProgramSummary["category"][] = [
   "trade_school",
@@ -120,7 +124,7 @@ export function filterOptions(programs: ProgramSummary[]): FilterOptions {
   return {
     path: [
       ...(programs.some((p) => TRADE_CATEGORIES.includes(p.category))
-        ? [{ value: ALL_TRADES, label: "All trade training" }]
+        ? [{ value: ALL_TRADES, label: "Career training and apprenticeships" }]
         : []),
       ...labeled(
         mapValues(CATEGORIES, ({ label }) => label),
@@ -214,7 +218,7 @@ export function similarPrograms(programs: ProgramSummary[], slug: string) {
         p.keyFact !== CLOSED_NOW &&
         (trades.length > 0 ? p.trades.some(({ key }) => trades.includes(key)) : isSameType(p)),
     )
-    .toSorted((a, b) => closeness(b) - closeness(a))
+    .toSorted((a, b) => closeness(b) - closeness(a) || unpriced(a) - unpriced(b))
     .slice(0, SHOWN_SIMILAR);
 }
 
@@ -230,7 +234,17 @@ export function readSort(value: string | null): Sort {
   return value !== null && Object.hasOwn(SORTS, value) ? (value as Sort) : DEFAULT_SORT;
 }
 
-/** Programs we can't place, like ones with no known price, keep their order at the end. */
+const unpriced = ({ priceUsd }: ProgramSummary) => (priceUsd === null ? 1 : 0);
+
+/** Keeps the order, but moves programs with no known price to the end. */
+export function knownPriceFirst(programs: ProgramSummary[]) {
+  return programs.toSorted((a, b) => unpriced(a) - unpriced(b));
+}
+
+/**
+ * Programs with no known price come after the rest, except from A to Z.
+ * Programs we can't place, like ones with no deadline, keep their order.
+ */
 export function sortPrograms(programs: ProgramSummary[], sort: Sort, today: string) {
   if (sort === "name") {
     return programs.toSorted((a, b) => a.title.localeCompare(b.title));
@@ -239,10 +253,11 @@ export function sortPrograms(programs: ProgramSummary[], sort: Sort, today: stri
     sort === "price"
       ? (program.priceUsd ?? Infinity)
       : Date.parse(nextDeadline(program.deadlines, today) ?? "") || Infinity;
-  return programs
+  const ranked = programs
     .map((program) => ({ program, rank: rank(program) }))
     .toSorted((a, b) => (a.rank === b.rank ? 0 : a.rank - b.rank))
     .map(({ program }) => program);
+  return knownPriceFirst(ranked);
 }
 
 export function readPage(value: string | null) {
@@ -307,6 +322,8 @@ function searchText(program: ProgramSummary) {
       program.provider,
       program.summary,
       program.category && CATEGORIES[program.category].label,
+      // What many people still call it.
+      program.category === "trade_school" && "trade school",
       ...program.trades.map(({ name }) => name),
       program.location,
       program.county && `${program.county} County`,

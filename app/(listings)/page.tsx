@@ -9,7 +9,7 @@ import { wagesFor } from "@/lib/wages";
 const FEATURED_TRADE = "electrical";
 
 export const metadata: Metadata = {
-  title: { absolute: `Trade training and pre-college programs in New Jersey | ${SITE_NAME}` },
+  title: { absolute: `Career training and pre-college programs in New Jersey | ${SITE_NAME}` },
 };
 
 export default async function Home() {
@@ -28,7 +28,7 @@ async function featuredPay(): Promise<TradePay | null> {
   const wages = trade && wagesFor(trade, occupations);
   if (!wages || wages.annualMedian === null) return null;
   return {
-    href: `/trades/${FEATURED_TRADE}`,
+    href: `/career-training/${FEATURED_TRADE}`,
     job: wages.title,
     annualMedian: wages.annualMedian,
     year: occupations.year,

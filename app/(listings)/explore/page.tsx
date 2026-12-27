@@ -11,7 +11,7 @@ import { PageTitle } from "@/components/ui/section";
 export const metadata: Metadata = {
   title: "Explore programs",
   description:
-    "Pre-college programs, trade schools and apprenticeships in New Jersey.",
+    "Pre-college programs, career training and apprenticeships in New Jersey.",
 };
 
 export default async function ExplorePage() {

@@ -15,7 +15,7 @@ describe("sitemap", () => {
     const programs = await repository.listPrograms();
 
     expect(urls).toEqual(expect.arrayContaining(["/", ...pages.map((name) => `/${name}`)]));
-    expect(urls).toContain("/trades/welding");
+    expect(urls).toContain("/career-training/welding");
     expect(urls).toEqual(
       expect.arrayContaining(programs.map(({ slug }) => `/programs/${slug}`)),
     );

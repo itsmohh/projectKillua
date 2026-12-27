@@ -15,7 +15,7 @@ export function ProgramCard({
   program: ProgramSummary;
   heading?: "h2" | "h3";
 }) {
-  const { category, price, keyFact, verified } = program;
+  const { category, price, priceNote, keyFact, verified } = program;
   return (
     <Card as="article" tappable className="flex h-full flex-col">
       <div className="flex gap-3">
@@ -33,7 +33,8 @@ export function ProgramCard({
         </div>
       </div>
       <div className="mt-auto pt-4">
-        {price && <p className="text-lg font-bold">{price}</p>}
+        {price && <p className="text-lg font-bold">{priceNote ? `${price}.` : price}</p>}
+        {priceNote && <p className="mb-2 text-sm">{priceNote}</p>}
         <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-sm">
           {keyFact && (
             <p className="flex items-center gap-1.5 font-medium">

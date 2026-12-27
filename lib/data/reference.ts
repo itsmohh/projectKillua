@@ -16,8 +16,18 @@ export const socCode = z.string().regex(/^\d{2}-\d{4}$/, "Use a code like 47-211
 /** Classification of Instructional Programs: school programs. */
 export const cipCode = z.string().regex(/^\d{2}\.\d{4}$/, "Use a code like 46.0302");
 
+/** The sections of the Career training page, in order. */
+export const FIELD_GROUPS = {
+  "skilled-trades": "Skilled trades",
+  healthcare: "Healthcare",
+  tech: "Tech",
+  "beauty-and-food": "Beauty & food",
+};
+type FieldGroup = keyof typeof FIELD_GROUPS;
+
 const tradeSchema = z.strictObject({
   name: text,
+  group: z.enum(Object.keys(FIELD_GROUPS) as [FieldGroup, ...FieldGroup[]]),
   /**
    * True while we only collect leads for it. It has no page, its leads are left
    * out of the updater's list, and no program may use it yet.

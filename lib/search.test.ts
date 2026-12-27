@@ -26,7 +26,7 @@ const base: ProgramSummary = {
   summary: "Learn to weld.",
   category: "trade_school",
   trades: [{ key: "welding", name: "Welding" }],
-  provider: "Peña Trade School",
+  provider: "Peña Institute",
   cost: "free",
   priceUsd: 0,
   format: "in_person",
@@ -35,6 +35,7 @@ const base: ProgramSummary = {
   maxAge: 19,
   deadlines: ["2027-05-15"],
   price: "Free",
+  priceNote: null,
   keyFact: "Open now",
   location: "Newark, NJ · In person",
   verified: null,
@@ -120,13 +121,14 @@ describe("sortPrograms", () => {
     { ...base, slug: "a", title: "Welding", deadlines: [], priceUsd: null },
     { ...base, slug: "b", title: "Plumbing", deadlines: ["2027-06-01"], priceUsd: 900 },
     { ...base, slug: "c", title: "Carpentry", deadlines: ["2027-04-01", "2027-05-02"], priceUsd: 0 },
+    { ...base, slug: "e", title: "Roofing", deadlines: ["2027-05-01"], priceUsd: null },
     { ...base, slug: "d", title: "Heating", deadlines: ["2027-04-30"], priceUsd: null },
   ];
 
   it.each([
-    ["deadline", "cbad"], // passed and missing deadlines come last, in their old order
-    ["price", "cbad"],
-    ["name", "cdba"],
+    ["deadline", "cbead"], // no known price comes last, then missing or passed deadlines
+    ["price", "cbaed"],
+    ["name", "cdbea"],
   ] as const)("by %s", (sort, order) => {
     expect(sortPrograms(programs, sort, TODAY).map(({ slug }) => slug).join("")).toBe(order);
   });
