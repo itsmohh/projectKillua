@@ -36,6 +36,8 @@ A free website where people aged 14–21 find their next step after high school:
 
 Never use forums, review sites, SEO directories or "best trade schools" lists.
 
+**What to look for first:** programs that pay you to learn, then free ones, then ones open to ages 14–17. `docs/SOURCES.md` lists the official sources we checked for these and which ones are usable.
+
 **Fetching etiquette:** identify our crawler with a clear User-Agent and contact URL (the `/crawler` page on the live site, which nothing else links to, never personal details), respect `robots.txt`, keep it to 1 request per second per domain, use conditional requests (`If-None-Match` / `If-Modified-Since`), and cache responses within a run.
 
 ---

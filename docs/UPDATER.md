@@ -103,9 +103,25 @@ For each one, in the order given, follow "Refreshing a listing the scheduler fla
 
 **License rules and ways to pay:** if a `lastVerified` in `data/reference/licenses.json` or `aid.json` is over 30 days old, run `npm run verify -- --reference --write`. If a quote fails, read the official page or law again, and look for anything newer that changes it. Leave out any rule you can't confirm is in effect now. These changes go in the review pull request.
 
-## 5. Look into new programs
+## 5. Fill in missing ages, then look into new programs
 
-Only if every flagged listing is done. Run `npm run leads` and take up to **5**. Prefer programs that are free or that pay you to learn, take ages 16–21, or are in Essex or a nearby county. Then follow `docs/ENRICH.md` from step 1.
+Only if every flagged listing is done.
+
+**Missing ages come first.** Run `npm run health` and take up to **5** programs from the "Missing an age or grade" line, in the order given. Skip any whose `verificationNotes` say we looked for the ages in the last 90 days. For each one:
+
+- Read its sources again, then the provider's admissions, requirements, FAQ and catalog pages.
+- Fill in `minAge`, `maxAge`, `gradeLevels` or `diplomaOrGedRequired` only if the page says it about this program, or about every student at that school. Never work out an age from a grade, or the other way around.
+- If the site doesn't say, leave them `null` and add this to `verificationNotes`: "No age or grade on the provider's site (looked on YYYY-MM-DD)."
+- Run `npm run verify -- <slug> --write`.
+
+**Then new programs.** Run `npm run leads` and take up to **5**. Choose them in this order:
+
+1. Pays you to learn, including apprenticeships.
+2. Free.
+3. Open to ages 14–17, such as dual enrollment and summer programs.
+4. Anything else that fits, starting with Essex and nearby counties.
+
+Within each step, start with whichever value the health report's **Values coverage** section shows as weakest. This only changes what you look at first. The accuracy rules stay the same. Then follow `docs/ENRICH.md` from step 1.
 
 - Use `"status": "published"` only if everything passed and nothing required is missing. Otherwise use `draft`.
 - If a lead isn't worth listing, add it to `exclude` in `data/candidates/decisions.json` with the reason.
@@ -147,7 +163,7 @@ Write both in plain English, in this order:
 
 1. Two or three lines: what changed and what to look at first. Put any deadline in the next 14 days here.
 2. **Needs your decision** (review only): failed facts, sources that disagree, and anything you weren't sure about. Leave it out if it's empty.
-3. The report from `npm run health`.
+3. The report from `npm run health`, including **Values coverage**.
 4. Review only: the before → after table from `npm run changes`. For each new program, add its cost, ages, deadline and source links.
 5. **Couldn't check:** sites that were down or blocked, with the hosts to allow.
 

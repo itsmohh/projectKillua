@@ -6,6 +6,7 @@ import type { ValidationResult } from "./data/validate";
 import { applyDecisions, findLeads } from "./ingest/leads";
 import { MAX_DEEP_CHECKS } from "./schedule/run";
 import { isDone, type State } from "./schedule/state";
+import { valuesCoverage } from "./values";
 
 /** The programs that were waiting to be read again, and now have been. */
 export function recheckedListings(
@@ -64,6 +65,8 @@ export function healthReport({
     `| Still waiting to be read again | ${waiting} |`,
     `| New programs we could look into | ${leads.length} |`,
     `| Last scheduler run | ${state.schedule.lastRun ?? "never"} |`,
+    "",
+    ...valuesCoverage(programs),
   ];
   const list = (title: string, items: string[]) => {
     if (items.length > 0) lines.push("", `**${title}**`, "", ...items.map((item) => `- ${item}`));
