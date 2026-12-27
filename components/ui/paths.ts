@@ -15,7 +15,7 @@ export const PATHS = {
   trades: { label: "Trades", icon: Wrench, color: "bg-trades" },
   college: { label: "Pre-college", icon: GraduationCap, color: "bg-college" },
   free: { label: "Free", icon: Gift, color: "bg-free" },
-  earn: { label: "Paid to learn", icon: Banknote, color: "bg-earn" },
+  earn: { label: "Get paid to learn", icon: Banknote, color: "bg-earn" },
   aid: { label: "Paying for it", icon: PiggyBank, color: "bg-aid" },
 } satisfies Record<string, Look>;
 
