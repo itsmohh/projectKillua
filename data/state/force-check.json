@@ -20,6 +20,16 @@
     "reason": "Find the exact 2027 application deadline. The program's page only says mid-January. The state's notice for the 2026 program gave January 8, 2026."
   },
   {
+    "program": "lsc-partners-in-science",
+    "checkBy": "2027-01-14",
+    "reason": "Check that the January 17, 2027 deadline hasn't changed."
+  },
+  {
+    "program": "rutgers-ritms-summer-research",
+    "checkBy": "2027-01-25",
+    "reason": "See whether the page gives a year for the February 1 deadline. If it does, use the exact date."
+  },
+  {
     "aid": "fafsa",
     "reason": "The state's aid website (NJFAMS) is down, and the state may change its February 15, April 15 and September 15, 2027 deadlines. Read hesaa.org's deadline pages every run. Once the website is back, update the dates, set deadlinesUnderReview to false, remove its sources, and remove this entry."
   }
