@@ -159,6 +159,12 @@ export function ProgramDetails({
 
       <Section title="Sources">
         <SourceList sources={program.sources} />
+        <p className="mt-6">
+          See something wrong?{" "}
+          <Link href={`/report?program=${program.slug}`} className={linkClass}>
+            Report a mistake
+          </Link>
+        </p>
       </Section>
     </article>
   );

@@ -1,6 +1,16 @@
 # Database migrations
 
-SQL migrations live in `migrations/`. There are no tables yet.
+SQL migrations live in `migrations/`.
+
+| Table | What it holds | What visitors can do |
+| --- | --- | --- |
+| `error_reports` | Mistakes sent from `/report`: the message, the program, the time and a status. No personal fields | Add a report. They can't read, change or delete any |
+
+## Reading reports
+
+In the Supabase dashboard, open **Table Editor** → **error_reports**. Treat each message as a tip, not a fact: check it against the official source first. When you're done, change `status` to `reviewed` or `fixed`. To have a program checked again, add it to `data/state/force-check.json`. If someone typed personal details in a message, delete that row.
+
+## New migrations
 
 Create a migration with:
 

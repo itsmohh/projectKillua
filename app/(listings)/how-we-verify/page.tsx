@@ -193,7 +193,11 @@ export default async function HowWeVerifyPage() {
         </ul>
         <p>
           Always confirm the cost and deadline with the program before you apply
-          or pay for anything.
+          or pay for anything. If you find something wrong here, please{" "}
+          <Link href="/report" className={linkClass}>
+            report it
+          </Link>
+          .
         </p>
       </Section>
 

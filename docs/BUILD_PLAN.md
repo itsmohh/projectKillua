@@ -198,7 +198,7 @@ Each run:
 
 ## 9. Supabase (user-created data only in v1)
 
-**`error_reports`:** `id, created_at, program_slug (nullable), page_url, message (≤2000 chars), status (new | reviewed | fixed)`. RLS on, `anon` can insert only, no personal fields. In v1, the owner reads reports in the Supabase dashboard and can add a program slug to `data/state/force-check.json`. Each entry is `{ program, checkBy, reason }`. The scheduler treats a listed program as due for a deep check in time for its `checkBy` day, or on the next run if that's `null`, and removes the entry once it's done. (Letting the updater read reports directly would need privileged database access, so it waits until there's a secure server-side design the owner approves.)
+**`error_reports`:** `id, created_at, program_slug (nullable), page_url (nullable), message (≤2000 chars), status (new | reviewed | fixed)`. RLS on, `anon` can insert only, no personal fields. In v1, the owner reads reports in the Supabase dashboard and can add a program slug to `data/state/force-check.json`. Each entry is `{ program, checkBy, reason }`. The scheduler treats a listed program as due for a deep check in time for its `checkBy` day, or on the next run if that's `null`, and removes the entry once it's done. (Letting the updater read reports directly would need privileged database access, so it waits until there's a secure server-side design the owner approves.)
 
 ---
 
