@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
   description:
-    "Trade training and pre-college programs in New Jersey for ages 14 to 21. See the cost, who can apply, and where every fact comes from.",
+    "Trade training and pre-college programs in New Jersey for ages 14 to 21. See the cost, who can apply, and when we last checked.",
   // "./" means each page's own address, without any filters after the "?".
   alternates: { canonical: "./" },
   openGraph: { siteName: SITE_NAME, type: "website", locale: "en_US", url: "./" },

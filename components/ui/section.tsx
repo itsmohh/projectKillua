@@ -14,20 +14,15 @@ export function PageTitle({ path, children }: { path?: Path; children: React.Rea
 export function Section({
   title,
   id,
-  path,
   children,
 }: {
   title: string;
   id?: string;
-  path?: Path;
   children: React.ReactNode;
 }) {
   return (
     <section id={id} className="mt-12 scroll-mt-4">
-      <div className="mb-4 flex items-center gap-3">
-        {path && <PathIcon path={path} />}
-        <h2 className="text-2xl leading-tight font-extrabold sm:text-3xl">{title}</h2>
-      </div>
+      <h2 className="mb-4 text-2xl leading-tight font-extrabold sm:text-3xl">{title}</h2>
       <div className="space-y-3">{children}</div>
     </section>
   );

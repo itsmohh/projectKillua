@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Chip } from "@/components/ui/chip";
 import { PATHS, costPath, type Path } from "@/components/ui/paths";
 import { Section } from "@/components/ui/section";
-import { buttonClass, linkClass } from "@/components/ui/styles";
+import { buttonClass, linkClass, pressClass } from "@/components/ui/styles";
 import { Tag } from "@/components/ui/tag";
 import { formatDate, formatDayMonth, formatThousands } from "@/lib/format";
 import {
@@ -175,7 +175,7 @@ function Tile({
     <li className={className}>
       <Link
         href={href}
-        className={`flex h-full min-h-44 flex-col rounded-card p-5 text-ink shadow-card ${color}`}
+        className={`flex h-full min-h-44 flex-col rounded-card border-2 border-transparent p-5 text-ink shadow-card ${pressClass} hover:border-foreground ${color}`}
       >
         <Icon aria-hidden="true" className="mb-6 size-8" />
         <span className="mt-auto flex flex-col">{children}</span>
@@ -204,7 +204,7 @@ function Deadlines({ programs, today }: { programs: ProgramSummary[]; today: str
             <li key={program.slug}>
               <Link
                 href={`/programs/${program.slug}`}
-                className="flex h-full items-center gap-4 rounded-card border-2 border-transparent bg-surface p-3 shadow-card transition-colors hover:border-foreground lg:flex-col lg:items-start lg:p-4"
+                className={`flex h-full items-center gap-4 rounded-card border-2 border-transparent bg-surface p-3 shadow-card ${pressClass} hover:border-foreground lg:flex-col lg:items-start lg:p-4`}
               >
                 <time
                   dateTime={date}
@@ -256,24 +256,14 @@ function Trust() {
   ];
   return (
     <Section title="Facts you can trust">
-      <Link
-        href="/how-we-verify"
-        className="block rounded-card border-2 border-transparent bg-sunken p-5 transition-colors hover:border-foreground"
-      >
-        <span className="grid gap-4 sm:grid-cols-3">
-          {badges.map(([Icon, text]) => (
-            <span key={text} className="flex items-center gap-3 leading-tight font-bold">
-              <span className="inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-good text-on-good">
-                <Icon aria-hidden="true" className="size-6" />
-              </span>
-              {text}
-            </span>
-          ))}
-        </span>
-        <span className="mt-4 inline-block font-medium text-primary underline underline-offset-4">
-          See how we verify
-        </span>
-      </Link>
+      <ul className="grid gap-4 rounded-card bg-sunken p-5 sm:grid-cols-3">
+        {badges.map(([Icon, text]) => (
+          <li key={text} className="flex items-center gap-3 leading-tight font-bold">
+            <Icon aria-hidden="true" className="size-6 shrink-0" />
+            {text}
+          </li>
+        ))}
+      </ul>
     </Section>
   );
 }

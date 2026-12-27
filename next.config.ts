@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
       headers: [{ key: "Referrer-Policy", value: "strict-origin" }],
     },
   ],
+  // Our crawler used to send website owners to this page.
+  redirects: async () => [
+    { source: "/how-we-verify", destination: "/crawler", permanent: false },
+  ],
   turbopack: {
     rules: {
       "*.css": {

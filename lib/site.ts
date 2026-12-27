@@ -10,7 +10,7 @@ export const SITE_URL = "https://projectskillua.vercel.app";
 export const BRAND = { ink: "#2b1422", background: "#fff3ea", accent: "#ff9250" };
 
 /** The page our crawler points website owners to. */
-export const CRAWLER_PAGE = `${SITE_URL}/how-we-verify`;
+export const CRAWLER_PAGE = `${SITE_URL}/crawler`;
 
 /** The name website owners can use in robots.txt. */
 export const CRAWLER_NAME = "nj-program-listings-bot";

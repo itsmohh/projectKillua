@@ -24,7 +24,7 @@ Fill in `.env.local` with the values from your Supabase project's API settings:
 
 Optional:
 
-- `NEXT_PUBLIC_CONTACT_EMAIL`: the contact address shown on `/privacy` and `/how-we-verify`. Everyone can see it, so use one made for the project. After changing it in Vercel, redeploy
+- `NEXT_PUBLIC_CONTACT_EMAIL`: the contact address shown on `/privacy` and `/crawler`. Everyone can see it, so use one made for the project. After changing it in Vercel, redeploy
 
 Then start the app and open [http://localhost:3000](http://localhost:3000):
 

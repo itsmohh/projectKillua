@@ -16,13 +16,13 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <article className="leading-7">
+    <article>
       <header>
         <PageTitle>Privacy</PageTitle>
         <p className="mt-2 text-lg">
           You can use this whole site without telling us who you are.
         </p>
-        <p className="mt-2 text-sm">Last updated {LAST_UPDATED}</p>
+        <p className="mt-2 text-sm text-muted">Last updated {LAST_UPDATED}</p>
       </header>
 
       <Section title="The short version">

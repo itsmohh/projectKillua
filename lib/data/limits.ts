@@ -1,7 +1,6 @@
-// The numbers behind our listing rules. /how-we-verify shows them to visitors,
-// so they're kept in one place.
+// The numbers behind our listing rules, kept in one place.
 
-/** A listing checked this recently gets the green badge. */
+/** A listing checked this recently counts as fresh. */
 export const FRESH_DAYS = 30;
 /** After this many days, the badge warns that details may have changed. */
 export const STALE_DAYS = 60;
