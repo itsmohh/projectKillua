@@ -5,15 +5,21 @@ import { todayInNewJersey } from "../lib/data/dates";
 import { readDataFiles } from "../lib/data/files";
 import { programSchema, providerSchema } from "../lib/data/schema";
 import { run } from "../lib/ingest/run";
+import { REFERENCE_DIR, readLicenses } from "../lib/data/reference";
 import { createCrawler } from "../lib/verify/crawler";
+import { verifyLicense } from "../lib/verify/license";
 import { applyVerification, verifyRecord } from "../lib/verify/verify";
 
 // npm run verify -- [slug ...] [--write]
+// npm run verify -- --licenses [--write]   the license rules on the trade pages
 const args = process.argv.slice(2);
 const write = args.includes("--write");
 const slugs = args.filter((arg) => !arg.startsWith("--"));
 
 run("Verification", async () => {
+  const today = todayInNewJersey();
+  if (args.includes("--licenses")) return verifyLicenses(today);
+
   const dataDir = path.join(process.cwd(), "data");
   const files = [
     ...readDataFiles(dataDir, "providers").map((file) => ({ file, schema: providerSchema })),
@@ -25,7 +31,6 @@ run("Verification", async () => {
 
   const getPage = createCrawler();
   const candidates = readCandidates();
-  const today = todayInNewJersey();
   let passed = 0;
 
   for (const { file, schema } of files) {
@@ -55,3 +60,21 @@ run("Verification", async () => {
   }
   console.log(`\n${passed} of ${files.length} records passed.`);
 });
+
+async function verifyLicenses(today: string) {
+  const getPage = createCrawler();
+  const licenses = readLicenses();
+  for (const [trade, license] of Object.entries(licenses)) {
+    const result = await verifyLicense(license, getPage, today);
+    console.log(`${trade}: ${result.problems.length === 0 ? "passed" : ""}`);
+    for (const { fact, reason } of result.problems) console.log(`  FAILED     ${fact}: ${reason}`);
+    if (result.problems.length > 0) process.exitCode = 1;
+    licenses[trade] = result.license;
+  }
+  if (write) {
+    writeFileSync(
+      path.join(REFERENCE_DIR, "licenses.json"),
+      `${JSON.stringify(licenses, null, 2)}\n`,
+    );
+  }
+}

@@ -150,7 +150,7 @@ function recordText({ title, credential, provider }: Candidate) {
 }
 
 /** Why the value isn't backed up, or null if it is. */
-function checkValue(fact: string, value: unknown, good: Good[]): string | null {
+export function checkValue(fact: string, value: unknown, good: Good[]): string | null {
   const evidence = good.map((c) => c.evidence).join("\n");
   const no = (what: string) => `the source doesn't give ${what}`;
 

@@ -17,9 +17,14 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
           <Link href="/" className="py-2 font-semibold">
             projectKillua
           </Link>
-          <Link href="/explore" className="py-2 underline underline-offset-4">
-            Explore programs
-          </Link>
+          <div className="flex gap-x-5">
+            <Link href="/trades" className="py-2 underline underline-offset-4">
+              Trades
+            </Link>
+            <Link href="/explore" className="py-2 underline underline-offset-4">
+              Explore programs
+            </Link>
+          </div>
         </nav>
       </header>
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-8">{children}</main>

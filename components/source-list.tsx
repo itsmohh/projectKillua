@@ -8,11 +8,17 @@ const linkClass =
 const itemClass = "rounded-lg border border-zinc-300 p-4 dark:border-zinc-700";
 
 /** Where each fact on a program page came from, with the words that back it up. */
-export function SourceList({ sources }: { sources: Source[] }) {
+export function SourceList({
+  sources,
+  about = "The facts on this page",
+}: {
+  sources: Source[];
+  about?: string;
+}) {
   return (
     <>
       <p>
-        The facts on this page come from these sources.{" "}
+        {about} come from these sources.{" "}
         <Link href="/how-we-verify" className={linkClass}>
           How we verify
         </Link>

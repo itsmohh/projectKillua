@@ -2,8 +2,10 @@ import path from "node:path";
 import { todayInNewJersey } from "./dates";
 import { readDataFiles } from "./files";
 import {
+  readLicenses,
   readOccupations,
   readTrades,
+  type Licenses,
   type OccupationsFile,
   type Trades,
 } from "./reference";
@@ -34,6 +36,8 @@ export type Repository = {
   getTrades(): Promise<Trades>;
   /** New Jersey wages for the jobs in those trades. */
   getOccupations(): Promise<OccupationsFile>;
+  /** New Jersey's license rules, by trade. */
+  getLicenses(): Promise<Licenses>;
 };
 
 export function createRepository(dataDir: string, today: string): Repository {
@@ -63,6 +67,9 @@ export function createRepository(dataDir: string, today: string): Repository {
     },
     async getOccupations() {
       return readOccupations();
+    },
+    async getLicenses() {
+      return readLicenses();
     },
   };
 }

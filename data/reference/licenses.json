@@ -1,0 +1,255 @@
+{
+  "electrical": {
+    "rule": "To run your own electrical business, you need an electrical contractor license.",
+    "name": "contractor license",
+    "steps": [
+      "Finish a 4-year electrical apprenticeship that the U.S. Department of Labor has approved.",
+      "Work for 1 year as a Class A journeyman electrician. That's the level after apprentice.",
+      "Pass the state's exam for electrical contractors."
+    ],
+    "board": "Board of Examiners of Electrical Contractors",
+    "sources": [
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/479_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule",
+          "name"
+        ],
+        "excerpt": "no person shall advertise, enter into, engage in or work in business as an electrical contractor, unless such person has secured a business permit",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/479_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "one year as a Class A journeyman electrician and four years in an electrical apprenticeship program accredited and approved by the United States Department",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/479_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "shall take and pass the examination for electrical contractors",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/479_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "board"
+        ],
+        "excerpt": "There is created a Board of Examiners of Electrical Contractors in the Department of Law and Public Safety",
+        "apiRecordId": null
+      }
+    ],
+    "lastVerified": "2026-12-26"
+  },
+  "hvac": {
+    "rule": "To run your own HVAC business, you need a Master HVACR contractor license. The R stands for refrigeration. People with some college degrees can take a different path.",
+    "name": "Master HVACR contractor license",
+    "steps": [
+      "Be at least 21.",
+      "Work in the HVACR business for 5 years. At least 4 of them have to be in an apprenticeship or other training that the U.S. Department of Labor has approved. At least 1 has to be as a journeyperson, the level after apprentice, or as a licensed plumber.",
+      "Finishing an HVACR program at an accredited trade school or community college counts for 2 of the 4 training years.",
+      "Pass the state exam."
+    ],
+    "board": "State Board of Examiners of Heating, Ventilating, Air Conditioning and Refrigeration Contractors",
+    "sources": [
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/211_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule",
+          "name"
+        ],
+        "excerpt": "other legal entity shall not engage in the business of HVACR contracting or advertise in any manner as a Master HVACR contractor",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/211_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule"
+        ],
+        "excerpt": "In lieu of the above requirements a person shall have been awarded a bachelor's degree",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/211_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "The person shall be 21 or more years of age",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/211_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "shall have been employed in the HVACR contracting business for a period of five years next preceding the date of his application",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/211_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "One or more of the five years shall have been spent while engaged or employed as an HVACR journeyperson or licensed plumber",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/211_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "At least four years of the five years shall have been spent in an HVACR apprenticeship or other training program approved by the",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/211_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "county college or community college shall satisfy two years of the minimum four years",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/211_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "shall make application for licensure to the board and shall pay all the fees required in connection with the application, and be examined",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/211_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "board"
+        ],
+        "excerpt": "the State Board of Examiners of Heating, Ventilating, Air Conditioning and Refrigeration Contractors",
+        "apiRecordId": null
+      }
+    ],
+    "lastVerified": "2026-12-26"
+  },
+  "plumbing": {
+    "rule": "New Jersey gives a license to master plumbers, the top level in this trade. You work your way up to it from apprentice and then journeyman plumber. People with some engineering degrees can take a different path.",
+    "name": "master plumber license",
+    "steps": [
+      "Be at least 21.",
+      "Finish a 4-year plumbing apprenticeship that the U.S. Department of Labor has approved.",
+      "Work for 1 year as a journeyman plumber.",
+      "Pass the state exam."
+    ],
+    "board": "State Board of Examiners of Master Plumbers",
+    "sources": [
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2000/PL01/37_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule",
+          "name",
+          "steps"
+        ],
+        "excerpt": "prior to the date set for the examination for a master plumber's State license",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2000/PL01/37_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule"
+        ],
+        "excerpt": "a bachelor's degree in mechanical, plumbing or sanitary engineering",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2000/PL01/37_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "The person shall be 21 or more years of age",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2000/PL01/37_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule",
+          "steps"
+        ],
+        "excerpt": "One of the five years shall have been spent while engaged or employed as a journeyman plumber",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2000/PL01/37_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "rule",
+          "steps"
+        ],
+        "excerpt": "Four years of the five years shall have been spent in a plumbing apprenticeship program accredited and approved by the United States Department",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/237_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-26",
+        "supports": [
+          "board"
+        ],
+        "excerpt": "the State Board of Examiners of Master Plumbers",
+        "apiRecordId": null
+      }
+    ],
+    "lastVerified": "2026-12-26"
+  },
+  "carpentry": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "welding": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  }
+}
