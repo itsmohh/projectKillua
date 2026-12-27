@@ -33,6 +33,10 @@ describe("ProgramDetails", () => {
     expect(html.match(/href="https:\/\/example\.com\/electrical"/g)).toHaveLength(1);
   });
 
+  it("links to a report about this program", async () => {
+    expect(await render(OPEN)).toContain(`href="/report?program=${OPEN}"`);
+  });
+
   it("says what each source was used for, and quotes it", async () => {
     const html = await render(OPEN);
     expect(html).toMatch(/Used for: [^<]*Cost, Who can apply/);
