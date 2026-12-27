@@ -1,0 +1,125 @@
+{
+  "slug": "middlesex-high-school-scholars",
+  "status": "published",
+  "sponsored": false,
+  "title": "High School Scholars",
+  "providerSlug": "middlesex-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take college classes on campus or online for $150 each in your sophomore, junior or senior year.",
+  "description": "You take the classes during the regular school day. Each one is 3 to 4 credits, and you can take up to 8 credits a semester.",
+  "location": {
+    "format": "hybrid",
+    "city": "Edison",
+    "county": "Middlesex",
+    "state": "NJ",
+    "zip": "08818"
+  },
+  "eligibility": {
+    "minAge": 15,
+    "maxAge": null,
+    "gradeLevels": [
+      10,
+      11,
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "low_cost",
+    "tuitionUsd": 150,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$150 is for one class if you live in Middlesex County. Books cost extra. People from other places pay the out-of-county rate.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://middlesexcollege.edu/admissions/high-school-dual-enrollment/",
+    "steps": [
+      "Download the application on the program's page.",
+      "Email the completed application to the college."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://middlesexcollege.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "eligibility.minAge",
+        "eligibility.gradeLevels",
+        "credentialEarned"
+      ],
+      "excerpt": "Students in grades 10-12 and at least 15 years of age can take college courses through the High School Scholars program."
+    },
+    {
+      "url": "https://middlesexcollege.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Courses are taken during the regular school day on-campus or online."
+    },
+    {
+      "url": "https://middlesexcollege.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "2600 Woodbridge Avenue, Edison, NJ 08818"
+    },
+    {
+      "url": "https://middlesexcollege.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "$150 per course, plus textbook costs for in-county residents"
+    },
+    {
+      "url": "https://middlesexcollege.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Students residing in other counties, states, and countries will be subject to the out-of-county tuition and fees rate"
+    },
+    {
+      "url": "https://middlesexcollege.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "3-4 credits per course (up to 8 credits can be taken per semester)."
+    },
+    {
+      "url": "https://middlesexcollege.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "To schedule a virtual appointment or to submit your completed application, please email us"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "dualEnrollment": true
+}

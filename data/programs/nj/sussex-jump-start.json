@@ -1,0 +1,156 @@
+{
+  "slug": "sussex-jump-start",
+  "status": "published",
+  "sponsored": false,
+  "title": "Jump Start (Dual Enrollment)",
+  "providerSlug": "sussex-county-community-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take up to two Sussex college classes a semester at half price in your junior or senior year.",
+  "description": "College teachers teach the classes on campus or online, during the day or evening. You need good grades in math and English, or high enough test scores.",
+  "location": {
+    "format": "hybrid",
+    "city": "Newton",
+    "county": "Sussex",
+    "state": "NJ",
+    "zip": "07860"
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 18,
+    "gradeLevels": [
+      11,
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "A parent or guardian's signed permission",
+      "B or better in college prep math and English, or high enough SAT, ACT or placement test scores",
+      "If you're younger than 16, the college may still consider you"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "You pay half the regular tuition and fees. The college posts only the regular price: $237 per credit if you live in Sussex County, or $312 in other New Jersey counties."
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+    "steps": [
+      "Apply online as a Jump Start student.",
+      "Take the placement test if you need it.",
+      "Print and fill out the Jump Start registration form.",
+      "Pay online."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "eligibility.gradeLevels",
+        "credentialEarned",
+        "howToApply.url"
+      ],
+      "excerpt": "students currently enrolled as high school juniors or seniors who wish to earn college-level credits before graduation"
+    },
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "Jump Start Classes offer a 50% reduction in tuition and fees"
+    },
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Jump Start (Dual Enrollment) | Sussex County Community College"
+    },
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "high school or home-schooled student between 16–18 years of age. Students who are younger than 16 will be considered on a case-by-case basis."
+    },
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Upon obtaining signed permission from your parent or legal guardian, you may enroll in up to two college courses"
+    },
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "High school transcript showing a B or better in College prep-based Math and English"
+    },
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Taught on the Sussex campus or online"
+    },
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "One College Hill Road Newton, New Jersey 07860"
+    },
+    {
+      "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Print and fill out the Jump Start Registration Form."
+    },
+    {
+      "url": "https://www.sussex.edu/admissions/paying-for-college/tuition-and-fees/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Total Per Credit Fee $237 $312 $387"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "dualEnrollment": true
+}

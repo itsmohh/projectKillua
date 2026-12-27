@@ -1,0 +1,33 @@
+{
+  "slug": "atlantic-cape-community-college",
+  "name": "Atlantic Cape Community College",
+  "type": "community_college",
+  "website": "https://atlanticcape.edu/",
+  "state": "NJ",
+  "county": "Atlantic",
+  "city": "Mays Landing",
+  "sources": [
+    {
+      "url": "https://atlanticcape.edu/one-stop/student-types/high-school/dual-enrollment.php",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "© Atlantic Cape Community College 2026"
+    },
+    {
+      "url": "https://atlanticcape.edu/one-stop/student-types/high-school/dual-enrollment.php",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "5100 Black Horse Pike Mays Landing, NJ 08330"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

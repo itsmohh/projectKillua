@@ -1,0 +1,88 @@
+{
+  "slug": "ccm-titans-express",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Titans Express",
+  "providerSlug": "county-college-of-morris",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take County College of Morris classes at your own high school at a reduced price.",
+  "description": "Your high school teachers teach the classes, which count for high school and college. Only partner high schools offer them.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": null,
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to a partner high school"
+    ]
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+    "steps": [
+      "Ask your counselor or teacher about dual enrollment classes."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.format",
+        "howToApply.url",
+        "credentialEarned"
+      ],
+      "excerpt": "a Dual Enrollment program that provides students with college-level courses taught at their high school at a reduced rate"
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "High schools participating in the Titans Express Program sign a Memorandum of Agreement with CCM."
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Speak with your guidance counselor or teacher about your interest in taking dual enrollment courses."
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "approved General Education Course List for New Jersey state colleges/universities"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "Draft: the page says \"reduced rate\" but gives no price.",
+  "dualEnrollment": true
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "raritan-valley-concurrent-enrollment",
+  "status": "published",
+  "sponsored": false,
+  "title": "College Courses at Your High School",
+  "providerSlug": "raritan-valley-community-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take Raritan Valley college classes at your own high school for $240 each.",
+  "description": "The classes depend on your school. They can include English, business, science, health and languages. Some need test scores.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": null,
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      11,
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "GPA of 3.0, or a recommendation from your school",
+      "Your high school has to offer the program"
+    ]
+  },
+  "cost": {
+    "type": "low_cost",
+    "tuitionUsd": 240,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$240 is for one class in 2026-2027."
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
+    "steps": [
+      "Apply to the college online.",
+      "Ask your counselor if your class needs test scores.",
+      "Fill out the agreement form with a parent or guardian and give it to your counselor.",
+      "Pay the bill the college mails to your home."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.format",
+        "howToApply.url",
+        "credentialEarned"
+      ],
+      "excerpt": "you can take real college courses right at your high school — earning credits, saving money"
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "Grade – Usually 11th or 12th. Some high schools allow other grades – check with your school."
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "GPA – 3.0 GPA. If you’re close, your school may recommend you"
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Course options vary by school and may include:"
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "2026-2027 Concurrent Enrollment Program Tuition is $240 per course."
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Submit the Concurrent Enrollment Program Student and Parent/Guardian Agreement Form"
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "A bill with payment instructions will be mailed to your home address."
+    },
+    {
+      "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "Raritan Valley Community College in NJ"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "11th and 12th are the usual grades. Some high schools allow others.",
+  "dualEnrollment": true
+}

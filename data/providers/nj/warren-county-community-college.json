@@ -1,0 +1,33 @@
+{
+  "slug": "warren-county-community-college",
+  "name": "Warren County Community College",
+  "type": "community_college",
+  "website": "https://www.warren.edu/",
+  "state": "NJ",
+  "county": "Warren",
+  "city": "Washington",
+  "sources": [
+    {
+      "url": "https://www.warren.edu/academics/dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Warren County Community College"
+    },
+    {
+      "url": "https://www.warren.edu/academics/dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "475 Route 57 West Washington, NJ 07882"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

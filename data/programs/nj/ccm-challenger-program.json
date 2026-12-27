@@ -1,0 +1,131 @@
+{
+  "slug": "ccm-challenger-program",
+  "status": "published",
+  "sponsored": false,
+  "title": "Challenger Program",
+  "providerSlug": "county-college-of-morris",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Take classes at County College of Morris, in person or online, while you're in high school.",
+  "description": "You join college classes in subjects like art, languages, history, psychology or technology. There are also afternoon and evening music, dance and drama classes. Some classes need test scores or a counselor's approval.",
+  "location": {
+    "format": "hybrid",
+    "city": "Randolph",
+    "county": "Morris",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Enrolled in high school now"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$241 per credit if you live in Morris County, including the college fee, or $385 in other New Jersey counties. Each class also has a $35 technology fee, and some have course fees.",
+    "perCreditUsd": 241,
+    "hasHigherPrices": true
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+    "steps": [
+      "Talk with your school counselor about which class to take.",
+      "Apply online as a Challenger student."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.format",
+        "howToApply.url"
+      ],
+      "excerpt": "currently enrolled high school students take courses directly at CCM, either online or in-person"
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "credentialEarned"
+      ],
+      "excerpt": "The Challenger Program is a Dual Enrollment program"
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "The Challenger Program is a Dual Enrollment program where currently enrolled high school students take courses"
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Meet with your high school guidance counselor or teacher and discuss course choices"
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "If you are READY TO APPLY as a Challenger student, apply here."
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/bursar/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Total Cost per Credit $241.00 $385.00 $511.00"
+    },
+    {
+      "url": "https://www.ccm.edu/admissions/bursar/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Technology Fee $35.00"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Randolph, NJ 07869"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "dualEnrollment": true
+}

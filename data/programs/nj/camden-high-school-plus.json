@@ -1,0 +1,116 @@
+{
+  "slug": "camden-high-school-plus",
+  "status": "published",
+  "sponsored": false,
+  "title": "High School Plus (Dual Credit)",
+  "providerSlug": "camden-county-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Earn Camden County College credits at your own high school for $150 a class.",
+  "description": "Your high school teacher teaches the class during the regular school day. Most are honors or advanced classes, like history, math, science or a language. Only some high schools take part, and the program's page lists them.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": null,
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to a high school that takes part"
+    ]
+  },
+  "cost": {
+    "type": "low_cost",
+    "tuitionUsd": 150,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$150 is for one class."
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
+    "steps": [
+      "Ask your school for the registration form.",
+      "Circle the classes you want. You and a parent or guardian both sign it."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "credentialEarned",
+        "howToApply.url"
+      ],
+      "excerpt": "The High School Plus program (dual credit) is designed to accelerate student achievement by awarding college credits"
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "that course is taught by high school teachers during the regular school day"
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Your cost taken through the High School Plus (Dual Credit) Program at your school: $150/course."
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Complete the form by circling the Camden County College course(s) in which you are eligible to enroll."
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Both you and your parent/guardian must sign the back of the form."
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Participating High Schools Audubon High School"
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "Burlington County Institute of Technology"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "dualEnrollment": true
+}
