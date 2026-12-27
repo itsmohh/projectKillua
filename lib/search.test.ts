@@ -33,6 +33,7 @@ const base: ProgramSummary = {
   county: "Essex",
   minAge: 16,
   maxAge: 19,
+  isOpen: true,
   deadlines: ["2027-05-15"],
   price: "Free",
   priceNote: null,
@@ -117,18 +118,21 @@ describe("similarPrograms", () => {
 });
 
 describe("sortPrograms", () => {
-  const programs = [
-    { ...base, slug: "a", title: "Welding", deadlines: [], priceUsd: null },
-    { ...base, slug: "b", title: "Plumbing", deadlines: ["2027-06-01"], priceUsd: 900 },
-    { ...base, slug: "c", title: "Carpentry", deadlines: ["2027-04-01", "2027-05-02"], priceUsd: 0 },
-    { ...base, slug: "e", title: "Roofing", deadlines: ["2027-05-01"], priceUsd: null },
-    { ...base, slug: "d", title: "Heating", deadlines: ["2027-04-30"], priceUsd: null },
+  const none: Partial<ProgramSummary> = { deadlines: [], isOpen: false, keyFact: null };
+  const programs: ProgramSummary[] = [
+    { ...base, ...none, slug: "a", title: "Welding", priceUsd: null },
+    { ...base, ...none, slug: "b", title: "Plumbing", isOpen: true, priceUsd: 900 },
+    { ...base, ...none, slug: "c", title: "Carpentry", deadlines: ["2027-04-01", "2027-05-02"], priceUsd: 0 },
+    { ...base, ...none, slug: "d", title: "Heating", keyFact: "Apply by Mid-June", priceUsd: 50 },
+    { ...base, ...none, slug: "e", title: "Roofing", deadlines: ["2027-05-01"], priceUsd: null },
+    { ...base, ...none, slug: "f", title: "Tiling", deadlines: ["2027-04-30"], priceUsd: 60 },
   ];
 
   it.each([
-    ["deadline", "cbead"], // no known price comes last, then missing or passed deadlines
-    ["price", "cbaed"],
-    ["name", "cdbea"],
+    // Dates first, whatever the price. Then open, a rough date, and no or passed dates.
+    ["deadline", "ecbdaf"],
+    ["price", "cdfbae"], // no known price comes last
+    ["name", "cdbefa"],
   ] as const)("by %s", (sort, order) => {
     expect(sortPrograms(programs, sort, TODAY).map(({ slug }) => slug).join("")).toBe(order);
   });

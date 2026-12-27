@@ -34,6 +34,8 @@ export type ProgramSummary = Pick<
   maxAge: number | null;
   /** For sorting. See comparablePrice. */
   priceUsd: number | null;
+  /** Taking applications now, or all year. */
+  isOpen: boolean;
   /** Deadlines of offerings that aren't closed, as YYYY-MM-DD. */
   deadlines: string[];
   // Ready-to-show text for the card.
@@ -72,6 +74,10 @@ export function summarize(
     minAge: eligibility.minAge,
     maxAge: eligibility.maxAge,
     priceUsd: comparablePrice(program.cost),
+    isOpen: program.offerings.some(
+      ({ status, rollingAdmission }) =>
+        status === "open" || (rollingAdmission === true && status !== "closed"),
+    ),
     deadlines,
     price: formatPrice(program.cost),
     priceNote: formatPriceNote(program.cost),
@@ -218,7 +224,7 @@ export function similarPrograms(programs: ProgramSummary[], slug: string) {
         p.keyFact !== CLOSED_NOW &&
         (trades.length > 0 ? p.trades.some(({ key }) => trades.includes(key)) : isSameType(p)),
     )
-    .toSorted((a, b) => closeness(b) - closeness(a) || unpriced(a) - unpriced(b))
+    .toSorted((a, b) => closeness(b) - closeness(a))
     .slice(0, SHOWN_SIMILAR);
 }
 
@@ -234,30 +240,28 @@ export function readSort(value: string | null): Sort {
   return value !== null && Object.hasOwn(SORTS, value) ? (value as Sort) : DEFAULT_SORT;
 }
 
-const unpriced = ({ priceUsd }: ProgramSummary) => (priceUsd === null ? 1 : 0);
-
-/** Keeps the order, but moves programs with no known price to the end. */
-export function knownPriceFirst(programs: ProgramSummary[]) {
-  return programs.toSorted((a, b) => unpriced(a) - unpriced(b));
-}
-
-/**
- * Programs with no known price come after the rest, except from A to Z.
- * Programs we can't place, like ones with no deadline, keep their order.
- */
+/** Programs we can't tell apart keep their order. */
 export function sortPrograms(programs: ProgramSummary[], sort: Sort, today: string) {
   if (sort === "name") {
     return programs.toSorted((a, b) => a.title.localeCompare(b.title));
   }
-  const rank = (program: ProgramSummary) =>
-    sort === "price"
-      ? (program.priceUsd ?? Infinity)
-      : Date.parse(nextDeadline(program.deadlines, today) ?? "") || Infinity;
-  const ranked = programs
+  const rank = sort === "price" ? priceRank : (p: ProgramSummary) => deadlineRank(p, today);
+  return programs
     .map((program) => ({ program, rank: rank(program) }))
     .toSorted((a, b) => (a.rank === b.rank ? 0 : a.rank - b.rank))
     .map(({ program }) => program);
-  return knownPriceFirst(ranked);
+}
+
+/** Programs with no known price come last. */
+const priceRank = ({ priceUsd }: ProgramSummary) => priceUsd ?? Infinity;
+
+/** By date, then open now or rolling, then a rough date like "Mid-January", then the rest. */
+function deadlineRank({ deadlines, isOpen, keyFact }: ProgramSummary, today: string) {
+  const deadline = nextDeadline(deadlines, today);
+  if (deadline) return Date.parse(deadline);
+  if (keyFact === CLOSED_NOW) return Infinity;
+  if (isOpen) return Number.MAX_SAFE_INTEGER - 1;
+  return keyFact ? Number.MAX_SAFE_INTEGER : Infinity;
 }
 
 export function readPage(value: string | null) {

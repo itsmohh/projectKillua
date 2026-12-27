@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { TradeDetails } from "@/components/trade-details";
 import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
-import { knownPriceFirst } from "@/lib/search";
+import { DEFAULT_SORT, sortPrograms } from "@/lib/search";
 import { wagesFor } from "@/lib/wages";
 
 // Serve only finished pages, so an unknown address is a real 404 on first visit.
@@ -43,7 +43,11 @@ export default async function TradePage({ params }: PageProps<"/career-training/
       wages={wagesFor(trade, occupations)}
       wageYear={occupations.year}
       license={(await repository.getLicenses())[key]}
-      programs={knownPriceFirst(programs.filter((p) => p.trades.some((t) => t.key === key)))}
+      programs={sortPrograms(
+        programs.filter((p) => p.trades.some((t) => t.key === key)),
+        DEFAULT_SORT,
+        repository.today,
+      )}
       today={repository.today}
     />
   );
