@@ -113,6 +113,14 @@ function wages(before: OccupationsFile, after: OccupationsFile) {
       const old = before.occupations.find((job) => job.soc === soc);
       return `| ${clean(title)} | ${usd(old?.annualMedian)} | ${usd(annualMedian)} |`;
     }),
+    "",
+    ...after.occupations.flatMap(({ soc, title, entry }) => {
+      const old = before.occupations.find((job) => job.soc === soc)?.entry;
+      const text = (needs: typeof entry) => clean(Object.values(needs).join(", "));
+      return old && text(old) !== text(entry)
+        ? [`- **${clean(title)}** now usually needs: ${text(entry)}. It was: ${text(old)}.`]
+        : [];
+    }),
   ];
 }
 

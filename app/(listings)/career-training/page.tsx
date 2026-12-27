@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FIELD_GROUPS } from "@/lib/data/reference";
 import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
+import { describeEntry } from "@/lib/entry-education";
 import { NOT_CONFIRMED, formatUsd } from "@/lib/format";
 import { WAGE_SOURCE_PAGE, wagesFor } from "@/lib/wages";
 import { Card, cardLinkClass } from "@/components/ui/card";
@@ -24,7 +25,7 @@ export default async function TradesPage() {
     <>
       <PageTitle path="trades">Career training</PageTitle>
       <p className="mt-2 text-lg">
-        Compare the pay, license rules and training for each field in New Jersey.
+        Compare the pay, education, license rules and training for each field in New Jersey.
       </p>
       {Object.entries(FIELD_GROUPS).map(([group, title]) => (
         <Section key={group} title={title}>
@@ -32,7 +33,8 @@ export default async function TradesPage() {
             {fields
               .filter(([, field]) => field.group === group)
               .map(([key, field]) => {
-                const pay = wagesFor(field, wages)?.annualMedian ?? null;
+                const job = wagesFor(field, wages);
+                const pay = job?.annualMedian ?? null;
                 const count = programs.filter((p) => p.trades.some((t) => t.key === key)).length;
                 return (
                   <Card as="li" tappable key={key}>
@@ -45,6 +47,9 @@ export default async function TradesPage() {
                     <ul className="mt-3 space-y-1 text-sm text-muted">
                       <li>
                         Median pay: {pay === null ? NOT_CONFIRMED : `${formatUsd(pay)} a year`}
+                      </li>
+                      <li>
+                        Typical education: {job ? describeEntry(job.entry).label : NOT_CONFIRMED}
                       </li>
                       <li>
                         {count} {count === 1 ? "program" : "programs"} listed
@@ -63,6 +68,14 @@ export default async function TradesPage() {
           U.S. Bureau of Labor Statistics
         </a>
         , May {wages.year}.
+      </p>
+      <p className="mt-2 text-sm">
+        Typical education is what people usually need to start in that job. Some
+        jobs also need work experience, longer training or a license. Source:{" "}
+        <a href={wages.educationSourceUrl} className={linkClass}>
+          U.S. Bureau of Labor Statistics
+        </a>
+        , {wages.educationYear}.
       </p>
     </>
   );

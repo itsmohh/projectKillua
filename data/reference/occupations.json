@@ -2,6 +2,8 @@
   "state": "NJ",
   "year": 2025,
   "sourceUrl": "https://download.bls.gov/pub/time.series/oe/oe.data.0.Current",
+  "educationSourceUrl": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+  "educationYear": 2025,
   "retrievedAt": "2026-12-27",
   "occupations": [
     {
@@ -12,6 +14,11 @@
       "annual10th": 48570,
       "annualMedian": 77250,
       "annual90th": 130860,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Apprenticeship"
+      },
       "seriesIds": [
         "OEUS340000000000047211101",
         "OEUS340000000000047211108",
@@ -28,6 +35,11 @@
       "annual10th": 48020,
       "annualMedian": 74450,
       "annual90th": 116550,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "Long-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000049902101",
         "OEUS340000000000049902108",
@@ -44,6 +56,11 @@
       "annual10th": 48720,
       "annualMedian": 78240,
       "annual90th": 136710,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Apprenticeship"
+      },
       "seriesIds": [
         "OEUS340000000000047215201",
         "OEUS340000000000047215208",
@@ -60,6 +77,11 @@
       "annual10th": 43680,
       "annualMedian": 64010,
       "annual90th": 121490,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Apprenticeship"
+      },
       "seriesIds": [
         "OEUS340000000000047203101",
         "OEUS340000000000047203108",
@@ -76,6 +98,11 @@
       "annual10th": 43290,
       "annualMedian": 59440,
       "annual90th": 81760,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Moderate-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000051412101",
         "OEUS340000000000051412108",
@@ -92,6 +119,11 @@
       "annual10th": 38900,
       "annualMedian": 46830,
       "annual90th": 55140,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000031113101",
         "OEUS340000000000031113108",
@@ -108,6 +140,11 @@
       "annual10th": 37010,
       "annualMedian": 47210,
       "annual90th": 58070,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000031909201",
         "OEUS340000000000031909208",
@@ -124,6 +161,11 @@
       "annual10th": 39730,
       "annualMedian": 48650,
       "annual90th": 58520,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000031909701",
         "OEUS340000000000031909708",
@@ -140,6 +182,11 @@
       "annual10th": 45550,
       "annualMedian": 53610,
       "annual90th": 64740,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000029204201",
         "OEUS340000000000029204208",
@@ -156,6 +203,11 @@
       "annual10th": 33500,
       "annualMedian": 56610,
       "annual90th": 91210,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "Short-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000049302301",
         "OEUS340000000000049302308",
@@ -172,6 +224,11 @@
       "annual10th": 45760,
       "annualMedian": 62400,
       "annual90th": 83210,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Long-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000049302101",
         "OEUS340000000000049302108",
@@ -188,6 +245,11 @@
       "annual10th": 49140,
       "annualMedian": 72340,
       "annual90th": 94150,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Long-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000049303101",
         "OEUS340000000000049303108",
@@ -204,6 +266,11 @@
       "annual10th": 32220,
       "annualMedian": 38460,
       "annual90th": 50010,
+      "entry": {
+        "education": "No formal educational credential",
+        "experience": "Less than 5 years",
+        "training": "Moderate-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000035201401",
         "OEUS340000000000035201408",
@@ -220,6 +287,11 @@
       "annual10th": 49200,
       "annualMedian": 74280,
       "annual90th": 100100,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "5 years or more",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000035101101",
         "OEUS340000000000035101108",
@@ -236,6 +308,11 @@
       "annual10th": 32220,
       "annualMedian": 36960,
       "annual90th": 55280,
+      "entry": {
+        "education": "No formal educational credential",
+        "experience": "None",
+        "training": "Moderate-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000051301101",
         "OEUS340000000000051301108",
@@ -252,6 +329,11 @@
       "annual10th": 32220,
       "annualMedian": 36150,
       "annual90th": 92090,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000039501201",
         "OEUS340000000000039501208",
@@ -268,6 +350,11 @@
       "annual10th": 32220,
       "annualMedian": 54850,
       "annual90th": 88440,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000039501101",
         "OEUS340000000000039501108",
@@ -284,6 +371,11 @@
       "annual10th": 32220,
       "annualMedian": 36370,
       "annual90th": 39390,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000039509201",
         "OEUS340000000000039509208",
@@ -300,6 +392,11 @@
       "annual10th": 35180,
       "annualMedian": 45870,
       "annual90th": 80980,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000039509401",
         "OEUS340000000000039509408",
@@ -316,6 +413,11 @@
       "annual10th": 41830,
       "annualMedian": 64470,
       "annual90th": 105380,
+      "entry": {
+        "education": "Some college, no degree",
+        "experience": "None",
+        "training": "Moderate-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000015123201",
         "OEUS340000000000015123208",
@@ -332,6 +434,11 @@
       "annual10th": 50830,
       "annualMedian": 87440,
       "annual90th": 136260,
+      "entry": {
+        "education": "Associate's degree",
+        "experience": "None",
+        "training": "Moderate-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000015123101",
         "OEUS340000000000015123108",
@@ -348,6 +455,11 @@
       "annual10th": 73990,
       "annualMedian": 116420,
       "annual90th": 166690,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000015124401",
         "OEUS340000000000015124408",
@@ -364,6 +476,11 @@
       "annual10th": 86860,
       "annualMedian": 134820,
       "annual90th": 204220,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "Less than 5 years",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000015121201",
         "OEUS340000000000015121208",
@@ -380,6 +497,11 @@
       "annual10th": 36170,
       "annualMedian": 39610,
       "annual90th": 59700,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Moderate-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000029205201",
         "OEUS340000000000029205208",
@@ -396,6 +518,11 @@
       "annual10th": 38660,
       "annualMedian": 49390,
       "annual90th": 64200,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000031909101",
         "OEUS340000000000031909108",
@@ -412,6 +539,11 @@
       "annual10th": 33280,
       "annualMedian": 50240,
       "annual90th": 83650,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000029207201",
         "OEUS340000000000029207208",
@@ -428,6 +560,11 @@
       "annual10th": 38310,
       "annualMedian": 48660,
       "annual90th": 62400,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Moderate-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000043601301",
         "OEUS340000000000043601308",
@@ -444,6 +581,11 @@
       "annual10th": 48270,
       "annualMedian": 77200,
       "annual90th": 100490,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000029205501",
         "OEUS340000000000029205508",
@@ -460,6 +602,11 @@
       "annual10th": 38050,
       "annualMedian": 50280,
       "annual90th": 69570,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Moderate-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000031909301",
         "OEUS340000000000031909308",
@@ -476,6 +623,11 @@
       "annual10th": 47950,
       "annualMedian": 82710,
       "annual90th": 115550,
+      "entry": {
+        "education": "Associate's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000029203101",
         "OEUS340000000000029203108",
@@ -492,6 +644,11 @@
       "annual10th": 36720,
       "annualMedian": 46160,
       "annual90th": 57670,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Short-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000031909601",
         "OEUS340000000000031909608",
@@ -508,6 +665,11 @@
       "annual10th": 32220,
       "annualMedian": 37090,
       "annual90th": 48180,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Short-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000031112001",
         "OEUS340000000000031112008",
@@ -524,6 +686,11 @@
       "annual10th": 63210,
       "annualMedian": 75160,
       "annual90th": 85400,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000029206101",
         "OEUS340000000000029206108",
@@ -540,6 +707,11 @@
       "annual10th": 33280,
       "annualMedian": 50150,
       "annual90th": 81930,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000031901101",
         "OEUS340000000000031901108",
@@ -556,6 +728,11 @@
       "annual10th": 84880,
       "annualMedian": 135940,
       "annual90th": 207200,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000015125201",
         "OEUS340000000000015125208",
@@ -572,6 +749,11 @@
       "annual10th": 65000,
       "annualMedian": 104940,
       "annual90th": 172990,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000015125101",
         "OEUS340000000000015125108",
@@ -588,6 +770,11 @@
       "annual10th": 70150,
       "annualMedian": 119470,
       "annual90th": 168680,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000015125301",
         "OEUS340000000000015125308",
@@ -604,6 +791,11 @@
       "annual10th": 51010,
       "annualMedian": 95180,
       "annual90th": 151020,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000015125401",
         "OEUS340000000000015125408",
@@ -620,6 +812,11 @@
       "annual10th": 50340,
       "annualMedian": 95310,
       "annual90th": 173470,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000015125501",
         "OEUS340000000000015125508",
@@ -636,6 +833,11 @@
       "annual10th": 80720,
       "annualMedian": 135280,
       "annual90th": 203950,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000015205101",
         "OEUS340000000000015205108",
@@ -652,6 +854,11 @@
       "annual10th": 47490,
       "annualMedian": 73790,
       "annual90th": 122940,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000027102401",
         "OEUS340000000000027102408",
@@ -668,6 +875,11 @@
       "annual10th": null,
       "annualMedian": null,
       "annual90th": null,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000027101401",
         "OEUS340000000000027101408",
@@ -684,6 +896,11 @@
       "annual10th": 44700,
       "annualMedian": 62960,
       "annual90th": 96120,
+      "entry": {
+        "education": "Associate's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000017301101",
         "OEUS340000000000017301108",
@@ -700,6 +917,11 @@
       "annual10th": 55890,
       "annualMedian": 83380,
       "annual90th": 121250,
+      "entry": {
+        "education": "Associate's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000017301301",
         "OEUS340000000000017301308",
@@ -716,6 +938,11 @@
       "annual10th": 55130,
       "annualMedian": 77600,
       "annual90th": 112490,
+      "entry": {
+        "education": "Associate's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000017301201",
         "OEUS340000000000017301208",
@@ -732,6 +959,11 @@
       "annual10th": 49070,
       "annualMedian": 82890,
       "annual90th": 170410,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000027403201",
         "OEUS340000000000027403208",
@@ -748,6 +980,11 @@
       "annual10th": null,
       "annualMedian": null,
       "annual90th": null,
+      "entry": {
+        "education": "Bachelor's degree",
+        "experience": "None",
+        "training": "None"
+      },
       "seriesIds": [
         "OEUS340000000000027403101",
         "OEUS340000000000027403108",
@@ -764,6 +1001,11 @@
       "annual10th": 47320,
       "annualMedian": 71040,
       "annual90th": 106780,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "Short-term on-the-job training"
+      },
       "seriesIds": [
         "OEUS340000000000027401101",
         "OEUS340000000000027401108",

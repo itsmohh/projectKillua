@@ -32,5 +32,6 @@ async function featuredPay(): Promise<TradePay | null> {
     job: wages.title,
     annualMedian: wages.annualMedian,
     year: occupations.year,
+    entry: wages.entry,
   };
 }

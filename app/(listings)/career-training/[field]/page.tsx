@@ -42,6 +42,7 @@ export default async function TradePage({ params }: PageProps<"/career-training/
       trade={trade}
       wages={wagesFor(trade, occupations)}
       wageYear={occupations.year}
+      educationSource={{ url: occupations.educationSourceUrl, year: occupations.educationYear }}
       license={(await repository.getLicenses())[key]}
       programs={sortPrograms(
         programs.filter((p) => p.trades.some((t) => t.key === key)),

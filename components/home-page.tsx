@@ -15,11 +15,13 @@ import {
   type Filters,
   type ProgramSummary,
 } from "@/lib/search";
+import type { EntryNeeds } from "@/lib/data/reference";
+import { describeEntry } from "@/lib/entry-education";
 
 const SHOWN_DEADLINES = 5;
 
 /** A trade's pay, for the big tile. */
-export type TradePay = { href: string; job: string; annualMedian: number; year: number };
+export type TradePay = { href: string; job: string; annualMedian: number; year: number; entry: EntryNeeds };
 
 export function HomePage({
   programs,
@@ -127,6 +129,9 @@ function Tiles({ programs, pay }: { programs: ProgramSummary[]; pay: TradePay | 
           <span className="text-xl font-bold">{pay.job}</span>
           <Big className="text-7xl lg:text-8xl">{formatThousands(pay.annualMedian)}</Big>
           <span className="text-lg font-bold">median pay in NJ</span>
+          <span className="mt-2 text-sm">
+            {describeEntry(pay.entry).text}
+          </span>
           <span className="mt-2 text-sm">
             Half earn more and half earn less. It isn&apos;t starting pay. From the
             U.S. Bureau of Labor Statistics, May {pay.year}.
