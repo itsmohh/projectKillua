@@ -7,7 +7,7 @@ export const LOGO_LETTER = SITE_NAME.match(/[A-Z]/)?.[0] ?? SITE_NAME[0].toUpper
 export const SITE_URL = "https://projectskillua.vercel.app";
 
 /** For pictures, which can't read app/globals.css. lib/theme.test.ts compares them. */
-export const BRAND = { ink: "#2b1422", background: "#fff3ea", accent: "#ff9250" };
+export const BRAND = { accent: "#0b5c47", onAccent: "#ffffff" };
 
 /** The page our crawler points website owners to. */
 export const CRAWLER_PAGE = `${SITE_URL}/crawler`;

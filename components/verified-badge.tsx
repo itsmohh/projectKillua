@@ -4,8 +4,8 @@ import type { Verified } from "@/lib/verified";
 const STYLES: Record<Verified["level"], string> = {
   // Quiet until there's something to warn about.
   fresh: "text-muted",
-  aging: "rounded-2xl bg-sunken px-2.5 py-1 font-semibold",
-  stale: "rounded-2xl bg-earn px-2.5 py-1 font-semibold text-ink",
+  aging: "rounded-control bg-sunken px-2.5 py-1 font-semibold",
+  stale: "rounded-control bg-notice px-2.5 py-1 font-semibold text-ink",
 };
 
 /** The words carry the meaning. The color and icon only repeat it. */

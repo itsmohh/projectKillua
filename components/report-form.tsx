@@ -64,7 +64,7 @@ function Form({
   if (state.status === "sent") {
     return (
       <div ref={thanks} tabIndex={-1} className="mt-6 rounded-control bg-sunken p-4">
-        <h2 className="text-2xl font-extrabold">Thank you</h2>
+        <h2 className="text-2xl font-semibold">Thank you</h2>
         <p className="mt-2">
           Your report was received, and we&apos;ll review it. Thank you for helping
           keep our listings accurate.

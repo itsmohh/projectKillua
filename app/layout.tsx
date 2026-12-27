@@ -1,18 +1,12 @@
 import type { Metadata } from "next";
-import { Bricolage_Grotesque, Figtree } from "next/font/google";
+import { Geist } from "next/font/google";
 import { Suspense } from "react";
 import { Analytics } from "@/components/analytics";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 // Next.js downloads these when it builds, so browsers never contact Google.
-const headline = Bricolage_Grotesque({
-  variable: "--font-headline",
-  subsets: ["latin"],
-  axes: ["opsz"],
-});
-
-const body = Figtree({ variable: "--font-body", subsets: ["latin"] });
+const body = Geist({ variable: "--font-body", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -29,7 +23,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${headline.variable} ${body.variable} h-full antialiased`}
+      className={`${body.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         {children}

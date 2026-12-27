@@ -10,7 +10,7 @@ export function FactGrid({ facts }: { facts: Fact[] }) {
         .map(([label, value]) => (
           <div key={label}>
             <dt className="text-sm text-muted">{label}</dt>
-            <dd className="leading-snug font-bold">{value}</dd>
+            <dd className="mt-0.5 leading-snug font-medium">{value}</dd>
           </div>
         ))}
     </dl>

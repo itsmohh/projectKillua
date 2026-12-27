@@ -31,7 +31,7 @@ export function AidGuide({
 
   return (
     <>
-      <PageTitle path="aid">Paying for it</PageTitle>
+      <PageTitle>Paying for it</PageTitle>
       <p className="mt-2 text-lg">
         Compare the ways to pay for training or college in New Jersey, starting
         with the options that cost the least.
@@ -98,21 +98,21 @@ function AidCard({ item, today }: { item: Aid; today: string }) {
 
   return (
     <Card as="article">
-      <h3 className="text-xl font-extrabold">{item.name}</h3>
+      <h3 className="text-xl font-semibold">{item.name}</h3>
       <p className="mt-1">{item.what}</p>
       <dl className="mt-3 space-y-3">
         {rows.map(
           ([label, value]) =>
             value !== null && (
               <div key={label}>
-                <dt className="font-bold">{label}</dt>
+                <dt className="font-semibold">{label}</dt>
                 <dd>{value}</dd>
               </div>
             ),
         )}
         {deadlines.length > 0 && (
           <div>
-            <dt className="font-bold">Deadlines</dt>
+            <dt className="font-semibold">Deadlines</dt>
             {deadlines.map(({ label, date }) => (
               <dd key={label}>
                 {label}: <strong>{formatDate(date)}</strong>

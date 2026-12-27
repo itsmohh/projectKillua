@@ -6,42 +6,59 @@
 :root {
   color-scheme: light dark;
 
-  --background: #fff3ea;
+  --background: #ffffff;
   --surface: #ffffff;
-  --sunken: #ffe6d6;
-  --foreground: #2b1422;
-  --muted: #6b4a5a;
+  --sunken: #f4f6f5;
+  --foreground: #14191a;
+  --muted: #545d5f;
   /* line only separates things. edge outlines something you can use. */
-  --line: #f3d9c8;
-  --edge: #8a6677;
+  --line: #dfe4e2;
+  --edge: #7a8486;
 
-  --primary: #c2360f;
-  --primary-hover: #9c2a0a;
+  --primary: #0b5c47;
+  --primary-hover: #074434;
   --on-primary: #ffffff;
 
   --danger: #a8101c;
 
-  --shadow: 0 1px 2px rgb(43 20 34 / 0.06), 0 6px 20px rgb(43 20 34 / 0.07);
+  --shadow: 0 1px 2px rgb(20 25 26 / 0.05), 0 4px 16px rgb(20 25 26 / 0.08);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #1d0e17;
-    --surface: #2e1a26;
-    --sunken: #3d2534;
-    --foreground: #ffefe4;
-    --muted: #d0aebb;
-    --line: #4a2f3f;
-    --edge: #a37f90;
+    --background: #101413;
+    --surface: #181d1c;
+    --sunken: #1f2624;
+    --foreground: #eff3f1;
+    --muted: #a8b3af;
+    --line: #2e3735;
+    --edge: #7d8a86;
 
-    --primary: #ff8a5c;
-    --primary-hover: #ffa782;
-    --on-primary: #2b1422;
+    --primary: #72d3b1;
+    --primary-hover: #98e3c9;
+    --on-primary: #0c1713;
 
     --danger: #ffa3a3;
 
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 6px 20px rgb(0 0 0 / 0.25);
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 16px rgb(0 0 0 / 0.3);
   }
+}
+
+/* The dark band at the top of the home page, and the site header above it. */
+[data-hero],
+body:has([data-hero]) > header {
+  --background: #0a3f32;
+  --surface: #0a3f32;
+  --sunken: #0f5241;
+  --foreground: #ffffff;
+  --muted: #cfe0d9;
+  --line: #2b6353;
+  --edge: #8bb5a6;
+  --primary: #8fe3c5;
+  --primary-hover: #b5f0db;
+  --on-primary: #0c1713;
+  background: var(--background);
+  color: var(--foreground);
 }
 
 @theme inline {
@@ -58,21 +75,17 @@
   --color-danger: var(--danger);
 
   --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-headline), var(--font-body), ui-sans-serif, sans-serif;
   --shadow-card: var(--shadow);
 }
 
-/* The same in light and dark mode. Text on a path color is always ink. */
+/* The same in light and dark mode: notices, with ink on top. */
 @theme {
-  --color-ink: #2b1422;
-  --color-trades: #ff9250;
-  --color-college: #bba4ff;
-  --color-free: #5fd39a;
-  --color-earn: #ffcf4a;
-  --color-aid: #ff9db2;
+  --color-ink: #14191a;
+  --color-forest: #0a3f32;
+  --color-notice: #ffdf8a;
 
-  --radius-control: 1rem;
-  --radius-card: 1.375rem;
+  --radius-control: 0.5rem;
+  --radius-card: 0.75rem;
 }
 
 /* Moving to another page: the new page fades in where the old one was. */
@@ -108,6 +121,8 @@
 
 @layer base {
   body {
+    /* The hero is as wide as the window, which may include the scroll bar. */
+    overflow-x: clip;
     background: var(--background);
     color: var(--foreground);
     font-family: var(--font-sans);
@@ -116,14 +131,13 @@
   h1,
   h2,
   h3 {
-    font-family: var(--font-display);
     letter-spacing: -0.02em;
     text-wrap: balance;
   }
 
   :focus-visible {
-    outline: 3px solid var(--foreground);
-    outline-offset: 3px;
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
   }
 
   @media (prefers-reduced-motion: reduce) {

@@ -18,7 +18,7 @@ export default function Image() {
           flexDirection: "column",
           justifyContent: "space-between",
           background: BRAND.accent,
-          color: BRAND.ink,
+          color: BRAND.onAccent,
         }}
       >
         <div style={{ fontSize: 40 }}>{SITE_NAME}</div>

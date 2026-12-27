@@ -9,8 +9,8 @@ type Props = Omit<React.ComponentProps<"input">, "type"> & {
 /** A choice you can tap. It's a real form field, so keyboards and forms work. */
 export function Chip({ children, className = "", ...input }: Props) {
   return (
-    <label className={`relative inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-full border-2 border-edge bg-surface px-3 font-bold transition-colors hover:border-foreground has-checked:border-foreground has-checked:bg-foreground has-checked:text-background has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-foreground ${className}`}>
-      <input {...input} className="absolute inset-0 cursor-pointer appearance-none rounded-full outline-none" />
+    <label className={`relative inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-control border border-edge bg-surface px-3.5 text-sm font-medium transition-colors hover:border-primary has-checked:border-primary has-checked:bg-primary has-checked:text-on-primary has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-primary ${className}`}>
+      <input {...input} className="absolute inset-0 cursor-pointer appearance-none rounded-control outline-none" />
       {children}
     </label>
   );
