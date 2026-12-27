@@ -50,7 +50,7 @@
     {
       "url": "https://www.uti.edu/locations/new-jersey/bloomfield/automotive",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -59,7 +59,7 @@
     {
       "url": "https://www.uti.edu/locations/new-jersey/bloomfield/automotive",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.format"
       ],
@@ -68,7 +68,7 @@
     {
       "url": "https://www.uti.edu/locations/new-jersey/bloomfield/automotive",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -77,7 +77,7 @@
     {
       "url": "https://www.uti.edu/locations/new-jersey/bloomfield",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -88,7 +88,7 @@
     {
       "url": "https://www.uti.edu/admissions/admissions-requirements",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.minAge",
         "eligibility.otherRequirements",
@@ -99,7 +99,7 @@
     {
       "url": "https://www.uti.edu/admissions/tuition",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -109,7 +109,7 @@
     {
       "url": "https://www.uti.edu/locations/new-jersey/bloomfield",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
@@ -118,7 +118,7 @@
     {
       "url": "https://www.uti.edu/locations/new-jersey/bloomfield",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
@@ -127,7 +127,7 @@
     {
       "url": "https://www.uti.edu/admissions/admissions-requirements",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -135,6 +135,10 @@
       "excerpt": "It just takes a few minutes to fill out our online form and we can begin processing your application."
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

@@ -58,7 +58,7 @@
     {
       "url": "https://www.ocvts.org/10month",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title",
         "location.city",
@@ -71,7 +71,7 @@
     {
       "url": "https://www.ocvts.org/locations",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.county",
         "location.state"
@@ -81,7 +81,7 @@
     {
       "url": "https://www.ocvts.org/10month",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -91,7 +91,7 @@
     {
       "url": "https://www.ocvts.org/10month",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -101,7 +101,7 @@
     {
       "url": "https://www.ocvts.org/10month",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
@@ -110,7 +110,7 @@
     {
       "url": "https://www.ocvts.org/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url",
         "offerings.september-2027.term",
@@ -121,7 +121,7 @@
     {
       "url": "https://www.ocvts.org/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.september-2027.applicationDeadline"
       ],
@@ -130,13 +130,17 @@
     {
       "url": "https://www.ocvts.org/10month",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
       "excerpt": "The National Certified Medical Assistant program provides the skills and knowledge necessary to pass the NCMA exam."
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

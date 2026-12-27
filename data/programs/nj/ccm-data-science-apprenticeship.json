@@ -62,7 +62,7 @@
     {
       "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -74,7 +74,7 @@
     {
       "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title",
         "location.format"
@@ -84,7 +84,7 @@
     {
       "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.stipendOrWage"
@@ -94,7 +94,7 @@
     {
       "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
@@ -103,7 +103,7 @@
     {
       "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -112,7 +112,7 @@
     {
       "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -121,7 +121,7 @@
     {
       "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -130,7 +130,7 @@
     {
       "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url"
       ],
@@ -139,7 +139,7 @@
     {
       "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps"
       ],
@@ -148,7 +148,7 @@
     {
       "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.fall-2026.term",
         "offerings.fall-2026.applicationOpens",
@@ -157,6 +157,10 @@
       "excerpt": "Application Opens: October 5, 2026 Application Closes: November 2 at 11:59 p.m."
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "cold",
+    "nextCheckDue": "2027-02-10"
+  }
 }

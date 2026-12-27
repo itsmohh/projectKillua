@@ -130,5 +130,9 @@
     }
   ],
   "lastVerified": "2026-12-27",
-  "verificationNotes": null
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

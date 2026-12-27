@@ -46,7 +46,7 @@
     {
       "url": "https://www.ocvts.org/adultevening",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title",
         "howToApply.url"
@@ -56,7 +56,7 @@
     {
       "url": "https://www.ocvts.org/adultevening",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.format"
       ],
@@ -65,7 +65,7 @@
     {
       "url": "https://www.ocvts.org/locations",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.county",
         "location.state"
@@ -75,7 +75,7 @@
     {
       "url": "https://www.ocvts.org/adultevening",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.minAge"
       ],
@@ -84,7 +84,7 @@
     {
       "url": "https://www.ocvts.org/adultevening",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type"
       ],
@@ -93,7 +93,7 @@
     {
       "url": "https://www.ocvts.org/adultevening",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.costNotes"
       ],
@@ -102,13 +102,17 @@
     {
       "url": "https://www.ocvts.org/adultevening",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "(1. Register Online (2. In-person (3. By Mail"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

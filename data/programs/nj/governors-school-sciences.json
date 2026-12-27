@@ -63,7 +63,7 @@
     {
       "url": "https://www.nj.gov/govschool/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title",
         "location.city",
@@ -76,7 +76,7 @@
     {
       "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.format",
         "offerings.summer-2027.duration"
@@ -86,7 +86,7 @@
     {
       "url": "https://www.nj.gov/govschool/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.residencyRequired",
         "eligibility.gradeLevels"
@@ -96,7 +96,7 @@
     {
       "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/apply/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.gradeLevels",
         "eligibility.otherRequirements",
@@ -108,7 +108,7 @@
     {
       "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/apply/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps",
         "offerings.summer-2027.applicationDeadlineApprox"
@@ -118,7 +118,7 @@
     {
       "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/apply/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps"
       ],
@@ -127,7 +127,7 @@
     {
       "url": "https://www.nj.gov/govschool/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.tuitionUsd"
@@ -137,7 +137,7 @@
     {
       "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/about-us/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.costNotes"
       ],
@@ -146,7 +146,7 @@
     {
       "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/about-us/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.costNotes"
       ],
@@ -155,7 +155,7 @@
     {
       "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.summer-2027.term",
         "offerings.summer-2027.startDate",
@@ -164,6 +164,10 @@
       "excerpt": "The Governor’s School in the Sciences will be in session next year on July 11 – July 31, 2027."
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": "The page says mid-January with no exact day. The state's notice for the 2026 program gave January 8, 2026, so the 2027 deadline may be earlier than mid-January. Listed in data/state/force-check.json."
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "The page says mid-January with no exact day. The state's notice for the 2026 program gave January 8, 2026, so the 2027 deadline may be earlier than mid-January. Listed in data/state/force-check.json.",
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-30"
+  }
 }

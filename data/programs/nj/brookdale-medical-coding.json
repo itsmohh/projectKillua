@@ -57,7 +57,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/med-billing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -69,7 +69,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/med-billing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -79,7 +79,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/med-billing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -88,7 +88,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/med-billing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -97,7 +97,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/med-billing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -108,7 +108,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/med-billing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.format",
         "offerings.spring-2027.term",
@@ -121,13 +121,17 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/med-billing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "Medical Billing & Coding"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

@@ -71,7 +71,7 @@
     {
       "url": "https://aimseducation.edu/ekg-phlebotomy-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title",
         "location.format"
@@ -81,7 +81,7 @@
     {
       "url": "https://aimseducation.edu/ekg-phlebotomy-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -93,7 +93,7 @@
     {
       "url": "https://aimseducation.edu/ekg-phlebotomy-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.diplomaOrGedRequired",
         "eligibility.otherRequirements"
@@ -103,7 +103,7 @@
     {
       "url": "https://aimseducation.edu/tuition-refund-policy",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -113,7 +113,7 @@
     {
       "url": "https://aimseducation.edu/ekg-phlebotomy-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
@@ -122,7 +122,7 @@
     {
       "url": "https://aimseducation.edu/ekg-phlebotomy-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
@@ -131,7 +131,7 @@
     {
       "url": "https://aimseducation.edu/ekg-phlebotomy-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url"
       ],
@@ -140,7 +140,7 @@
     {
       "url": "https://aimseducation.edu/ekg-phlebotomy-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.february-2027.term",
         "offerings.february-2027.startDate",
@@ -152,7 +152,7 @@
     {
       "url": "https://aimseducation.edu/ekg-phlebotomy-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.march-2027.term",
         "offerings.march-2027.startDate",
@@ -162,6 +162,10 @@
       "excerpt": "Evening Classes March 2, 2027 Monday - Thursday 4:30 p.m. to 9:30 p.m. 2 months"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

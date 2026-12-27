@@ -78,7 +78,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -87,7 +87,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.format"
       ],
@@ -96,7 +96,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/academies",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -107,7 +107,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/application",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.minAge",
         "eligibility.maxAge",
@@ -118,7 +118,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/application",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -127,7 +127,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/application",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -136,7 +136,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/application",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps"
       ],
@@ -145,7 +145,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/application",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps"
       ],
@@ -154,7 +154,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/tuition",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.costNotes",
@@ -165,7 +165,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/tuition",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.costNotes",
         "cost.hasHigherPrices"
@@ -175,7 +175,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/tuition",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.costNotes"
       ],
@@ -184,7 +184,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/tuition",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
@@ -193,7 +193,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/application",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.session-1.term",
         "offerings.session-1.applicationOpens",
@@ -205,7 +205,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/application",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.session-1.term",
         "offerings.session-1.applicationDeadline",
@@ -217,7 +217,7 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars/dates",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.session-1.startDate",
         "offerings.session-2.startDate"
@@ -227,13 +227,17 @@
     {
       "url": "https://precollegesummer.rutgers.edu/scholars",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "credentialEarned"
       ],
       "excerpt": "Earn Rutgers–New Brunswick college credit"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

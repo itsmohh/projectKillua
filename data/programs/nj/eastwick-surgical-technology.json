@@ -50,7 +50,7 @@
     {
       "url": "https://eastwick.edu/program/surgical-technology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -59,7 +59,7 @@
     {
       "url": "https://eastwick.edu/program/surgical-technology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title",
         "location.format"
@@ -69,7 +69,7 @@
     {
       "url": "https://eastwick.edu/program/surgical-technology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -81,7 +81,7 @@
     {
       "url": "https://eastwick.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.diplomaOrGedRequired",
         "eligibility.otherRequirements",
@@ -92,7 +92,7 @@
     {
       "url": "https://eastwick.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -102,7 +102,7 @@
     {
       "url": "https://eastwick.edu/admissions/financial-aid/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.costNotes",
@@ -113,13 +113,17 @@
     {
       "url": "https://eastwick.edu/program/surgical-technology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
       "excerpt": "If eligible Pell Grants, Direct Loans, and sometimes workforce funding help cover costs"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }
