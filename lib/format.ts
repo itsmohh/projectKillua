@@ -39,7 +39,7 @@ export const COST_LABELS: Record<CostType, string> = {
   paid_to_learn: "Get paid to learn",
   free: "Free",
   low_cost: "Low cost",
-  paid: "Costs money",
+  paid: "Tuition required",
 };
 
 export const FORMAT_LABELS: Record<Format, string> = {
@@ -74,7 +74,7 @@ export function formatPrice(cost: Program["cost"]) {
   if (!cost.type) return null;
   if (cost.type === "free" || cost.type === "paid_to_learn") return COST_LABELS[cost.type];
   const price = formatTuition(cost)?.replace(" per credit", "/credit");
-  if (!price) return "Charges tuition";
+  if (!price) return COST_LABELS[cost.type];
   return cost.tuitionUsd !== null && !cost.hasHigherPrices ? `${price} tuition` : price;
 }
 
