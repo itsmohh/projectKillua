@@ -198,6 +198,8 @@ Each run:
 
 ## 9. Supabase (user-created data only in v1)
 
+**`apply_clicks`:** `program_slug, program_type, clicked_on` (a date in New Jersey, with no time). RLS on, `anon` can insert only, nothing about the visitor.
+
 **`error_reports`:** `id, created_at, program_slug (nullable), page_url (nullable), message (≤2000 chars), status (new | reviewed | fixed)`. RLS on, `anon` can insert only, no personal fields. In v1, the owner reads reports in the Supabase dashboard and can add a program slug to `data/state/force-check.json`. Each entry is `{ program, checkBy, reason }`. The scheduler treats a listed program as due for a deep check in time for its `checkBy` day, or on the next run if that's `null`, and removes the entry once it's done. (Letting the updater read reports directly would need privileged database access, so it waits until there's a secure server-side design the owner approves.)
 
 ---
@@ -219,7 +221,7 @@ Each run:
 ### Phase 3: Trust and feedback
 9. Last-verified badges, source lists, and the full `/how-we-verify` page
 10. The `error_reports` migration and the `/report` form (honeypot field, length limits)
-11. Cookieless Vercel Web Analytics that records only page paths, plus "How to apply" click events by program category. Query parameters are never recorded (see `CLAUDE.md`), with a test that proves they're removed
+11. Cookieless Vercel Web Analytics that records only page paths, plus "How to apply" clicks by program type in our own `apply_clicks` table (free, and no visitor data). Query parameters are never recorded (see `CLAUDE.md`), with a test that proves they're removed
 
 ### Phase 4: Freshness and automation
 12. `scripts/schedule.ts` (tiers, the cheap pass, priority and caps), the `health` report, and the routine/review PR split with labels
@@ -239,6 +241,7 @@ Each run:
 - [x] Get an **api.data.gov** key for College Scorecard (free)
 - [ ] Add the api.data.gov key as the **GitHub Actions secret** `DATA_GOV_API_KEY` before step 13. (It's already a **network secret** in the Claude cloud environment.)
 - [ ] Create the Vercel **deploy hook** for `main` and save its URL as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL` (steps in `README.md`)
+- [ ] Turn on **Web Analytics** in the Vercel dashboard (Analytics → Enable). Nothing is recorded until then.
 - [ ] Optional: email **TrainingEvaluationUnit@dol.nj.gov** to ask for an NJ ETPL data export
 - [ ] In GitHub: require CI checks on `main`, and turn on **auto-merge** if you want routine PRs to merge themselves
 - [ ] Create the Claude scheduled task once step 14 is merged

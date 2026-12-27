@@ -62,7 +62,9 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 - **Audience includes minors (14–17).** Don't collect personal information from users unless the owner has approved that feature in writing in an issue or PR. No accounts, no tracking pixels, no third-party ads, no selling or sharing data.
 - The error-report form collects only the report text and the listing it's about. No name or email.
 - Use only privacy-friendly, cookieless analytics (for example, Vercel Web Analytics).
-- **Analytics track only two things:** the page path and "How to apply" click events. Never record query parameters (anything after `?` in a URL), in page views, events or referrers. `/explore` keeps filters there, including the user's age.
+- **Analytics are anonymous, aggregate page views only.** No cookies, with query strings (anything after `?` in a URL) and referrers stripped. `/explore` keeps filters there, including the user's age. Vercel may record approximate location (city), browser and device type.
+- **"How to apply" clicks** go in our own `apply_clicks` table, never in Vercel. Store only the program slug, program type and date: no time of day, IP address, user agent or anything else about the visitor.
+- **`/privacy` must match what the site does.** Any change to what we collect or count updates that page and its date in the same PR.
 - **Supabase:** turn on Row Level Security in the same migration that creates a table (see `supabase/README.md`). Only `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` may be used in browser code. Never use, request, print or commit a Supabase secret key (`sb_secret_...`). If a feature truly needs one, stop and explain why in the PR.
 - Never commit `.env.local`, tokens, passwords or keys.
 - Data API keys (api.data.gov) are read only from the environment variable `DATA_GOV_API_KEY`, or added to requests by the cloud environment's network secrets. Never print them in logs, PRs or code, and never add a `NEXT_PUBLIC_` prefix to them. Use them only in scripts, never in browser code.
