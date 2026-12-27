@@ -7,7 +7,6 @@ const PAGES = [
   "/explore",
   "/trades",
   "/paying-for-it",
-  "/how-we-verify",
   "/report",
   "/privacy",
 ];

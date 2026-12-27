@@ -6,6 +6,8 @@ import { describeVerified } from "@/lib/verified";
 import { WAGE_SOURCE_PAGE } from "@/lib/wages";
 import { ProgramCard } from "./program-card";
 import { VerifiedBadge } from "./verified-badge";
+import { Card } from "@/components/ui/card";
+import { FactGrid, type Fact } from "@/components/ui/fact-grid";
 import { PageTitle, Section } from "@/components/ui/section";
 import { linkClass } from "@/components/ui/styles";
 
@@ -30,7 +32,7 @@ export function TradeDetails({
 }) {
   return (
     <article>
-      <p>
+      <p className="mb-3">
         <Link href="/trades" className={`${linkClass} inline-block py-1`}>
           All trades
         </Link>
@@ -91,10 +93,10 @@ export function TradeDetails({
 function Pay({ wages, year }: { wages: Occupation | null; year: number }) {
   if (!wages) return <p>{NOT_CONFIRMED}</p>;
   const { annualMedian, hourlyMedian, annual10th, annual90th, employment } = wages;
-  const rows: [string, string | null][] = [
-    ["Lower pay", annual10th === null ? null : `1 in 10 earns less than ${formatUsd(annual10th)}`],
-    ["Higher pay", annual90th === null ? null : `1 in 10 earns more than ${formatUsd(annual90th)}`],
-    ["People with this job", employment === null ? null : `About ${employment.toLocaleString("en-US")}`],
+  const facts: Fact[] = [
+    ["Lower pay", annual10th === null ? NOT_CONFIRMED : `1 in 10 earns less than ${formatUsd(annual10th)}`],
+    ["Higher pay", annual90th === null ? NOT_CONFIRMED : `1 in 10 earns more than ${formatUsd(annual90th)}`],
+    ["People with this job", employment === null ? NOT_CONFIRMED : `About ${employment.toLocaleString("en-US")}`],
   ];
   return (
     <>
@@ -107,14 +109,9 @@ function Pay({ wages, year }: { wages: Occupation | null; year: number }) {
           {hourlyMedian !== null && ` This is about ${formatUsd(hourlyMedian)} an hour.`}
         </p>
       )}
-      <dl className="mt-3 space-y-2">
-        {rows.map(([label, value]) => (
-          <div key={label} className="sm:flex sm:gap-4">
-            <dt className="font-bold sm:w-48 sm:shrink-0">{label}</dt>
-            <dd>{value ?? NOT_CONFIRMED}</dd>
-          </div>
-        ))}
-      </dl>
+      <Card className="mt-3">
+        <FactGrid facts={facts} />
+      </Card>
       <p className="mt-3">
         <strong>This is not starting pay.</strong> It covers new and
         experienced workers, but not people who are self-employed.

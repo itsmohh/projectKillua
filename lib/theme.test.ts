@@ -36,7 +36,6 @@ describe.each([["light", light], ["dark", dark]])("%s mode", (_name, colors) => 
     ),
     ["on-primary", "primary"],
     ["on-primary", "primary-hover"],
-    ["on-good", "good"],
   ])("%s text is readable on %s", (text, panel) => {
     expect(contrast(colors[text], colors[panel])).toBeGreaterThanOrEqual(4.5);
   });

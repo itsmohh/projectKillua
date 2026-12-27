@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Card } from "@/components/ui/card";
 import { categoryPath } from "@/components/ui/paths";
+import { FactGrid, type Fact } from "@/components/ui/fact-grid";
 import { PageTitle, Section } from "@/components/ui/section";
 import { linkClass } from "@/components/ui/styles";
 import { Tag } from "@/components/ui/tag";
@@ -20,8 +21,6 @@ import type { ProgramSummary } from "@/lib/search";
 import { describeVerified } from "@/lib/verified";
 import { ApplyLink } from "./apply-link";
 import { VerifiedBadge } from "./verified-badge";
-
-type Fact = [label: string, value: string | null];
 
 export function ProgramDetails({
   program,
@@ -84,11 +83,8 @@ export function ProgramDetails({
         </p>
       )}
       {program.lastVerified && (
-        <p className="mt-4 flex flex-wrap items-center gap-x-3 text-sm">
-          <VerifiedBadge verified={describeVerified(program.lastVerified, today)} quiet />
-          <Link href="/how-we-verify#badge" className={`${linkClass} py-1`}>
-            What this means
-          </Link>
+        <p className="mt-4">
+          <VerifiedBadge verified={describeVerified(program.lastVerified, today)} />
         </p>
       )}
 
@@ -247,21 +243,6 @@ function offeringFacts(offering: Offering): Fact[] {
     ["Length", duration],
     ["Schedule", schedule],
   ];
-}
-
-function FactGrid({ facts }: { facts: Fact[] }) {
-  return (
-    <dl className="grid grid-cols-2 gap-x-4 gap-y-5 sm:grid-cols-3">
-      {facts
-        .filter(([, value]) => value !== null)
-        .map(([label, value]) => (
-          <div key={label}>
-            <dt className="text-sm text-muted">{label}</dt>
-            <dd className="leading-snug font-bold">{value}</dd>
-          </div>
-        ))}
-    </dl>
-  );
 }
 
 function Bullets({ items }: { items: string[] }) {

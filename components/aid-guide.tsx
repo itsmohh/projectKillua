@@ -37,12 +37,12 @@ export function AidGuide({
         with the options that cost the least.
       </p>
 
-      <Section path="earn" title="1. Paid training">
+      <Section title="1. Paid training">
         {cards("earn")}
         <ProgramsLink type="paid_to_learn" programs={programs} />
       </Section>
 
-      <Section path="free" title="2. Free training">
+      <Section title="2. Free training">
         {cards("free_training")}
         <ProgramsLink type="free" programs={programs} />
       </Section>
@@ -119,7 +119,7 @@ function AidCard({ item, today }: { item: Aid; today: string }) {
               </dd>
             ))}
             {item.deadlinesUnderReview && (
-              <dd className="mt-2 rounded-control bg-earn p-4 text-ink">
+              <dd className="mt-2 rounded-control bg-sunken p-4">
                 These are the dates the state posted as of {formatDate(item.lastVerified)}. The
                 state says it may review deadlines because its aid website is down, so check{" "}
                 <a

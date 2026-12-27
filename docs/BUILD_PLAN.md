@@ -36,7 +36,7 @@ A free website where people aged 14–21 find their next step after high school:
 
 Never use forums, review sites, SEO directories or "best trade schools" lists.
 
-**Fetching etiquette:** identify our crawler with a clear User-Agent and contact URL (the `/how-we-verify` page on the live site, never personal details), respect `robots.txt`, keep it to 1 request per second per domain, use conditional requests (`If-None-Match` / `If-Modified-Since`), and cache responses within a run.
+**Fetching etiquette:** identify our crawler with a clear User-Agent and contact URL (the `/crawler` page on the live site, which nothing else links to, never personal details), respect `robots.txt`, keep it to 1 request per second per domain, use conditional requests (`If-None-Match` / `If-Modified-Since`), and cache responses within a run.
 
 ---
 
@@ -118,9 +118,10 @@ Or a written answer from the program: `{ sourceType: "provider_confirmation", co
 | `/programs/[slug]` | Cost first, then eligibility, open offerings and deadlines, an apply button, a "Last verified" badge, links to the program's website for anything unconfirmed, and a report link. Sources stay in the data and are not shown |
 | `/trades`, `/trades/[trade]` | Trade explainers with NJ wages from `reference/occupations.json` (BLS), the path to licensure, and related programs |
 | `/paying-for-it` | A guide to free, paid-to-learn and aid options, with links to official pages |
-| `/how-we-verify`, `/report`, `/privacy` | Trust, feedback and policy pages |
+| `/report`, `/privacy` | Feedback and policy pages |
+| `/crawler` | For website owners who see our crawler. It must stay live, or the crawler stops |
 
-**"Last verified" badge** (cards and program pages): plain text up to 30 days, a gray badge from 31 to 60, amber with "May be out of date" after 60. The day limits and the low-cost limit live in `lib/data/limits.ts`, which the validator, the badge and `/how-we-verify` all use.
+**"Last verified" badge** (cards and program pages): plain text up to 30 days, a gray badge from 31 to 60, amber with "May be out of date" after 60. The day limits and the low-cost limit live in `lib/data/limits.ts`, which the validator, and the badge use.
 
 **Performance:** program pages are statically generated. The `/explore` search uses a compact build-time index (`/search-index.json`, generated during the build by `app/search-index.json/route.ts`, with only the fields the cards and filters need) that's filtered in the browser. When there are more than about 2,000 published programs, switch search to Postgres full-text search (see section 8).
 
@@ -151,7 +152,7 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 - Any other failure → the field is set to `null` and the program is flagged under **Needs your decision**. It's never published on a failed check.
 
 **D. Propose (PRs)**
-- **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. Checks must pass. The owner merges these too: nothing goes live without a person, as `/how-we-verify` promises. The label means "quick to review".
+- **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. Checks must pass. The owner merges these too: nothing goes live without a person. The label means "quick to review".
 - **Review PR** (`label: needs-review`): any change to cost, deadlines, eligibility or status, new or archived programs, source conflicts, and verifier failures. Each item shows before → after values and the source link.
 - `npm run changes` sorts the files and writes the before → after tables. A file with any change that needs review goes in the Review PR as a whole. Anything the script doesn't recognize goes to review.
 - CI fails a PR labeled `auto-merge-ok` if it contains anything that isn't routine.
@@ -227,7 +228,7 @@ Each run (`npm run schedule`):
 8. **15 NJ pre-college programs**
 
 ### Phase 3: Trust and feedback
-9. Last-verified badges, source lists, and the full `/how-we-verify` page
+9. Last-verified badges, source lists, and the full `/how-we-verify` page (removed for now, at the owner's request)
 10. The `error_reports` migration and the `/report` form (honeypot field, length limits)
 11. Cookieless Vercel Web Analytics that records only page paths, plus "How to apply" clicks by program type in our own `apply_clicks` table (free, and no visitor data). Query parameters are never recorded (see `CLAUDE.md`), with a test that proves they're removed
 

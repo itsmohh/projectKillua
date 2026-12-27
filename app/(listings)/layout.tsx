@@ -40,7 +40,6 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
             facts you can check.
           </p>
           <div className="mt-4 flex flex-wrap gap-x-6">
-            <FooterLink href="/how-we-verify">How we verify</FooterLink>
             <FooterLink href="/report">Report a mistake</FooterLink>
             <FooterLink href="/privacy">Privacy</FooterLink>
           </div>
