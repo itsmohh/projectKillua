@@ -7,6 +7,7 @@ import {
   formatAges,
   formatCost,
   formatLocation,
+  formatPrice,
   formatTiming,
 } from "./format";
 import { describeVerified, type Verified } from "./verified";
@@ -27,6 +28,8 @@ export type ProgramSummary = Pick<
   provider: string | null;
   cost: Program["cost"]["type"];
   costLabel: string;
+  /** The actual price if we know it, like "$60/credit". */
+  price: string;
   format: Program["location"]["format"];
   county: string | null;
   minAge: number | null;
@@ -56,6 +59,7 @@ export function summarize(
     provider: provider?.name ?? null,
     cost: program.cost.type,
     costLabel: formatCost(program.cost),
+    price: formatPrice(program.cost),
     format: program.location.format,
     county: program.location.county,
     minAge: eligibility.minAge,

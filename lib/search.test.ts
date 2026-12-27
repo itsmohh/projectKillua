@@ -26,6 +26,7 @@ const base: ProgramSummary = {
   provider: "Peña Trade School",
   cost: "free",
   costLabel: "Free",
+  price: "Free",
   format: "in_person",
   county: "Essex",
   minAge: 16,

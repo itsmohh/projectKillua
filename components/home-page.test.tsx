@@ -17,15 +17,30 @@ describe("nextDeadlines", () => {
       program("two", "2026-12-01", "2027-02-01"),
       program("today", TODAY),
     ];
-    expect(nextDeadlines(programs, TODAY).map(({ slug }) => slug)).toEqual(["today", "two", "later"]);
+    expect(nextDeadlines(programs, TODAY).map(({ program }) => program.slug)).toEqual(["today", "two", "later"]);
   });
 });
 
 describe("HomePage", () => {
   it("leaves out sections with nothing to show", () => {
-    const html = renderToStaticMarkup(<HomePage programs={[]} today={TODAY} />);
+    const html = renderToStaticMarkup(<HomePage programs={[]} pay={null} today={TODAY} />);
     expect(html).not.toContain("Next deadlines");
-    expect(html).not.toContain("Find something free");
-    expect(html).toContain("Learn a trade");
+    expect(html).not.toContain("free program");
+    expect(html).not.toContain("median pay");
+    expect(html).toContain("Paying for it");
+  });
+
+  it("shows the pay, counts and deadlines it's given", () => {
+    const html = renderToStaticMarkup(
+      <HomePage
+        programs={[{ ...program("a", "2027-01-07"), cost: "free", price: "Free" }]}
+        pay={{ href: "/trades/x", job: "Testers", annualMedian: 51_600, year: 2030 }}
+        today={TODAY}
+      />,
+    );
+    expect(html).toContain("$52K");
+    expect(html).toContain("May 2030");
+    expect(html).toContain("free program<");
+    expect(html).toContain("January 7, 2027");
   });
 });

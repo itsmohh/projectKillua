@@ -13,12 +13,12 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
         )}
         <nav
           aria-label="Main"
-          className="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-x-5 px-4 py-2"
+          className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-3 px-4 py-2"
         >
           <Link href="/" className="py-2">
             <Logo />
           </Link>
-          <div className="flex gap-x-5">
+          <div className="flex gap-x-3 max-sm:text-sm sm:gap-x-5">
             <Link href="/trades" className="py-2 font-semibold underline-offset-4 hover:underline">
               Trades
             </Link>
@@ -31,20 +31,29 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
           </div>
         </nav>
       </header>
-      <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-8">{children}</main>
-      <footer className="border-t border-line">
-        <div className="mx-auto flex max-w-3xl flex-wrap gap-x-6 px-4 py-4">
-          <Link href="/how-we-verify" className="inline-block py-2 font-semibold underline-offset-4 hover:underline">
-            How we verify
-          </Link>
-          <Link href="/report" className="inline-block py-2 font-semibold underline-offset-4 hover:underline">
-            Report a mistake
-          </Link>
-          <Link href="/privacy" className="inline-block py-2 font-semibold underline-offset-4 hover:underline">
-            Privacy
-          </Link>
+      <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-8 has-data-wide:max-w-5xl">{children}</main>
+      <footer className="mt-8 bg-sunken">
+        <div className="mx-auto max-w-5xl px-4 py-8">
+          <Logo />
+          <p className="mt-2 max-w-md text-lg">
+            We help New Jersey teens and young adults find their next step, with
+            facts you can check.
+          </p>
+          <div className="mt-4 flex flex-wrap gap-x-6">
+            <FooterLink href="/how-we-verify">How we verify</FooterLink>
+            <FooterLink href="/report">Report a mistake</FooterLink>
+            <FooterLink href="/privacy">Privacy</FooterLink>
+          </div>
         </div>
       </footer>
     </>
+  );
+}
+
+function FooterLink({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <Link href={href} className="inline-block py-2 font-bold underline-offset-4 hover:underline">
+      {children}
+    </Link>
   );
 }

@@ -1,6 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { programSchema } from "./data/schema";
-import { formatAges, formatCost, formatDate, formatLocation, formatTiming, formatUsd } from "./format";
+import {
+  formatAges,
+  formatCost,
+  formatDate,
+  formatDayMonth,
+  formatLocation,
+  formatPrice,
+  formatThousands,
+  formatTiming,
+  formatUsd,
+} from "./format";
 
 const program = (changes: object) =>
   programSchema.parse({
@@ -18,6 +28,22 @@ const program = (changes: object) =>
   });
 
 describe("formatting", () => {
+  it.each([
+    [{ type: "free", tuitionUsd: 0 }, "Free"],
+    [{ type: "paid_to_learn", tuitionUsd: 0 }, "Get paid to learn"],
+    [{ type: "paid", tuitionUsd: 1200 }, "$1,200 tuition"],
+    [{ type: "low_cost", perCreditUsd: 60 }, "$60/credit"],
+    [{ type: "paid" }, "Costs money"],
+    [{}, "Cost not confirmed yet"],
+  ])("price %o", (cost, expected) => {
+    expect(formatPrice(program({ cost }).cost)).toBe(expected);
+  });
+
+  it("badges", () => {
+    expect(formatThousands(77_250)).toBe("$77K");
+    expect(formatDayMonth("2027-01-07")).toEqual({ month: "Jan", day: "7" });
+  });
+
   it.each([
     [{ minAge: 17, maxAge: 21 }, "17 to 21"],
     [{ minAge: 18 }, "18 and older"],
