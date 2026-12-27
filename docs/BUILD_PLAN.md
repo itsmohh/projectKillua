@@ -239,6 +239,7 @@ Each run:
 - [x] Get an **api.data.gov** key for College Scorecard (free)
 - [ ] Add the api.data.gov key as the **GitHub Actions secret** `DATA_GOV_API_KEY` before step 13. (It's already a **network secret** in the Claude cloud environment.)
 - [ ] Create the Vercel **deploy hook** for `main` and save its URL as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL` (steps in `README.md`)
+- [ ] Turn on **Web Analytics** in the Vercel dashboard (Analytics → Enable). Nothing is recorded until then. "How to apply" clicks also need Vercel's Pro plan
 - [ ] Optional: email **TrainingEvaluationUnit@dol.nj.gov** to ask for an NJ ETPL data export
 - [ ] In GitHub: require CI checks on `main`, and turn on **auto-merge** if you want routine PRs to merge themselves
 - [ ] Create the Claude scheduled task once step 14 is merged

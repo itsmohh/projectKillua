@@ -76,6 +76,14 @@ The site works out whether each listing is open or closed when it's built, so `.
 
 Treat the URL like a password: anyone who has it can trigger a deployment. GitHub turns off scheduled workflows in public repos after 60 days with no repo activity; if that happens, turn it back on from the **Actions** tab.
 
+## Analytics
+
+We use Vercel Web Analytics, without cookies. We send only the page path and "How to apply" clicks by type of program. Vercel adds the visitor's rough location, browser and device.
+
+All of it goes through `lib/analytics.ts`, which removes query parameters and the page a visitor came from. Don't use Vercel's own `<Analytics />` component, because it also reads query parameters.
+
+Nothing is recorded until Web Analytics is turned on in the Vercel dashboard. Until then, and when you run the site locally, the browser console says the script failed to load.
+
 ## Project structure
 
 - `app/page.tsx`: home page

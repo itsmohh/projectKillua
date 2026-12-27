@@ -13,6 +13,7 @@ import {
   formatTuition,
 } from "@/lib/format";
 import { describeVerified } from "@/lib/verified";
+import { ApplyLink } from "./apply-link";
 import { SourceList } from "./source-list";
 import { VerifiedBadge } from "./verified-badge";
 
@@ -127,14 +128,11 @@ export function ProgramDetails({
               Visit the program&apos;s website
             </a>
           ) : (
-            <a
-              href={howToApply.url}
-              className="block rounded-lg bg-blue-700 px-6 py-3 text-center font-semibold text-white hover:bg-blue-800 sm:inline-block"
-            >
+            <ApplyLink href={howToApply.url} category={category}>
               {isOpen
                 ? "Apply on the program's website"
                 : "See how to apply on the program's website"}
-            </a>
+            </ApplyLink>
           ))}
       </Section>
 
