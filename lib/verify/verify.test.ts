@@ -225,6 +225,25 @@ describe("crawler", () => {
     expect(await gone("https://a.example/down")).toBe(false);
     expect(await gone("https://b.example/")).toBe(false);
   });
+
+  it("asks only for what changed since last time", async () => {
+    const sent: (string | null)[] = [];
+    const saved = { etag: '"v1"', lastModified: null };
+    const getPage = createCrawler({
+      wait: async () => {},
+      known: (url) => (url.endsWith("/seen") ? saved : undefined),
+      fetch: (async (input: URL, init: RequestInit) => {
+        const etag = new Headers(init.headers).get("if-none-match");
+        if (input.pathname.startsWith("/p/")) sent.push(etag);
+        if (etag) return new Response(null, { status: 304 });
+        const headers = { "content-type": "text/html", etag: '"v2"' };
+        return new Response(CRAWLER_NAME, { headers });
+      }) as typeof fetch,
+    });
+    expect(await getPage("https://example.com/p/seen")).toMatchObject({ ok: false, gone: false, status: 304 });
+    expect(await getPage("https://example.com/p/new")).toMatchObject({ ok: true, validators: { etag: '"v2"' } });
+    expect(sent).toEqual(['"v1"', null]);
+  });
 });
 
 describe("verifyRecord", () => {
@@ -246,7 +265,7 @@ describe("verifyRecord", () => {
     (changes: Record<string, string | PageResult> = {}) =>
     async (url: string): Promise<PageResult> => {
       const page = changes[url] ?? PAGES[url];
-      return typeof page === "string" ? { ok: true, page: readPage(page, url) } : page;
+      return typeof page === "string" ? { ok: true, page: readPage(page, url), validators: { etag: null, lastModified: null } } : page;
     };
   const edit = (change: (program: Program) => void) => {
     const program = programSchema.parse(json);
@@ -336,7 +355,7 @@ describe("verifyRecord", () => {
   });
 
   it("changes nothing when a site is only down", async () => {
-    const down: PageResult = { ok: false, gone: false, reason: "HTTP 503" };
+    const down: PageResult = { ok: false, gone: false, reason: "HTTP 503", status: 503 };
     const result = await verifyRecord(
       edit(() => {}),
       reader({ "https://example.com/electrical": down, "https://example.com/electrical/apply": down }),

@@ -2,6 +2,18 @@
 
 How to turn a lead into a listing, or refresh one whose source changed. This is step B of the pipeline in `BUILD_PLAN.md`. The rules in `CLAUDE.md` always apply.
 
+## Refreshing a listing the scheduler flagged
+
+`npm run schedule` lists what to read again and why. For each one, in order:
+
+1. Read every source page again (step 2 below), not only the one that changed. Look for new dates, prices, age rules and "closed" notices.
+2. Update the listing (step 3). For a new term, add an offering instead of overwriting the old one.
+3. Run `npm run verify -- <slug> --write` (step 4). The new `lastVerified` date is what takes it off the list, so never run it on a flagged listing you haven't read again.
+
+If a site is down, leave the listing alone. It stays on the list for the next run.
+
+Then run `npm run health` and `npm run changes`. The second one shows which files go in the routine pull request and which go in the review one.
+
 ## 1. Pick a lead and check that it's relevant
 
 Run `npm run leads`. A lead is worth listing if **all** of these are true:

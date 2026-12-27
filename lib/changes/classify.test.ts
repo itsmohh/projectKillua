@@ -1,0 +1,66 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { describe, expect, it } from "vitest";
+import { classifyFile, reviewList } from "./classify";
+
+const FILE = "data/programs/nj/american-institute-clifton-electrical.json";
+const original = readFileSync(path.join(__dirname, "../..", FILE), "utf8");
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const edit = (change: (json: any) => void) => {
+  const json = JSON.parse(original);
+  change(json);
+  return classifyFile(FILE, original, JSON.stringify(json));
+};
+
+describe("classifyFile", () => {
+  it("lets through dates, wording and links on the same site", () => {
+    const result = edit((p) => {
+      p.lastVerified = "2027-01-10";
+      p.freshness = { tier: "warm", nextCheckDue: "2027-01-24" };
+      p.summary = "New wording.";
+      p.howToApply.url = "https://americaninstitute.edu/apply-now/";
+      for (const source of p.sources) source.retrievedAt = "2027-01-10";
+      p.sources[0].url = "https://www.americaninstitute.edu/clifton/";
+    });
+    expect(result).toEqual({ path: FILE, kind: "routine", changes: [] });
+  });
+
+  it.each([
+    ["cost", (p: { cost: object }) => Object.assign(p.cost, { tuitionUsd: 12000 })],
+    ["eligibility", (p: { eligibility: object }) => Object.assign(p.eligibility, { minAge: 17 })],
+    ["status", (p: { status: string }) => (p.status = "closed")],
+    ["a link to another site", (p: { howToApply: { url: string } }) => (p.howToApply.url = "https://other.example/")],
+    ["a removed summary", (p: { summary: null }) => (p.summary = null)],
+    ["a removed check date", (p: { lastVerified: null }) => (p.lastVerified = null)],
+    ["a source's words", (p: { sources: { excerpt: string }[] }) => (p.sources[0].excerpt = "Other words")],
+    ["a source on another site", (p: { sources: { url: string }[] }) => (p.sources[0].url = "https://other.example/")],
+    ["a new deadline", (p: { offerings: object[] }) => p.offerings.push({ id: "f", term: "F", status: "unknown", applicationDeadline: "2027-05-01" })],
+  ])("sends %s to review", (_name, change) => {
+    expect(edit(change).kind).toBe("review");
+  });
+
+  it("shows before, after and the source", () => {
+    const result = edit((p) => {
+      p.eligibility.diplomaOrGedRequired = false;
+    });
+    expect(result.changes).toEqual([
+      {
+        what: "eligibility.diplomaOrGedRequired",
+        before: "true",
+        after: "false",
+        sources: ["https://www.americaninstitute.edu/admissions/admission-process/"],
+      },
+    ]);
+    expect(reviewList([result])).toContain("| eligibility.diplomaOrGedRequired | true | false | https://");
+  });
+
+  it("sends new, deleted and unknown files to review, and keeps code out", () => {
+    expect(classifyFile(FILE, null, original).kind).toBe("review");
+    expect(classifyFile(FILE, original, null).kind).toBe("review");
+    expect(classifyFile("data/state/force-check.json", "[]", "[1]").kind).toBe("review");
+    expect(classifyFile("data/reference/trades.json", "{}", "{ }").kind).toBe("review");
+    expect(classifyFile("data/reference/occupations.json", "{}", "{ }").kind).toBe("routine");
+    expect(classifyFile("data/state/pages.json", null, "{}").kind).toBe("routine");
+    expect(classifyFile("package.json", "{}", "{ }").kind).toBe("code");
+  });
+});

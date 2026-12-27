@@ -151,6 +151,8 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 **D. Propose (PRs)**
 - **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. Checks must pass. If the owner enables GitHub auto-merge for this label, these merge on their own.
 - **Review PR** (`label: needs-review`): any change to cost, deadlines, eligibility or status, new or archived programs, source conflicts, and verifier failures. Each item shows before → after values and the source link.
+- `npm run changes` sorts the files and writes the before → after tables. A file with any change that needs review goes in the Review PR as a whole. Anything the script doesn't recognize goes to review.
+- CI fails a PR labeled `auto-merge-ok` if it contains anything that isn't routine.
 - If nothing changed, no PR is opened.
 
 ---
@@ -165,11 +167,15 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 | **warm** | Published, no deadline soon | 14 days |
 | **cold** | Closed, or a stable program between cycles | 45 days (and around when the next cycle usually opens) |
 
-Each run:
-1. **Cheap pass (no AI), every program due:** a conditional HTTP request and content hash on each source page, a link check on apply URLs, and a re-pull of API records. Unchanged → just bump `lastChecked`.
-2. **Deep pass (AI), only items whose source changed, link broke, or deadline passed:** run steps B and C.
-3. **Per-run cap:** at most 25 deep checks per run, highest priority first (deadline soonest, then most-clicked, then oldest `lastVerified`). Leftovers carry over to the next run.
+A program is also due on the day after a deadline, on the day applications open, and a year after they last opened. If it moves to a hotter tier, it's due by that tier's schedule.
+
+Each run (`npm run schedule`):
+1. **Cheap pass (no AI), every listing due:** ask each source page whether it changed (a conditional HTTP request and a fingerprint of its words), check that every excerpt is still there, and check the apply link. If nothing changed, `lastVerified` moves to today. Providers are checked every 14 days.
+2. **Deep pass (AI), only listings with a reason:** a page changed, an excerpt or page is gone, the apply link broke, a deadline passed, someone asked for a re-check, or a site failed 3 checks in a row. Run steps B and C. When a shared page changes, every program that uses it is flagged.
+3. **Per-run cap:** at most 25 deep checks per run, closest date first (a deadline or a `checkBy` day), then oldest `lastVerified`. Leftovers carry over to the next run. Clicks aren't used for the order yet, because reading them needs privileged database access (section 9).
 4. Bulk ingest (step A) runs **weekly**, not every run. BLS data updates **yearly**.
+
+**What it remembers** is in `data/state/`: `pages.json` (each page's fingerprint and last answer) and `schedule.json` (the deep-check queue, and when each program's facts last changed). A listing leaves the queue only when its own `lastVerified` changes on `main`. So if a correction is still waiting in a review PR, the old facts are never marked as checked.
 
 ---
 
@@ -179,7 +185,7 @@ Each run:
 - **GitHub Actions: daily rebuild** (`.github/workflows/daily-rebuild.yml`, just after midnight New Jersey time). Calls a Vercel deploy hook so open/closed status stays current. The hook URL is stored as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL`.
 - **GitHub Actions: weekly ingest** (`.github/workflows/ingest.yml`, Mondays). Runs step A with no AI and opens a "Dataset refresh" PR if candidates or reference data changed. API keys are stored as GitHub Actions secrets.
 - **Claude scheduled task: every 3 days.** Runs the freshness run in section 6 plus enrichment of the best new candidates (max 5 new programs per run). Prompt lives in `docs/UPDATER.md`. Its cloud environment needs network access to the APIs above and to provider websites. API keys are stored as network secrets, never in the repo.
-- **Data health report** (`npm run health`), included in every updater PR: share of published programs verified within 30 days, broken links, drafts waiting, deep checks done and carried over, and candidates waiting. Passed deadlines and `lastVerified` dates over 60 days old are errors here. (The time-based errors exist now; the rest comes in step 12.)
+- **Data health report** (`npm run health`), included in every updater PR: share of published programs verified within 30 days, broken links, drafts waiting, deep checks done and carried over, and candidates waiting. Passed deadlines and `lastVerified` dates over 60 days old are errors here.
 
 **Later scale option:** if the volume of deep checks outgrows the scheduled task, move step B into a GitHub Action that calls the Claude API in batches. The pipeline design doesn't change.
 

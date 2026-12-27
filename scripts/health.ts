@@ -1,20 +1,46 @@
 import path from "node:path";
+import { readCandidates, readDecisions } from "../lib/data/candidates";
 import { todayInNewJersey } from "../lib/data/dates";
+import { readDataFiles } from "../lib/data/files";
+import { programSchema, providerSchema } from "../lib/data/schema";
 import { validateData } from "../lib/data/validate";
+import { healthReport, recheckedListings } from "../lib/health";
+import { readState } from "../lib/schedule/state";
 
-// For updater runs: listings that have gone out of date are errors here, while
-// validate:data only warns about them. The rest of the report comes in step 12.
-const result = validateData(
-  path.join(process.cwd(), "data"),
-  todayInNewJersey(),
-);
-const errors = [...result.errors, ...result.overdue];
+// For updater runs. Listings that have gone out of date are errors here, while
+// validate:data only warns about them.
+const dataDir = path.join(process.cwd(), "data");
+const today = todayInNewJersey();
 
-console.log(
-  `Data health: ${result.programs} programs, ${result.providers} providers, ` +
-    `${errors.length} errors, ${result.warnings.length} warnings`,
-);
-for (const warning of result.warnings) console.warn(`  warning  ${warning}`);
-for (const error of errors) console.error(`  error    ${error}`);
-
-if (errors.length > 0) process.exitCode = 1;
+const basics = validateData(dataDir, today);
+if (basics.errors.length > 0) {
+  // Files that don't match their schema can't be counted.
+  console.error(["Fix these first:", ...basics.errors].join("\n  "));
+  process.exitCode = 1;
+} else {
+  const programs = readDataFiles(dataDir, "programs").map((file) =>
+    programSchema.parse(JSON.parse(file.text)),
+  );
+  const providers = readDataFiles(dataDir, "providers").map((file) =>
+    providerSchema.parse(JSON.parse(file.text)),
+  );
+  const state = readState(dataDir);
+  const listings = new Map([...programs, ...providers].map((record) => [record.slug, record]));
+  const validation = validateData(
+    dataDir,
+    today,
+    undefined,
+    recheckedListings(state, listings),
+  );
+  const { text, failed } = healthReport({
+    programs,
+    providers,
+    state,
+    validation,
+    candidates: readCandidates(),
+    decisions: readDecisions(),
+    today,
+  });
+  console.log(text);
+  if (failed) process.exitCode = 1;
+}

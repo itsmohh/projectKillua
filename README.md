@@ -48,11 +48,13 @@ npm run dev
 | `npm run leads` | List the programs those two found that we haven't listed yet |
 | `npm run page -- <address>` | Print a provider's web page the way the verifier reads it |
 | `npm run verify` | Check every listing against its sources. Add slugs to check only those, and `--write` to blank what fails |
-| `npm run health` | For updater runs: the same checks, but out-of-date listings are errors |
+| `npm run schedule` | Check the listings that are due. Unchanged ones get today's date, and the rest are listed to read again. Add `-- --dry-run` to save nothing |
+| `npm run health` | The data health report for updater runs. Out-of-date listings are errors here |
+| `npm run changes` | Sort your changes into the routine and review pull requests |
 
 The `ingest` commands need access to `download.bls.gov`, `www.trainingproviderresults.gov`, `nces.ed.gov` and `api.data.gov`. `ingest:scorecard` reads its key from the environment variable `DATA_GOV_API_KEY`.
 
-In a Claude cloud session, put `NODE_USE_ENV_PROXY=1` before an `ingest` command, because Node ignores the proxy there otherwise. The real api.data.gov key is saved as a network secret and added to each request, so use a placeholder: `DATA_GOV_API_KEY=proxy-injected`.
+In a Claude cloud session, put `NODE_USE_ENV_PROXY=1` before an `ingest`, `schedule`, `verify` or `page` command, because Node ignores the proxy there otherwise. The real api.data.gov key is saved as a network secret and added to each request, so use a placeholder: `DATA_GOV_API_KEY=proxy-injected`.
 
 GitHub runs `validate:data`, `test`, `lint` and `build` on every pull request.
 

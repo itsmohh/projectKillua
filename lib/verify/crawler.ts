@@ -10,24 +10,36 @@ const MAX_CRAWL_DELAY_S = 30;
 const MAX_REDIRECTS = 5;
 const MAX_BYTES = 5_000_000;
 
+/** What a site gives us to ask later whether a page has changed. */
+export type Validators = { etag: string | null; lastModified: string | null };
+
 export type PageResult =
-  | { ok: true; page: Page }
+  | { ok: true; page: Page; validators: Validators }
   /**
    * `gone` means the page can't be used as a source. Otherwise it's a problem
    * that may pass, like a timeout, so it says nothing about the facts.
    */
-  | { ok: false; gone: boolean; reason: string };
+  | {
+      ok: false;
+      gone: boolean;
+      reason: string;
+      /** The site's HTTP answer, if that was the problem. 304 means unchanged. */
+      status: number | null;
+    };
 
 type Options = {
   fetch?: typeof globalThis.fetch;
   wait?: (ms: number) => Promise<unknown>;
   now?: () => number;
+  /** What we saved last time, to ask a site only for pages that changed. */
+  known?: (address: string) => Validators | undefined;
 };
 
 class CrawlError extends Error {
   constructor(
     message: string,
     readonly gone: boolean,
+    readonly status: number | null = null,
   ) {
     super(message);
   }
@@ -41,6 +53,7 @@ export function createCrawler({
   fetch = globalThis.fetch,
   wait = sleep,
   now = Date.now,
+  known = () => undefined,
 }: Options = {}) {
   const robots = new Map<string, Promise<Robots>>();
   const pages = new Map<string, Promise<PageResult>>();
@@ -48,13 +61,17 @@ export function createCrawler({
   const nextTurn = new Map<string, number>();
   let introduced: Promise<void> | null = null;
 
-  async function request(url: URL, delay = MIN_DELAY_MS) {
+  async function request(url: URL, delay = MIN_DELAY_MS, saved?: Validators) {
     const turn = Math.max(now(), nextTurn.get(url.host) ?? 0);
     nextTurn.set(url.host, turn + delay);
     if (turn > now()) await wait(turn - now());
     try {
       return await fetch(url, {
-        headers: { "User-Agent": CRAWLER_USER_AGENT },
+        headers: {
+          "User-Agent": CRAWLER_USER_AGENT,
+          ...(saved?.etag && { "If-None-Match": saved.etag }),
+          ...(saved?.lastModified && { "If-Modified-Since": saved.lastModified }),
+        },
         redirect: "manual",
         signal: AbortSignal.timeout(30_000),
       });
@@ -106,7 +123,7 @@ export function createCrawler({
       }
 
       const delay = Math.min(rules.crawlDelay, MAX_CRAWL_DELAY_S) * 1000;
-      const response = await request(url, Math.max(MIN_DELAY_MS, delay));
+      const response = await request(url, Math.max(MIN_DELAY_MS, delay), known(address));
       const next = redirectTarget(response, url);
       if (next) {
         url = next;
@@ -114,7 +131,7 @@ export function createCrawler({
       }
       if (!response.ok) {
         const gone = response.status === 404 || response.status === 410;
-        throw new CrawlError(`the page answered HTTP ${response.status}`, gone);
+        throw new CrawlError(`the page answered HTTP ${response.status}`, gone, response.status);
       }
       const type = response.headers.get("content-type") ?? "";
       if (!/^(text\/html|application\/xhtml\+xml|text\/plain)\b/i.test(type)) {
@@ -122,7 +139,14 @@ export function createCrawler({
       }
       const bytes = new Uint8Array(await response.arrayBuffer());
       if (bytes.length > MAX_BYTES) throw new CrawlError("the page is too big", true);
-      return { ok: true, page: readPage(decodeBytes(bytes, type), url.href) };
+      return {
+        ok: true,
+        page: readPage(decodeBytes(bytes, type), url.href),
+        validators: {
+          etag: response.headers.get("etag"),
+          lastModified: response.headers.get("last-modified"),
+        },
+      };
     }
     throw new CrawlError("too many redirects", true);
   }
@@ -137,6 +161,7 @@ export function createCrawler({
         ok: false,
         gone: error instanceof CrawlError && error.gone,
         reason: error.message,
+        status: error instanceof CrawlError ? error.status : null,
       }));
       pages.set(url.href, result);
     }
