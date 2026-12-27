@@ -1,0 +1,25 @@
+{
+  "slug": "isles",
+  "name": "Isles, Inc.",
+  "type": "nonprofit",
+  "website": "https://isles.org/",
+  "state": "NJ",
+  "county": "Mercer",
+  "city": "Trenton",
+  "sources": [
+    {
+      "url": "https://isles.org/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website",
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Isles, Inc. 10 Wood Street Trenton, NJ 08618"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

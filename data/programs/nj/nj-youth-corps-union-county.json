@@ -1,0 +1,99 @@
+{
+  "slug": "nj-youth-corps-union-county",
+  "status": "published",
+  "sponsored": false,
+  "title": "NJ Youth Corps of Union County",
+  "providerSlug": "united-way-greater-union-county",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Prepare for your high school equivalency diploma, do community service and earn a stipend in Union County.",
+  "description": "Half of the program is classes. The rest is community service, like improving parks or fixing up housing. You also get counseling, plus help finding a job or a college afterward.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": "Union",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 25,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": false,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Out of school"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Stipend, amount not posted",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.uwguc.org/nj-youth-corps-union-county",
+    "steps": [
+      "Fill out the form on the program's page."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.uwguc.org/nj-youth-corps-union-county",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "New Jersey Youth Corps of Union County"
+    },
+    {
+      "url": "https://www.uwguc.org/nj-youth-corps-union-county",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Applicants must be ages 16 to 25 and out-of-school."
+    },
+    {
+      "url": "https://www.uwguc.org/nj-youth-corps-union-county",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.diplomaOrGedRequired",
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "you will receive instruction to obtain your High School Equivalency Diploma, develop workforce skills and acquire community service experience"
+    },
+    {
+      "url": "https://www.uwguc.org/nj-youth-corps-union-county",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Members will have experience in various settings such as urban park beautification, renovating housing, and assisting in human service agencies."
+    },
+    {
+      "url": "https://www.nj.gov/labor/career-services/special-services/youth/njyouthcorps.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Corpsmembers receive a stipend while enrolled in Youth Corps"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "The stipend comes from the state's page about NJ Youth Corps, which covers every site. The local page doesn't mention it."
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "project-self-sufficiency",
+  "name": "Project Self-Sufficiency",
+  "type": "nonprofit",
+  "website": "https://www.projectselfsufficiency.org/",
+  "state": "NJ",
+  "county": "Sussex",
+  "city": "Newton",
+  "sources": [
+    {
+      "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Free transportation to and from home, Project Self-Sufficiency and local work sites."
+    },
+    {
+      "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "127 Mill Street, Newton, NJ 07860"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}
