@@ -6,6 +6,7 @@ type CostType = NonNullable<Program["cost"]["type"]>;
 type Format = NonNullable<Program["location"]["format"]>;
 
 export const NOT_CONFIRMED = "Not confirmed";
+export const CLOSED_NOW = "Closed right now";
 
 export const CATEGORIES: Record<Category, { label: string; meaning: string }> = {
   pre_college: {
@@ -55,15 +56,7 @@ const STATUS_LABELS: Record<Offering["status"], string> = {
   unknown: "Check the program's website for application status",
 };
 
-/** "Low cost" always comes with the price, so people can judge for themselves. */
-export function formatCost(cost: Program["cost"]) {
-  if (!cost.type) return "Cost not confirmed yet";
-  const price = formatTuition(cost);
-  const label = COST_LABELS[cost.type];
-  return cost.type === "low_cost" && price ? `${label} · ${price}` : label;
-}
-
-export function formatTuition({ tuitionUsd, perCreditUsd, hasHigherPrices }: Program["cost"]) {
+function formatTuition({ tuitionUsd, perCreditUsd, hasHigherPrices }: Program["cost"]) {
   const from = hasHigherPrices ? "From " : "";
   if (tuitionUsd !== null) return `${from}${formatUsd(tuitionUsd)}`;
   return perCreditUsd === null ? null : `${from}${formatUsd(perCreditUsd)} per credit`;
@@ -174,7 +167,7 @@ export function currentOffering(program: Program): Offering | null {
  * Null if we don't know. `deadline` is the next exact one, as YYYY-MM-DD.
  */
 export function formatKeyFact(program: Program, deadline: string | null) {
-  if (program.status === "closed") return "Closed right now";
+  if (program.status === "closed") return CLOSED_NOW;
   if (deadline) return `Apply by ${formatShortDate(deadline)}`;
 
   const offering = currentOffering(program);

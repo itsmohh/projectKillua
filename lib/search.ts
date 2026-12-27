@@ -2,6 +2,7 @@ import type { Trades } from "./data/reference";
 import type { Program, Provider } from "./data/schema";
 import {
   CATEGORIES,
+  CLOSED_NOW,
   COST_LABELS,
   FORMAT_LABELS,
   comparablePrice,
@@ -191,6 +192,30 @@ export function readFilters(
     format: pick("format"),
     deadline: read("deadline") === "soon" ? "soon" : "",
   };
+}
+
+const SHOWN_SIMILAR = 3;
+
+/**
+ * Others with a shared trade, or of the same type if the program has no trade.
+ * The same type and then the same county come first.
+ */
+export function similarPrograms(programs: ProgramSummary[], slug: string) {
+  const program = programs.find((p) => p.slug === slug);
+  if (!program) return [];
+  const trades = program.trades.map(({ key }) => key);
+  const isSameType = (p: ProgramSummary) => p.category === program.category;
+  const closeness = (p: ProgramSummary) =>
+    (isSameType(p) ? 2 : 0) + (p.county !== null && p.county === program.county ? 1 : 0);
+  return programs
+    .filter(
+      (p) =>
+        p.slug !== slug &&
+        p.keyFact !== CLOSED_NOW &&
+        (trades.length > 0 ? p.trades.some(({ key }) => trades.includes(key)) : isSameType(p)),
+    )
+    .toSorted((a, b) => closeness(b) - closeness(a))
+    .slice(0, SHOWN_SIMILAR);
 }
 
 export const SORTS = {

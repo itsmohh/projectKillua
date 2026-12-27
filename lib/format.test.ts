@@ -2,7 +2,6 @@ import { describe, expect, it } from "vitest";
 import { programSchema } from "./data/schema";
 import {
   formatAges,
-  formatCost,
   formatDate,
   formatDayMonth,
   formatKeyFact,
@@ -64,12 +63,6 @@ describe("formatting", () => {
     expect([formatUsd(0), formatUsd(1500), formatUsd(99.5)]).toEqual(["$0", "$1,500", "$99.50"]);
   });
 
-  it("always gives the price of a low-cost program", () => {
-    const label = (cost: object) => formatCost(program({ cost }).cost);
-    expect(label({ type: "low_cost", perCreditUsd: 60 })).toBe("Low cost · $60 per credit");
-    expect(label({ type: "low_cost", tuitionUsd: 450 })).toBe("Low cost · $450");
-    expect(label({ type: "paid", tuitionUsd: 2150 })).toBe("Tuition required");
-  });
 
   it("never guesses a missing location", () => {
     expect(formatLocation(program({}).location)).toBe("Location not confirmed");
