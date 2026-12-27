@@ -1,0 +1,382 @@
+{
+  "lastRun": "2026-12-27",
+  "queue": [],
+  "facts": {
+    "aci-dental-assistant": {
+      "fingerprint": "cab39b9d18e56313",
+      "changedOn": null
+    },
+    "aims-ekg-phlebotomy": {
+      "fingerprint": "30c91bb84f0d9a4a",
+      "changedOn": null
+    },
+    "aims-medical-billing": {
+      "fingerprint": "110a566d170511ca",
+      "changedOn": null
+    },
+    "aims-sterile-processing": {
+      "fingerprint": "e65ac9862f30dfb5",
+      "changedOn": null
+    },
+    "aims-surgical-technologist": {
+      "fingerprint": "3a744a3346ae29d9",
+      "changedOn": null
+    },
+    "american-institute-clifton-electrical": {
+      "fingerprint": "b4f1682a998d02ed",
+      "changedOn": null
+    },
+    "american-institute-somerset-electrical": {
+      "fingerprint": "5e035daf20c9107e",
+      "changedOn": null
+    },
+    "best-care-practical-nursing": {
+      "fingerprint": "8212d2ad8ea250d5",
+      "changedOn": null
+    },
+    "brookdale-dental-assistant": {
+      "fingerprint": "8cf62d2873e6c7db",
+      "changedOn": null
+    },
+    "brookdale-film-academy": {
+      "fingerprint": "16b69b1d151838bf",
+      "changedOn": null
+    },
+    "brookdale-full-stack-developer": {
+      "fingerprint": "096a0a9ab6c9e537",
+      "changedOn": null
+    },
+    "brookdale-home-health-aide": {
+      "fingerprint": "1c8edbaf9121b5e5",
+      "changedOn": null
+    },
+    "brookdale-it-help-desk": {
+      "fingerprint": "f47be5594ebcea6f",
+      "changedOn": null
+    },
+    "brookdale-java-python": {
+      "fingerprint": "e2a1141626f6b6bf",
+      "changedOn": null
+    },
+    "brookdale-massage-therapy": {
+      "fingerprint": "d09cced9297972a2",
+      "changedOn": null
+    },
+    "brookdale-medical-coding": {
+      "fingerprint": "dad0726b64fdeff7",
+      "changedOn": null
+    },
+    "brookdale-pharmacy-technician": {
+      "fingerprint": "5fa73c5e5e185355",
+      "changedOn": null
+    },
+    "camden-automotive-technician": {
+      "fingerprint": "f6aa187db0322810",
+      "changedOn": null
+    },
+    "camden-cadd": {
+      "fingerprint": "cdc72795a0fbe0bb",
+      "changedOn": null
+    },
+    "camden-film-television": {
+      "fingerprint": "58b626be7c05e0a0",
+      "changedOn": null
+    },
+    "camden-medical-coding": {
+      "fingerprint": "1ba0a89f94053daf",
+      "changedOn": null
+    },
+    "camden-practical-nursing": {
+      "fingerprint": "2c8883a69c79a101",
+      "changedOn": null
+    },
+    "ccm-autocad": {
+      "fingerprint": "6787685bfc0f1bc0",
+      "changedOn": null
+    },
+    "ccm-cad-technology": {
+      "fingerprint": "972e6e73a11340ef",
+      "changedOn": null
+    },
+    "ccm-data-analytics": {
+      "fingerprint": "cbddb2bb463b4390",
+      "changedOn": null
+    },
+    "ccm-data-science-apprenticeship": {
+      "fingerprint": "f8bd49bd55ce73f2",
+      "changedOn": null
+    },
+    "ccm-hvacr-training": {
+      "fingerprint": "b691ae6eb084bc95",
+      "changedOn": null
+    },
+    "ccm-python-programming": {
+      "fingerprint": "66d4b1c71e5cb7c2",
+      "changedOn": null
+    },
+    "ccm-web-development": {
+      "fingerprint": "0fda4969d5d58168",
+      "changedOn": null
+    },
+    "eas-carpenters-apprenticeship": {
+      "fingerprint": "fd07f634e8f78d49",
+      "changedOn": null
+    },
+    "eastwick-licensed-practical-nursing": {
+      "fingerprint": "cd797936987ab4f6",
+      "changedOn": null
+    },
+    "eastwick-surgical-technology": {
+      "fingerprint": "89cea5a6405557c6",
+      "changedOn": null
+    },
+    "essex-college-courses-in-high-school": {
+      "fingerprint": "1c32b1137013c84a",
+      "changedOn": null
+    },
+    "essex-early-college-summer": {
+      "fingerprint": "217c73ebba441861",
+      "changedOn": null
+    },
+    "fortis-wayne-electrical-systems": {
+      "fingerprint": "14ee28a7e293ba39",
+      "changedOn": null
+    },
+    "fortis-wayne-hvacr": {
+      "fingerprint": "c992e35435016c32",
+      "changedOn": null
+    },
+    "governors-school-engineering": {
+      "fingerprint": "4144f90cd2d77a52",
+      "changedOn": null
+    },
+    "governors-school-sciences": {
+      "fingerprint": "e12c0d94f293d43d",
+      "changedOn": null
+    },
+    "hohokus-electrician": {
+      "fingerprint": "5028d56722d85d9f",
+      "changedOn": null
+    },
+    "hohokus-facilities-management": {
+      "fingerprint": "8b44b01acc51c742",
+      "changedOn": null
+    },
+    "hohokus-plumber": {
+      "fingerprint": "d6ab6e4049d98e24",
+      "changedOn": null
+    },
+    "hohokus-welding": {
+      "fingerprint": "f89bd0aa8b71f7b2",
+      "changedOn": null
+    },
+    "job-corps-edison-building-construction": {
+      "fingerprint": "9264bcff4e9e5929",
+      "changedOn": null
+    },
+    "job-corps-edison-carpentry": {
+      "fingerprint": "d91f2c4403116c8e",
+      "changedOn": null
+    },
+    "job-corps-edison-electrical": {
+      "fingerprint": "27b0548a25a2301c",
+      "changedOn": null
+    },
+    "job-corps-edison-hvac": {
+      "fingerprint": "0ca5e1e37e2163bf",
+      "changedOn": null
+    },
+    "kean-upward-bound": {
+      "fingerprint": "6361490875164733",
+      "changedOn": null
+    },
+    "lincoln-tech-mahwah-electrical": {
+      "fingerprint": "1410ef52167f494d",
+      "changedOn": null
+    },
+    "lincoln-tech-mahwah-hvac": {
+      "fingerprint": "f40f6752414b00d1",
+      "changedOn": null
+    },
+    "lincoln-tech-mahwah-welding": {
+      "fingerprint": "1a79ca0daed1ca0a",
+      "changedOn": null
+    },
+    "lincoln-tech-south-plainfield-welding": {
+      "fingerprint": "203cd66a210c5660",
+      "changedOn": null
+    },
+    "lincoln-tech-union-electrical": {
+      "fingerprint": "3d50a94a7e83d30d",
+      "changedOn": null
+    },
+    "lincoln-tech-union-hvac": {
+      "fingerprint": "502fe7094b3c654d",
+      "changedOn": null
+    },
+    "mci-sterile-processing": {
+      "fingerprint": "eca8c869401e5bd4",
+      "changedOn": null
+    },
+    "mci-surgical-technology": {
+      "fingerprint": "303ef76a513d2d1d",
+      "changedOn": null
+    },
+    "mercer-3d-cad": {
+      "fingerprint": "79072de6c1c4a2a2",
+      "changedOn": null
+    },
+    "mercer-certified-nurse-aide": {
+      "fingerprint": "95a6cdce1f9dd4c3",
+      "changedOn": null
+    },
+    "mercer-dental-assisting": {
+      "fingerprint": "e66fef09c92775f4",
+      "changedOn": null
+    },
+    "mercer-emt": {
+      "fingerprint": "0f65eb7fc6169fd4",
+      "changedOn": null
+    },
+    "mercer-film-academy": {
+      "fingerprint": "3ba9f309c8fe78fd",
+      "changedOn": null
+    },
+    "mercer-graphic-design": {
+      "fingerprint": "4ec5e1e735948ddd",
+      "changedOn": null
+    },
+    "mercer-medical-billing": {
+      "fingerprint": "cae0b1b9d1fc3125",
+      "changedOn": null
+    },
+    "mercer-pharmacy-technician": {
+      "fingerprint": "d12ed2f9c4e0f259",
+      "changedOn": null
+    },
+    "mercer-phlebotomy": {
+      "fingerprint": "6c2a08b86287448c",
+      "changedOn": null
+    },
+    "mercer-sterile-processing": {
+      "fingerprint": "73c60ef52b43f85d",
+      "changedOn": null
+    },
+    "mercer-web-design": {
+      "fingerprint": "531981b2ab5e3eab",
+      "changedOn": null
+    },
+    "montclair-pre-college-summer": {
+      "fingerprint": "694be86f31cf7a8a",
+      "changedOn": null
+    },
+    "nci-electrical-hvac": {
+      "fingerprint": "f16bbee6a24c7aef",
+      "changedOn": null
+    },
+    "nci-general-construction": {
+      "fingerprint": "ed0ad3b52c88c982",
+      "changedOn": null
+    },
+    "nci-hvac": {
+      "fingerprint": "fc6708977bea2cce",
+      "changedOn": null
+    },
+    "njit-academy-college-courses": {
+      "fingerprint": "f1271a61948fa11d",
+      "changedOn": null
+    },
+    "njit-summer-stemx": {
+      "fingerprint": "96960b8fcb497180",
+      "changedOn": null
+    },
+    "njit-upward-bound-english-learners": {
+      "fingerprint": "e652c845753677ba",
+      "changedOn": null
+    },
+    "ocvts-apprentice-programs": {
+      "fingerprint": "b975cdb4f9034840",
+      "changedOn": null
+    },
+    "ocvts-automotive-technology": {
+      "fingerprint": "33797a03becf1bc0",
+      "changedOn": null
+    },
+    "ocvts-cosmetology": {
+      "fingerprint": "db817f1f050280e9",
+      "changedOn": null
+    },
+    "ocvts-culinary-arts": {
+      "fingerprint": "a4ed084fe73a9eaa",
+      "changedOn": null
+    },
+    "ocvts-electrical-trades": {
+      "fingerprint": "f488f3bcfb22ffcd",
+      "changedOn": null
+    },
+    "ocvts-medical-assistant": {
+      "fingerprint": "efa5c872a795828f",
+      "changedOn": null
+    },
+    "ocvts-new-home-construction": {
+      "fingerprint": "7b4acd322fac08d5",
+      "changedOn": null
+    },
+    "ocvts-welding": {
+      "fingerprint": "50799743e696509d",
+      "changedOn": null
+    },
+    "pc-age-it-training": {
+      "fingerprint": "fa467f0d4892c71d",
+      "changedOn": null
+    },
+    "ramapo-upward-bound-math-science": {
+      "fingerprint": "2a1e00bd72c52db7",
+      "changedOn": null
+    },
+    "rizzieri-barbering": {
+      "fingerprint": "f731613ed4b15e14",
+      "changedOn": null
+    },
+    "rizzieri-cosmetology": {
+      "fingerprint": "f382cdea4aef6b11",
+      "changedOn": null
+    },
+    "rowan-steam-academy-navigators": {
+      "fingerprint": "d292942e9b78f6b6",
+      "changedOn": null
+    },
+    "rutgers-newark-precollege-academy": {
+      "fingerprint": "a996372950bb94a8",
+      "changedOn": null
+    },
+    "rutgers-summer-academies": {
+      "fingerprint": "44fa8bb0230c52e0",
+      "changedOn": null
+    },
+    "rutgers-summer-scholars": {
+      "fingerprint": "8ac6f5b57825527d",
+      "changedOn": null
+    },
+    "stevens-pre-college-summer": {
+      "fingerprint": "91bc0f1199948804",
+      "changedOn": null
+    },
+    "uti-bloomfield-automotive": {
+      "fingerprint": "4238622c1c3e7089",
+      "changedOn": null
+    },
+    "uti-bloomfield-diesel": {
+      "fingerprint": "068adaf62717b18f",
+      "changedOn": null
+    },
+    "uti-bloomfield-hvacr": {
+      "fingerprint": "b39f33dabb88c900",
+      "changedOn": null
+    },
+    "uti-bloomfield-welding": {
+      "fingerprint": "19d29e1cd496df62",
+      "changedOn": null
+    }
+  }
+}

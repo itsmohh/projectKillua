@@ -60,7 +60,7 @@
     {
       "url": "https://aimseducation.edu/surgical-technologist",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title",
         "location.format"
@@ -70,7 +70,7 @@
     {
       "url": "https://aimseducation.edu/surgical-technologist",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -82,7 +82,7 @@
     {
       "url": "https://aimseducation.edu/tuition-refund-policy",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -92,7 +92,7 @@
     {
       "url": "https://aimseducation.edu/surgical-technologist",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.diplomaOrGedRequired"
       ],
@@ -101,7 +101,7 @@
     {
       "url": "https://aimseducation.edu/surgical-technologist",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url"
       ],
@@ -110,7 +110,7 @@
     {
       "url": "https://aimseducation.edu/surgical-technologist",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
@@ -119,7 +119,7 @@
     {
       "url": "https://aimseducation.edu/surgical-technologist",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.may-2027.rollingAdmission"
       ],
@@ -128,7 +128,7 @@
     {
       "url": "https://aimseducation.edu/surgical-technologist",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -137,7 +137,7 @@
     {
       "url": "https://aimseducation.edu/surgical-technologist",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -146,7 +146,7 @@
     {
       "url": "https://aimseducation.edu/surgical-technologist",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.may-2027.applicationDeadline",
         "offerings.may-2027.startDate",
@@ -156,6 +156,10 @@
       "excerpt": "February 12, 2027 Start Date May 3, 2027 More Start Dates Length 20 Months"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

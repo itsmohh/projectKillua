@@ -51,7 +51,7 @@
     {
       "url": "https://www.fortis.edu/campuses/new-jersey/wayne.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -60,7 +60,7 @@
     {
       "url": "https://www.fortis.edu/campuses/new-jersey/wayne.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -72,7 +72,7 @@
     {
       "url": "https://www.fortis.edu/campuses/new-jersey/wayne.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url"
       ],
@@ -81,7 +81,7 @@
     {
       "url": "https://www.fortis.edu/programs/skilled-trades/electrical-systems-technician.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.format"
       ],
@@ -90,7 +90,7 @@
     {
       "url": "https://www.fortis.edu/programs/skilled-trades/electrical-systems-technician.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.minAge"
       ],
@@ -99,7 +99,7 @@
     {
       "url": "https://www.fortis.edu/programs/skilled-trades/electrical-systems-technician.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.diplomaOrGedRequired"
       ],
@@ -108,7 +108,7 @@
     {
       "url": "https://www.fortis.edu/programs/skilled-trades/electrical-systems-technician.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps"
@@ -118,7 +118,7 @@
     {
       "url": "https://www.fortis.edu/programs/skilled-trades/electrical-systems-technician.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps"
@@ -128,7 +128,7 @@
     {
       "url": "https://www.fortis.edu/programs/skilled-trades/electrical-systems-technician.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -138,13 +138,17 @@
     {
       "url": "https://www.fortis.edu/programs/skilled-trades/electrical-systems-technician.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
       "excerpt": "Financial aid available for those who qualify and apply"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

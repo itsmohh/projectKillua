@@ -74,7 +74,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -83,7 +83,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url"
       ],
@@ -92,7 +92,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -104,7 +104,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.format",
         "eligibility.gradeLevels"
@@ -114,7 +114,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -125,7 +125,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.costNotes",
         "howToApply.steps"
@@ -135,7 +135,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps"
       ],
@@ -144,7 +144,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps"
       ],
@@ -153,7 +153,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.session-1.term",
         "offerings.session-1.startDate",
@@ -164,7 +164,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.session-2.term",
         "offerings.session-2.startDate",
@@ -175,7 +175,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.session-1.applicationOpens",
         "offerings.session-2.applicationOpens"
@@ -185,7 +185,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.session-1.term",
         "offerings.session-2.term"
@@ -195,7 +195,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.session-1.duration",
         "offerings.session-2.duration"
@@ -203,6 +203,10 @@
       "excerpt": "one-week academic and residential experience"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-30"
+  }
 }

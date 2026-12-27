@@ -45,7 +45,7 @@
     {
       "url": "https://www.mcinj.edu/sterile-processing-technology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -54,7 +54,7 @@
     {
       "url": "https://www.mcinj.edu/sterile-processing-technology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.format"
       ],
@@ -63,7 +63,7 @@
     {
       "url": "https://www.mcinj.edu/sterile-processing-technology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -75,7 +75,7 @@
     {
       "url": "https://www.mcinj.edu/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -85,7 +85,7 @@
     {
       "url": "https://www.mcinj.edu/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -95,13 +95,17 @@
     {
       "url": "https://www.mcinj.edu/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "Contact the Admissions Office at 732-695-1190 to schedule your admissions interview."
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

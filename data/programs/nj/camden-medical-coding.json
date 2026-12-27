@@ -47,7 +47,7 @@
     {
       "url": "https://www.camdencc.edu/program/medical-coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -56,7 +56,7 @@
     {
       "url": "https://www.camdencc.edu/program/medical-coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.format"
       ],
@@ -65,7 +65,7 @@
     {
       "url": "https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -76,7 +76,7 @@
     {
       "url": "https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -86,7 +86,7 @@
     {
       "url": "https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -94,6 +94,10 @@
       "excerpt": "First-time applicants should complete the FREE online application"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

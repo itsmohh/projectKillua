@@ -42,7 +42,7 @@
     {
       "url": "https://eascarpenters.org/why-join-the-carpenters-union/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title",
         "cost.type"
@@ -52,7 +52,7 @@
     {
       "url": "https://eascarpenters.org/training-centers/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.state",
         "location.format"
@@ -62,7 +62,7 @@
     {
       "url": "https://eascarpenters.org/become-a-member/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.stipendOrWage"
       ],
@@ -71,7 +71,7 @@
     {
       "url": "https://eascarpenters.org/become-a-member/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.costNotes"
       ],
@@ -80,7 +80,7 @@
     {
       "url": "https://eascarpenters.org/become-a-member/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url",
         "title"
@@ -88,6 +88,10 @@
       "excerpt": "Apprenticeship for those with no or less than 7 years of carpentry experience."
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-10"
+  }
 }

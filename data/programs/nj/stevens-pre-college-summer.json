@@ -63,7 +63,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title",
         "location.format"
@@ -73,7 +73,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -85,7 +85,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/how-to-apply",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.url"
@@ -95,7 +95,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -107,7 +107,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.costNotes"
       ],
@@ -116,7 +116,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.costNotes"
       ],
@@ -125,7 +125,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/how-to-apply",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
@@ -134,7 +134,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/how-to-apply",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid",
         "offerings.summer-2027.term",
@@ -145,7 +145,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/how-to-apply",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.summer-2027.applicationDeadline"
       ],
@@ -154,7 +154,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/how-to-apply",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps"
       ],
@@ -163,7 +163,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.summer-2027.startDate"
       ],
@@ -172,7 +172,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.summer-2027.endDate"
       ],
@@ -181,7 +181,7 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.summer-2027.duration"
       ],
@@ -190,13 +190,17 @@
     {
       "url": "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.summer-2027.status"
       ],
       "excerpt": "Applications for Summer 2027 open now!"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": "The how-to-apply page gives two dates for financial aid, March 5 and March 10, 2027. We list the earlier one."
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "The how-to-apply page gives two dates for financial aid, March 5 and March 10, 2027. We list the earlier one.",
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-30"
+  }
 }

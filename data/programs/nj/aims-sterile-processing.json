@@ -59,7 +59,7 @@
     {
       "url": "https://aimseducation.edu/sterile-processing-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title",
         "location.format"
@@ -69,7 +69,7 @@
     {
       "url": "https://aimseducation.edu/sterile-processing-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "location.city",
         "location.county",
@@ -81,7 +81,7 @@
     {
       "url": "https://aimseducation.edu/tuition-refund-policy",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -91,7 +91,7 @@
     {
       "url": "https://aimseducation.edu/sterile-processing-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.diplomaOrGedRequired"
       ],
@@ -100,7 +100,7 @@
     {
       "url": "https://aimseducation.edu/sterile-processing-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.url"
       ],
@@ -109,7 +109,7 @@
     {
       "url": "https://aimseducation.edu/sterile-processing-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "cost.financialAid"
       ],
@@ -118,7 +118,7 @@
     {
       "url": "https://aimseducation.edu/sterile-processing-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.march-2027.rollingAdmission"
       ],
@@ -127,7 +127,7 @@
     {
       "url": "https://aimseducation.edu/sterile-processing-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -136,7 +136,7 @@
     {
       "url": "https://aimseducation.edu/sterile-processing-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "title"
       ],
@@ -145,7 +145,7 @@
     {
       "url": "https://aimseducation.edu/sterile-processing-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.march-2027.applicationDeadline",
         "offerings.march-2027.startDate",
@@ -157,13 +157,17 @@
     {
       "url": "https://aimseducation.edu/sterile-processing-technician",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-26",
+      "retrievedAt": "2026-12-27",
       "supports": [
         "offerings.march-2027.schedule"
       ],
       "excerpt": "Monday - Thursday 9:00am to 2:00pm"
     }
   ],
-  "lastVerified": "2026-12-26",
-  "verificationNotes": null
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-30"
+  }
 }
