@@ -1,0 +1,113 @@
+{
+  "slug": "nj-youth-corps-mercer",
+  "status": "published",
+  "sponsored": false,
+  "title": "NJ Youth Corps, Mercer County",
+  "providerSlug": "mercer-county-community-college",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Prepare for your high school equivalency diploma, do community service and earn a stipend in Mercer County.",
+  "description": "You take classes for the high school equivalency test and work on community service projects. You also learn about managing money and getting a job.",
+  "location": {
+    "format": "in_person",
+    "city": "Ewing",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": "08618"
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 25,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": false,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Haven't finished high school",
+      "Birth certificate, Social Security card and photo ID",
+      "Interview with staff"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Stipend of up to $1,400",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
+    "steps": [
+      "Call or email the program to set up an interview.",
+      "Bring your birth certificate, Social Security card and photo ID."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Mercer County Community College - Youth Corps"
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.otherRequirements",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "designed to assist individuals, 16-25 years old, who have interests in completing their high school education and gaining valuable community service experience"
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Earn up to $1400 stipend"
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps",
+        "howToApply.url"
+      ],
+      "excerpt": "Birth Certificate Social Security Card Photo ID Interview with Staff"
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "6 Esther Ave. Ewing, NJ 08618"
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Through a combination of classes for the HSE prep and community service experience"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null
+}

@@ -5,6 +5,11 @@
     "reason": "Check that the January 7, 2027 deadline hasn't changed."
   },
   {
+    "program": "newark-summer-youth-employment",
+    "checkBy": "2027-03-01",
+    "reason": "Look for the 2027 application. The 2026 one closed April 27, 2026."
+  },
+  {
     "program": "governors-school-sciences",
     "checkBy": "2027-01-05",
     "reason": "Find the exact 2027 application deadline. The program's page only says mid-January. The state's notice for the 2026 program gave January 8, 2026."

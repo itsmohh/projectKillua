@@ -1,0 +1,33 @@
+{
+  "slug": "newark-youth-one-stop",
+  "name": "Newark Youth One-Stop Career Center",
+  "type": "government",
+  "website": "https://www.newarkyouthonestop.org/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Newark",
+  "sources": [
+    {
+      "url": "https://www.newarkyouthonestop.org/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Newark Youth One-Stop Career Center"
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Newark, NJ 07114"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

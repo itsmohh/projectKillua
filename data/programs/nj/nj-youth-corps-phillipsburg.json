@@ -1,0 +1,100 @@
+{
+  "slug": "nj-youth-corps-phillipsburg",
+  "status": "published",
+  "sponsored": false,
+  "title": "NJ Youth Corps of Phillipsburg",
+  "providerSlug": "nj-youth-corps-phillipsburg",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Prepare for your high school equivalency diploma, do community service and earn a stipend in Phillipsburg.",
+  "description": "You spend half your time in classes and the rest on community projects. Staff also help with career plans and counseling.",
+  "location": {
+    "format": "in_person",
+    "city": "Phillipsburg",
+    "county": "Warren",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 25,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": false,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Haven't finished high school"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Stipend, amount not posted",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.njycphillipsburg.com/apply-now",
+    "steps": [
+      "Fill out the short application on the program's page."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.njycphillipsburg.com/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "NJ Youth Corps of Phillipsburg, 1 Meyner Road, Phillipsburg, NJ"
+    },
+    {
+      "url": "https://www.njycphillipsburg.com/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.otherRequirements",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "NJYC provides a unique educational experience for young adults aged 16-25 that have not completed high school."
+    },
+    {
+      "url": "https://www.njycphillipsburg.com/apply-now",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Short Form Application"
+    },
+    {
+      "url": "https://www.njycphillipsburg.com/overview",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Corpsmembers spend half their time in classes geared to helping them earn an HSE"
+    },
+    {
+      "url": "https://www.nj.gov/labor/career-services/special-services/youth/njyouthcorps.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Corpsmembers receive a stipend while enrolled in Youth Corps"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "The stipend comes from the state's page about NJ Youth Corps, which covers every site. The local pages we could read don't mention it."
+}

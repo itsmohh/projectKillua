@@ -1,0 +1,109 @@
+{
+  "slug": "isles-youth-institute",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Isles Youth Institute (YouthBuild)",
+  "providerSlug": "isles",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Finish high school and train for a job in Trenton in about a year.",
+  "description": "It's a small private high school for people who left regular high school or might. You earn a diploma and a job certificate, in areas like construction, nursing assistant or phlebotomy, and do a 15-week internship. Each student has a case manager.",
+  "location": {
+    "format": "in_person",
+    "city": "Trenton",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": "08618"
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": false,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Live in Mercer County",
+      "Left school, or at risk of leaving"
+    ]
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": "New Jersey high school diploma and a job certificate",
+  "howToApply": {
+    "url": "https://isles.org/services/education-and-job-training/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://isles.org/services/education-and-job-training/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "IYI is a re-engagement high school, and a YouthBuild affiliate"
+    },
+    {
+      "url": "https://isles.org/services/education-and-job-training/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Ages 16-24 Resident of Mercer County At risk of leaving or have already left traditional school system"
+    },
+    {
+      "url": "https://isles.org/services/education-and-job-training/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "credentialEarned"
+      ],
+      "excerpt": "Pre-Apprenticeship Certificate Training Certified Nursing Assistant Phlebotomy Medical Sterilization Technician Microsoft Office Specialist"
+    },
+    {
+      "url": "https://isles.org/services/education-and-job-training/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "IYI connects students with job and school placement services, shadowing opportunities, and a 15-week internship."
+    },
+    {
+      "url": "https://isles.org/services/education-and-job-training/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "credentialEarned",
+        "location.format"
+      ],
+      "excerpt": "IYI is a non-traditional private high school that prepares students to earn a New Jersey high school diploma"
+    },
+    {
+      "url": "https://isles.org/services/education-and-job-training/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "10 Wood Street Trenton, NJ 08618"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "Draft: the page doesn't say whether students pay or get paid, so the cost type is unknown."
+}

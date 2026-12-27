@@ -1,0 +1,145 @@
+{
+  "slug": "nj-youth-corps-sussex-warren",
+  "status": "published",
+  "sponsored": false,
+  "title": "NJ Youth Corps of Sussex and Warren Counties",
+  "providerSlug": "project-self-sufficiency",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Finish high school, get job experience and earn a weekly stipend in Sussex and northern Warren counties.",
+  "description": "You split your time between classes for a high school equivalency diploma and community service work. You can also earn three college credits. You get rides, child care help and counseling. You can also get help paying for college afterward.",
+  "location": {
+    "format": "in_person",
+    "city": "Newton",
+    "county": "Sussex",
+    "state": "NJ",
+    "zip": "07860"
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 25,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": false,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Left high school without a diploma",
+      "Live in Sussex or Warren County"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Weekly stipend, amount not posted",
+    "financialAid": null,
+    "costNotes": "Rides are free. You may get $5,000 toward college costs afterward."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+    "steps": [
+      "Sign up online or call the program."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "rolling",
+      "term": "Enrolling now",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "New Jersey Youth Corps of Sussex County offers"
+    },
+    {
+      "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Next step support, including $5,000 towards tuition, textbooks, computers, and fees for higher education."
+    },
+    {
+      "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "eligibility.minAge",
+        "eligibility.maxAge"
+      ],
+      "excerpt": "Youth Corps gives young adults, ages 16 - 25, in Sussex and northern Warren County, New Jersey, a chance"
+    },
+    {
+      "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements",
+        "eligibility.residencyRequired",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "youth corps members must be high school drop-outs, ages 16 - 25, who reside in the New Jersey counties of Sussex and Warren."
+    },
+    {
+      "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage",
+        "location.format"
+      ],
+      "excerpt": "get on-the-job training, perform community service, and earn a weekly stipend"
+    },
+    {
+      "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Free transportation to and from home, Project Self-Sufficiency and local work sites."
+    },
+    {
+      "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps",
+        "howToApply.url",
+        "offerings.rolling.status",
+        "offerings.rolling.term"
+      ],
+      "excerpt": "Enrolling Now! Register Today"
+    },
+    {
+      "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "127 Mill Street, Newton, NJ 07860"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null
+}

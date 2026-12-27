@@ -1,0 +1,99 @@
+{
+  "slug": "union-county-youth-one-stop",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Union County Youth Career Center",
+  "providerSlug": "united-way-greater-union-county",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Help with school, job training and finding work for young people in Union County.",
+  "description": "You make a plan with staff, who connect you with tutoring, job training, internships and work experience. Some of the work is paid. There are offices in Plainfield and Elizabeth.",
+  "location": {
+    "format": "in_person",
+    "city": "Plainfield",
+    "county": "Union",
+    "state": "NJ",
+    "zip": "07060"
+  },
+  "eligibility": {
+    "minAge": 14,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "In school: ages 14 to 21, usually with a low income",
+      "Out of school: ages 16 to 24",
+      "At least one barrier, such as a disability, homelessness or foster care"
+    ]
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.uwguc.org/comprehensive-career-one-stop-youth-programs",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.uwguc.org/comprehensive-career-one-stop-youth-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "serves as the Comprehensive Career One-Stop for Youth provider within the Union County workforce development system"
+    },
+    {
+      "url": "https://www.uwguc.org/comprehensive-career-one-stop-youth-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Ages 14–21 at enrollment, attending school, and low-income unless an allowable exception applies."
+    },
+    {
+      "url": "https://www.uwguc.org/comprehensive-career-one-stop-youth-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.maxAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Ages 16–24 at enrollment and not attending school, as defined under WIOA."
+    },
+    {
+      "url": "https://www.uwguc.org/comprehensive-career-one-stop-youth-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Participants must have at least one qualifying barrier"
+    },
+    {
+      "url": "https://www.uwguc.org/comprehensive-career-one-stop-youth-programs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip",
+        "location.format"
+      ],
+      "excerpt": "Plainfield – Comprehensive Youth One-Stop 200 West 2nd Street Plainfield, NJ 07060"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "Draft: the page says some work is paid and some isn't, and doesn't say the program is free, so the cost type is unknown."
+}

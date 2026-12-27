@@ -1,0 +1,25 @@
+{
+  "slug": "united-way-greater-union-county",
+  "name": "United Way of Greater Union County",
+  "type": "nonprofit",
+  "website": "https://www.uwguc.org/",
+  "state": "NJ",
+  "county": "Union",
+  "city": "Rahway",
+  "sources": [
+    {
+      "url": "https://www.uwguc.org/contact-us",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website",
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "United Way of Greater Union County Administrative Office and UWGUC Success Center 219 Central Avenue Rahway, NJ 07065"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

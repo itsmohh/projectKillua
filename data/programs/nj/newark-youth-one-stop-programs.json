@@ -1,0 +1,89 @@
+{
+  "slug": "newark-youth-one-stop-programs",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Newark Youth Career Programs",
+  "providerSlug": "newark-youth-one-stop",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Help with school, job training and finding work for young people in Newark.",
+  "description": "You meet with a counselor who finds the right program for you. Choices include job training with partner schools, a program for high school seniors, and one for people ages 16 to 24 who are out of school or out of work.",
+  "location": {
+    "format": "in_person",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07114"
+  },
+  "eligibility": {
+    "minAge": 14,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.newarkyouthonestop.org/youth",
+    "steps": [
+      "Pick a program on this page and fill out its form."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.newarkyouthonestop.org/youth",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "howToApply.url",
+        "howToApply.steps",
+        "location.format"
+      ],
+      "excerpt": "Interested youth work with NYOSCC counselors to determine eligibility, provide counseling and placement for the following programs."
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/youth",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "court-involved, out-of-school and unemployed youth, ages 16 to 24, get back on the path to self-sufficiency"
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/youth",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "eligibility.minAge",
+        "eligibility.maxAge"
+      ],
+      "excerpt": "We serve 5,000- 7,000 youth between the ages of 14-24 per year."
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Newark, NJ 07114"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "Draft: no page says what these programs cost or whether they pay."
+}

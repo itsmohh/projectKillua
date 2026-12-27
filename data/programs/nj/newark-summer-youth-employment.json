@@ -1,0 +1,180 @@
+{
+  "slug": "newark-summer-youth-employment",
+  "status": "closed",
+  "sponsored": false,
+  "title": "Newark Summer Youth Employment Program",
+  "providerSlug": "newark-youth-one-stop",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Paid summer jobs for Newark residents ages 14 to 24. The application for next summer isn't posted yet.",
+  "description": "You get a summer job plus paid workshops on job skills and managing money. The program runs every summer. The 2026 application closed on April 27, 2026. More people apply than there are jobs, and a lottery picks who gets in. If you did it before, you have to apply again.",
+  "location": {
+    "format": "in_person",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07114"
+  },
+  "eligibility": {
+    "minAge": 14,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "A parent or guardian's permission if you're under 18",
+      "Proof of identity, address, income, school status and that you can work"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Paid every two weeks, amount not posted",
+    "financialAid": null,
+    "costNotes": "Free to apply and take part."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.newarkyouthonestop.org/syep",
+    "steps": [
+      "Check this page in the spring for the next application. The 2026 one closed on April 27.",
+      "Apply online with your own email address.",
+      "If you're picked in the lottery, send in your documents and do a short interview."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "summer-2026",
+      "term": "Summer 2026",
+      "applicationOpens": null,
+      "applicationDeadline": "2026-04-27",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "What is the Newark Summer Youth Employment Program (SYEP)?"
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.residencyRequired"
+      ],
+      "excerpt": "Newark residents between the ages of 14 - 24 years old are eligible to participate in SYEP."
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "If you are under age 18 you must have permission from a parent/guardian to participate."
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "You will be required to show proof of identity, residence, income, work eligibility and education status"
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type"
+      ],
+      "excerpt": "SYEP is a paid summer work experience that will help you explore careers"
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "to be paid directly every 2 weeks"
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "It is completely free to apply and participate in the Newark Summer Youth Employment Program."
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "2024 SYEP placements will be in-person."
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Only online applications will be accepted, and you must have a working email address."
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "No, applicants are chosen by lottery or through a specialized SYEP program provider."
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Newark, NJ 07114"
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/syep",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.summer-2026.term",
+        "offerings.summer-2026.applicationDeadline",
+        "howToApply.steps",
+        "howToApply.url"
+      ],
+      "excerpt": "APPLICATION DEADLINE: APRIL 27, 2026 @ 11:59 PM"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": "We say it runs every summer because the home page says \"Each year we have more applicants than job openings\" and the FAQ tells people who took part last year to apply again. The site still says the 2026 application is \"now open\", but its deadline has passed. The in-person line is about 2024."
+}
