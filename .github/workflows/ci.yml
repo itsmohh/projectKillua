@@ -2,6 +2,8 @@ name: CI
 
 on:
   pull_request:
+    # "labeled" so the routine check runs as soon as someone adds the label.
+    types: [opened, synchronize, reopened, labeled]
   push:
     branches: [main]
 
@@ -23,3 +25,20 @@ jobs:
       - run: npm run test
       - run: npm run lint
       - run: npm run build
+
+  # A pull request can't be marked safe to merge by itself if it changes costs,
+  # deadlines, eligibility or anything else a person should look at.
+  routine:
+    if: contains(github.event.pull_request.labels.*.name, 'auto-merge-ok')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run changes -- --base "origin/$GITHUB_BASE_REF" --routine-only

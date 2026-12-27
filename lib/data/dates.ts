@@ -26,6 +26,10 @@ export function confirmationExpires(confirmedOn: string): string {
     .slice(0, 10);
 }
 
+export function addDays(date: string, days: number): string {
+  return new Date(Date.parse(date) + days * 86_400_000).toISOString().slice(0, 10);
+}
+
 /** Whole days between two YYYY-MM-DD dates. */
 export function daysBetween(from: string, to: string) {
   return (Date.parse(to) - Date.parse(from)) / 86_400_000;

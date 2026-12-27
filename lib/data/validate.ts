@@ -37,6 +37,8 @@ export function validateData(
   dataDir: string,
   today: string,
   referenceDir = REFERENCE_DIR,
+  /** Programs already re-checked, so force-check.json isn't waiting on them. */
+  rechecked: ReadonlySet<string> = new Set(),
 ): ValidationResult {
   const errors = checkReference(referenceDir);
   // Skip trade checks if the list itself is broken, which is reported already.
@@ -101,7 +103,7 @@ export function validateData(
     }
   }
 
-  checkForced(dataDir, today, new Set(programFiles.map((f) => f.slug)), errors, overdue);
+  checkForced(dataDir, today, new Set(programFiles.map((f) => f.slug)), rechecked, errors, overdue);
 
   return {
     programs: programFiles.length,
@@ -239,6 +241,7 @@ function checkForced(
   dataDir: string,
   today: string,
   programSlugs: Set<string>,
+  rechecked: ReadonlySet<string>,
   errors: string[],
   overdue: string[],
 ) {
@@ -263,7 +266,7 @@ function checkForced(
   for (const { program, checkBy, reason } of result.data) {
     if (!programSlugs.has(program)) {
       errors.push(`${name}: program "${program}" doesn't exist`);
-    } else if (checkBy === null || checkBy <= today) {
+    } else if (!rechecked.has(program) && (checkBy === null || checkBy <= today)) {
       overdue.push(
         `${name}: re-check ${program}${checkBy ? ` (due ${checkBy})` : ""}: ${reason}`,
       );

@@ -98,7 +98,7 @@ export async function verifyRecord(
   };
 }
 
-async function checkSource(
+export async function checkSource(
   source: Source,
   getPage: GetPage,
   candidates: Candidate[],

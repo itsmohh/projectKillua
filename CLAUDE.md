@@ -55,7 +55,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 7. **Removals:** never delete a program or provider file. Set `status: "archived"` with a reason.
 8. **Sponsored or paid placements** must have `sponsored: true` and are always labeled on the site. Sponsorship never changes the facts shown.
 9. **Yearly cycles:** add a new `offering` for a new term instead of overwriting the old dates.
-10. **PR risk labels:** a change to cost, deadlines, eligibility, status, or a new or archived program always goes in a `needs-review` PR. Only date refreshes, same-domain link fixes, wording changes and reference-data refreshes may go in an `auto-merge-ok` PR.
+10. **PR risk labels:** a change to cost, deadlines, eligibility, status, or a new or archived program always goes in a `needs-review` PR. Only date refreshes, same-domain link fixes, wording changes and reference-data refreshes may go in an `auto-merge-ok` PR. **The owner merges both kinds.** Never turn on auto-merge: `/how-we-verify` promises that a person reviews before anything goes live. The label only means it's quick to review.
 
 ## Safety and privacy rules
 
