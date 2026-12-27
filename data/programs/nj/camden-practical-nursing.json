@@ -1,0 +1,182 @@
+{
+  "slug": "camden-practical-nursing",
+  "status": "published",
+  "sponsored": false,
+  "title": "Practical Nursing Certificate",
+  "providerSlug": "camden-county-college",
+  "category": "trade_school",
+  "trades": [
+    "practical-nursing"
+  ],
+  "summary": "A certificate in Blackwood that prepares you for the practical nursing (LPN) exam in 3 semesters.",
+  "description": "You take science and general education courses, learn nursing skills in a lab, and train with patients in health care settings. Day and evening options are available. Graduates can take the national licensing exam (NCLEX-PN).",
+  "location": {
+    "format": "in_person",
+    "city": "Blackwood",
+    "county": "Camden",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Score at least 55% on the TEAS test, with 50% or more in reading and in math",
+      "Pass a background check and drug screening if you are accepted"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "The college charges tuition and fees. Check the college's website or contact the college for the current amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.camdencc.edu/nursing-programs/",
+    "steps": [
+      "Attend an information session.",
+      "Apply to Camden County College.",
+      "Take the TEAS test.",
+      "Send in the practical nursing application and all documents by the deadline."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "fall-2027",
+      "term": "Fall 2027",
+      "applicationOpens": null,
+      "applicationDeadline": "2027-02-01",
+      "rollingAdmission": null,
+      "startDate": "2027-09-01",
+      "endDate": null,
+      "duration": null,
+      "schedule": "Daytime or evening",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.camdencc.edu/program/practical-nursing/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "This LPN program leads to a certificate in practical nursing"
+    },
+    {
+      "url": "https://www.camdencc.edu/program/practical-nursing/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "You can finish in 3 semesters"
+    },
+    {
+      "url": "https://www.camdencc.edu/program/practical-nursing/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.format",
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "program lectures and labs are held on the Blackwood Campus, NJ"
+    },
+    {
+      "url": "https://www.camdencc.edu/program/practical-nursing/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Be at least 18 years of age and a high school graduate or have a GED"
+    },
+    {
+      "url": "https://www.camdencc.edu/program/practical-nursing/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "A minimum overall TEAS score of 55% with a minimum score of 50% in both Reading and Math is required"
+    },
+    {
+      "url": "https://www.camdencc.edu/program/practical-nursing/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Must provide a clear urine drug screen and clear criminal background"
+    },
+    {
+      "url": "https://www.camdencc.edu/program/practical-nursing/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Attend an Info Session"
+    },
+    {
+      "url": "https://www.camdencc.edu/program/practical-nursing/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "TEAS Registration"
+    },
+    {
+      "url": "https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "Tuition is due at the time of registration"
+    },
+    {
+      "url": "https://www.camdencc.edu/nursing-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps",
+        "offerings.fall-2027.applicationDeadline"
+      ],
+      "excerpt": "The application portfolio and all documents must be received by FEBRUARY 1, 2027 at 4:30pm"
+    },
+    {
+      "url": "https://www.camdencc.edu/nursing-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.fall-2027.term",
+        "offerings.fall-2027.startDate"
+      ],
+      "excerpt": "Fall semester begins: SEPTEMBER 1, 2027"
+    },
+    {
+      "url": "https://www.camdencc.edu/nursing-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.fall-2027.schedule"
+      ],
+      "excerpt": "Evening & Daytime PN program options available"
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null
+}
