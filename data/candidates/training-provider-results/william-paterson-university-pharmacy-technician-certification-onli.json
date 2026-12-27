@@ -1,0 +1,34 @@
+{
+  "id": "william-paterson-university-pharmacy-technician-certification-onli",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Pharmacy Technician Certification Onli",
+  "trades": {
+    "pharmacy-technician": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0805"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "William Paterson University",
+    "city": "Wayne",
+    "state": "NJ",
+    "zip": "07470",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "William Paterson University | Pharmacy Technician Certification Onli",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "rowan-college-at-burlington-county-electrocardiography-ecg-technician",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Electrocardiography ECG Technician",
+  "trades": {
+    "ekg-technician": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0902"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "29-2031"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Rowan College at Burlington County",
+    "city": "Mount Laurel",
+    "state": "NJ",
+    "zip": "08054",
+    "website": null,
+    "ipedsUnitId": "183877"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Rowan College at Burlington County | Electrocardiography ECG Technician",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -2,7 +2,7 @@
   "state": "NJ",
   "year": 2025,
   "sourceUrl": "https://download.bls.gov/pub/time.series/oe/oe.data.0.Current",
-  "retrievedAt": "2026-12-26",
+  "retrievedAt": "2026-12-27",
   "occupations": [
     {
       "soc": "47-2111",
@@ -370,6 +370,182 @@
         "OEUS340000000000015121211",
         "OEUS340000000000015121213",
         "OEUS340000000000015121215"
+      ]
+    },
+    {
+      "soc": "29-2052",
+      "title": "Pharmacy Technicians",
+      "employment": 14020,
+      "hourlyMedian": 19.04,
+      "annual10th": 36170,
+      "annualMedian": 39610,
+      "annual90th": 59700,
+      "seriesIds": [
+        "OEUS340000000000029205201",
+        "OEUS340000000000029205208",
+        "OEUS340000000000029205211",
+        "OEUS340000000000029205213",
+        "OEUS340000000000029205215"
+      ]
+    },
+    {
+      "soc": "31-9091",
+      "title": "Dental Assistants",
+      "employment": 9990,
+      "hourlyMedian": 23.74,
+      "annual10th": 38660,
+      "annualMedian": 49390,
+      "annual90th": 64200,
+      "seriesIds": [
+        "OEUS340000000000031909101",
+        "OEUS340000000000031909108",
+        "OEUS340000000000031909111",
+        "OEUS340000000000031909113",
+        "OEUS340000000000031909115"
+      ]
+    },
+    {
+      "soc": "29-2072",
+      "title": "Medical Records Specialists",
+      "employment": 4450,
+      "hourlyMedian": 24.16,
+      "annual10th": 33280,
+      "annualMedian": 50240,
+      "annual90th": 83650,
+      "seriesIds": [
+        "OEUS340000000000029207201",
+        "OEUS340000000000029207208",
+        "OEUS340000000000029207211",
+        "OEUS340000000000029207213",
+        "OEUS340000000000029207215"
+      ]
+    },
+    {
+      "soc": "43-6013",
+      "title": "Medical Secretaries and Administrative Assistants",
+      "employment": 20980,
+      "hourlyMedian": 23.39,
+      "annual10th": 38310,
+      "annualMedian": 48660,
+      "annual90th": 62400,
+      "seriesIds": [
+        "OEUS340000000000043601301",
+        "OEUS340000000000043601308",
+        "OEUS340000000000043601311",
+        "OEUS340000000000043601313",
+        "OEUS340000000000043601315"
+      ]
+    },
+    {
+      "soc": "29-2055",
+      "title": "Surgical Technologists",
+      "employment": 2780,
+      "hourlyMedian": 37.12,
+      "annual10th": 48270,
+      "annualMedian": 77200,
+      "annual90th": 100490,
+      "seriesIds": [
+        "OEUS340000000000029205501",
+        "OEUS340000000000029205508",
+        "OEUS340000000000029205511",
+        "OEUS340000000000029205513",
+        "OEUS340000000000029205515"
+      ]
+    },
+    {
+      "soc": "31-9093",
+      "title": "Medical Equipment Preparers",
+      "employment": 2440,
+      "hourlyMedian": 24.18,
+      "annual10th": 38050,
+      "annualMedian": 50280,
+      "annual90th": 69570,
+      "seriesIds": [
+        "OEUS340000000000031909301",
+        "OEUS340000000000031909308",
+        "OEUS340000000000031909311",
+        "OEUS340000000000031909313",
+        "OEUS340000000000031909315"
+      ]
+    },
+    {
+      "soc": "29-2031",
+      "title": "Cardiovascular Technologists and Technicians",
+      "employment": 2440,
+      "hourlyMedian": 39.76,
+      "annual10th": 47950,
+      "annualMedian": 82710,
+      "annual90th": 115550,
+      "seriesIds": [
+        "OEUS340000000000029203101",
+        "OEUS340000000000029203108",
+        "OEUS340000000000029203111",
+        "OEUS340000000000029203113",
+        "OEUS340000000000029203115"
+      ]
+    },
+    {
+      "soc": "31-9096",
+      "title": "Veterinary Assistants and Laboratory Animal Caretakers",
+      "employment": 3270,
+      "hourlyMedian": 22.19,
+      "annual10th": 36720,
+      "annualMedian": 46160,
+      "annual90th": 57670,
+      "seriesIds": [
+        "OEUS340000000000031909601",
+        "OEUS340000000000031909608",
+        "OEUS340000000000031909611",
+        "OEUS340000000000031909613",
+        "OEUS340000000000031909615"
+      ]
+    },
+    {
+      "soc": "31-1120",
+      "title": "Home Health and Personal Care Aides",
+      "employment": 117080,
+      "hourlyMedian": 17.83,
+      "annual10th": 32220,
+      "annualMedian": 37090,
+      "annual90th": 48180,
+      "seriesIds": [
+        "OEUS340000000000031112001",
+        "OEUS340000000000031112008",
+        "OEUS340000000000031112011",
+        "OEUS340000000000031112013",
+        "OEUS340000000000031112015"
+      ]
+    },
+    {
+      "soc": "29-2061",
+      "title": "Licensed Practical and Licensed Vocational Nurses",
+      "employment": 17410,
+      "hourlyMedian": 36.13,
+      "annual10th": 63210,
+      "annualMedian": 75160,
+      "annual90th": 85400,
+      "seriesIds": [
+        "OEUS340000000000029206101",
+        "OEUS340000000000029206108",
+        "OEUS340000000000029206111",
+        "OEUS340000000000029206113",
+        "OEUS340000000000029206115"
+      ]
+    },
+    {
+      "soc": "31-9011",
+      "title": "Massage Therapists",
+      "employment": 2890,
+      "hourlyMedian": 24.11,
+      "annual10th": 33280,
+      "annualMedian": 50150,
+      "annual90th": 81930,
+      "seriesIds": [
+        "OEUS340000000000031901101",
+        "OEUS340000000000031901108",
+        "OEUS340000000000031901111",
+        "OEUS340000000000031901113",
+        "OEUS340000000000031901115"
       ]
     }
   ]

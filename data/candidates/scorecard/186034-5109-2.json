@@ -1,0 +1,34 @@
+{
+  "id": "186034-5109-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Allied Health Diagnostic, Intervention, and Treatment Professions",
+  "trades": {
+    "surgical-technology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.09"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 15,
+  "provider": {
+    "name": "Passaic County Community College",
+    "city": "Paterson",
+    "state": "NJ",
+    "zip": "07505-1179",
+    "website": "https://web.pccc.edu/",
+    "ipedsUnitId": "186034"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "186034-5109-2",
+    "retrievedAt": "2026-12-27"
+  }
+}

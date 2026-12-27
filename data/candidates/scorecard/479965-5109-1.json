@@ -1,0 +1,37 @@
+{
+  "id": "479965-5109-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Allied Health Diagnostic, Intervention, and Treatment Professions",
+  "trades": {
+    "surgical-technology": [
+      "cip"
+    ],
+    "ekg-technician": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.09"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 83,
+  "provider": {
+    "name": "MCI Institute of NJ",
+    "city": "Ocean",
+    "state": "NJ",
+    "zip": "07712",
+    "website": "https://www.mcinj.edu/",
+    "ipedsUnitId": "479965"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "479965-5109-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

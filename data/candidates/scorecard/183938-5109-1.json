@@ -6,6 +6,9 @@
   "trades": {
     "emt": [
       "cip"
+    ],
+    "surgical-technology": [
+      "cip"
     ]
   },
   "codes": {
@@ -29,6 +32,6 @@
     "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
     "sourceType": "api",
     "recordId": "183938-5109-1",
-    "retrievedAt": "2026-12-26"
+    "retrievedAt": "2026-12-27"
   }
 }

@@ -1,0 +1,34 @@
+{
+  "id": "eastwick-college-ramsey-associate-degree-in-applied-science-in-s",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Associate Degree in Applied Science in S",
+  "trades": {
+    "surgical-technology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0909"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Eastwick College Ramsey",
+    "city": "Ramsey",
+    "state": "NJ",
+    "zip": "07446",
+    "website": null,
+    "ipedsUnitId": "184959"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Eastwick College Ramsey | Associate Degree in Applied Science in S",
+    "retrievedAt": "2026-12-27"
+  }
+}

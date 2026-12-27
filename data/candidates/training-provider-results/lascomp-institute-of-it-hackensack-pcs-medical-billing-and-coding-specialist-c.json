@@ -1,0 +1,36 @@
+{
+  "id": "lascomp-institute-of-it-hackensack-pcs-medical-billing-and-coding-specialist-c",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Medical Billing and Coding Specialist C",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0713"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "43-3021"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "LasComp Institute of IT Hackensack PCS",
+    "city": "Hackensack",
+    "state": "NJ",
+    "zip": "07601",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "LasComp Institute of IT Hackensack PCS | Medical Billing and Coding Specialist C",
+    "retrievedAt": "2026-12-27"
+  }
+}

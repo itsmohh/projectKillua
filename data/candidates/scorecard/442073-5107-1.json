@@ -1,0 +1,34 @@
+{
+  "id": "442073-5107-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Health and Medical Administrative Services",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.07"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Lincoln Technical Institute-Paramus",
+    "city": "Paramus",
+    "state": "NJ",
+    "zip": "07652-5002",
+    "website": "https://www.lincolntech.edu/campus/paramus-nj",
+    "ipedsUnitId": "442073"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "442073-5107-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

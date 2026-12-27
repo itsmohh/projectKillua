@@ -1,0 +1,34 @@
+{
+  "id": "rutgers-center-for-continuing-professional-development-cbcs-medical-billing-and-coding-wexam-o",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "CBCS Medical Billing and Coding wexam o",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0713"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Rutgers Center for Continuing Professional Development",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "zip": "08901",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Rutgers Center for Continuing Professional Development | CBCS Medical Billing and Coding wexam o",
+    "retrievedAt": "2026-12-27"
+  }
+}

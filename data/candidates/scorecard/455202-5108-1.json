@@ -6,6 +6,9 @@
   "trades": {
     "medical-assistant": [
       "cip"
+    ],
+    "pharmacy-technician": [
+      "cip"
     ]
   },
   "codes": {
@@ -29,6 +32,6 @@
     "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
     "sourceType": "api",
     "recordId": "455202-5108-1",
-    "retrievedAt": "2026-12-26"
+    "retrievedAt": "2026-12-27"
   }
 }

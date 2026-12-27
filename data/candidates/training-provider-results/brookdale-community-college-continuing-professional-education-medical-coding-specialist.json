@@ -1,0 +1,34 @@
+{
+  "id": "brookdale-community-college-continuing-professional-education-medical-coding-specialist",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Medical Coding Specialist",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0713"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Brookdale Community College Continuing Professional Education",
+    "city": "Lincroft",
+    "state": "NJ",
+    "zip": "07738",
+    "website": null,
+    "ipedsUnitId": "183859"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Brookdale Community College Continuing Professional Education | Medical Coding Specialist",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "184959-5109-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Allied Health Diagnostic, Intervention, and Treatment Professions",
+  "trades": {
+    "surgical-technology": [
+      "cip"
+    ],
+    "ekg-technician": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.09"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 153,
+  "provider": {
+    "name": "Eastwick College-Ramsey",
+    "city": "Ramsey",
+    "state": "NJ",
+    "zip": "07446-2551",
+    "website": "https://www.eastwickcollege.edu/",
+    "ipedsUnitId": "184959"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184959-5109-2",
+    "retrievedAt": "2026-12-27"
+  }
+}

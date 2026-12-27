@@ -1,0 +1,34 @@
+{
+  "id": "bergen-community-college-continuing-education-program-central-sterile-supply-technician",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Central Sterile Supply Technician",
+  "trades": {
+    "sterile-processing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.1012"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Bergen Community College Continuing Education Program",
+    "city": "Paramus",
+    "state": "NJ",
+    "zip": "07652",
+    "website": null,
+    "ipedsUnitId": "183743"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Bergen Community College Continuing Education Program | Central Sterile Supply Technician",
+    "retrievedAt": "2026-12-27"
+  }
+}

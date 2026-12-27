@@ -1,0 +1,34 @@
+{
+  "id": "184995-5107-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Health and Medical Administrative Services",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.07"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Hudson County Community College",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07306",
+    "website": "https://www.hccc.edu/",
+    "ipedsUnitId": "184995"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184995-5107-2",
+    "retrievedAt": "2026-12-27"
+  }
+}

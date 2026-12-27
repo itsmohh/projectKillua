@@ -1,0 +1,36 @@
+{
+  "id": "avtech-institute-of-technology-fairfield-pcs-certified-electronic-health-records-spec",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Electronic Health Records Spec",
+  "trades": {
+    "medical-billing": [
+      "soc"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0705"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "29-2072"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Avtech Institute of Technology Fairfield PCS",
+    "city": "Fairfield",
+    "state": "NJ",
+    "zip": "07004",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Avtech Institute of Technology Fairfield PCS | Certified Electronic Health Records Spec",
+    "retrievedAt": "2026-12-27"
+  }
+}

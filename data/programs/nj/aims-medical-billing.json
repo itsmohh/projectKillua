@@ -1,0 +1,157 @@
+{
+  "slug": "aims-medical-billing",
+  "status": "published",
+  "sponsored": false,
+  "title": "Medical Billing and Coding",
+  "providerSlug": "aims-education",
+  "category": "trade_school",
+  "trades": [
+    "medical-billing"
+  ],
+  "summary": "A 3-month program with online classes and an 80-hour work placement.",
+  "description": "You learn to file insurance claims, fix billing problems and assign the codes used for treatments. Classes are live online. You finish with a placement at a health care office.",
+  "location": {
+    "format": "hybrid",
+    "city": "Piscataway",
+    "county": "Middlesex",
+    "state": "NJ",
+    "zip": "08854"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Scholarships, training grants and payment plans may be available. Federal student aid is not."
+    ],
+    "costNotes": "The school charges tuition and a $200 administrative fee. Check the school's website or contact the school for the current amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://aimseducation.edu/medical-billing-and-coding",
+    "steps": null
+  },
+  "offerings": [
+    {
+      "id": "february-2027",
+      "term": "February 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-02-01",
+      "endDate": null,
+      "duration": "3 months",
+      "schedule": "Monday to Thursday, 9:00 AM to 2:00 PM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://aimseducation.edu/medical-billing-and-coding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "All academic courses and labs are taught fully online. The clinical internship will take place at a clinical site."
+    },
+    {
+      "url": "https://aimseducation.edu/medical-billing-and-coding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "4500 New Brunswick Ave. Piscataway, NJ 08854"
+    },
+    {
+      "url": "https://aimseducation.edu/tuition-refund-policy",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "The $200 administrative fee paid prior to enrollment is nonrefundable."
+    },
+    {
+      "url": "https://aimseducation.edu/medical-billing-and-coding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Minimum Admission Requirements High school diploma or equivalent"
+    },
+    {
+      "url": "https://aimseducation.edu/medical-billing-and-coding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Register for an Info Session"
+    },
+    {
+      "url": "https://aimseducation.edu/medical-billing-and-coding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Federal student aid is not available for this program."
+    },
+    {
+      "url": "https://aimseducation.edu/medical-billing-and-coding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Other financial assistance may be available for this program (scholarships, training grants, payment plans, etc.)."
+    },
+    {
+      "url": "https://aimseducation.edu/medical-billing-and-coding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The Medical Billing and Coding program requires students to complete 80 clinical hours."
+    },
+    {
+      "url": "https://aimseducation.edu/medical-billing-and-coding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.february-2027.term",
+        "offerings.february-2027.startDate",
+        "offerings.february-2027.duration"
+      ],
+      "excerpt": "Start Date February 1, 2027 More Start Dates Length 3 Months"
+    },
+    {
+      "url": "https://aimseducation.edu/medical-billing-and-coding",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.february-2027.schedule"
+      ],
+      "excerpt": "Monday - Thursday 9:00am to 2:00pm"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

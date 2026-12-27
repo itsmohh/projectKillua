@@ -1,0 +1,34 @@
+{
+  "id": "488013-5135-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Somatic Bodywork and Related Therapeutic Services",
+  "trades": {
+    "massage-therapy": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.35"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 5,
+  "provider": {
+    "name": "Garden State Science and Technology Institute",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07306-2714",
+    "website": "https://www.gssti.edu/",
+    "ipedsUnitId": "488013"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "488013-5135-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

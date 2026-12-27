@@ -1,0 +1,34 @@
+{
+  "id": "fortis-institute-wayne-pcs-dental-assisting-i",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Dental Assisting I",
+  "trades": {
+    "dental-assistant": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0601"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Fortis Institute Wayne PCS",
+    "city": "Wayne",
+    "state": "NJ",
+    "zip": "07470",
+    "website": null,
+    "ipedsUnitId": "183725"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Fortis Institute Wayne PCS | Dental Assisting I",
+    "retrievedAt": "2026-12-27"
+  }
+}

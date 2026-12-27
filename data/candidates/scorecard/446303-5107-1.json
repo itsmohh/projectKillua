@@ -1,0 +1,34 @@
+{
+  "id": "446303-5107-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Health and Medical Administrative Services",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.07"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 1,
+  "provider": {
+    "name": "Healthcare Training Institute",
+    "city": "Union",
+    "state": "NJ",
+    "zip": "07083",
+    "website": "https://www.htinj.edu/",
+    "ipedsUnitId": "446303"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "446303-5107-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

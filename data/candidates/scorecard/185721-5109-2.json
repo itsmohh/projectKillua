@@ -1,0 +1,34 @@
+{
+  "id": "185721-5109-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Allied Health Diagnostic, Intervention, and Treatment Professions",
+  "trades": {
+    "ekg-technician": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.09"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 87,
+  "provider": {
+    "name": "Eastwick College-Nutley",
+    "city": "Nutley",
+    "state": "NJ",
+    "zip": "07110",
+    "website": "https://www.eastwickcollege.edu/",
+    "ipedsUnitId": "185721"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185721-5109-2",
+    "retrievedAt": "2026-12-27"
+  }
+}

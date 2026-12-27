@@ -1,0 +1,34 @@
+{
+  "id": "186469-5139-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Practical Nursing, Vocational Nursing and Nursing Assistants",
+  "trades": {
+    "practical-nursing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.39"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 44,
+  "provider": {
+    "name": "Salem Community College",
+    "city": "Carneys Point",
+    "state": "NJ",
+    "zip": "08069-2799",
+    "website": "https://www.salemcc.edu/",
+    "ipedsUnitId": "186469"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "186469-5139-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

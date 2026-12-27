@@ -6,6 +6,9 @@
   "trades": {
     "phlebotomy": [
       "cip"
+    ],
+    "ekg-technician": [
+      "soc"
     ]
   },
   "codes": {
@@ -31,6 +34,6 @@
     "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "sourceType": "dataset",
     "recordId": "Branford Institute Elizabeth PCS | Phlebotomy Technician",
-    "retrievedAt": "2026-12-26"
+    "retrievedAt": "2026-12-27"
   }
 }

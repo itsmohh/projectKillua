@@ -1,0 +1,199 @@
+{
+  "slug": "brookdale-home-health-aide",
+  "status": "published",
+  "sponsored": false,
+  "title": "Certified Homemaker/Home Health Aide",
+  "providerSlug": "brookdale-community-college",
+  "category": "trade_school",
+  "trades": [
+    "home-health-aide"
+  ],
+  "summary": "A two-week home health aide course in Freehold for ages 18 and up.",
+  "description": "You learn to help people recovering from illness with personal care, nutrition and rehabilitation, at home or in assisted living. The second week includes 12 hours in a local nursing home. The state Board of Nursing approves the course.",
+  "location": {
+    "format": "in_person",
+    "city": "Freehold",
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Physical exam and shots",
+      "Pass a background check and drug screening"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 1199,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Textbooks cost about $56 more. You also need a uniform."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+    "steps": null
+  },
+  "offerings": [
+    {
+      "id": "spring-2027",
+      "term": "Spring 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-03-29",
+      "endDate": "2027-04-09",
+      "duration": null,
+      "schedule": "Monday to Friday, 8:00 AM to 4:30 PM",
+      "status": "unknown"
+    },
+    {
+      "id": "june-2027",
+      "term": "June 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-06-07",
+      "endDate": "2027-06-18",
+      "duration": null,
+      "schedule": "Monday to Friday, 8:00 AM to 4:30 PM",
+      "status": "unknown"
+    },
+    {
+      "id": "august-2027",
+      "term": "August 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-08-02",
+      "endDate": "2027-08-13",
+      "duration": null,
+      "schedule": "Monday to Friday, 8:00 AM to 4:30 PM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.format"
+      ],
+      "excerpt": "All classes are In-Person at the Freehold Regional Location."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "18 years of age or older Copy of high school diploma or GED"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "This NJ State Board of Nursing approved program prepares you to work for a home care agency or assisted living facility."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Fee and code: $1,199, XMEDG 014 Textbooks not included (Approx. $56)."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Uniform is required."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Class includes 12 hours of clinical in a local nursing home"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Physical exam, documentation of immunizations, 2-step PPD, hepatitis B series, Flu vaccine Clear criminal background check and drug screening (additional fee)"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.spring-2027.term",
+        "offerings.spring-2027.startDate",
+        "offerings.spring-2027.endDate",
+        "offerings.spring-2027.schedule"
+      ],
+      "excerpt": "Monday – Friday March 29 – April 9, 2027 8:00 a.m. – 4:30 p.m."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.june-2027.term",
+        "offerings.june-2027.startDate",
+        "offerings.june-2027.endDate",
+        "offerings.june-2027.schedule"
+      ],
+      "excerpt": "Monday – Friday June 7 – June 18, 2027 8:00 a.m. – 4:30 p.m."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.august-2027.term",
+        "offerings.august-2027.startDate",
+        "offerings.august-2027.endDate",
+        "offerings.august-2027.schedule"
+      ],
+      "excerpt": "Monday – Friday August 2 – August 13, 2027 8:00 a.m. – 4:30 p.m."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Certified Homemaker/Home Health Aide (CHHA)"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

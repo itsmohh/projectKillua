@@ -6,6 +6,9 @@
   "trades": {
     "cna": [
       "cip"
+    ],
+    "practical-nursing": [
+      "cip"
     ]
   },
   "codes": {
@@ -29,6 +32,6 @@
     "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
     "sourceType": "api",
     "recordId": "374574-5139-1",
-    "retrievedAt": "2026-12-26"
+    "retrievedAt": "2026-12-27"
   }
 }

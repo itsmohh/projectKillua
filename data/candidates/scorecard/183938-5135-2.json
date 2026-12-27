@@ -1,0 +1,34 @@
+{
+  "id": "183938-5135-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Somatic Bodywork and Related Therapeutic Services",
+  "trades": {
+    "massage-therapy": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.35"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 2,
+  "provider": {
+    "name": "Camden County College",
+    "city": "Blackwood",
+    "state": "NJ",
+    "zip": "08012",
+    "website": "https://www.camdencc.edu/",
+    "ipedsUnitId": "183938"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183938-5135-2",
+    "retrievedAt": "2026-12-27"
+  }
+}

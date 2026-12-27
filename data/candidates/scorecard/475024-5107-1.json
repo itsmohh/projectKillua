@@ -1,0 +1,34 @@
+{
+  "id": "475024-5107-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Health and Medical Administrative Services",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.07"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 9,
+  "provider": {
+    "name": "Fortis Institute-Lawrenceville",
+    "city": "Lawrenceville",
+    "state": "NJ",
+    "zip": "08648",
+    "website": "https://fortis.edu/",
+    "ipedsUnitId": "475024"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "475024-5107-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

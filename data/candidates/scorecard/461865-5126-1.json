@@ -1,0 +1,34 @@
+{
+  "id": "461865-5126-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Health Aides/Attendants/Orderlies",
+  "trades": {
+    "home-health-aide": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.26"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 17,
+  "provider": {
+    "name": "Best Care College",
+    "city": "East Orange",
+    "state": "NJ",
+    "zip": "07018-1703",
+    "website": "https://bestcarecollege.edu/",
+    "ipedsUnitId": "461865"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "461865-5126-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "184092-5106-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Dental Support Services and Allied Professions",
+  "trades": {
+    "dental-assistant": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.06"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 42,
+  "provider": {
+    "name": "American Institute-Clifton",
+    "city": "CLIFTON",
+    "state": "NJ",
+    "zip": "07011",
+    "website": "https://www.americaninstitute.edu/",
+    "ipedsUnitId": "184092"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184092-5106-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

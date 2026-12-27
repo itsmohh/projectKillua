@@ -1,0 +1,34 @@
+{
+  "id": "185721-5107-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Health and Medical Administrative Services",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.07"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 13,
+  "provider": {
+    "name": "Eastwick College-Nutley",
+    "city": "Nutley",
+    "state": "NJ",
+    "zip": "07110",
+    "website": "https://www.eastwickcollege.edu/",
+    "ipedsUnitId": "185721"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185721-5107-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

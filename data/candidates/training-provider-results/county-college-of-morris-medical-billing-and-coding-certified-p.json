@@ -1,0 +1,34 @@
+{
+  "id": "county-college-of-morris-medical-billing-and-coding-certified-p",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Medical Billing and Coding Certified P",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0713"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "County College of Morris",
+    "city": "Randolph",
+    "state": "NJ",
+    "zip": "07869",
+    "website": null,
+    "ipedsUnitId": "184180"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "County College of Morris | Medical Billing and Coding Certified P",
+    "retrievedAt": "2026-12-27"
+  }
+}

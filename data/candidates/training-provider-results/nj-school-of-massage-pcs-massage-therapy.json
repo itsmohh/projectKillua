@@ -1,0 +1,37 @@
+{
+  "id": "nj-school-of-massage-pcs-massage-therapy",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Massage Therapy",
+  "trades": {
+    "massage-therapy": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3501"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9011"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "NJ School of Massage PCS",
+    "city": "Toms River",
+    "state": "NJ",
+    "zip": "08753",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "NJ School of Massage PCS | Massage Therapy",
+    "retrievedAt": "2026-12-27"
+  }
+}

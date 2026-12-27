@@ -1,0 +1,37 @@
+{
+  "id": "atlantic-county-institute-of-technology-adult-day-programs-nursing-licensed-practical-nurse",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Nursing Licensed Practical Nurse",
+  "trades": {
+    "practical-nursing": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3901"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "29-2061"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Atlantic County Institute of Technology Adult Day Programs",
+    "city": "Mays Landing",
+    "state": "NJ",
+    "zip": "08330",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Atlantic County Institute of Technology Adult Day Programs | Nursing Licensed Practical Nurse",
+    "retrievedAt": "2026-12-27"
+  }
+}

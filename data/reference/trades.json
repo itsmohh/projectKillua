@@ -210,6 +210,132 @@
         "11.1002": "System, Networking, and LAN/WAN Management/Manager",
         "11.1003": "Computer and Information Systems Security/Auditing/Information Assurance"
       }
+    },
+    "pharmacy-technician": {
+      "name": "Pharmacy technician",
+      "group": "healthcare",
+      "onHold": false,
+      "work": "Pharmacy technicians help pharmacists prepare and hand out medicine.",
+      "soc": {
+        "29-2052": "Pharmacy Technicians"
+      },
+      "cip": {
+        "51.0805": "Pharmacy Technician/Assistant"
+      }
+    },
+    "dental-assistant": {
+      "name": "Dental assistant",
+      "group": "healthcare",
+      "onHold": false,
+      "work": "Dental assistants set up equipment, get patients ready and keep records. They work under a dentist.",
+      "soc": {
+        "31-9091": "Dental Assistants"
+      },
+      "cip": {
+        "51.0601": "Dental Assisting/Assistant"
+      }
+    },
+    "medical-billing": {
+      "name": "Medical billing and coding",
+      "group": "healthcare",
+      "onHold": false,
+      "work": "They keep patient records and turn treatments into the codes used for bills and insurance. Related jobs include medical secretaries.",
+      "soc": {
+        "29-2072": "Medical Records Specialists",
+        "43-6013": "Medical Secretaries and Administrative Assistants"
+      },
+      "cip": {
+        "51.0713": "Medical Insurance Coding Specialist/Coder",
+        "51.0714": "Medical Insurance Specialist/Medical Biller",
+        "51.0716": "Medical Administrative/Executive Assistant and Medical Secretary",
+        "51.0710": "Medical Office Assistant/Specialist",
+        "51.0707": "Health Information/Medical Records Technology/Technician"
+      }
+    },
+    "surgical-technology": {
+      "name": "Surgical technology",
+      "group": "healthcare",
+      "onHold": false,
+      "work": "Surgical technologists get operating rooms ready and pass instruments and supplies during operations.",
+      "soc": {
+        "29-2055": "Surgical Technologists"
+      },
+      "cip": {
+        "51.0909": "Surgical Technology/Technologist"
+      }
+    },
+    "sterile-processing": {
+      "name": "Sterile processing",
+      "group": "healthcare",
+      "onHold": false,
+      "work": "Sterile processing technicians clean, sterilize and prepare medical equipment.",
+      "soc": {
+        "31-9093": "Medical Equipment Preparers"
+      },
+      "cip": {
+        "51.1012": "Sterile Processing Technology/Technician"
+      }
+    },
+    "ekg-technician": {
+      "name": "EKG technician",
+      "group": "healthcare",
+      "onHold": true,
+      "work": "EKG technicians run tests that record how the heart is working.",
+      "soc": {
+        "29-2031": "Cardiovascular Technologists and Technicians"
+      },
+      "cip": {
+        "51.0902": "Electrocardiograph Technology/Technician",
+        "51.0901": "Cardiovascular Technology/Technologist"
+      }
+    },
+    "veterinary-assistant": {
+      "name": "Veterinary assistant",
+      "group": "healthcare",
+      "onHold": true,
+      "work": "Veterinary assistants feed, water and examine animals, and get them ready for treatment.",
+      "soc": {
+        "31-9096": "Veterinary Assistants and Laboratory Animal Caretakers"
+      },
+      "cip": {
+        "01.8301": "Veterinary/Animal Health Technology/Technician and Veterinary Assistant"
+      }
+    },
+    "home-health-aide": {
+      "name": "Home health aide",
+      "group": "healthcare",
+      "onHold": false,
+      "work": "Home health aides help people with daily tasks and basic health needs, usually at home.",
+      "soc": {
+        "31-1120": "Home Health and Personal Care Aides"
+      },
+      "cip": {
+        "51.2602": "Home Health Aide/Home Attendant"
+      }
+    },
+    "practical-nursing": {
+      "name": "Practical nursing (LPN)",
+      "group": "healthcare",
+      "onHold": true,
+      "work": "Practical nurses care for people who are sick, injured or recovering, under a registered nurse or doctor.",
+      "soc": {
+        "29-2061": "Licensed Practical and Licensed Vocational Nurses"
+      },
+      "cip": {
+        "51.3901": "Licensed Practical/Vocational Nurse Training"
+      }
+    },
+    "massage-therapy": {
+      "name": "Massage therapy",
+      "group": "healthcare",
+      "onHold": true,
+      "work": "Massage therapists work on the soft tissues and joints of the body.",
+      "soc": {
+        "31-9011": "Massage Therapists"
+      },
+      "cip": {
+        "51.3501": "Massage Therapy/Therapeutic Massage"
+      }
     }
   }
 }

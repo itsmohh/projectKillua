@@ -1,0 +1,34 @@
+{
+  "id": "rutgers-center-for-continuing-professional-development-cbcs-administrative-medical-specialist-w",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "CBCS Administrative Medical Specialist w",
+  "trades": {
+    "medical-billing": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0713"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Rutgers Center for Continuing Professional Development",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "zip": "08901",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Rutgers Center for Continuing Professional Development | CBCS Administrative Medical Specialist w",
+    "retrievedAt": "2026-12-27"
+  }
+}

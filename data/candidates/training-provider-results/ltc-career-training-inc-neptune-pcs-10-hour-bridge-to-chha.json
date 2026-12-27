@@ -1,0 +1,34 @@
+{
+  "id": "ltc-career-training-inc-neptune-pcs-10-hour-bridge-to-chha",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "10 Hour Bridge to CHHA",
+  "trades": {
+    "home-health-aide": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.2602"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "LTC Career Training Inc. Neptune PCS",
+    "city": "Neptune",
+    "state": "NJ",
+    "zip": "07753",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "LTC Career Training Inc. Neptune PCS | 10 Hour Bridge to CHHA",
+    "retrievedAt": "2026-12-27"
+  }
+}

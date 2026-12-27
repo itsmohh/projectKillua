@@ -1,0 +1,37 @@
+{
+  "id": "medical-career-institute-pcs-surgical-technology",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Surgical Technology",
+  "trades": {
+    "surgical-technology": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0909"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "29-2055"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Medical Career Institute PCS",
+    "city": "Ocean",
+    "state": "NJ",
+    "zip": "07712",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Medical Career Institute PCS | Surgical Technology",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "cape-may-county-technical-school-adultpost-secondary-day-division-dental-assistant",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Dental Assistant",
+  "trades": {
+    "dental-assistant": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0601"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9091"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Cape May County Technical School AdultPost Secondary Day Division",
+    "city": "Cape May Court House",
+    "state": "NJ",
+    "zip": "08210",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Cape May County Technical School AdultPost Secondary Day Division | Dental Assistant",
+    "retrievedAt": "2026-12-27"
+  }
+}

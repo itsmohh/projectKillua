@@ -1,0 +1,130 @@
+{
+  "slug": "aci-dental-assistant",
+  "status": "published",
+  "sponsored": false,
+  "title": "Dental Assistant with Radiology",
+  "providerSlug": "aci-medical-dental-school",
+  "category": "trade_school",
+  "trades": [
+    "dental-assistant"
+  ],
+  "summary": "A dental assistant program in Eatontown that includes X-ray training.",
+  "description": "You practice with dental equipment in the school's lab and learn to take X-rays. Day students also complete a 180-hour internship at a dental office. Evening classes are available and take longer.",
+  "location": {
+    "format": "in_person",
+    "city": "Eatontown",
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": "07724"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Federal loans, if you qualify",
+      "Veterans benefits, if you qualify"
+    ],
+    "costNotes": "The school charges tuition and an administrative fee. Check the school's website or contact the school for the current amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://aci.edu/admissions/",
+    "steps": [
+      "Meet with the admissions department for a personal interview.",
+      "Complete an application and choose a start date.",
+      "Sign the enrollment agreement and pay the fee."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://aci.edu/primary-programs/dental-assistant-training-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "This in-person program includes a radiology license and gives students the knowledge and skills necessary to become a Dental Assistant with Radiology"
+    },
+    {
+      "url": "https://aci.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "215 Broad Street Eatontown, NJ 07724"
+    },
+    {
+      "url": "https://aci.edu/primary-programs/dental-assistant-training-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "all of our Dental Assistant day program students complete a 180-hour on-site internship as part of their chosen program"
+    },
+    {
+      "url": "https://aci.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "All programs require a minimum of a high school diploma or general equivalency diploma (GED) to enroll"
+    },
+    {
+      "url": "https://aci.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "an enrollment agreement is completed accompanied with the non-refundable Admin fee"
+    },
+    {
+      "url": "https://aci.edu/primary-programs/dental-assistant-training-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "ACI Medical & Dental School is approved for Federal Direct Loans (FAFSA) and VA benefits, providing financial assistance to qualifying students."
+    },
+    {
+      "url": "https://aci.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "All applicants for career-based programs must meet with a member of the admissions department for a personal interview."
+    },
+    {
+      "url": "https://aci.edu/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "A class start date must be chosen at that time."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

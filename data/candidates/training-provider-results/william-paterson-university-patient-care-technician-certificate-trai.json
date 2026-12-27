@@ -1,0 +1,34 @@
+{
+  "id": "william-paterson-university-patient-care-technician-certificate-trai",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Patient Care Technician Certificate Trai",
+  "trades": {
+    "pharmacy-technician": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0805"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "William Paterson University",
+    "city": "Wayne",
+    "state": "NJ",
+    "zip": "07470",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "William Paterson University | Patient Care Technician Certificate Trai",
+    "retrievedAt": "2026-12-27"
+  }
+}

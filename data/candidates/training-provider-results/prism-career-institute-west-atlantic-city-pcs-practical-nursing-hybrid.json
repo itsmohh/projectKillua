@@ -1,0 +1,36 @@
+{
+  "id": "prism-career-institute-west-atlantic-city-pcs-practical-nursing-hybrid",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Practical Nursing Hybrid",
+  "trades": {
+    "practical-nursing": [
+      "soc"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3999"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "29-2061"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Prism Career Institute West Atlantic City PCS",
+    "city": "West Atlantic City",
+    "state": "NJ",
+    "zip": "08232",
+    "website": null,
+    "ipedsUnitId": "430403"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Prism Career Institute West Atlantic City PCS | Practical Nursing Hybrid",
+    "retrievedAt": "2026-12-27"
+  }
+}
