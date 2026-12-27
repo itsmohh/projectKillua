@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProgramDetails } from "@/components/program-details";
 import { repository } from "@/lib/data/repository";
+import { buildSearchIndex } from "@/lib/data/search-index";
+import { similarPrograms } from "@/lib/search";
 
 // Serve only finished pages, so an unknown address is a real 404 on first visit.
 export const ensureStatic = "navigation";
@@ -37,6 +39,7 @@ export default async function ProgramPage({
     <ProgramDetails
       program={program}
       provider={provider}
+      similar={similarPrograms(await buildSearchIndex(repository), program.slug)}
       today={repository.today}
     />
   );

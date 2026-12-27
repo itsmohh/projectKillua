@@ -12,6 +12,7 @@ import {
   readPage,
   readSort,
   searchPrograms,
+  similarPrograms,
   sortPrograms,
   type Filters,
   type ProgramSummary,
@@ -83,6 +84,34 @@ describe("searchPrograms", () => {
     [[], false],
   ])("deadline soon with %o: %s", (deadlines, expected) => {
     expect(matches({ deadline: "soon" }, { deadlines })).toBe(expected);
+  });
+});
+
+describe("similarPrograms", () => {
+  const program = (slug: string, changes: Partial<ProgramSummary> = {}) => ({
+    ...base,
+    slug,
+    ...changes,
+  });
+  const similar = (programs: ProgramSummary[]) =>
+    similarPrograms(programs, "this").map(({ slug }) => slug);
+
+  it("picks the same trade, with the same type and county first", () => {
+    const programs = [
+      program("this"),
+      program("other-type", { category: "apprenticeship" }),
+      program("other-trade", { trades: [{ key: "hvac", name: "HVAC" }] }),
+      program("closed", { keyFact: "Closed right now" }),
+      program("other-county", { county: "Bergen" }),
+      program("closest"),
+    ];
+    expect(similar(programs)).toEqual(["closest", "other-county", "other-type"]);
+  });
+
+  it("picks the same type when there's no trade", () => {
+    const college: Partial<ProgramSummary> = { category: "pre_college", trades: [] };
+    const programs = [program("this", college), program("trade"), program("college", college)];
+    expect(similar(programs)).toEqual(["college"]);
   });
 });
 

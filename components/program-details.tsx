@@ -1,43 +1,59 @@
 import Link from "next/link";
+import { Card } from "@/components/ui/card";
+import { categoryPath } from "@/components/ui/paths";
+import { PageTitle, Section } from "@/components/ui/section";
+import { linkClass } from "@/components/ui/styles";
+import { Tag } from "@/components/ui/tag";
 import type { Offering, Program, Provider } from "@/lib/data/schema";
 import {
   CATEGORIES,
+  FORMAT_LABELS,
   NOT_CONFIRMED,
   currentOffering,
   formatAges,
-  formatCost,
   formatDate,
   formatDeadline,
-  formatLocation,
+  formatPrice,
   formatStatus,
-  formatTuition,
 } from "@/lib/format";
+import type { ProgramSummary } from "@/lib/search";
 import { describeVerified } from "@/lib/verified";
 import { ApplyLink } from "./apply-link";
 import { VerifiedBadge } from "./verified-badge";
-import { PageTitle, Section } from "@/components/ui/section";
-import { linkClass } from "@/components/ui/styles";
+
+type Fact = [label: string, value: string | null];
 
 export function ProgramDetails({
   program,
   provider,
+  similar,
   today,
 }: {
   program: Program;
   provider: Provider | null;
+  similar: ProgramSummary[];
   today: string;
 }) {
-  const { category, cost, eligibility, howToApply, location } = program;
-  /** Where to look for anything we couldn't confirm. */
-  const website = howToApply.url ?? provider?.website ?? null;
-  const isClosed = program.status === "closed";
-  const isOpen = currentOffering(program)?.status === "open";
+  const { category, cost, howToApply, offerings } = program;
+  const isOpen = program.status !== "closed" && currentOffering(program)?.status === "open";
+  const hasPrice = cost.type === "paid" || cost.type === "low_cost";
+  const hasCostSection =
+    hasPrice ||
+    cost.stipendOrWage !== null ||
+    cost.costNotes !== null ||
+    (cost.financialAid !== null && cost.financialAid.length > 0);
+  const requirements = listRequirements(program.eligibility);
 
   return (
     <article>
+      {category && (
+        <p className="mb-3">
+          <Tag path={categoryPath(category)}>{CATEGORIES[category].label}</Tag>
+        </p>
+      )}
       <PageTitle>{program.title}</PageTitle>
       {provider && (
-        <p className="mt-1 text-lg">
+        <p className="mt-2 text-lg">
           {provider.website ? (
             <a href={provider.website} className={linkClass}>
               {provider.name}
@@ -47,93 +63,14 @@ export function ProgramDetails({
           )}
         </p>
       )}
-      <p className="mt-1">{formatLocation(location)}</p>
-      {program.lastVerified && (
-        <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1">
-          <VerifiedBadge verified={describeVerified(program.lastVerified, today)} />
-          <Link href="/how-we-verify#badge" className={`${linkClass} py-1 text-sm`}>
-            What this means
-          </Link>
-        </p>
-      )}
-      {isClosed && (
-        <p className="mt-4 rounded-control bg-sunken p-4 font-medium">
-          This program is not accepting applications.
-        </p>
-      )}
 
-      <Section title="Cost">
-        <p className="font-display text-3xl font-extrabold">
-          {formatCost(cost)}
-        </p>
-        <Facts
-          website={website}
-          rows={[
-            // The cost note already covers a missing price.
-            (formatTuition(cost) !== null || cost.costNotes === null) && ["Tuition", formatTuition(cost)],
-            cost.stipendOrWage !== null && ["Pay", cost.stipendOrWage],
-            ["Financial aid", list(cost.financialAid, "None offered")],
-            cost.costNotes !== null && ["Details", cost.costNotes],
-          ]}
-        />
-        {(cost.type === "paid" || cost.type === "low_cost") && (
-          <p className="mt-3">
-            <Link href="/paying-for-it" className={`${linkClass} inline-block py-1`}>
-              See ways to pay for training or college
-            </Link>
-          </p>
-        )}
-      </Section>
-
-      <Section title="Eligibility">
-        <Facts
-          website={website}
-          rows={[
-            ["Ages", knownAges(eligibility)],
-            eligibility.gradeLevels !== null && [
-              "Grades",
-              list(eligibility.gradeLevels.map(String), "Any grade"),
-            ],
-            [
-              "Diploma or GED",
-              yesNo(eligibility.diplomaOrGedRequired, "Required", "Not required"),
-            ],
-            [
-              "Local residency",
-              yesNo(eligibility.residencyRequired, "Required", "Not required"),
-            ],
-            eligibility.otherRequirements !== null && [
-              "Other requirements",
-              list(eligibility.otherRequirements, "None"),
-            ],
-          ]}
-        />
-      </Section>
-
-      <Section title="Dates">
-        {program.offerings.length === 0 ? (
-          <NotConfirmed what={["application and start dates"]} website={website} />
-        ) : (
-          <ul className="space-y-4">
-            {byStatus(program.offerings).map((offering) => (
-              <li key={offering.id}>
-                <OfferingDates offering={offering} website={website} />
-              </li>
-            ))}
-          </ul>
-        )}
-      </Section>
-
-      <Section title="How to apply">
-        {howToApply.steps !== null && howToApply.steps.length > 0 && (
-          <ol className="mb-4 list-decimal space-y-1 pl-5">
-            {howToApply.steps.map((step) => (
-              <li key={step}>{step}</li>
-            ))}
-          </ol>
-        )}
-        {howToApply.url &&
-          (isClosed ? (
+      <p className="mt-6 font-display text-3xl font-extrabold">
+        {formatPrice(cost) ?? "Cost not confirmed"}
+      </p>
+      <p className="mt-1">{describeStatus(program)}</p>
+      {howToApply.url && (
+        <p className="mt-4">
+          {program.status === "closed" ? (
             <a href={howToApply.url} className={linkClass}>
               Visit the program&apos;s website
             </a>
@@ -143,28 +80,112 @@ export function ProgramDetails({
                 ? "Apply on the program's website"
                 : "See how to apply on the program's website"}
             </ApplyLink>
-          ))}
-      </Section>
+          )}
+        </p>
+      )}
+      {program.lastVerified && (
+        <p className="mt-4 flex flex-wrap items-center gap-x-3 text-sm">
+          <VerifiedBadge verified={describeVerified(program.lastVerified, today)} quiet />
+          <Link href="/how-we-verify#badge" className={`${linkClass} py-1`}>
+            What this means
+          </Link>
+        </p>
+      )}
 
-      <Section title="About this program">
-        {category && (
+      <KeyFacts program={program} />
+
+      <Section title="About">
+        <p>{program.description ?? program.summary}</p>
+        {program.credentialEarned !== null && (
           <p>
-            <strong>{CATEGORIES[category].label}:</strong>{" "}
-            {CATEGORIES[category].meaning}
+            <strong>Credential:</strong> {program.credentialEarned}
           </p>
         )}
-        <p className="mt-3">{program.description ?? program.summary}</p>
-        <Facts
-          website={website}
-          rows={[
-            program.credentialEarned !== null && [
-              "Certificate or credential",
-              program.credentialEarned,
-            ],
-            program.outcomes !== null && ["Results", program.outcomes],
-          ]}
-        />
+        {program.outcomes !== null && (
+          <p>
+            <strong>Results:</strong> {program.outcomes}
+          </p>
+        )}
       </Section>
+
+      {offerings.length > 1 && (
+        <Section title="Dates">
+          <ul className="space-y-6">
+            {byStatus(offerings).map((offering) => (
+              <li key={offering.id}>
+                <h3 className="mb-2 text-lg font-bold">
+                  {offering.term} · {formatStatus(offering.status)}
+                </h3>
+                <FactGrid facts={offeringFacts(offering)} />
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
+      {hasCostSection && (
+        <Section title="Cost and aid">
+          {cost.stipendOrWage !== null && (
+            <p>
+              <strong>Pay:</strong> {cost.stipendOrWage}
+            </p>
+          )}
+          {cost.costNotes !== null && <p>{cost.costNotes}</p>}
+          {cost.financialAid !== null && (
+            <Bullets
+              items={
+                cost.financialAid.length > 0 ? cost.financialAid : ["No financial aid offered"]
+              }
+            />
+          )}
+          {hasPrice && (
+            <p>
+              <Link href="/paying-for-it" className={`${linkClass} inline-block py-1`}>
+                See ways to pay for training or college
+              </Link>
+            </p>
+          )}
+        </Section>
+      )}
+
+      {requirements.length > 0 && (
+        <Section title="Requirements">
+          <Bullets items={requirements} />
+        </Section>
+      )}
+
+      {howToApply.steps !== null && howToApply.steps.length > 0 && (
+        <Section title="How to apply">
+          <ol className="list-decimal space-y-1 pl-5">
+            {howToApply.steps.map((step) => (
+              <li key={step}>{step}</li>
+            ))}
+          </ol>
+        </Section>
+      )}
+
+      <NotConfirmed program={program} website={howToApply.url ?? provider?.website ?? null} />
+
+      {similar.length > 0 && (
+        <Section title="Similar programs">
+          <ul className="divide-y divide-line rounded-card bg-surface px-5 shadow-card">
+            {similar.map(({ slug, title, provider, price }) => (
+              <li key={slug} className="relative flex items-center justify-between gap-4 py-4">
+                <div>
+                  <Link
+                    href={`/programs/${slug}`}
+                    className="font-bold underline-offset-4 after:absolute after:inset-0 hover:underline"
+                  >
+                    {title}
+                  </Link>
+                  {provider && <p className="text-sm text-muted">{provider}</p>}
+                </div>
+                {price && <p className="shrink-0 text-right text-sm font-medium">{price}</p>}
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
 
       <p className="mt-12">
         Found an error?{" "}
@@ -176,39 +197,116 @@ export function ProgramDetails({
   );
 }
 
-/** A null value means we don't know. Those facts are listed together below the rest. */
-function Facts({
-  rows,
-  website,
-}: {
-  rows: ([string, string | null] | false)[];
-  website: string | null;
-}) {
-  const shown = rows.filter((row) => row !== false);
-  const unknown = shown.filter(([, value]) => value === null).map(([label]) => label);
-  const known = shown.filter(([, value]) => value !== null);
+/** One line under the price: can you apply, and by when? */
+function describeStatus(program: Program) {
+  const offering = currentOffering(program);
+  if (program.status === "closed") return "Not accepting applications";
+  if (!offering) return formatStatus("unknown");
+
+  const { status, applicationOpens, rollingAdmission } = offering;
+  const deadline = formatDeadline(offering);
+  return [
+    status === "upcoming" && applicationOpens
+      ? `Applications open ${formatDate(applicationOpens)}`
+      : formatStatus(status),
+    deadline ? `Apply by ${deadline}` : rollingAdmission && "No set deadline",
+  ]
+    .filter(Boolean)
+    .join(" · ");
+}
+
+/** Everything short enough to scan. Unknown facts are left to NotConfirmed. */
+function KeyFacts({ program }: { program: Program }) {
+  const { eligibility, location, offerings } = program;
+  const [offering] = offerings;
+  const facts: Fact[] = [
+    ["Location", [location.city, location.state].filter(Boolean).join(", ") || null],
+    ["Format", location.format && FORMAT_LABELS[location.format]],
+    ["Ages", hasAges(eligibility) ? formatAges(eligibility) : null],
+    ["Grades", eligibility.gradeLevels && (eligibility.gradeLevels.join(", ") || "Any")],
+    // With more than one term, the dates get their own section.
+    ...(offerings.length === 1
+      ? [["Term", offering.term] satisfies Fact, ...offeringFacts(offering)]
+      : []),
+  ];
   return (
-    <>
-      {known.length > 0 && (
-        <dl className="mt-3 space-y-2">
-          {known.map(([label, value]) => (
-            <div key={label} className="sm:flex sm:gap-4">
-              <dt className="font-bold sm:w-48 sm:shrink-0">{label}</dt>
-              <dd>{value}</dd>
-            </div>
-          ))}
-        </dl>
-      )}
-      {unknown.length > 0 && <NotConfirmed what={unknown} website={website} />}
-    </>
+    <Card className="mt-8">
+      <h2 className="sr-only">Key facts</h2>
+      <FactGrid facts={facts} />
+    </Card>
   );
 }
 
-function NotConfirmed({ what, website }: { what: string[]; website: string | null }) {
-  const names = what.map((name) => name[0].toLowerCase() + name.slice(1));
+function offeringFacts(offering: Offering): Fact[] {
+  const { applicationOpens, startDate, endDate, duration, schedule, status } = offering;
+  return [
+    ["Applications open", applicationOpens && formatDate(applicationOpens)],
+    [status === "closed" ? "Applications closed" : "Apply by", formatDeadline(offering)],
+    ["Starts", startDate && formatDate(startDate)],
+    ["Ends", endDate && formatDate(endDate)],
+    ["Length", duration],
+    ["Schedule", schedule],
+  ];
+}
+
+function FactGrid({ facts }: { facts: Fact[] }) {
   return (
-    <p className="mt-3 text-muted">
-      {NOT_CONFIRMED}: {names.join(", ")}. Check{" "}
+    <dl className="grid grid-cols-2 gap-x-4 gap-y-5 sm:grid-cols-3">
+      {facts
+        .filter(([, value]) => value !== null)
+        .map(([label, value]) => (
+          <div key={label}>
+            <dt className="text-sm text-muted">{label}</dt>
+            <dd className="leading-snug font-bold">{value}</dd>
+          </div>
+        ))}
+    </dl>
+  );
+}
+
+function Bullets({ items }: { items: string[] }) {
+  return (
+    <ul className="list-disc space-y-1 pl-5">
+      {items.map((item) => (
+        <li key={item}>{item}</li>
+      ))}
+    </ul>
+  );
+}
+
+function listRequirements(eligibility: Program["eligibility"]) {
+  const { diplomaOrGedRequired, residencyRequired, otherRequirements } = eligibility;
+  const yesNo = (value: boolean | null, yes: string, no: string) =>
+    value === null ? [] : [value ? yes : no];
+  return [
+    ...yesNo(diplomaOrGedRequired, "High school diploma or GED", "No diploma or GED needed"),
+    ...yesNo(residencyRequired, "Must live in the area served", "Open to people from any area"),
+    ...(otherRequirements ?? []),
+  ];
+}
+
+/** One line for every fact that matters here and that we couldn't confirm. */
+function NotConfirmed({ program, website }: { program: Program; website: string | null }) {
+  const { category, cost, eligibility, location, offerings } = program;
+  const charges = cost.type !== "free" && cost.type !== "paid_to_learn";
+  const missing = [
+    charges && cost.tuitionUsd === null && cost.perCreditUsd === null && "tuition amount",
+    charges && cost.financialAid === null && "financial aid",
+    !hasAges(eligibility) && eligibility.gradeLevels === null && "ages",
+    // Pre-college programs are for people who are still in high school.
+    category !== "pre_college" && eligibility.diplomaOrGedRequired === null && "diploma or GED",
+    eligibility.residencyRequired === null && "residency rules",
+    location.city === null && location.format !== "online" && "location",
+    location.format === null && "format",
+    (offerings.length === 0 ||
+      offerings.some((o) => formatDeadline(o) === null && !o.rollingAdmission)) &&
+      "application deadline",
+    (offerings.length === 0 || offerings.some((o) => o.startDate === null)) && "start date",
+  ].filter((name) => name !== false);
+  if (missing.length === 0) return null;
+  return (
+    <p className="mt-12 rounded-control bg-sunken p-4">
+      <strong>{NOT_CONFIRMED}:</strong> {missing.join(", ")}. Check{" "}
       {website ? (
         <a href={website} className={linkClass}>
           the program&apos;s website
@@ -221,48 +319,8 @@ function NotConfirmed({ what, website }: { what: string[]; website: string | nul
   );
 }
 
-function OfferingDates({ offering, website }: { offering: Offering; website: string | null }) {
-  const { applicationOpens, startDate, endDate } = offering;
-  return (
-    <>
-      <h3 className="font-semibold">
-        {offering.term}: {formatStatus(offering.status)}
-      </h3>
-      <Facts
-        website={website}
-        rows={[
-          applicationOpens !== null && [
-            "Applications open",
-            formatDate(applicationOpens),
-          ],
-          [
-            "Apply by",
-            formatDeadline(offering) ??
-              (offering.rollingAdmission ? "No set deadline" : null),
-          ],
-          startDate !== null && ["Starts", formatDate(startDate)],
-          endDate !== null && ["Ends", formatDate(endDate)],
-          offering.duration !== null && ["Length", offering.duration],
-          offering.schedule !== null && ["Schedule", offering.schedule],
-        ]}
-      />
-    </>
-  );
-}
-
-/** Null means we don't know. An empty list means a source says there are none. */
-function list(values: string[] | null, whenEmpty: string) {
-  if (values === null) return null;
-  return values.length > 0 ? values.join(values.some((value) => value.includes(",")) ? "; " : ", ") : whenEmpty;
-}
-
-function yesNo(value: boolean | null, yes: string, no: string) {
-  if (value === null) return null;
-  return value ? yes : no;
-}
-
-function knownAges(eligibility: Program["eligibility"]) {
-  return eligibility.minAge === null && eligibility.maxAge === null ? null : formatAges(eligibility);
+function hasAges({ minAge, maxAge }: Program["eligibility"]) {
+  return minAge !== null || maxAge !== null;
 }
 
 function byStatus(offerings: Offering[]) {

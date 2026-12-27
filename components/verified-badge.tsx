@@ -11,17 +11,20 @@ const STYLES: Record<Verified["level"], string> = {
 export function VerifiedBadge({
   verified,
   small = false,
+  quiet = small,
 }: {
   verified: Verified;
+  /** Shorter words, for cards. */
   small?: boolean;
+  /** Plain text while the check is recent, and a badge once it's old. */
+  quiet?: boolean;
 }) {
   const Icon = verified.level === "fresh" ? BadgeCheck : Clock;
-  // Cards stay quiet until there's something to warn about.
-  if (small && verified.level === "fresh") {
+  if (quiet && verified.level === "fresh") {
     return (
       <span className="inline-flex items-center gap-1 text-sm text-muted">
         <Icon aria-hidden="true" className="size-4 shrink-0" />
-        {verified.short}
+        {small ? verified.short : verified.label}
       </span>
     );
   }

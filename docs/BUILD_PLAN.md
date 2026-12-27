@@ -120,7 +120,7 @@ Or a written answer from the program: `{ sourceType: "provider_confirmation", co
 | `/paying-for-it` | A guide to free, paid-to-learn and aid options, with links to official pages |
 | `/how-we-verify`, `/report`, `/privacy` | Trust, feedback and policy pages |
 
-**"Last verified" badge** (cards and program pages): green up to 30 days, gray from 31 to 60, amber with "May be out of date" after 60. The day limits and the low-cost limit live in `lib/data/limits.ts`, which the validator, the badge and `/how-we-verify` all use.
+**"Last verified" badge** (cards and program pages): plain text up to 30 days, a gray badge from 31 to 60, amber with "May be out of date" after 60. The day limits and the low-cost limit live in `lib/data/limits.ts`, which the validator, the badge and `/how-we-verify` all use.
 
 **Performance:** program pages are statically generated. The `/explore` search uses a compact build-time index (`/search-index.json`, generated during the build by `app/search-index.json/route.ts`, with only the fields the cards and filters need) that's filtered in the browser. When there are more than about 2,000 published programs, switch search to Postgres full-text search (see section 8).
 
