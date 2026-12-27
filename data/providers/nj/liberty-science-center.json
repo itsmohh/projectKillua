@@ -1,0 +1,33 @@
+{
+  "slug": "liberty-science-center",
+  "name": "Liberty Science Center",
+  "type": "nonprofit",
+  "website": "https://lsc.org/",
+  "state": "NJ",
+  "county": "Hudson",
+  "city": "Jersey City",
+  "sources": [
+    {
+      "url": "https://lsc.org/education/educators/partners-in-science",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name"
+      ],
+      "excerpt": "Liberty Science Center® is a nonprofit organization"
+    },
+    {
+      "url": "https://lsc.org/education/educators/partners-in-science",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city",
+        "website"
+      ],
+      "excerpt": "222 Jersey City Boulevard Jersey City, NJ 07305"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}
