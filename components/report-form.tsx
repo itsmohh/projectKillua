@@ -157,7 +157,10 @@ function Form({
       </button>
       <p className="text-sm">
         We save only your message, the program you picked and the time you sent
-        it.
+        it.{" "}
+        <Link href="/privacy" className={linkClass}>
+          Read about privacy
+        </Link>
       </p>
     </form>
   );

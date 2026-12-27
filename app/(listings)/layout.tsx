@@ -31,6 +31,9 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
           <Link href="/report" className="inline-block py-2 underline underline-offset-4">
             Report a mistake
           </Link>
+          <Link href="/privacy" className="inline-block py-2 underline underline-offset-4">
+            Privacy
+          </Link>
         </div>
       </footer>
     </>
