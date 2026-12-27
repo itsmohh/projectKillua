@@ -201,7 +201,10 @@ function checkPublicProgram(
   }
 }
 
-/** "Low cost" means $500 or less, and the listing has to give the price. */
+/**
+ * "Low cost" means $500 or less, and the listing has to give the price. A
+ * program whose first course is cheap but costs more in full may stay "paid".
+ */
 function checkLowCost({ status, cost }: Program, fail: (message: string) => void) {
   const { type } = cost;
   const price = comparablePrice(cost);
@@ -212,7 +215,8 @@ function checkLowCost({ status, cost }: Program, fail: (message: string) => void
   if (type === "low_cost" && price !== null && price > LOW_COST_MAX_USD) {
     fail(`cost.type is low_cost but it costs $${price}, over the $${LOW_COST_MAX_USD} limit`);
   }
-  if (type === "paid" && price !== null && price > 0 && price <= LOW_COST_MAX_USD) {
+  const cheap = price !== null && price > 0 && price <= LOW_COST_MAX_USD;
+  if (type === "paid" && cheap && !cost.hasHigherPrices) {
     fail(`cost.type is paid but it costs $${price}, so it should be low_cost`);
   }
 }

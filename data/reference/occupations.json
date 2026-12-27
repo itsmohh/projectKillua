@@ -547,6 +547,230 @@
         "OEUS340000000000031901113",
         "OEUS340000000000031901115"
       ]
+    },
+    {
+      "soc": "15-1252",
+      "title": "Software Developers",
+      "employment": 51570,
+      "hourlyMedian": 65.36,
+      "annual10th": 84880,
+      "annualMedian": 135940,
+      "annual90th": 207200,
+      "seriesIds": [
+        "OEUS340000000000015125201",
+        "OEUS340000000000015125208",
+        "OEUS340000000000015125211",
+        "OEUS340000000000015125213",
+        "OEUS340000000000015125215"
+      ]
+    },
+    {
+      "soc": "15-1251",
+      "title": "Computer Programmers",
+      "employment": 3930,
+      "hourlyMedian": 50.45,
+      "annual10th": 65000,
+      "annualMedian": 104940,
+      "annual90th": 172990,
+      "seriesIds": [
+        "OEUS340000000000015125101",
+        "OEUS340000000000015125108",
+        "OEUS340000000000015125111",
+        "OEUS340000000000015125113",
+        "OEUS340000000000015125115"
+      ]
+    },
+    {
+      "soc": "15-1253",
+      "title": "Software Quality Assurance Analysts and Testers",
+      "employment": 6550,
+      "hourlyMedian": 57.44,
+      "annual10th": 70150,
+      "annualMedian": 119470,
+      "annual90th": 168680,
+      "seriesIds": [
+        "OEUS340000000000015125301",
+        "OEUS340000000000015125308",
+        "OEUS340000000000015125311",
+        "OEUS340000000000015125313",
+        "OEUS340000000000015125315"
+      ]
+    },
+    {
+      "soc": "15-1254",
+      "title": "Web Developers",
+      "employment": 2250,
+      "hourlyMedian": 45.76,
+      "annual10th": 51010,
+      "annualMedian": 95180,
+      "annual90th": 151020,
+      "seriesIds": [
+        "OEUS340000000000015125401",
+        "OEUS340000000000015125408",
+        "OEUS340000000000015125411",
+        "OEUS340000000000015125413",
+        "OEUS340000000000015125415"
+      ]
+    },
+    {
+      "soc": "15-1255",
+      "title": "Web and Digital Interface Designers",
+      "employment": 2170,
+      "hourlyMedian": 45.82,
+      "annual10th": 50340,
+      "annualMedian": 95310,
+      "annual90th": 173470,
+      "seriesIds": [
+        "OEUS340000000000015125501",
+        "OEUS340000000000015125508",
+        "OEUS340000000000015125511",
+        "OEUS340000000000015125513",
+        "OEUS340000000000015125515"
+      ]
+    },
+    {
+      "soc": "15-2051",
+      "title": "Data Scientists",
+      "employment": 6430,
+      "hourlyMedian": 65.04,
+      "annual10th": 80720,
+      "annualMedian": 135280,
+      "annual90th": 203950,
+      "seriesIds": [
+        "OEUS340000000000015205101",
+        "OEUS340000000000015205108",
+        "OEUS340000000000015205111",
+        "OEUS340000000000015205113",
+        "OEUS340000000000015205115"
+      ]
+    },
+    {
+      "soc": "27-1024",
+      "title": "Graphic Designers",
+      "employment": 5670,
+      "hourlyMedian": 35.48,
+      "annual10th": 47490,
+      "annualMedian": 73790,
+      "annual90th": 122940,
+      "seriesIds": [
+        "OEUS340000000000027102401",
+        "OEUS340000000000027102408",
+        "OEUS340000000000027102411",
+        "OEUS340000000000027102413",
+        "OEUS340000000000027102415"
+      ]
+    },
+    {
+      "soc": "27-1014",
+      "title": "Special Effects Artists and Animators",
+      "employment": 320,
+      "hourlyMedian": null,
+      "annual10th": null,
+      "annualMedian": null,
+      "annual90th": null,
+      "seriesIds": [
+        "OEUS340000000000027101401",
+        "OEUS340000000000027101408",
+        "OEUS340000000000027101411",
+        "OEUS340000000000027101413",
+        "OEUS340000000000027101415"
+      ]
+    },
+    {
+      "soc": "17-3011",
+      "title": "Architectural and Civil Drafters",
+      "employment": 2280,
+      "hourlyMedian": 30.27,
+      "annual10th": 44700,
+      "annualMedian": 62960,
+      "annual90th": 96120,
+      "seriesIds": [
+        "OEUS340000000000017301101",
+        "OEUS340000000000017301108",
+        "OEUS340000000000017301111",
+        "OEUS340000000000017301113",
+        "OEUS340000000000017301115"
+      ]
+    },
+    {
+      "soc": "17-3013",
+      "title": "Mechanical Drafters",
+      "employment": 690,
+      "hourlyMedian": 40.09,
+      "annual10th": 55890,
+      "annualMedian": 83380,
+      "annual90th": 121250,
+      "seriesIds": [
+        "OEUS340000000000017301301",
+        "OEUS340000000000017301308",
+        "OEUS340000000000017301311",
+        "OEUS340000000000017301313",
+        "OEUS340000000000017301315"
+      ]
+    },
+    {
+      "soc": "17-3012",
+      "title": "Electrical and Electronics Drafters",
+      "employment": 240,
+      "hourlyMedian": 37.31,
+      "annual10th": 55130,
+      "annualMedian": 77600,
+      "annual90th": 112490,
+      "seriesIds": [
+        "OEUS340000000000017301201",
+        "OEUS340000000000017301208",
+        "OEUS340000000000017301211",
+        "OEUS340000000000017301213",
+        "OEUS340000000000017301215"
+      ]
+    },
+    {
+      "soc": "27-4032",
+      "title": "Film and Video Editors",
+      "employment": 620,
+      "hourlyMedian": 39.85,
+      "annual10th": 49070,
+      "annualMedian": 82890,
+      "annual90th": 170410,
+      "seriesIds": [
+        "OEUS340000000000027403201",
+        "OEUS340000000000027403208",
+        "OEUS340000000000027403211",
+        "OEUS340000000000027403213",
+        "OEUS340000000000027403215"
+      ]
+    },
+    {
+      "soc": "27-4031",
+      "title": "Camera Operators, Television, Video, and Film",
+      "employment": 750,
+      "hourlyMedian": null,
+      "annual10th": null,
+      "annualMedian": null,
+      "annual90th": null,
+      "seriesIds": [
+        "OEUS340000000000027403101",
+        "OEUS340000000000027403108",
+        "OEUS340000000000027403111",
+        "OEUS340000000000027403113",
+        "OEUS340000000000027403115"
+      ]
+    },
+    {
+      "soc": "27-4011",
+      "title": "Audio and Video Technicians",
+      "employment": 2280,
+      "hourlyMedian": 34.16,
+      "annual10th": 47320,
+      "annualMedian": 71040,
+      "annual90th": 106780,
+      "seriesIds": [
+        "OEUS340000000000027401101",
+        "OEUS340000000000027401108",
+        "OEUS340000000000027401111",
+        "OEUS340000000000027401113",
+        "OEUS340000000000027401115"
+      ]
     }
   ]
 }

@@ -1,0 +1,37 @@
+{
+  "id": "robotech-cad-solutions-pcs-001cad-computer-aided-designdrafting",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "001CAD Computer Aided DesignDrafting",
+  "trades": {
+    "cad-drafting": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "15.1302"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "17-3011"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Robotech CAD Solutions PCS",
+    "city": "Hoboken",
+    "state": "NJ",
+    "zip": "07030",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Robotech CAD Solutions PCS | 001CAD Computer Aided DesignDrafting",
+    "retrievedAt": "2026-12-27"
+  }
+}

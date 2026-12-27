@@ -1,0 +1,34 @@
+{
+  "id": "186034-5004-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Design and Applied Arts",
+  "trades": {
+    "graphic-design": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "50.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 1,
+  "provider": {
+    "name": "Passaic County Community College",
+    "city": "Paterson",
+    "state": "NJ",
+    "zip": "07505-1179",
+    "website": "https://web.pccc.edu/",
+    "ipedsUnitId": "186034"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "186034-5004-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

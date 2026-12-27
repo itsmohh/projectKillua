@@ -1,0 +1,39 @@
+{
+  "id": "atlantic-cape-community-college-cmch-web-design-professional-series",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Web Design Professional Series",
+  "trades": {
+    "web-design": [
+      "cip"
+    ],
+    "graphic-design": [
+      "soc"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1004"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "27-1024"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Atlantic Cape Community College CMCH",
+    "city": "Cape May Court House",
+    "state": "NJ",
+    "zip": "08210",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Atlantic Cape Community College CMCH | Web Design Professional Series",
+    "retrievedAt": "2026-12-27"
+  }
+}

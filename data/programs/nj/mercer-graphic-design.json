@@ -1,0 +1,128 @@
+{
+  "slug": "mercer-graphic-design",
+  "status": "published",
+  "sponsored": false,
+  "title": "Graphic Design Certificate (Print and Publishing)",
+  "providerSlug": "mercer-county-community-college",
+  "category": "trade_school",
+  "trades": [
+    "graphic-design"
+  ],
+  "summary": "Five courses in design basics and Adobe software that lead to a certificate.",
+  "description": "You learn design and color, then Photoshop, Illustrator and InDesign. The courses prepare you for Adobe certification exams. You can also take any course on its own.",
+  "location": {
+    "format": "in_person",
+    "city": "West Windsor",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Basic computer skills"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 315,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Each course has its own price. The two beginning courses cost $315 each, and Photoshop and InDesign cost $420 each. Certification exams cost extra.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+    "steps": [
+      "Call or email the college to register."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/workforce/information.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.format"
+      ],
+      "excerpt": "noncredit courses are scheduled at the West Windsor Campus"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "To register: Call 609-570-3311 or email"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Students pursuing the Print & Publishing Design Certificate must complete the following courses: Foundations of Graphic Design"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "enter the course name in the course code field. Cost: $315"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "enter the course name in the course code field. Cost: $420"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Certification registration and testing are not included."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Required: Basic knowledge of Windows; familiarity with creating and saving files."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Graphic Design Certificate with Adobe Certification Exam Prep."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

@@ -1,0 +1,34 @@
+{
+  "id": "184791-1513-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Drafting/Design Engineering Technologies/Technicians",
+  "trades": {
+    "cad-drafting": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "15.13"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Rowan College of South Jersey-Gloucester Campus",
+    "city": "Sewell",
+    "state": "NJ",
+    "zip": "08080",
+    "website": "https://rcsj.edu/",
+    "ipedsUnitId": "184791"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184791-1513-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

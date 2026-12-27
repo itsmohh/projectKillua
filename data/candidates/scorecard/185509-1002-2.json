@@ -1,0 +1,34 @@
+{
+  "id": "185509-1002-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Audiovisual Communications Technologies/Technicians",
+  "trades": {
+    "film-video": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "10.02"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 6,
+  "provider": {
+    "name": "Mercer County Community College",
+    "city": "West Windsor",
+    "state": "NJ",
+    "zip": "08550-3407",
+    "website": "https://www.mccc.edu/",
+    "ipedsUnitId": "185509"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185509-1002-2",
+    "retrievedAt": "2026-12-27"
+  }
+}

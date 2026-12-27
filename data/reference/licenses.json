@@ -542,5 +542,53 @@
     "board": null,
     "sources": [],
     "lastVerified": null
+  },
+  "software": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "web-design": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "data-analytics": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "graphic-design": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "cad-drafting": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "film-video": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
   }
 }

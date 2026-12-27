@@ -1,0 +1,34 @@
+{
+  "id": "184782-1102-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Computer Programming",
+  "trades": {
+    "software": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "11.02"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 6,
+  "provider": {
+    "name": "Rowan University",
+    "city": "Glassboro",
+    "state": "NJ",
+    "zip": "08028",
+    "website": "https://www.rowan.edu/",
+    "ipedsUnitId": "184782"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184782-1102-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

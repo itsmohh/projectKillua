@@ -111,6 +111,11 @@ describe("validateData", () => {
     }
   });
 
+  it("lets a program stay paid when only its first course is cheap", () => {
+    edit(CLOSED, (p) => Object.assign(p.cost, { type: "paid", tuitionUsd: 425, hasHigherPrices: true }));
+    expect(validateData(dir, TODAY).errors.join()).not.toMatch(/low_cost/);
+  });
+
   it("reminds us of forced checks on the day they're due", () => {
     mkdirSync(path.join(dir, "state"));
     const save = (program: string, checkBy: string | null) =>

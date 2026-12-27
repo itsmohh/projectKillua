@@ -1,0 +1,119 @@
+{
+  "slug": "brookdale-film-academy",
+  "status": "published",
+  "sponsored": false,
+  "title": "NJ Film Academy",
+  "providerSlug": "brookdale-community-college",
+  "category": "trade_school",
+  "trades": [
+    "film-video"
+  ],
+  "summary": "In-person film and TV training in Lincroft, with a choice of specialties.",
+  "description": "You start with a course on how movies and TV shows get made. Then you choose at least one more course, such as editing, production accounting or costuming. A coach helps you look for internships and meet employers.",
+  "location": {
+    "format": "in_person",
+    "city": "Lincroft",
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": "07738"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 425,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$425 is for the first course. Most other courses cost $825 or more.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/nj-film-academy-programs/",
+    "steps": [
+      "Fill out the NJ Film Academy application.",
+      "Call the college to register."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/nj-film-academy-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Script to Screen: Introduction to the Entertainment Industry is a mandatory prerequisite for all students."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/nj-film-academy-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "All NJFA classes are in person on the Brookdale Lincroft campus at this time."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/nj-film-academy-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "765 Newman Springs Rd, Lincroft, NJ 07738"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/nj-film-academy-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "All students should have a GED or high school diploma to apply."
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/nj-film-academy-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Start the Registration Process: Complete the NJ Film Academy Application Cost: $425"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/nj-film-academy-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Course Code: XFILM-003-NOP02 Cost $825"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/nj-film-academy-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Once you have completed the NJFA application, please call 732-224-2683"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

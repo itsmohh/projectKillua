@@ -21,6 +21,7 @@ export const FIELD_GROUPS = {
   "skilled-trades": "Skilled trades",
   healthcare: "Healthcare",
   tech: "Tech",
+  "design-and-media": "Design & media",
   "beauty-and-food": "Beauty & food",
 };
 type FieldGroup = keyof typeof FIELD_GROUPS;

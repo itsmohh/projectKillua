@@ -1,0 +1,36 @@
+{
+  "id": "avtech-institute-of-technology-south-plainfield-pcs-microsoft-c-sharp-and-net-training",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Microsoft C Sharp and .Net Training",
+  "trades": {
+    "software": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.0202"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "15-1299"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Avtech Institute of Technology South Plainfield PCS",
+    "city": "South Plainfield",
+    "state": "NJ",
+    "zip": "07080",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Avtech Institute of Technology South Plainfield PCS | Microsoft C Sharp and .Net Training",
+    "retrievedAt": "2026-12-27"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "247603-5004-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Design and Applied Arts",
+  "trades": {
+    "graphic-design": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "50.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 1,
+  "provider": {
+    "name": "Sussex County Community College",
+    "city": "Newton",
+    "state": "NJ",
+    "zip": "07860",
+    "website": "https://www.sussex.edu/",
+    "ipedsUnitId": "247603"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "247603-5004-1",
+    "retrievedAt": "2026-12-27"
+  }
+}

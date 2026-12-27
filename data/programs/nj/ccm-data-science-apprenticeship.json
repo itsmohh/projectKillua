@@ -1,0 +1,162 @@
+{
+  "slug": "ccm-data-science-apprenticeship",
+  "status": "closed",
+  "sponsored": false,
+  "title": "AI & Data Science Apprenticeship",
+  "providerSlug": "county-college-of-morris",
+  "category": "apprenticeship",
+  "trades": [
+    "data-analytics"
+  ],
+  "summary": "A paid, full-time apprenticeship in data science with college classes.",
+  "description": "You work 2,000 hours for an employer while you earn 18 credits toward a certificate. On the job you clean data, build reports and support machine learning projects. You must pass an interview and be matched with an employer.",
+  "location": {
+    "format": "in_person",
+    "city": "Randolph",
+    "county": "Morris",
+    "state": "NJ",
+    "zip": "07869"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Four beginning data science courses with a 3.0 GPA, or related work experience"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Full-time salary while you work for the employer",
+    "financialAid": [
+      "Tuition and fees may be covered"
+    ],
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+    "steps": [
+      "Submit the online application when it opens.",
+      "Take part in the interview and employer matching."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "fall-2026",
+      "term": "Fall 2026",
+      "applicationOpens": "2026-10-05",
+      "applicationDeadline": "2026-11-02",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Randolph, NJ 07869"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "Complete all apprenticeship requirements, including 2,000 hours of hands-on industry experience and the required CCM coursework"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Receive a full-time salary while working at employer site"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Tuition and Fees may be covered toward CCM’s AI & Data Science Certificate"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "while completing 18 additional credits of CCM’s AI & Data Science Certificate coursework"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Complete four prerequisite courses to build foundational AI & Data Science skills; maintain a minimum 3.0 GPA OR"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Demonstrate competency in foundational data science topics through relevant work or professional experience"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Apply to the AI and Data Science Apprenticeship"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Participate in the program interview and selection process for the opportunity to be matched with a participating employer"
+    },
+    {
+      "url": "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.fall-2026.term",
+        "offerings.fall-2026.applicationOpens",
+        "offerings.fall-2026.applicationDeadline"
+      ],
+      "excerpt": "Application Opens: October 5, 2026 Application Closes: November 2 at 11:59 p.m."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}
