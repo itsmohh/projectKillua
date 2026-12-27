@@ -1,0 +1,34 @@
+{
+  "id": "pc-age-career-institute-jersey-city-pcs-internetwork-engineering",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Internetwork Engineering",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.0901"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "PC AGE Career Institute Jersey City PCS",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07306",
+    "website": null,
+    "ipedsUnitId": "443216"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "PC AGE Career Institute Jersey City PCS | Internetwork Engineering",
+    "retrievedAt": "2026-12-26"
+  }
+}

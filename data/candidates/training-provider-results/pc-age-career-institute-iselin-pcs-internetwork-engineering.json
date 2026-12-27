@@ -1,0 +1,34 @@
+{
+  "id": "pc-age-career-institute-iselin-pcs-internetwork-engineering",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Internetwork Engineering",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.0901"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "PC Age Career Institute Iselin PCS",
+    "city": "Iselin",
+    "state": "NJ",
+    "zip": "08830",
+    "website": null,
+    "ipedsUnitId": "443225"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "PC Age Career Institute Iselin PCS | Internetwork Engineering",
+    "retrievedAt": "2026-12-26"
+  }
+}

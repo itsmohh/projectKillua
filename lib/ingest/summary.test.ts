@@ -45,6 +45,11 @@ describe("refreshSummary", () => {
     expect(text).not.toContain("New programs");
   });
 
+  it("leaves out trades on hold", () => {
+    const text = summarize([old, candidate("222222", "New School")], { onHold: ["hvac"] });
+    expect(text).not.toContain("New programs");
+  });
+
   it("points out a listed program that disappeared", () => {
     const providers = [{ slug: "old-school", name: "Old School", city: null, externalIds: { ipedsUnitId: "111111" } }];
     const programs = [

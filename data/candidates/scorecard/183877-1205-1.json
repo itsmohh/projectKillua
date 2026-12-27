@@ -1,0 +1,34 @@
+{
+  "id": "183877-1205-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Culinary Arts and Related Services",
+  "trades": {
+    "culinary": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.05"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 4,
+  "provider": {
+    "name": "Rowan College at Burlington County",
+    "city": "Mount Laurel",
+    "state": "NJ",
+    "zip": "08054-1599",
+    "website": "https://www.rcbc.edu/",
+    "ipedsUnitId": "183877"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183877-1205-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

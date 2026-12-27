@@ -1,0 +1,34 @@
+{
+  "id": "academy-of-healthcare-excellence-pleasantville-pcs-cnachhamedication-aide-triple-certifi",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "CNACHHAMedication Aide TRIPLE Certifi",
+  "trades": {
+    "cna": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Academy of Healthcare Excellence Pleasantville PCS",
+    "city": "Pleasantville",
+    "state": "NJ",
+    "zip": "08232",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Academy of Healthcare Excellence Pleasantville PCS | CNACHHAMedication Aide TRIPLE Certifi",
+    "retrievedAt": "2026-12-26"
+  }
+}

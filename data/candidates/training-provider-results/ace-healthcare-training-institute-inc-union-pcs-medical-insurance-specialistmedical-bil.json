@@ -1,0 +1,36 @@
+{
+  "id": "ace-healthcare-training-institute-inc-union-pcs-medical-insurance-specialistmedical-bil",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Medical Insurance SpecialistMedical Bil",
+  "trades": {
+    "medical-assistant": [
+      "soc"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0714"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9092"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Ace Healthcare Training Institute Inc. Union PCS",
+    "city": "Union",
+    "state": "NJ",
+    "zip": "07083",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Ace Healthcare Training Institute Inc. Union PCS | Medical Insurance SpecialistMedical Bil",
+    "retrievedAt": "2026-12-26"
+  }
+}

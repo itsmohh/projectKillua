@@ -1,0 +1,34 @@
+{
+  "id": "shore-beauty-school-barbering",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Barbering",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "12.0499"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Shore Beauty School",
+    "city": "Egg Harbor Township",
+    "state": "NJ",
+    "zip": "08234",
+    "website": null,
+    "ipedsUnitId": "186593"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Shore Beauty School | Barbering",
+    "retrievedAt": "2026-12-26"
+  }
+}

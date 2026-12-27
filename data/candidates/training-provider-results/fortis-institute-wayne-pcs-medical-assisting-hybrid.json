@@ -1,0 +1,34 @@
+{
+  "id": "fortis-institute-wayne-pcs-medical-assisting-hybrid",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Medical Assisting Hybrid",
+  "trades": {
+    "medical-assistant": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0801"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Fortis Institute Wayne PCS",
+    "city": "Wayne",
+    "state": "NJ",
+    "zip": "07470",
+    "website": null,
+    "ipedsUnitId": "183725"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Fortis Institute Wayne PCS | Medical Assisting Hybrid",
+    "retrievedAt": "2026-12-26"
+  }
+}

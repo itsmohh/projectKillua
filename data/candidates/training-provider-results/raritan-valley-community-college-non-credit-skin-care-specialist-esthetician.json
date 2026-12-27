@@ -1,0 +1,34 @@
+{
+  "id": "raritan-valley-community-college-non-credit-skin-care-specialist-esthetician",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Skin Care Specialist Esthetician",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "12.0409"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Raritan Valley Community College Non Credit",
+    "city": "Branchburg",
+    "state": "NJ",
+    "zip": "08876",
+    "website": null,
+    "ipedsUnitId": "186645"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Raritan Valley Community College Non Credit | Skin Care Specialist Esthetician",
+    "retrievedAt": "2026-12-26"
+  }
+}

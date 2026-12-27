@@ -1,0 +1,39 @@
+{
+  "id": "ace-healthcare-training-institute-inc-union-pcs-patient-care-technician",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Patient Care Technician",
+  "trades": {
+    "cna": [
+      "cip"
+    ],
+    "medical-assistant": [
+      "soc"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9092"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Ace Healthcare Training Institute Inc. Union PCS",
+    "city": "Union",
+    "state": "NJ",
+    "zip": "07083",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Ace Healthcare Training Institute Inc. Union PCS | Patient Care Technician",
+    "retrievedAt": "2026-12-26"
+  }
+}

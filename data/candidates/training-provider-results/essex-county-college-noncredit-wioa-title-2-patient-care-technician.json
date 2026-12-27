@@ -1,0 +1,39 @@
+{
+  "id": "essex-county-college-noncredit-wioa-title-2-patient-care-technician",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Patient Care Technician",
+  "trades": {
+    "cna": [
+      "cip"
+    ],
+    "medical-assistant": [
+      "soc"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9092"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Essex County College NonCredit WIOA Title 2",
+    "city": "Newark",
+    "state": "NJ",
+    "zip": "07102",
+    "website": null,
+    "ipedsUnitId": "184481"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Essex County College NonCredit WIOA Title 2 | Patient Care Technician",
+    "retrievedAt": "2026-12-26"
+  }
+}

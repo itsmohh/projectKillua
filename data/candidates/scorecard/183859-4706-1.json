@@ -1,0 +1,34 @@
+{
+  "id": "183859-4706-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Vehicle Maintenance and Repair Technologies/Technicians",
+  "trades": {
+    "automotive": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "47.06"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 4,
+  "provider": {
+    "name": "Brookdale Community College",
+    "city": "Lincroft",
+    "state": "NJ",
+    "zip": "07738-1597",
+    "website": "https://www.brookdalecc.edu/",
+    "ipedsUnitId": "183859"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183859-4706-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

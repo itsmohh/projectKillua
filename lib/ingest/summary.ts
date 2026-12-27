@@ -21,6 +21,7 @@ export function refreshSummary({
   providers,
   decisions,
   failed,
+  onHold = [],
 }: {
   before: Snapshot;
   after: Snapshot;
@@ -29,6 +30,8 @@ export function refreshSummary({
   decisions: Decisions;
   /** Sources that couldn't be read this time. Their old data was kept. */
   failed: string[];
+  /** Trades we don't list programs for yet. */
+  onHold?: string[];
 }) {
   const lines: string[] = [];
   const list = (title: string, items: string[]) => {
@@ -49,7 +52,7 @@ export function refreshSummary({
   const isIn = (known: Set<string>, lead: Lead) => keys(lead).some((key) => known.has(key));
   const describe = (lead: Lead) => clean(`${lead.provider}, ${lead.city ?? "city unknown"}: ${lead.trade}`);
   const waiting = applyDecisions(
-    newLeads.filter((lead) => lead.programSlugs.length === 0),
+    newLeads.filter((lead) => lead.programSlugs.length === 0 && !onHold.includes(lead.trade)),
     decisions,
   ).kept;
 

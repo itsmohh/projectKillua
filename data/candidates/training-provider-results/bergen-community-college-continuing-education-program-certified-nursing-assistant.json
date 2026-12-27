@@ -1,0 +1,36 @@
+{
+  "id": "bergen-community-college-continuing-education-program-certified-nursing-assistant",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Nursing Assistant",
+  "trades": {
+    "cna": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-1132"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Bergen Community College Continuing Education Program",
+    "city": "Paramus",
+    "state": "NJ",
+    "zip": "07652",
+    "website": null,
+    "ipedsUnitId": "183743"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Bergen Community College Continuing Education Program | Certified Nursing Assistant",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "431716-1205-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Culinary Arts and Related Services",
+  "trades": {
+    "culinary": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.05"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 14,
+  "provider": {
+    "name": "Ocean County Vocational-Technical School",
+    "city": "Toms River",
+    "state": "NJ",
+    "zip": "08753",
+    "website": "https://www.ocvts.org/",
+    "ipedsUnitId": "431716"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "431716-1205-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

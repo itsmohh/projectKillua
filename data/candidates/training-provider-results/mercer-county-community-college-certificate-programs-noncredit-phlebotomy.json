@@ -1,0 +1,34 @@
+{
+  "id": "mercer-county-community-college-certificate-programs-noncredit-phlebotomy",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Phlebotomy",
+  "trades": {
+    "phlebotomy": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.1009"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Mercer County Community College Certificate Programs NonCredit",
+    "city": "West Windsor",
+    "state": "NJ",
+    "zip": "08550",
+    "website": null,
+    "ipedsUnitId": "185509"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Mercer County Community College Certificate Programs NonCredit | Phlebotomy",
+    "retrievedAt": "2026-12-26"
+  }
+}

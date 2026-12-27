@@ -1,0 +1,34 @@
+{
+  "id": "rizzieri-aveda-school-manicuring",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Manicuring",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "12.0410"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Rizzieri Aveda School",
+    "city": "Voorhees",
+    "state": "NJ",
+    "zip": "08043",
+    "website": null,
+    "ipedsUnitId": "185466"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Rizzieri Aveda School | Manicuring",
+    "retrievedAt": "2026-12-26"
+  }
+}

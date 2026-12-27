@@ -1,0 +1,37 @@
+{
+  "id": "comtec-institute-east-orange-pcs-medical-assistant",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Medical Assistant",
+  "trades": {
+    "medical-assistant": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0801"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9092"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "ComTec Institute East Orange PCS",
+    "city": "Eastorange",
+    "state": "NJ",
+    "zip": "07017",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "ComTec Institute East Orange PCS | Medical Assistant",
+    "retrievedAt": "2026-12-26"
+  }
+}

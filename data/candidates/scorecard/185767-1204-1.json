@@ -1,0 +1,34 @@
+{
+  "id": "185767-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 197,
+  "provider": {
+    "name": "Robert Fiance Beauty Schools-West New York",
+    "city": "West New York",
+    "state": "NJ",
+    "zip": "07093-4623",
+    "website": "https://www.robertfiance.edu/",
+    "ipedsUnitId": "185767"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185767-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

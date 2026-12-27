@@ -1,0 +1,34 @@
+{
+  "id": "christine-valmy-international-school-of-esthetics-cosmetology-estheticianskin-care-specialty",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "EstheticianSkin Care Specialty",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "12.0409"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Christine Valmy International School of Esthetics Cosmetology",
+    "city": "Pine Brook",
+    "state": "NJ",
+    "zip": "07058",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Christine Valmy International School of Esthetics Cosmetology | EstheticianSkin Care Specialty",
+    "retrievedAt": "2026-12-26"
+  }
+}

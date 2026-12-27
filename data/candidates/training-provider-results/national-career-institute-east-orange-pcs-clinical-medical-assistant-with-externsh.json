@@ -1,0 +1,37 @@
+{
+  "id": "national-career-institute-east-orange-pcs-clinical-medical-assistant-with-externsh",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Clinical Medical Assistant with Externsh",
+  "trades": {
+    "medical-assistant": [
+      "soc",
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0801"
+    ],
+    "cipFamily": [],
+    "soc": [
+      "31-9092"
+    ]
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "National Career Institute East Orange PCS",
+    "city": "East Orange",
+    "state": "NJ",
+    "zip": "07018",
+    "website": null,
+    "ipedsUnitId": "457767"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "National Career Institute East Orange PCS | Clinical Medical Assistant with Externsh",
+    "retrievedAt": "2026-12-26"
+  }
+}

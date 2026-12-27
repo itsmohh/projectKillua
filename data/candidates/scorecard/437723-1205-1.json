@@ -1,0 +1,34 @@
+{
+  "id": "437723-1205-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Culinary Arts and Related Services",
+  "trades": {
+    "culinary": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.05"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 4,
+  "provider": {
+    "name": "New Community Career & Technical Institute",
+    "city": "Newark",
+    "state": "NJ",
+    "zip": "07103-2419",
+    "website": "https://newcommunitytech.edu/",
+    "ipedsUnitId": "437723"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "437723-1205-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "183655-1205-2",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Culinary Arts and Related Services",
+  "trades": {
+    "culinary": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.05"
+    ],
+    "soc": []
+  },
+  "credential": "Associate's Degree",
+  "recentAwards": 36,
+  "provider": {
+    "name": "Atlantic Cape Community College",
+    "city": "Mays Landing",
+    "state": "NJ",
+    "zip": "08330-2699",
+    "website": "https://atlanticcape.edu/",
+    "ipedsUnitId": "183655"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "183655-1205-2",
+    "retrievedAt": "2026-12-26"
+  }
+}

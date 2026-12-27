@@ -82,6 +82,7 @@ export function validateData(
       if (trades && !(trade in trades)) {
         fail(`trade "${trade}" isn't in reference/trades.json`);
       }
+      if (trades?.[trade]?.onHold) fail(`trade "${trade}" is on hold`);
     }
     for (const id of duplicates(record.offerings.map((o) => o.id))) {
       fail(`offering id "${id}" is used more than once`);

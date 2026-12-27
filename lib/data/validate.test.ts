@@ -87,6 +87,11 @@ describe("validateData", () => {
     ]);
   });
 
+  it("rejects a trade that's on hold", () => {
+    edit(PUBLISHED, (p) => (p.trades = ["cna"]));
+    expect(validateData(dir, TODAY).errors).toEqual([`${PUBLISHED}: trade "cna" is on hold`]);
+  });
+
   it("reports missing reference files", () => {
     expect(validateData(dir, TODAY, path.join(dir, "missing")).errors).toEqual([
       "reference/trades.json: file is missing",

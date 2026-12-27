@@ -1,0 +1,34 @@
+{
+  "id": "383279-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 124,
+  "provider": {
+    "name": "Robert Fiance Beauty Schools-North Plainfield",
+    "city": "North Plainfield",
+    "state": "NJ",
+    "zip": "07060",
+    "website": "https://www.robertfiance.edu/",
+    "ipedsUnitId": "383279"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "383279-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

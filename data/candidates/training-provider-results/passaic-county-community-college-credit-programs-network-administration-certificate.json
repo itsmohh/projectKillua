@@ -1,0 +1,34 @@
+{
+  "id": "passaic-county-community-college-credit-programs-network-administration-certificate",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Network Administration Certificate",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.0901"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Passaic County Community College Credit Programs",
+    "city": "Paterson",
+    "state": "NJ",
+    "zip": "07505",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Passaic County Community College Credit Programs | Network Administration Certificate",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -46,6 +46,7 @@ npm run dev
 | `npm run ingest:training-providers` | Find New Jersey trade programs in the US Department of Labor's full file |
 | `npm run ingest:scorecard` | Find New Jersey trade programs in College Scorecard (needs a key) |
 | `npm run leads` | List the programs those two found that we haven't listed yet |
+| `npm run leads -- --counts` | Count the leads in each field, including fields on hold |
 | `npm run page -- <address>` | Print a provider's web page the way the verifier reads it |
 | `npm run verify` | Check every listing against its sources. Add slugs to check only those, and `--write` to blank what fails. `-- --reference` checks the license rules on the trade pages and the aid on `/paying-for-it` |
 | `npm run schedule` | Check the listings that are due. Unchanged ones get today's date, and the rest are listed to read again. Add `-- --dry-run` to save nothing |
@@ -126,7 +127,7 @@ To rename the site, change `SITE_NAME` in `lib/site.ts`. To replace the logo, ed
 - `components/`: shared page parts
 - `data/`: listings as JSON files (`data/_examples/` holds fake ones for testing. Local dev and Vercel previews show them, with a warning banner, until the first real program is added. The live site never does.)
 - `data/candidates/`: programs the ingest scripts found that might be worth listing. Never shown on the site. `decisions.json` holds what a person ruled out
-- `data/reference/`: the trades we cover, with official job and school program codes, and New Jersey wages from BLS
+- `data/reference/`: the trades we cover, with official job and school program codes (`onHold` means we only collect leads for it), and New Jersey wages from BLS
 - `docs/BUILD_PLAN.md`: product and technical plan
 - `docs/ENRICH.md`: how to turn a lead into a listing
 - `lib/data/`: listing schemas, checks, and `repository.ts`, the only way pages read listings

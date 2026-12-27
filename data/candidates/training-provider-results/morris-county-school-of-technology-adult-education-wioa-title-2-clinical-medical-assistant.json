@@ -1,0 +1,34 @@
+{
+  "id": "morris-county-school-of-technology-adult-education-wioa-title-2-clinical-medical-assistant",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Clinical Medical Assistant",
+  "trades": {
+    "medical-assistant": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0801"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Morris County School of Technology Adult Education WIOA Title 2",
+    "city": "Denville",
+    "state": "NJ",
+    "zip": "07834",
+    "website": null,
+    "ipedsUnitId": "365763"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Morris County School of Technology Adult Education WIOA Title 2 | Clinical Medical Assistant",
+    "retrievedAt": "2026-12-26"
+  }
+}

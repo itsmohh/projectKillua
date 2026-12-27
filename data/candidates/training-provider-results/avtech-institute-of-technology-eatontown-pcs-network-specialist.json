@@ -1,0 +1,34 @@
+{
+  "id": "avtech-institute-of-technology-eatontown-pcs-network-specialist",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Network Specialist",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.0901"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Avtech Institute of Technology Eatontown PCS",
+    "city": "Eatontown",
+    "state": "NJ",
+    "zip": "07724",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Avtech Institute of Technology Eatontown PCS | Network Specialist",
+    "retrievedAt": "2026-12-26"
+  }
+}

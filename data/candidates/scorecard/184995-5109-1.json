@@ -1,0 +1,34 @@
+{
+  "id": "184995-5109-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Allied Health Diagnostic, Intervention, and Treatment Professions",
+  "trades": {
+    "emt": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.09"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 0,
+  "provider": {
+    "name": "Hudson County Community College",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07306",
+    "website": "https://www.hccc.edu/",
+    "ipedsUnitId": "184995"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "184995-5109-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

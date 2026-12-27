@@ -1,0 +1,34 @@
+{
+  "id": "492731-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 132,
+  "provider": {
+    "name": "Innovate Salon Academy",
+    "city": "Ewing",
+    "state": "NJ",
+    "zip": "08628-0000",
+    "website": "https://innovatesalonacademy.com/",
+    "ipedsUnitId": "492731"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "492731-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

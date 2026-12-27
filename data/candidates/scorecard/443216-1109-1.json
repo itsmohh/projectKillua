@@ -1,0 +1,34 @@
+{
+  "id": "443216-1109-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Computer Systems Networking and Telecommunications",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "11.09"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 106,
+  "provider": {
+    "name": "P C Age-Jersey City",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07306",
+    "website": "https://www.pcage.edu/",
+    "ipedsUnitId": "443216"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "443216-1109-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

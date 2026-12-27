@@ -1,0 +1,34 @@
+{
+  "id": "ltc-career-training-inc-neptune-pcs-certified-patient-care-technician-b230",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Patient Care Technician B230",
+  "trades": {
+    "cna": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "LTC Career Training Inc. Neptune PCS",
+    "city": "Neptune",
+    "state": "NJ",
+    "zip": "07753",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "LTC Career Training Inc. Neptune PCS | Certified Patient Care Technician B230",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "457767-5108-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Allied Health and Medical Assisting Services",
+  "trades": {
+    "medical-assistant": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "51.08"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 49,
+  "provider": {
+    "name": "National Career Institute",
+    "city": "East Orange",
+    "state": "NJ",
+    "zip": "07018",
+    "website": "https://nciedu.com/",
+    "ipedsUnitId": "457767"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "457767-5108-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

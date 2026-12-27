@@ -1,0 +1,34 @@
+{
+  "id": "497426-1204-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Cosmetology and Related Personal Grooming Services",
+  "trades": {
+    "cosmetology": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "12.04"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 156,
+  "provider": {
+    "name": "Salon Professional Academy",
+    "city": "Howell",
+    "state": "NJ",
+    "zip": "07731-3385",
+    "website": "https://www.tspahowell.com/",
+    "ipedsUnitId": "497426"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "497426-1204-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

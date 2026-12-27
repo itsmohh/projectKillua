@@ -13,7 +13,7 @@ import {
 import { readTrades } from "../data/reference";
 import { programSchema, providerSchema } from "../data/schema";
 import { parseCsv } from "./csv";
-import { findSchool, readSchools } from "./ipeds";
+import { findSchool, readAwards, readSchools } from "./ipeds";
 import { applyDecisions, findLeads } from "./leads";
 import { providerKey } from "./names";
 import * as scorecard from "./scorecard";
@@ -58,7 +58,7 @@ const school = (changes: object = {}) => ({
   ...changes,
 });
 const fromSchools = (...schools: ReturnType<typeof school>[]) =>
-  scorecard.findTradePrograms(schools, trades, TODAY);
+  scorecard.findTradePrograms(schools, trades, new Map([["123-1", ["51.3901"]], ["124-1", ["51.3902"]], ["124-2", ["51.0904"]]]), TODAY);
 
 describe("readRows", () => {
   it("reads shared and inline text, numbers, entities and empty cells", () => {
@@ -93,8 +93,11 @@ describe("TrainingProviderResults.gov", () => {
     expect(mixed.trades).toEqual({ electrical: ["cip"], welding: ["soc"] });
   });
 
-  it("stops if two rows would share an ID", () => {
-    expect(() => fromRows(row(), row())).toThrow("Two rows");
+  it("joins a program that's in the file twice", () => {
+    const found = fromRows(row(), row({ d110_cip_code: "46.0302", d117_program_soc_occupation_1: "" }));
+    expect(found).toHaveLength(1);
+    expect(found[0].trades).toEqual({ welding: ["soc", "cip"], electrical: ["cip"] });
+    expect(found[0].codes.cip).toEqual(["48.0508", "46.0302"]);
   });
 
   it("keeps New Jersey programs with one of our codes", () => {
@@ -161,6 +164,22 @@ describe("College Scorecard", () => {
     ).toEqual([]);
   });
 
+  it("needs an award in our exact code when four digits aren't enough", () => {
+    const [program] = school()["latest.programs.cip_4_digit"];
+    const nursing = { "latest.programs.cip_4_digit": [{ ...program, code: "5139" }] };
+    // School 123 awards practical nursing only. School 124 awards nursing assistant.
+    const found = fromSchools(school(nursing), school({ id: 124, ...nursing }));
+    expect(found.map(({ id, trades }) => [id, trades])).toEqual([["124-5139-1", { cna: ["cip"] }]]);
+  });
+
+  it("skips degrees where only certificates fit", () => {
+    const [program] = school()["latest.programs.cip_4_digit"];
+    const degree = { ...program, credential: { level: 2, title: "Associate's Degree" } };
+    const programs = [{ ...degree, code: "5109" }, { ...degree, code: "1109" }, { ...program, code: "1109" }];
+    const found = fromSchools(school({ id: 124, "latest.programs.cip_4_digit": programs }));
+    expect(found.map(({ id }) => id)).toEqual(["124-1109-1"]);
+  });
+
   it("reads every page, and stops if some are missing", async () => {
     const pages = (...sizes: number[]) => async (page: number) => ({
       metadata: { total: 3, page, per_page: 2 },
@@ -220,6 +239,22 @@ describe("federal school IDs", () => {
     expect(find("New Tenant", "2600 Wood Avenue", "Edison", "08837")).toBeNull();
     expect(find("Middle College", "9 Elm Street", "Newark")).toBeNull();
     expect(find("Twin Academy", "1 A Street", "Trenton")).toBeNull();
+  });
+});
+
+describe("readAwards", () => {
+  const zip = (files: Record<string, string>) =>
+    zipSync(Object.fromEntries(Object.entries(files).map(([name, rows]) => [name, strToU8(`UNITID,CIPCODE,AWLEVEL\n${rows}`)])));
+
+  it("keeps our schools' certificates and associate degrees, from the revised file", () => {
+    const rows = '1,"51.3902",2\n1,"51.3902",20\n1,"51.0904",3\n1,"51.0904",5\n9,"51.3902",2';
+    const awards = readAwards(zip({ "C2024_a.csv": '1,"12.0401",2', "C2024_a_RV.csv": rows }), new Set(["1"]));
+    expect([...awards]).toEqual([["1-1", ["51.3902"]], ["1-2", ["51.0904"]]]);
+  });
+
+  it("stops if the file is empty or has none of our schools", () => {
+    expect(() => readAwards(zip({}), new Set(["1"]))).toThrow("no data");
+    expect(() => readAwards(zip({ "c2024_a.csv": '9,"51.3902",2' }), new Set(["1"]))).toThrow("none of our schools");
   });
 });
 

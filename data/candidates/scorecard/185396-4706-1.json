@@ -1,0 +1,34 @@
+{
+  "id": "185396-4706-1",
+  "source": "scorecard",
+  "discoveryOnly": false,
+  "title": "Vehicle Maintenance and Repair Technologies/Technicians",
+  "trades": {
+    "automotive": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [],
+    "cipFamily": [
+      "47.06"
+    ],
+    "soc": []
+  },
+  "credential": "Undergraduate Certificate or Diploma",
+  "recentAwards": 215,
+  "provider": {
+    "name": "Lincoln Technical Institute-Union",
+    "city": "Union",
+    "state": "NJ",
+    "zip": "07083",
+    "website": "https://www.lincolntech.edu/campus/union-nj",
+    "ipedsUnitId": "185396"
+  },
+  "record": {
+    "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+    "sourceType": "api",
+    "recordId": "185396-4706-1",
+    "retrievedAt": "2026-12-26"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "county-college-of-morris-certified-nurses-aide",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Nurses Aide",
+  "trades": {
+    "cna": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.3902"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "County College of Morris",
+    "city": "Randolph",
+    "state": "NJ",
+    "zip": "07869",
+    "website": null,
+    "ipedsUnitId": "184180"
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "County College of Morris | Certified Nurses Aide",
+    "retrievedAt": "2026-12-26"
+  }
+}

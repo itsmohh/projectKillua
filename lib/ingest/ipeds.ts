@@ -9,6 +9,13 @@ import { providerKey, simplify } from "./names";
 export const DIRECTORY_URL =
   "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip";
 
+/**
+ * What each school awarded in 2023-24, by exact program code. College Scorecard
+ * has only the first four digits, which can mix very different programs.
+ */
+export const AWARDS_URL =
+  "https://nces.ed.gov/ipeds/datacenter/data/C2024_A.zip";
+
 export type School = {
   unitId: string;
   /** The official name, then any others the school goes by. */
@@ -77,4 +84,45 @@ function streetKey(address: string) {
 
 function firstWord(name: string) {
   return simplify(name).split(" ")[0];
+}
+
+/** IPEDS award levels, as College Scorecard's credential levels. */
+const CREDENTIALS: Record<string, number> = {
+  // Certificates and diplomas below an associate degree.
+  "2": 1,
+  "4": 1,
+  "20": 1,
+  "21": 1,
+  // Associate degree.
+  "3": 2,
+};
+
+/** The exact program codes a school reports for each credential level. */
+export type Awards = Map<string, string[]>;
+
+export function awardsKey(unitId: string, credential: number) {
+  return `${unitId}-${credential}`;
+}
+
+export function readAwards(file: Uint8Array, unitIds: Set<string>): Awards {
+  const files = unzipSync(file, {
+    filter: ({ name }) => /^c\d{4}_a(_rv)?\.csv$/i.test(name),
+  });
+  // A revised file ("_rv") replaces the first one.
+  const name = Object.keys(files).sort((a, b) => b.length - a.length)[0];
+  if (!name) throw new Error("The school awards file has no data");
+
+  // The file covers the whole country, so keep only our schools before parsing.
+  const [header, ...lines] = new TextDecoder().decode(files[name]).split(/\r?\n/);
+  const ours = lines.filter((line) => unitIds.has(line.slice(0, line.indexOf(","))));
+  const awards: Awards = new Map();
+  for (const row of parseCsv([header, ...ours].join("\n"))) {
+    const credential = CREDENTIALS[row.AWLEVEL];
+    if (!credential) continue;
+    const key = awardsKey(row.UNITID, credential);
+    const codes = awards.get(key) ?? [];
+    if (!codes.includes(row.CIPCODE)) awards.set(key, [...codes, row.CIPCODE]);
+  }
+  if (awards.size === 0) throw new Error("The awards file has none of our schools");
+  return awards;
 }

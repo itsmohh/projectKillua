@@ -1,7 +1,7 @@
 import path from "node:path";
 import { readCandidates, readDecisions } from "../../lib/data/candidates";
 import { readDataFiles } from "../../lib/data/files";
-import { readOccupations } from "../../lib/data/reference";
+import { readOccupations, readTrades } from "../../lib/data/reference";
 import { programSchema, providerSchema } from "../../lib/data/schema";
 import { refreshSummary, type Snapshot } from "../../lib/ingest/summary";
 
@@ -21,5 +21,6 @@ console.log(
     providers: readDataFiles(dataDir, "providers").map((f) => providerSchema.parse(JSON.parse(f.text))),
     decisions: readDecisions(),
     failed,
+    onHold: Object.entries(readTrades()).flatMap(([key, trade]) => (trade.onHold ? [key] : [])),
   }),
 );

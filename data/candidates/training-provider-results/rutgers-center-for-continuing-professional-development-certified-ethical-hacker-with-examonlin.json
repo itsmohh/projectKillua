@@ -1,0 +1,34 @@
+{
+  "id": "rutgers-center-for-continuing-professional-development-certified-ethical-hacker-with-examonlin",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Certified Ethical Hacker with examonlin",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1003"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Rutgers Center for Continuing Professional Development",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "zip": "08901",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Rutgers Center for Continuing Professional Development | Certified Ethical Hacker with examonlin",
+    "retrievedAt": "2026-12-26"
+  }
+}

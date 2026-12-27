@@ -20,6 +20,7 @@
   "trades": {
     "electrical": {
       "name": "Electrical",
+      "onHold": false,
       "work": "Electricians install, maintain and repair wiring, lighting and other electrical equipment. They make sure the work meets the safety code.",
       "soc": {
         "47-2111": "Electricians"
@@ -30,6 +31,7 @@
     },
     "hvac": {
       "name": "HVAC (heating and cooling)",
+      "onHold": false,
       "work": "HVAC technicians install and repair heating, air conditioning and refrigeration systems.",
       "soc": {
         "49-9021": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers"
@@ -41,6 +43,7 @@
     },
     "plumbing": {
       "name": "Plumbing",
+      "onHold": false,
       "work": "Plumbers, pipefitters and steamfitters install and repair the pipes that carry water, steam, air, and other liquids and gases.",
       "soc": {
         "47-2152": "Plumbers, Pipefitters, and Steamfitters"
@@ -53,6 +56,7 @@
     },
     "carpentry": {
       "name": "Carpentry",
+      "onHold": false,
       "work": "Carpenters build, install and repair structures made of wood and similar materials, like walls, stairs, floors, and door and window frames.",
       "soc": {
         "47-2031": "Carpenters"
@@ -63,6 +67,7 @@
     },
     "welding": {
       "name": "Welding",
+      "onHold": false,
       "work": "Welders use heat to join metal parts, cut metal, and fill holes or gaps in metal products.",
       "soc": {
         "51-4121": "Welders, Cutters, Solderers, and Brazers"
@@ -70,6 +75,127 @@
       "cip": {
         "48.0508": "Welding Technology/Welder",
         "15.0614": "Welding Engineering Technology/Technician"
+      }
+    },
+    "cna": {
+      "name": "Nursing assistant (CNA)",
+      "onHold": true,
+      "work": "Nursing assistants help patients with basic care, like bathing, dressing, eating and moving around. They work under nursing staff.",
+      "soc": {
+        "31-1131": "Nursing Assistants"
+      },
+      "cip": {
+        "51.3902": "Nursing Assistant/Aide and Patient Care Assistant/Aide"
+      }
+    },
+    "medical-assistant": {
+      "name": "Medical assistant",
+      "onHold": true,
+      "work": "Medical assistants do office work and basic clinical tasks under the direction of a doctor. They schedule appointments, take vital signs and prepare patients for exams.",
+      "soc": {
+        "31-9092": "Medical Assistants"
+      },
+      "cip": {
+        "51.0801": "Medical/Clinical Assistant"
+      }
+    },
+    "phlebotomy": {
+      "name": "Phlebotomy",
+      "onHold": true,
+      "work": "Phlebotomists draw blood for tests, transfusions, donations or research.",
+      "soc": {
+        "31-9097": "Phlebotomists"
+      },
+      "cip": {
+        "51.1009": "Phlebotomy Technician/Phlebotomist"
+      }
+    },
+    "emt": {
+      "name": "Emergency medical technician (EMT)",
+      "onHold": true,
+      "work": "EMTs assess injuries and illnesses and give basic emergency care. They may take people to a hospital or other medical facility.",
+      "soc": {
+        "29-2042": "Emergency Medical Technicians"
+      },
+      "cip": {
+        "51.0904": "Emergency Medical Technology/Technician (EMT Paramedic)",
+        "51.0810": "Emergency Care Attendant (EMT Ambulance)"
+      }
+    },
+    "automotive": {
+      "name": "Automotive",
+      "onHold": true,
+      "work": "Automotive technicians diagnose and repair cars and other vehicles. Some specialize in body repair, or in trucks and diesel engines.",
+      "soc": {
+        "49-3023": "Automotive Service Technicians and Mechanics",
+        "49-3021": "Automotive Body and Related Repairers",
+        "49-3031": "Bus and Truck Mechanics and Diesel Engine Specialists"
+      },
+      "cip": {
+        "47.0604": "Automobile/Automotive Mechanics Technology/Technician",
+        "47.0600": "Vehicle Maintenance and Repair Technology/Technician, General",
+        "47.0603": "Autobody/Collision and Repair Technology/Technician",
+        "47.0605": "Diesel Mechanics Technology/Technician",
+        "47.0612": "Vehicle Emissions Inspection and Maintenance Technology/Technician",
+        "47.0613": "Medium/Heavy Vehicle and Truck Technology/Technician",
+        "47.0614": "Alternative Fuel Vehicle Technology/Technician",
+        "47.0617": "High Performance and Custom Engine Technician/Mechanic"
+      }
+    },
+    "culinary": {
+      "name": "Culinary",
+      "onHold": true,
+      "work": "Cooks and bakers prepare and cook food, from soups and main dishes to breads and desserts. Chefs may also plan menus and direct the kitchen.",
+      "soc": {
+        "35-2014": "Cooks, Restaurant",
+        "35-1011": "Chefs and Head Cooks",
+        "51-3011": "Bakers"
+      },
+      "cip": {
+        "12.0503": "Culinary Arts/Chef Training",
+        "12.0500": "Cooking and Related Culinary Arts, General",
+        "12.0501": "Baking and Pastry Arts/Baker/Pastry Chef",
+        "12.0505": "Food Preparation/Professional Cooking/Kitchen Assistant"
+      }
+    },
+    "cosmetology": {
+      "name": "Cosmetology",
+      "onHold": true,
+      "work": "Cosmetologists cut, color and style hair. Related jobs include barbers, nail technicians and skincare specialists.",
+      "soc": {
+        "39-5012": "Hairdressers, Hairstylists, and Cosmetologists",
+        "39-5011": "Barbers",
+        "39-5092": "Manicurists and Pedicurists",
+        "39-5094": "Skincare Specialists"
+      },
+      "cip": {
+        "12.0401": "Cosmetology/Cosmetologist, General",
+        "12.0402": "Barbering/Barber",
+        "12.0407": "Hair Styling/Stylist and Hair Design",
+        "12.0408": "Facial Treatment Specialist/Facialist",
+        "12.0409": "Aesthetician/Esthetician and Skin Care Specialist",
+        "12.0410": "Nail Technician/Specialist and Manicurist",
+        "12.0414": "Master Aesthetician/Esthetician",
+        "12.0499": "Cosmetology and Related Personal Grooming Arts, Other"
+      }
+    },
+    "it": {
+      "name": "IT certifications",
+      "onHold": true,
+      "work": "IT workers help people with computer problems, and keep networks, servers and data running and secure.",
+      "soc": {
+        "15-1232": "Computer User Support Specialists",
+        "15-1231": "Computer Network Support Specialists",
+        "15-1244": "Network and Computer Systems Administrators",
+        "15-1212": "Information Security Analysts"
+      },
+      "cip": {
+        "11.1006": "Computer Support Specialist",
+        "11.0901": "Computer Systems Networking and Telecommunications",
+        "11.0902": "Cloud Computing",
+        "11.1001": "Network and System Administration/Administrator",
+        "11.1002": "System, Networking, and LAN/WAN Management/Manager",
+        "11.1003": "Computer and Information Systems Security/Auditing/Information Assurance"
       }
     }
   }

@@ -1,0 +1,34 @@
+{
+  "id": "lascomp-institute-of-it-hackensack-pcs-triple-certification-2-network-mcts",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Triple Certification 2 Network MCTS",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1001"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "LasComp Institute of IT Hackensack PCS",
+    "city": "Hackensack",
+    "state": "NJ",
+    "zip": "07601",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "LasComp Institute of IT Hackensack PCS | Triple Certification 2 Network MCTS",
+    "retrievedAt": "2026-12-26"
+  }
+}

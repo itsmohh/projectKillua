@@ -1,0 +1,34 @@
+{
+  "id": "kaizen-technologies-inc-pcs-cyber-security-analyst-certification-pro",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Cyber Security Analyst Certification Pro",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.1003"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Kaizen Technologies Inc. PCS",
+    "city": "Edison",
+    "state": "NJ",
+    "zip": "08820",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Kaizen Technologies Inc. PCS | Cyber Security Analyst Certification Pro",
+    "retrievedAt": "2026-12-26"
+  }
+}

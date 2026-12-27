@@ -1,0 +1,34 @@
+{
+  "id": "ace-healthcare-training-institute-inc-dover-pcs-medical-assisting",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "Medical Assisting",
+  "trades": {
+    "medical-assistant": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "51.0801"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Ace Healthcare Training Institute Inc. Dover PCS",
+    "city": "Dover",
+    "state": "NJ",
+    "zip": "07801",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Ace Healthcare Training Institute Inc. Dover PCS | Medical Assisting",
+    "retrievedAt": "2026-12-26"
+  }
+}

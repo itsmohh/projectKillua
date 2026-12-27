@@ -1,0 +1,34 @@
+{
+  "id": "rutgers-center-for-continuing-professional-development-comptia-certification-training-a-netw",
+  "source": "training-provider-results",
+  "discoveryOnly": true,
+  "title": "CompTIA Certification Training A Netw",
+  "trades": {
+    "it": [
+      "cip"
+    ]
+  },
+  "codes": {
+    "cip": [
+      "11.0901"
+    ],
+    "cipFamily": [],
+    "soc": []
+  },
+  "credential": null,
+  "recentAwards": null,
+  "provider": {
+    "name": "Rutgers Center for Continuing Professional Development",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "zip": "08901",
+    "website": null,
+    "ipedsUnitId": null
+  },
+  "record": {
+    "url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "sourceType": "dataset",
+    "recordId": "Rutgers Center for Continuing Professional Development | CompTIA Certification Training A Netw",
+    "retrievedAt": "2026-12-26"
+  }
+}
