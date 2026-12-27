@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/site";
 const PAGES = [
   "/",
   "/explore",
-  "/trades",
+  "/career-training",
   "/paying-for-it",
   "/report",
   "/privacy",
@@ -17,7 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const programs = await repository.listPrograms();
   return [
     ...PAGES,
-    ...trades.map((trade) => `/trades/${trade}`),
+    ...trades.map((trade) => `/career-training/${trade}`),
     ...programs.map(({ slug }) => `/programs/${slug}`),
   ].map((page) => ({ url: new URL(page, SITE_URL).href }));
 }

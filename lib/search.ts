@@ -9,6 +9,7 @@ import {
   formatKeyFact,
   formatLocation,
   formatPrice,
+  formatPriceNote,
 } from "./format";
 import { describeVerified, type Verified } from "./verified";
 
@@ -33,11 +34,15 @@ export type ProgramSummary = Pick<
   maxAge: number | null;
   /** For sorting. See comparablePrice. */
   priceUsd: number | null;
+  /** Taking applications now, or all year. */
+  isOpen: boolean;
   /** Deadlines of offerings that aren't closed, as YYYY-MM-DD. */
   deadlines: string[];
   // Ready-to-show text for the card.
   /** The actual price if we know it, like "$60/credit". */
   price: string | null;
+  /** What to add when the price is missing. */
+  priceNote: string | null;
   /** The next deadline, or "Open now". */
   keyFact: string | null;
   location: string;
@@ -69,8 +74,13 @@ export function summarize(
     minAge: eligibility.minAge,
     maxAge: eligibility.maxAge,
     priceUsd: comparablePrice(program.cost),
+    isOpen: program.offerings.some(
+      ({ status, rollingAdmission }) =>
+        status === "open" || (rollingAdmission === true && status !== "closed"),
+    ),
     deadlines,
     price: formatPrice(program.cost),
+    priceNote: formatPriceNote(program.cost),
     keyFact: formatKeyFact(program, nextDeadline(deadlines, today)),
     location: formatLocation(program.location),
     verified:
@@ -87,7 +97,7 @@ export function nextDeadline(deadlines: string[], today: string): string | null 
 
 export type Option = { value: string; label: string };
 
-/** The value of the "path" filter that means every kind of trade training. */
+/** The value of the "path" filter that means career training and apprenticeships. */
 export const ALL_TRADES = "trades";
 const TRADE_CATEGORIES: ProgramSummary["category"][] = [
   "trade_school",
@@ -120,7 +130,7 @@ export function filterOptions(programs: ProgramSummary[]): FilterOptions {
   return {
     path: [
       ...(programs.some((p) => TRADE_CATEGORIES.includes(p.category))
-        ? [{ value: ALL_TRADES, label: "All trade training" }]
+        ? [{ value: ALL_TRADES, label: "Career training and apprenticeships" }]
         : []),
       ...labeled(
         mapValues(CATEGORIES, ({ label }) => label),
@@ -230,19 +240,28 @@ export function readSort(value: string | null): Sort {
   return value !== null && Object.hasOwn(SORTS, value) ? (value as Sort) : DEFAULT_SORT;
 }
 
-/** Programs we can't place, like ones with no known price, keep their order at the end. */
+/** Programs we can't tell apart keep their order. */
 export function sortPrograms(programs: ProgramSummary[], sort: Sort, today: string) {
   if (sort === "name") {
     return programs.toSorted((a, b) => a.title.localeCompare(b.title));
   }
-  const rank = (program: ProgramSummary) =>
-    sort === "price"
-      ? (program.priceUsd ?? Infinity)
-      : Date.parse(nextDeadline(program.deadlines, today) ?? "") || Infinity;
+  const rank = sort === "price" ? priceRank : (p: ProgramSummary) => deadlineRank(p, today);
   return programs
     .map((program) => ({ program, rank: rank(program) }))
     .toSorted((a, b) => (a.rank === b.rank ? 0 : a.rank - b.rank))
     .map(({ program }) => program);
+}
+
+/** Programs with no known price come last. */
+const priceRank = ({ priceUsd }: ProgramSummary) => priceUsd ?? Infinity;
+
+/** By date, then open now or rolling, then a rough date like "Mid-January", then the rest. */
+function deadlineRank({ deadlines, isOpen, keyFact }: ProgramSummary, today: string) {
+  const deadline = nextDeadline(deadlines, today);
+  if (deadline) return Date.parse(deadline);
+  if (keyFact === CLOSED_NOW) return Infinity;
+  if (isOpen) return Number.MAX_SAFE_INTEGER - 1;
+  return keyFact ? Number.MAX_SAFE_INTEGER : Infinity;
 }
 
 export function readPage(value: string | null) {
@@ -307,6 +326,8 @@ function searchText(program: ProgramSummary) {
       program.provider,
       program.summary,
       program.category && CATEGORIES[program.category].label,
+      // What many people still call it.
+      program.category === "trade_school" && "trade school",
       ...program.trades.map(({ name }) => name),
       program.location,
       program.county && `${program.county} County`,

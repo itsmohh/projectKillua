@@ -15,6 +15,7 @@ import {
   formatDate,
   formatDeadline,
   formatPrice,
+  formatPriceNote,
   formatStatus,
 } from "@/lib/format";
 import type { ProgramSummary } from "@/lib/search";
@@ -41,6 +42,7 @@ export function ProgramDetails({
     cost.stipendOrWage !== null ||
     cost.costNotes !== null ||
     (cost.financialAid !== null && cost.financialAid.length > 0);
+  const priceNote = formatPriceNote(cost);
   const requirements = listRequirements(program.eligibility);
 
   return (
@@ -65,7 +67,9 @@ export function ProgramDetails({
 
       <p className="mt-6 font-display text-3xl font-extrabold">
         {formatPrice(cost) ?? "Cost not confirmed"}
+        {priceNote && "."}
       </p>
+      {priceNote && <p className="mt-1 font-bold">{priceNote}</p>}
       <p className="mt-1">{describeStatus(program)}</p>
       {howToApply.url && (
         <p className="mt-4">
@@ -165,7 +169,7 @@ export function ProgramDetails({
       {similar.length > 0 && (
         <Section title="Similar programs">
           <ul className="divide-y divide-line rounded-card bg-surface px-5 shadow-card">
-            {similar.map(({ slug, title, provider, price }) => (
+            {similar.map(({ slug, title, provider, price, priceNote }) => (
               <li key={slug} className="relative flex items-center justify-between gap-4 py-4">
                 <div>
                   <Link
@@ -176,7 +180,11 @@ export function ProgramDetails({
                   </Link>
                   {provider && <p className="text-sm text-muted">{provider}</p>}
                 </div>
-                {price && <p className="shrink-0 text-right text-sm font-medium">{price}</p>}
+                {price && (
+                  <p className="max-w-[45%] shrink-0 text-right text-sm font-medium">
+                    {priceNote ? `${price}. ${priceNote}` : price}
+                  </p>
+                )}
               </li>
             ))}
           </ul>

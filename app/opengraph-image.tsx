@@ -26,7 +26,7 @@ export default function Image() {
           Find your next step after high school
         </div>
         <div style={{ fontSize: 40 }}>
-          Trade training and pre-college programs in New Jersey
+          Career training and pre-college programs in New Jersey
         </div>
       </div>
     ),

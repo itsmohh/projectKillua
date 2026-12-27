@@ -19,8 +19,9 @@ export default function ListingsLayout({ children }: { children: React.ReactNode
             <Logo />
           </Link>
           <div className="flex gap-x-3 max-sm:text-sm sm:gap-x-5">
-            <Link href="/trades" className="py-2 font-semibold underline-offset-4 hover:underline">
-              Trades
+            <Link href="/career-training" className="py-2 font-semibold underline-offset-4 hover:underline">
+              <span className="max-sm:sr-only">Career </span>
+              <span className="max-sm:capitalize">training</span>
             </Link>
             <Link href="/explore" className="py-2 font-semibold underline-offset-4 hover:underline">
               Explore<span className="max-sm:sr-only"> programs</span>

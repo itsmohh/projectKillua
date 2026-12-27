@@ -14,7 +14,7 @@ export const CATEGORIES: Record<Category, { label: string; meaning: string }> = 
     meaning: "College classes or campus programs for high school students.",
   },
   trade_school: {
-    label: "Trade school",
+    label: "Career training",
     meaning: "Classes and hands-on training for a skilled job.",
   },
   pre_apprenticeship: {
@@ -60,6 +60,13 @@ function formatTuition({ tuitionUsd, perCreditUsd, hasHigherPrices }: Program["c
   const from = hasHigherPrices ? "From " : "";
   if (tuitionUsd !== null) return `${from}${formatUsd(tuitionUsd)}`;
   return perCreditUsd === null ? null : `${from}${formatUsd(perCreditUsd)} per credit`;
+}
+
+/** Said under "Tuition required" when a program charges but we don't know how much. */
+export function formatPriceNote({ type, tuitionUsd, perCreditUsd }: Program["cost"]) {
+  return type === "paid" && tuitionUsd === null && perCreditUsd === null
+    ? "Price not posted, ask the school"
+    : null;
 }
 
 /** The shortest true answer to "how much?", for cards. Null if we don't know. */

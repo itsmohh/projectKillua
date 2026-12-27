@@ -34,7 +34,7 @@ describe("HomePage", () => {
     const html = renderToStaticMarkup(
       <HomePage
         programs={[{ ...program("a", "2027-01-07"), cost: "free", price: "Free" }]}
-        pay={{ href: "/trades/x", job: "Testers", annualMedian: 51_600, year: 2030 }}
+        pay={{ href: "/career-training/x", job: "Testers", annualMedian: 51_600, year: 2030 }}
         today={TODAY}
       />,
     );

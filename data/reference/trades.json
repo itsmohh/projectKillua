@@ -20,6 +20,7 @@
   "trades": {
     "electrical": {
       "name": "Electrical",
+      "group": "skilled-trades",
       "onHold": false,
       "work": "Electricians install, maintain and repair wiring, lighting and other electrical equipment. They make sure the work meets the safety code.",
       "soc": {
@@ -31,6 +32,7 @@
     },
     "hvac": {
       "name": "HVAC (heating and cooling)",
+      "group": "skilled-trades",
       "onHold": false,
       "work": "HVAC technicians install and repair heating, air conditioning and refrigeration systems.",
       "soc": {
@@ -43,6 +45,7 @@
     },
     "plumbing": {
       "name": "Plumbing",
+      "group": "skilled-trades",
       "onHold": false,
       "work": "Plumbers, pipefitters and steamfitters install and repair the pipes that carry water, steam, air, and other liquids and gases.",
       "soc": {
@@ -56,6 +59,7 @@
     },
     "carpentry": {
       "name": "Carpentry",
+      "group": "skilled-trades",
       "onHold": false,
       "work": "Carpenters build, install and repair structures made of wood and similar materials, like walls, stairs, floors, and door and window frames.",
       "soc": {
@@ -67,6 +71,7 @@
     },
     "welding": {
       "name": "Welding",
+      "group": "skilled-trades",
       "onHold": false,
       "work": "Welders use heat to join metal parts, cut metal, and fill holes or gaps in metal products.",
       "soc": {
@@ -79,6 +84,7 @@
     },
     "cna": {
       "name": "Nursing assistant (CNA)",
+      "group": "healthcare",
       "onHold": false,
       "work": "Nursing assistants help patients with basic care, like bathing, dressing, eating and moving around. They work under nursing staff.",
       "soc": {
@@ -90,6 +96,7 @@
     },
     "medical-assistant": {
       "name": "Medical assistant",
+      "group": "healthcare",
       "onHold": false,
       "work": "Medical assistants do office work and basic clinical tasks under the direction of a doctor. They schedule appointments, take vital signs and prepare patients for exams.",
       "soc": {
@@ -101,6 +108,7 @@
     },
     "phlebotomy": {
       "name": "Phlebotomy",
+      "group": "healthcare",
       "onHold": false,
       "work": "Phlebotomists draw blood for tests, transfusions, donations or research.",
       "soc": {
@@ -112,6 +120,7 @@
     },
     "emt": {
       "name": "Emergency medical technician (EMT)",
+      "group": "healthcare",
       "onHold": false,
       "work": "EMTs assess injuries and illnesses and give basic emergency care. They may take people to a hospital or other medical facility.",
       "soc": {
@@ -124,6 +133,7 @@
     },
     "automotive": {
       "name": "Automotive",
+      "group": "skilled-trades",
       "onHold": false,
       "work": "Automotive technicians diagnose and repair cars and other vehicles. Some specialize in body repair, or in trucks and diesel engines.",
       "soc": {
@@ -144,6 +154,7 @@
     },
     "culinary": {
       "name": "Culinary",
+      "group": "beauty-and-food",
       "onHold": false,
       "work": "Cooks and bakers prepare and cook food, from soups and main dishes to breads and desserts. Chefs may also plan menus and direct the kitchen.",
       "soc": {
@@ -160,6 +171,7 @@
     },
     "cosmetology": {
       "name": "Cosmetology",
+      "group": "beauty-and-food",
       "onHold": false,
       "work": "Cosmetologists cut, color and style hair. Related jobs include barbers, nail technicians and skincare specialists.",
       "soc": {
@@ -181,6 +193,7 @@
     },
     "it": {
       "name": "IT certifications",
+      "group": "tech",
       "onHold": false,
       "work": "IT workers help people with computer problems, and keep networks, servers and data running and secure.",
       "soc": {

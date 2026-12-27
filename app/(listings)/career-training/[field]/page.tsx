@@ -3,13 +3,14 @@ import { notFound } from "next/navigation";
 import { TradeDetails } from "@/components/trade-details";
 import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
+import { DEFAULT_SORT, sortPrograms } from "@/lib/search";
 import { wagesFor } from "@/lib/wages";
 
 // Serve only finished pages, so an unknown address is a real 404 on first visit.
 export const ensureStatic = "navigation";
 
 export async function generateStaticParams() {
-  return Object.keys(await repository.getTrades()).map((trade) => ({ trade }));
+  return Object.keys(await repository.getTrades()).map((field) => ({ field }));
 }
 
 async function findTrade(key: string) {
@@ -19,17 +20,17 @@ async function findTrade(key: string) {
 
 export async function generateMetadata({
   params,
-}: PageProps<"/trades/[trade]">): Promise<Metadata> {
-  const trade = await findTrade((await params).trade);
-  if (!trade) return { title: "Trade not found" };
+}: PageProps<"/career-training/[field]">): Promise<Metadata> {
+  const trade = await findTrade((await params).field);
+  if (!trade) return { title: "Career field not found" };
   return {
     title: `${trade.name} in New Jersey`,
     description: `${trade.work} See the pay, how to start, and programs in New Jersey.`,
   };
 }
 
-export default async function TradePage({ params }: PageProps<"/trades/[trade]">) {
-  const key = (await params).trade;
+export default async function TradePage({ params }: PageProps<"/career-training/[field]">) {
+  const key = (await params).field;
   const trade = await findTrade(key);
   if (!trade) notFound();
 
@@ -42,7 +43,11 @@ export default async function TradePage({ params }: PageProps<"/trades/[trade]">
       wages={wagesFor(trade, occupations)}
       wageYear={occupations.year}
       license={(await repository.getLicenses())[key]}
-      programs={programs.filter((p) => p.trades.some((t) => t.key === key))}
+      programs={sortPrograms(
+        programs.filter((p) => p.trades.some((t) => t.key === key)),
+        DEFAULT_SORT,
+        repository.today,
+      )}
       today={repository.today}
     />
   );

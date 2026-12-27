@@ -7,6 +7,7 @@ import {
   formatKeyFact,
   formatLocation,
   formatPrice,
+  formatPriceNote,
   formatThousands,
   formatUsd,
 } from "./format";
@@ -38,6 +39,13 @@ describe("formatting", () => {
     [{}, null],
   ])("price %o", (cost, expected) => {
     expect(formatPrice(program({ cost }).cost)).toBe(expected);
+  });
+
+  it("says when a program charges but doesn't post its price", () => {
+    const note = (cost: object) => formatPriceNote(program({ cost }).cost);
+    expect(note({ type: "paid" })).toBe("Price not posted, ask the school");
+    expect(note({ type: "paid", perCreditUsd: 90 })).toBeNull();
+    expect(note({ type: "free" })).toBeNull();
   });
 
   it("badges", () => {

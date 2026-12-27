@@ -54,7 +54,7 @@ function Hero() {
           </span>
         </h1>
         <p className="mt-5 text-lg">
-          Trade training and pre-college programs in New Jersey, for ages 14 to 21.
+          Career training and pre-college programs in New Jersey, for ages 14 to 21.
         </p>
 
         <Form action="/explore" role="search" className="mt-6">
