@@ -1,0 +1,44 @@
+{
+  "slug": "aims-education",
+  "name": "AIMS Education",
+  "type": "private_school",
+  "website": "https://aimseducation.edu/",
+  "state": "NJ",
+  "county": "Middlesex",
+  "city": "Piscataway",
+  "externalIds": {
+    "ipedsUnitId": "455202"
+  },
+  "sources": [
+    {
+      "url": "https://aimseducation.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name"
+      ],
+      "excerpt": "AIMS Education"
+    },
+    {
+      "url": "https://aimseducation.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "website"
+      ],
+      "excerpt": "AIMS Education"
+    },
+    {
+      "url": "https://aimseducation.edu/ekg-phlebotomy-technician",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "4500 New Brunswick Ave. Piscataway, NJ 08854"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

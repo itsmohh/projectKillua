@@ -1,0 +1,36 @@
+{
+  "slug": "rizzieri-school",
+  "name": "Rizzieri School",
+  "type": "private_school",
+  "website": "https://rizzierischools.com/",
+  "state": "NJ",
+  "county": "Camden",
+  "city": "Voorhees",
+  "externalIds": {
+    "ipedsUnitId": "185466"
+  },
+  "sources": [
+    {
+      "url": "https://rizzierischools.com/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Rizzieri School | Beauty School in New Jersey"
+    },
+    {
+      "url": "https://rizzierischools.com/apply-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "8200 Town Center Blvd, Voorhees Township, NJ 08043"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

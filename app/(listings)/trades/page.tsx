@@ -11,7 +11,7 @@ import { linkClass } from "@/components/ui/styles";
 export const metadata: Metadata = {
   title: "Skilled trades",
   description:
-    "What electricians, plumbers, carpenters, welders and HVAC technicians do, what they earn in New Jersey, and how to start.",
+    "What people in each job do, what they earn in New Jersey, and how to start.",
 };
 
 export default async function TradesPage() {

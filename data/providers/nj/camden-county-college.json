@@ -1,0 +1,36 @@
+{
+  "slug": "camden-county-college",
+  "name": "Camden County College",
+  "type": "community_college",
+  "website": "https://www.camdencc.edu/",
+  "state": "NJ",
+  "county": "Camden",
+  "city": "Blackwood",
+  "externalIds": {
+    "ipedsUnitId": "183938"
+  },
+  "sources": [
+    {
+      "url": "https://www.camdencc.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Camden County College"
+    },
+    {
+      "url": "https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Blackwood Campus"
+    }
+  ],
+  "lastVerified": "2026-12-26"
+}

@@ -79,7 +79,7 @@
     },
     "cna": {
       "name": "Nursing assistant (CNA)",
-      "onHold": true,
+      "onHold": false,
       "work": "Nursing assistants help patients with basic care, like bathing, dressing, eating and moving around. They work under nursing staff.",
       "soc": {
         "31-1131": "Nursing Assistants"
@@ -90,7 +90,7 @@
     },
     "medical-assistant": {
       "name": "Medical assistant",
-      "onHold": true,
+      "onHold": false,
       "work": "Medical assistants do office work and basic clinical tasks under the direction of a doctor. They schedule appointments, take vital signs and prepare patients for exams.",
       "soc": {
         "31-9092": "Medical Assistants"
@@ -101,7 +101,7 @@
     },
     "phlebotomy": {
       "name": "Phlebotomy",
-      "onHold": true,
+      "onHold": false,
       "work": "Phlebotomists draw blood for tests, transfusions, donations or research.",
       "soc": {
         "31-9097": "Phlebotomists"
@@ -112,7 +112,7 @@
     },
     "emt": {
       "name": "Emergency medical technician (EMT)",
-      "onHold": true,
+      "onHold": false,
       "work": "EMTs assess injuries and illnesses and give basic emergency care. They may take people to a hospital or other medical facility.",
       "soc": {
         "29-2042": "Emergency Medical Technicians"
@@ -124,7 +124,7 @@
     },
     "automotive": {
       "name": "Automotive",
-      "onHold": true,
+      "onHold": false,
       "work": "Automotive technicians diagnose and repair cars and other vehicles. Some specialize in body repair, or in trucks and diesel engines.",
       "soc": {
         "49-3023": "Automotive Service Technicians and Mechanics",
@@ -144,7 +144,7 @@
     },
     "culinary": {
       "name": "Culinary",
-      "onHold": true,
+      "onHold": false,
       "work": "Cooks and bakers prepare and cook food, from soups and main dishes to breads and desserts. Chefs may also plan menus and direct the kitchen.",
       "soc": {
         "35-2014": "Cooks, Restaurant",
@@ -160,7 +160,7 @@
     },
     "cosmetology": {
       "name": "Cosmetology",
-      "onHold": true,
+      "onHold": false,
       "work": "Cosmetologists cut, color and style hair. Related jobs include barbers, nail technicians and skincare specialists.",
       "soc": {
         "39-5012": "Hairdressers, Hairstylists, and Cosmetologists",
@@ -181,7 +181,7 @@
     },
     "it": {
       "name": "IT certifications",
-      "onHold": true,
+      "onHold": false,
       "work": "IT workers help people with computer problems, and keep networks, servers and data running and secure.",
       "soc": {
         "15-1232": "Computer User Support Specialists",

@@ -1,0 +1,94 @@
+{
+  "slug": "rizzieri-cosmetology",
+  "status": "published",
+  "sponsored": false,
+  "title": "Cosmetology",
+  "providerSlug": "rizzieri-school",
+  "category": "trade_school",
+  "trades": [
+    "cosmetology"
+  ],
+  "summary": "A 1,200-hour cosmetology program in Voorhees, full-time or part-time.",
+  "description": "You learn hair, skin and nail services, and work with real guests in a supervised salon. The program prepares you for the state license.",
+  "location": {
+    "format": "in_person",
+    "city": "Voorhees",
+    "county": "Camden",
+    "state": "NJ",
+    "zip": "08043"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 23000,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://rizzierischools.com/apply-now/",
+    "steps": null
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://rizzierischools.com/programs/cosmetology/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The Cosmetology Program at Rizzieri School for Beauty and Wellness"
+    },
+    {
+      "url": "https://rizzierischools.com/programs/cosmetology/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Classroom instruction, demonstrations, and supervised guest services"
+    },
+    {
+      "url": "https://rizzierischools.com/apply-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "8200 Town Center Blvd, Voorhees Township, NJ 08043"
+    },
+    {
+      "url": "https://rizzierischools.com/programs/cosmetology/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "$23,000 Duration 1,200 hours"
+    },
+    {
+      "url": "https://rizzierischools.com/apply-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Apply Now | Rizzieri School"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

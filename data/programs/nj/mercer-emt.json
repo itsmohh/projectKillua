@@ -1,0 +1,181 @@
+{
+  "slug": "mercer-emt",
+  "status": "published",
+  "sponsored": false,
+  "title": "Emergency Medical Technician (EMT) – Basic",
+  "providerSlug": "mercer-county-community-college",
+  "category": "trade_school",
+  "trades": [
+    "emt"
+  ],
+  "summary": "EMT training near Trenton that you can start at 16.",
+  "description": "The course is 225 hours, plus 10 hours of hospital time. It mixes online study with hands-on classes, and prepares you for the National Registry EMT exam. You can take the course and the exam at 16. The state gives the EMT certification at 18, with a high school diploma or GED.",
+  "location": {
+    "format": "hybrid",
+    "city": "Lawrenceville",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": "08648"
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Current CPR certification at the health care provider level (BLS)",
+      "Hospital clearance form signed by your doctor"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 2100,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "The price does not include the textbook, supplies or exam."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+    "steps": [
+      "Complete the hospital clearance form and get the required CPR certification.",
+      "Upload both with the online application. The college reviews complete applications in the order they arrive.",
+      "If you are accepted, register and pay in full."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "spring-2027",
+      "term": "Spring 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-01-04",
+      "endDate": "2027-05-19",
+      "duration": null,
+      "schedule": "Weekday evenings, 6:00 PM to 10:00 PM, and Saturdays, 8:00 AM to 4:00 PM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "This hybrid Emergency Medical Technician (EMT-Basic) course combines assigned coursework, self-study, interactive lectures, hands-on simulation labs, and clinical rotations."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "350 Lawrence Station Rd. Lawrenceville, NJ 08648"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "This is a 225-hour + 10 hour hospital time, labor-intensive course."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Minimum age: 16 years old to register for the course and take the exam"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "EMT certification issued at 18 years old with HS Diploma or GED"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "You must hold a current Health Care Provider-Level BLS Certification that remains valid for the full duration of the course."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "requires a completed and signed Hospital Time Clearance"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Cost: $2,100 (does not include cost of textbook, supplies, or exam)"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "ONLY COMPLETE application packets will be reviewed in the order they are received."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.spring-2027.term"
+      ],
+      "excerpt": "Spring 2027 Registration opens Monday, November 2, 2026"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.spring-2027.startDate",
+        "offerings.spring-2027.endDate"
+      ],
+      "excerpt": "Spring: 1/4/27 - 5/19/27"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "offerings.spring-2027.schedule"
+      ],
+      "excerpt": "Spring: 6:00 p.m. - 10:00 p.m (Weekdays); 8:00 a.m. - 4:00 p.m. (Saturdays"
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}

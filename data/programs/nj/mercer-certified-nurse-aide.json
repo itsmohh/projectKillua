@@ -1,0 +1,138 @@
+{
+  "slug": "mercer-certified-nurse-aide",
+  "status": "published",
+  "sponsored": false,
+  "title": "Certified Nurse Aide (CNA)",
+  "providerSlug": "mercer-county-community-college",
+  "category": "trade_school",
+  "trades": [
+    "cna"
+  ],
+  "summary": "A 90-hour nurse aide course in West Windsor and Trenton for ages 18 and up.",
+  "description": "The course has 50 classroom hours and 40 clinical hours with patients. It is approved by the state and prepares you for the New Jersey nurse aide exam. Classes meet on evenings and weekends.",
+  "location": {
+    "format": "in_person",
+    "city": "West Windsor",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Pass a background check",
+      "Understand written and spoken English"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "The college charges tuition. Scrubs, insurance, medical clearance and the state exam cost extra. Check the college's website or contact the college for the current amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+    "steps": [
+      "Email the college for an application and schedule."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "consists of 50 classroom hours and 40 hours of clinical instruction. You will be prepared to take the NJ State Certified Nursing Assistant Exam."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "This 90-hour course is approved by the New Jersey Department of Health"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "We are now offering the C.N.A class at both JKC and WW Campus locations!"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/information.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "noncredit courses are scheduled at the West Windsor Campus"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Requirements: Must be 18 years of age or older"
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "In order to complete this program, participants must pass a background check."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/information.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "Tuition and fees for noncredit courses are listed with each course description."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Scrubs, student liability insurance, medical clearance, and state examination are all required and have additional costs."
+    },
+    {
+      "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "for an application and schedule."
+    }
+  ],
+  "lastVerified": "2026-12-26",
+  "verificationNotes": null
+}
