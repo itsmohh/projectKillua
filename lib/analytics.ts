@@ -1,10 +1,14 @@
-import { inject, pageview, track, type BeforeSendEvent } from "@vercel/analytics";
+import { inject, pageview, type BeforeSendEvent } from "@vercel/analytics";
 
 // Import @vercel/analytics only here. Its Next.js component also reads query
 // parameters, which we never record (see CLAUDE.md).
 
-/** Keeps the page's address up to its path: no "?age=16", no "#cost". */
-export function pathOnly<T extends BeforeSendEvent>(event: T): T {
+/**
+ * Lets only page views through, with the address cut to its path: no "?age=16",
+ * no "#cost". We count "How to apply" clicks ourselves, in lib/apply-clicks.ts.
+ */
+export function pathOnly(event: BeforeSendEvent): BeforeSendEvent | null {
+  if (event.type !== "pageview") return null;
   const { origin, pathname } = new URL(event.url);
   return { ...event, url: origin + pathname };
 }
@@ -25,8 +29,4 @@ export function startAnalytics() {
 
 export function recordPageView(path: string) {
   pageview({ route: path, path });
-}
-
-export function recordApplyClick(category: string | null) {
-  track("How to apply", { category: category ?? "unknown" });
 }

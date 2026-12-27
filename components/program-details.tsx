@@ -128,7 +128,7 @@ export function ProgramDetails({
               Visit the program&apos;s website
             </a>
           ) : (
-            <ApplyLink href={howToApply.url} category={category}>
+            <ApplyLink href={howToApply.url} slug={program.slug}>
               {isOpen
                 ? "Apply on the program's website"
                 : "See how to apply on the program's website"}

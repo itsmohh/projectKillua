@@ -2,20 +2,24 @@ import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import nextConfig from "../next.config";
-import { hideReferrer, pathOnly, recordApplyClick, recordPageView, startAnalytics } from "./analytics";
+import { hideReferrer, pathOnly, recordPageView, startAnalytics } from "./analytics";
 
 const SITE = "https://projectskillua.vercel.app";
 
 describe("pathOnly", () => {
-  it.each(["pageview", "event"] as const)("removes query parameters from a %s", (type) => {
-    expect(pathOnly({ type, url: `${SITE}/explore?age=16&q=welding#top` })).toEqual({
-      type,
+  it("removes query parameters", () => {
+    expect(pathOnly({ type: "pageview", url: `${SITE}/explore?age=16&q=welding#top` })).toEqual({
+      type: "pageview",
       url: `${SITE}/explore`,
     });
   });
 
+  it("drops everything that isn't a page view", () => {
+    expect(pathOnly({ type: "event", url: `${SITE}/explore` })).toBeNull();
+  });
+
   it("removes an address hidden in a parameter", () => {
-    expect(pathOnly({ type: "pageview", url: `${SITE}/report?program=x&from=/explore?age=16` }).url).toBe(
+    expect(pathOnly({ type: "pageview", url: `${SITE}/report?program=x&from=/explore?age=16` })?.url).toBe(
       `${SITE}/report`,
     );
   });
@@ -37,7 +41,7 @@ describe("what we give Vercel's script", () => {
   });
   afterEach(() => vi.unstubAllGlobals());
 
-  it("cleans every event and turns off the script's own page tracking", () => {
+  it("checks every event and turns off the script's own page tracking", () => {
     startAnalytics();
     expect(queue()).toContainEqual(["beforeSend", pathOnly]);
     expect(script.dataset.disableAutoTrack).toBe("1");
@@ -50,15 +54,11 @@ describe("what we give Vercel's script", () => {
     expect(() => hideReferrer(document)).not.toThrow();
   });
 
-  it("sends only a path or a program type", () => {
+  it("sends only the path", () => {
     startAnalytics();
     recordPageView("/explore");
-    recordApplyClick("trade_school");
-    recordApplyClick(null);
     expect(queue().slice(1)).toEqual([
       ["pageview", { route: "/explore", path: "/explore" }],
-      ["event", { name: "How to apply", data: { category: "trade_school" }, options: undefined }],
-      ["event", { name: "How to apply", data: { category: "unknown" }, options: undefined }],
     ]);
   });
 });

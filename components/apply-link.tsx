@@ -1,21 +1,22 @@
 "use client";
 
-import { recordApplyClick } from "@/lib/analytics";
+import { APPLY_CLICK_PATH } from "@/lib/apply-clicks";
 
-/** The "How to apply" button. Counts clicks by type of program. */
+/** The "How to apply" button. Counts clicks by program, never by visitor. */
 export function ApplyLink({
   href,
-  category,
+  slug,
   children,
 }: {
   href: string;
-  category: string | null;
+  slug: string;
   children: React.ReactNode;
 }) {
   return (
     <a
       href={href}
-      onClick={() => recordApplyClick(category)}
+      // A beacon still arrives after the browser leaves for the other site.
+      onClick={() => navigator.sendBeacon?.(APPLY_CLICK_PATH, slug)}
       className="block rounded-lg bg-blue-700 px-6 py-3 text-center font-semibold text-white hover:bg-blue-800 sm:inline-block"
     >
       {children}
