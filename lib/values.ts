@@ -8,14 +8,6 @@ const isSummer = ({ title, category, offerings }: Program) =>
     category !== "apprenticeship" &&
     [title, ...offerings.map(({ term }) => term)].some((words) => /summer/i.test(words ?? "")));
 
-/** Listings have no field for this, so it goes by the title and what you earn. */
-const isDualEnrollment = (program: Program) =>
-  program.category === "pre_college" &&
-  !isSummer(program) &&
-  /college (credit|course)|dual enrollment|early college/i.test(
-    `${program.title} ${program.credentialEarned ?? ""}`,
-  );
-
 /** Whether the listing's own ages or grades say someone aged 14 to 17 can join. */
 function takesAges14To17({ eligibility }: Program) {
   const { minAge, maxAge, gradeLevels, diplomaOrGedRequired } = eligibility;
@@ -32,7 +24,7 @@ const VALUES: { name: string; matches: (program: Program) => boolean }[] = [
   { name: "Get paid to learn", matches: ({ cost }) => cost.type === "paid_to_learn" },
   { name: "Open to ages 14–17", matches: takesAges14To17 },
   { name: "Summer programs", matches: isSummer },
-  { name: "Dual enrollment", matches: isDualEnrollment },
+  { name: "Dual enrollment", matches: ({ dualEnrollment }) => dualEnrollment },
   { name: "Apprenticeships", matches: ({ category }) => category === "apprenticeship" },
 ];
 
@@ -55,7 +47,6 @@ export function valuesCoverage(programs: Program[]): string[] {
     .filter(hasNoAges)
     .toSorted((a, b) => (a.lastVerified ?? "").localeCompare(b.lastVerified ?? ""))
     .map(({ slug }) => slug);
-  const dual = published.filter(isDualEnrollment).map(({ slug }) => slug);
 
   return [
     "## Values coverage",
@@ -70,6 +61,5 @@ export function valuesCoverage(programs: Program[]): string[] {
     "",
     `- Ages 14–17 counts only programs whose listing gives an age or grade that fits. ${noAges.length} more don't give either.`,
     `- Missing an age or grade, longest since checked first: ${noAges.join(", ") || "none"}.`,
-    `- Dual enrollment goes by wording, so check it: ${dual.join(", ") || "none"}.`,
   ];
 }

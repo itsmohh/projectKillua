@@ -56,9 +56,8 @@ describe("valuesCoverage", () => {
     ["Summer programs", program({ category: "pre_college", title: "Summer Scholars" }), 1],
     ["Summer programs", program({ category: "pre_college", ...term("Summer 2027") }), 1],
     ["Summer programs", program(term("Summer 2027")), 0],
-    ["Dual enrollment", program({ category: "pre_college", title: "College Courses for High School Students" }), 1],
-    ["Dual enrollment", program({ category: "pre_college", title: "Early College Summer Program" }), 0],
-    ["Dual enrollment", program({ credentialEarned: "College credits" }), 0],
+    ["Dual enrollment", program({ category: "pre_college", dualEnrollment: true }), 1],
+    ["Dual enrollment", program({ category: "pre_college", title: "Early College" }), 0],
     ["Apprenticeships", program({ category: "apprenticeship" }), 1],
     ["Apprenticeships", program({ category: "pre_apprenticeship" }), 0],
   ])("%s, case %#", (name, listing, expected) => {

@@ -36,6 +36,14 @@ export const CATEGORIES: Record<Category, { label: string; meaning: string }> = 
   },
 };
 
+export const DUAL_ENROLLMENT = "Dual enrollment";
+
+/** What kind of program it is, in a word or two. */
+export function formatKind({ category, dualEnrollment }: Pick<Program, "category" | "dualEnrollment">) {
+  if (dualEnrollment) return DUAL_ENROLLMENT;
+  return category && CATEGORIES[category].label;
+}
+
 export const COST_LABELS: Record<CostType, string> = {
   paid_to_learn: "Get paid to learn",
   free: "Free",

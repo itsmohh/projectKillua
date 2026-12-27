@@ -4,6 +4,7 @@ import {
   CATEGORIES,
   CLOSED_NOW,
   COST_LABELS,
+  DUAL_ENROLLMENT,
   FORMAT_LABELS,
   comparablePrice,
   formatKeyFact,
@@ -23,7 +24,7 @@ const DEADLINE_DAYS = 30;
 /** One entry in /search-index.json: only what the cards and filters need. */
 export type ProgramSummary = Pick<
   Program,
-  "slug" | "title" | "summary" | "category"
+  "slug" | "title" | "summary" | "category" | "dualEnrollment"
 > & {
   trades: { key: string; name: string }[];
   provider: string | null;
@@ -55,7 +56,7 @@ export function summarize(
   trades: Trades,
   today: string,
 ): ProgramSummary {
-  const { slug, title, summary, category, eligibility } = program;
+  const { slug, title, summary, category, dualEnrollment, eligibility } = program;
   const deadlines = program.offerings.flatMap((offering) =>
     offering.status !== "closed" && offering.applicationDeadline !== null
       ? [offering.applicationDeadline]
@@ -66,6 +67,7 @@ export function summarize(
     title,
     summary,
     category,
+    dualEnrollment,
     trades: program.trades.map((key) => ({ key, name: trades[key].name })),
     provider: provider?.name ?? null,
     cost: program.cost.type,
@@ -99,6 +101,8 @@ export type Option = { value: string; label: string };
 
 /** The value of the "path" filter that means career training and apprenticeships. */
 export const ALL_TRADES = "trades";
+/** The value of the "path" filter that means college classes during high school. */
+export const DUAL_ENROLLMENT_PATH = "dual_enrollment";
 const TRADE_CATEGORIES: ProgramSummary["category"][] = [
   "trade_school",
   "pre_apprenticeship",
@@ -135,6 +139,17 @@ export function filterOptions(programs: ProgramSummary[]): FilterOptions {
       ...labeled(
         mapValues(CATEGORIES, ({ label }) => label),
         programs.map((p) => p.category),
+      ).flatMap((option) =>
+        // It's one kind of pre-college program, so it goes right below that.
+        option.value === "pre_college" && programs.some((p) => p.dualEnrollment)
+          ? [
+              option,
+              {
+                value: DUAL_ENROLLMENT_PATH,
+                label: `${DUAL_ENROLLMENT} (college classes in high school)`,
+              },
+            ]
+          : [option],
       ),
     ],
     trade: [...trades]
@@ -298,6 +313,8 @@ export function searchPrograms(
     const { path, trade, cost, county, format, deadline } = filters;
     if (path === ALL_TRADES) {
       if (!TRADE_CATEGORIES.includes(program.category)) return false;
+    } else if (path === DUAL_ENROLLMENT_PATH) {
+      if (!program.dualEnrollment) return false;
     } else if (path && program.category !== path) return false;
     if (trade && !program.trades.some(({ key }) => key === trade)) return false;
     if (cost && program.cost !== cost) return false;
@@ -328,6 +345,8 @@ function searchText(program: ProgramSummary) {
       program.category && CATEGORIES[program.category].label,
       // What many people still call it.
       program.category === "trade_school" && "trade school",
+      // Other names colleges use for it.
+      program.dualEnrollment && `${DUAL_ENROLLMENT} concurrent enrollment dual credit`,
       ...program.trades.map(({ name }) => name),
       program.location,
       program.county && `${program.county} County`,

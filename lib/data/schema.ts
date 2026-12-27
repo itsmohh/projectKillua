@@ -160,6 +160,11 @@ export const programSchema = z
         "youth_program",
       ]),
     ),
+    /**
+     * College classes you take during the school year, while you're still in high
+     * school. Summer programs don't count, even if they give credit.
+     */
+    dualEnrollment: z.boolean().default(false),
     trades: z.array(slug).default([]),
     codes: z
       .strictObject({
@@ -236,6 +241,10 @@ export const programSchema = z
   .refine((p) => p.status !== "archived" || p.archivedReason, {
     path: ["archivedReason"],
     message: "Archived programs need a reason",
+  })
+  .refine((p) => !p.dualEnrollment || p.category === "pre_college", {
+    path: ["dualEnrollment"],
+    message: "Only a pre_college program can be dual enrollment",
   });
 
 /** data/state/force-check.json: what to re-check, whatever the schedule says. */

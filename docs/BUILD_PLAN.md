@@ -69,6 +69,7 @@ data/
   sponsored: false,
   title, providerSlug,
   category: "pre_college" | "trade_school" | "pre_apprenticeship" | "apprenticeship" | "summer_trade_camp" | "youth_program",
+  dualEnrollment: boolean,          // college classes during the school year, while in high school. Only for pre_college
   trades: string[],                 // keys from reference/trades.json
   codes: { cip?: string[], soc?: string[], rapidsOccupation?: string[] },
   externalIds: { careerOneStopProgramId?, etplProgramId?, apprenticeshipGovId? },
