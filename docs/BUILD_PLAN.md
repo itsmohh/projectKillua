@@ -245,6 +245,7 @@ Each run:
 - [ ] Optional: email **TrainingEvaluationUnit@dol.nj.gov** to ask for an NJ ETPL data export
 - [ ] In GitHub: require CI checks on `main`, and turn on **auto-merge** if you want routine PRs to merge themselves
 - [ ] Create the Claude scheduled task once step 14 is merged
+- [ ] **Before the site grows, have a lawyer review `/privacy`.** Ask about users under 18, New Jersey and US children's privacy rules, and whether the site needs terms of use
 
 ---
 

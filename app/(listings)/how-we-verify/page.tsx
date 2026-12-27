@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ContactLink } from "@/components/contact-link";
 import { VerifiedBadge } from "@/components/verified-badge";
+import { CONTACT_EMAIL } from "@/lib/contact";
 import {
   CONFIRMATION_MONTHS,
   FRESH_DAYS,
@@ -213,6 +215,19 @@ export default async function HowWeVerifyPage() {
         </p>
       </Section>
 
+      {CONTACT_EMAIL && (
+        <Section title="Questions">
+          <p>
+            Email us at <ContactLink email={CONTACT_EMAIL} />. To tell us about a
+            wrong fact, you can also{" "}
+            <Link href="/report" className={linkClass}>
+              report a mistake
+            </Link>{" "}
+            without sharing your email.
+          </p>
+        </Section>
+      )}
+
       <Section title="For website owners: our crawler" id="crawler">
         <p>
           A crawler is a program that reads web pages. Ours is called{" "}
@@ -229,6 +244,12 @@ export default async function HowWeVerifyPage() {
         <pre className="overflow-x-auto rounded-lg bg-zinc-100 p-4 text-sm dark:bg-zinc-900">
           {`User-agent: ${CRAWLER_NAME}\nDisallow: /`}
         </pre>
+        {CONTACT_EMAIL && (
+          <p>
+            Questions about the crawler, or a problem with it? Email{" "}
+            <ContactLink email={CONTACT_EMAIL} />.
+          </p>
+        )}
       </Section>
     </article>
   );

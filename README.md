@@ -22,6 +22,10 @@ Fill in `.env.local` with the values from your Supabase project's API settings:
 - `NEXT_PUBLIC_SUPABASE_URL`: the project URL
 - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`: the publishable key (starts with `sb_publishable_`)
 
+Optional:
+
+- `NEXT_PUBLIC_CONTACT_EMAIL`: the contact address shown on `/privacy` and `/how-we-verify`. Everyone can see it, so use one made for the project. After changing it in Vercel, redeploy
+
 Then start the app and open [http://localhost:3000](http://localhost:3000):
 
 ```bash
