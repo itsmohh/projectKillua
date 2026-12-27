@@ -82,6 +82,18 @@ The site works out whether each listing is open or closed when it's built, so `.
 
 Treat the URL like a password: anyone who has it can trigger a deployment. GitHub turns off scheduled workflows in public repos after 60 days with no repo activity; if that happens, turn it back on from the **Actions** tab.
 
+### Weekly data refresh
+
+Every Monday, `.github/workflows/ingest.yml` pulls the official data again: BLS wages, TrainingProviderResults.gov and College Scorecard. If anything changed, it opens a "Dataset refresh" pull request that lists new programs to look into. It never changes a listing.
+
+One-time setup:
+
+1. In **Settings** → **Secrets and variables** → **Actions**, add the api.data.gov key as `DATA_GOV_API_KEY`.
+2. In **Settings** → **Actions** → **General**, under **Workflow permissions**, turn on **Allow GitHub Actions to create and approve pull requests**, then click **Save**.
+3. To test it, open **Actions** → **Weekly data refresh** → **Run workflow**.
+
+If a source is down, its old data stays, the others still update, and the run is marked as failed so you hear about it. GitHub waits for you to click **Approve workflows to run** before it checks these pull requests, so the refresh runs the same checks before it opens one.
+
 ## Analytics
 
 We use Vercel Web Analytics, without cookies. We send only the page path. Vercel adds the visitor's rough location, browser and device.

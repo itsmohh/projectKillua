@@ -183,7 +183,7 @@ Each run (`npm run schedule`):
 
 - **GitHub Actions: CI on every PR.** Runs `validate:data`, `test` (Vitest), `lint` and `build`. Required to pass before merging. Passed deadlines and stale `lastVerified` dates only warn.
 - **GitHub Actions: daily rebuild** (`.github/workflows/daily-rebuild.yml`, just after midnight New Jersey time). Calls a Vercel deploy hook so open/closed status stays current. The hook URL is stored as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL`.
-- **GitHub Actions: weekly ingest** (`.github/workflows/ingest.yml`, Mondays). Runs step A with no AI and opens a "Dataset refresh" PR if candidates or reference data changed. API keys are stored as GitHub Actions secrets.
+- **GitHub Actions: weekly ingest** (`.github/workflows/ingest.yml`, Mondays). Runs step A with no AI and opens (or updates) one "Dataset refresh" PR if candidates or reference data changed, after running all the checks. If a source fails, its old data is kept and the run is marked as failed. API keys are stored as GitHub Actions secrets.
 - **Claude scheduled task: every 3 days.** Runs the freshness run in section 6 plus enrichment of the best new candidates (max 5 new programs per run). Prompt lives in `docs/UPDATER.md`. Its cloud environment needs network access to the APIs above and to provider websites. API keys are stored as network secrets, never in the repo.
 - **Data health report** (`npm run health`), included in every updater PR: share of published programs verified within 30 days, broken links, drafts waiting, deep checks done and carried over, and candidates waiting. Passed deadlines and `lastVerified` dates over 60 days old are errors here.
 
@@ -245,7 +245,8 @@ Each run (`npm run schedule`):
 
 - [ ] Paused: **CareerOneStop Web API** key. Request one if registrations reopen (careeronestop.org/Developers)
 - [x] Get an **api.data.gov** key for College Scorecard (free)
-- [ ] Add the api.data.gov key as the **GitHub Actions secret** `DATA_GOV_API_KEY` before step 13. (It's already a **network secret** in the Claude cloud environment.)
+- [x] Add the api.data.gov key as the **GitHub Actions secret** `DATA_GOV_API_KEY` before step 13. (It's already a **network secret** in the Claude cloud environment.)
+- [ ] In GitHub (Settings → Actions → General), turn on **Allow GitHub Actions to create and approve pull requests**, so the weekly refresh can open one
 - [ ] Create the Vercel **deploy hook** for `main` and save its URL as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL` (steps in `README.md`)
 - [ ] Turn on **Web Analytics** in the Vercel dashboard (Analytics → Enable). Nothing is recorded until then.
 - [ ] Optional: email **TrainingEvaluationUnit@dol.nj.gov** to ask for an NJ ETPL data export
