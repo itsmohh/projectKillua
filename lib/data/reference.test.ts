@@ -2,7 +2,7 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:f
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { REFERENCE_DIR, checkReference, readTrades } from "./reference";
+import { REFERENCE_DIR, checkReference, readLicenses, readTrades, staleLicenses } from "./reference";
 
 let dir: string;
 beforeEach(() => {
@@ -34,6 +34,23 @@ describe("reference data", () => {
   it("notices wages for a job no trade uses", () => {
     edit("trades.json", (json) => delete json.trades.welding);
     expect(checkReference(dir).join()).toContain("51-4121 isn't used by any trade");
+  });
+
+  it("notices a license fact with no source, or a missing trade", () => {
+    edit("licenses.json", (json) => {
+      json.electrical.sources = [];
+      delete json.welding;
+    });
+    const errors = checkReference(dir).join();
+    expect(errors).toContain("electrical: rule has no source");
+    expect(errors).toContain("welding is missing");
+  });
+
+  it("warns about license rules checked over 30 days ago", () => {
+    edit("licenses.json", (json) => (json.electrical.lastVerified = "2027-01-01"));
+    const { electrical } = readLicenses(dir);
+    expect(staleLicenses({ electrical }, "2027-01-31")).toEqual([]);
+    expect(staleLicenses({ electrical }, "2027-02-01")).toHaveLength(1);
   });
 
   it("rejects a badly formed code", () => {

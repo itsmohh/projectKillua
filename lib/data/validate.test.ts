@@ -89,6 +89,7 @@ describe("validateData", () => {
     expect(validateData(dir, TODAY, path.join(dir, "missing")).errors).toEqual([
       "reference/trades.json: file is missing",
       "reference/occupations.json: file is missing",
+      "reference/licenses.json: file is missing",
     ]);
   });
 

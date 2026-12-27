@@ -7,11 +7,20 @@
       "supports": [
         "trades"
       ]
+    },
+    {
+      "url": "https://download.bls.gov/pub/time.series/oe/oe.occupation",
+      "sourceType": "dataset",
+      "retrievedAt": "2026-12-26",
+      "supports": [
+        "work"
+      ]
     }
   ],
   "trades": {
     "electrical": {
       "name": "Electrical",
+      "work": "Electricians put in, take care of and fix wiring, lights and other electrical equipment. They make sure the work follows the safety code.",
       "soc": {
         "47-2111": "Electricians"
       },
@@ -21,6 +30,7 @@
     },
     "hvac": {
       "name": "HVAC (heating and cooling)",
+      "work": "HVAC technicians install and fix heating, air conditioning and refrigeration systems.",
       "soc": {
         "49-9021": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers"
       },
@@ -31,6 +41,7 @@
     },
     "plumbing": {
       "name": "Plumbing",
+      "work": "Plumbers, pipefitters and steamfitters put in and fix the pipes that carry water, steam, air, and other liquids and gases.",
       "soc": {
         "47-2152": "Plumbers, Pipefitters, and Steamfitters"
       },
@@ -42,6 +53,7 @@
     },
     "carpentry": {
       "name": "Carpentry",
+      "work": "Carpenters build, install and fix things made of wood and similar materials, like walls, stairs, floors, and door and window frames.",
       "soc": {
         "47-2031": "Carpenters"
       },
@@ -51,6 +63,7 @@
     },
     "welding": {
       "name": "Welding",
+      "work": "Welders use heat to join metal parts, cut metal, and fill holes or gaps in metal products.",
       "soc": {
         "51-4121": "Welders, Cutters, Solderers, and Brazers"
       },
