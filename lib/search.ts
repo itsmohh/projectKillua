@@ -9,6 +9,7 @@ import {
   formatLocation,
   formatTiming,
 } from "./format";
+import { describeVerified, type Verified } from "./verified";
 
 // This runs in the browser, so it must not import the schemas or repository
 // (types are fine).
@@ -36,12 +37,14 @@ export type ProgramSummary = Pick<
   ages: string;
   location: string;
   timing: string;
+  verified: Verified | null;
 };
 
 export function summarize(
   program: Program,
   provider: Provider | null,
   trades: Trades,
+  today: string,
 ): ProgramSummary {
   const { slug, title, summary, category, eligibility } = program;
   return {
@@ -65,6 +68,10 @@ export function summarize(
     ages: formatAges(eligibility),
     location: formatLocation(program.location),
     timing: formatTiming(program),
+    verified:
+      program.lastVerified === null
+        ? null
+        : describeVerified(program.lastVerified, today),
   };
 }
 

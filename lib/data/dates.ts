@@ -1,3 +1,5 @@
+import { CONFIRMATION_MONTHS } from "./limits";
+
 /**
  * Today's date in New Jersey as YYYY-MM-DD. Builds run in UTC, where the next
  * day starts in the evening NJ time, so a UTC date would close listings early.
@@ -13,8 +15,6 @@ export function todayInNewJersey(now = new Date()): string {
   return `${get("year")}-${get("month")}-${get("day")}`;
 }
 
-const CONFIRMATION_MONTHS = 6;
-
 /** The last day a program's written answer counts before we have to ask again. */
 export function confirmationExpires(confirmedOn: string): string {
   const [year, month, day] = confirmedOn.split("-").map(Number);
@@ -24,4 +24,9 @@ export function confirmationExpires(confirmedOn: string): string {
   return new Date(Date.UTC(year, target, Math.min(day, lastDay)))
     .toISOString()
     .slice(0, 10);
+}
+
+/** Whole days between two YYYY-MM-DD dates. */
+export function daysBetween(from: string, to: string) {
+  return (Date.parse(to) - Date.parse(from)) / 86_400_000;
 }

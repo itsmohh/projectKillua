@@ -1,4 +1,5 @@
-import type { Offering, Program, Provider, Source } from "@/lib/data/schema";
+import Link from "next/link";
+import type { Offering, Program, Provider } from "@/lib/data/schema";
 import {
   CATEGORIES,
   NOT_CONFIRMED,
@@ -11,6 +12,9 @@ import {
   formatStatus,
   formatTuition,
 } from "@/lib/format";
+import { describeVerified } from "@/lib/verified";
+import { SourceList } from "./source-list";
+import { VerifiedBadge } from "./verified-badge";
 
 const linkClass =
   "text-blue-700 underline underline-offset-4 dark:text-blue-400";
@@ -18,9 +22,11 @@ const linkClass =
 export function ProgramDetails({
   program,
   provider,
+  today,
 }: {
   program: Program;
   provider: Provider | null;
+  today: string;
 }) {
   const { category, cost, eligibility, howToApply, location } = program;
   const isClosed = program.status === "closed";
@@ -42,8 +48,11 @@ export function ProgramDetails({
       )}
       <p className="mt-1">{formatLocation(location)}</p>
       {program.lastVerified && (
-        <p className="mt-1 text-sm">
-          Last verified {formatDate(program.lastVerified)}
+        <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1">
+          <VerifiedBadge verified={describeVerified(program.lastVerified, today)} />
+          <Link href="/how-we-verify#badge" className={`${linkClass} py-1 text-sm`}>
+            What this means
+          </Link>
         </p>
       )}
       {isClosed && (
@@ -149,27 +158,7 @@ export function ProgramDetails({
       </Section>
 
       <Section title="Sources">
-        <p>We got these facts from:</p>
-        <ul className="mt-2 space-y-2">
-          {uniqueSources(program.sources).map((source) => (
-            <li key={source.url}>
-              <a href={source.url} className={`${linkClass} break-words`}>
-                {source.url.replace(/^https?:\/\//, "")}
-              </a>{" "}
-              <span className="text-sm">
-                (checked {formatDate(source.retrievedAt)})
-              </span>
-            </li>
-          ))}
-          {program.sources.filter(isConfirmation).map((source) => (
-            <li key={source.confirmedOn + source.quote}>
-              {source.answeredBy} told us in writing: &ldquo;{source.quote}&rdquo;{" "}
-              <span className="text-sm">
-                (answered {formatDate(source.confirmedOn)})
-              </span>
-            </li>
-          ))}
-        </ul>
+        <SourceList sources={program.sources} />
       </Section>
     </article>
   );
@@ -247,24 +236,4 @@ function yesNo(value: boolean | null, yes: string, no: string) {
 function byStatus(offerings: Offering[]) {
   const order = { open: 0, upcoming: 1, unknown: 2, closed: 3 };
   return offerings.toSorted((a, b) => order[a.status] - order[b.status]);
-}
-
-type Confirmation = Extract<Source, { sourceType: "provider_confirmation" }>;
-type PublicSource = Exclude<Source, Confirmation>;
-
-function isConfirmation(source: Source): source is Confirmation {
-  return source.sourceType === "provider_confirmation";
-}
-
-/** One link per page, with the most recent date we checked it. */
-function uniqueSources(sources: Source[]) {
-  const latest = new Map<string, PublicSource>();
-  for (const source of sources) {
-    if (isConfirmation(source)) continue;
-    const seen = latest.get(source.url);
-    if (!seen || seen.retrievedAt < source.retrievedAt) {
-      latest.set(source.url, source);
-    }
-  }
-  return [...latest.values()];
 }

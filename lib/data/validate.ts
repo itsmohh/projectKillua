@@ -1,9 +1,15 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { confirmationExpires } from "./dates";
+import { confirmationExpires, daysBetween } from "./dates";
 import { programFacts, providerFacts } from "./facts";
 import { readDataFiles, type DataFile } from "./files";
+import {
+  FRESH_DAYS,
+  LOW_COST_MAX_USD,
+  STALE_DAYS,
+  TYPICAL_COURSE_CREDITS,
+} from "./limits";
 import { REFERENCE_DIR, checkReference, readTrades } from "./reference";
 import {
   forceCheckSchema,
@@ -25,13 +31,6 @@ export type ValidationResult = {
    */
   overdue: string[];
 };
-
-/** The most a "low cost" program can cost. See the listing rules in CLAUDE.md. */
-const LOW_COST_MAX_USD = 500;
-const TYPICAL_COURSE_CREDITS = 3;
-
-const WARN_AFTER_DAYS = 30;
-const OVERDUE_AFTER_DAYS = 60;
 
 /** Checks every listing in a data folder. `today` is an ISO date (YYYY-MM-DD). */
 export function validateData(
@@ -303,14 +302,14 @@ function checkAge(
   veryStale: string[],
 ) {
   if (lastVerified === null) return;
-  const days = (Date.parse(today) - Date.parse(lastVerified)) / 86_400_000;
+  const days = daysBetween(lastVerified, today);
   const message = `${file.path}: last verified ${days} days ago (${lastVerified})`;
 
   if (days < 0) {
     errors.push(`${file.path}: lastVerified (${lastVerified}) is in the future`);
-  } else if (days > OVERDUE_AFTER_DAYS) {
+  } else if (days > STALE_DAYS) {
     veryStale.push(message);
-  } else if (days > WARN_AFTER_DAYS) {
+  } else if (days > FRESH_DAYS) {
     warnings.push(message);
   }
 }
