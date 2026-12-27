@@ -52,6 +52,7 @@ describe("formatting", () => {
     ["no offerings", {}, "Check with the program for dates"],
     ["open", { offerings: [{ id: "a", term: "A", status: "open", applicationDeadline: "2027-05-15" }] }, "Open now · Apply by May 15, 2027"],
     ["upcoming", { offerings: [{ id: "a", term: "A", status: "upcoming", applicationOpens: "2027-02-01" }] }, "Opens February 1, 2027"],
+    ["upcoming with a deadline", { offerings: [{ id: "a", term: "A", status: "upcoming", applicationOpens: "2027-02-01", applicationDeadline: "2027-03-01" }] }, "Opens February 1, 2027 · Apply by March 1, 2027"],
     ["unknown", { offerings: [{ id: "a", term: "A", status: "unknown" }] }, "Check the program's site for application status"],
     ["rough deadline", { offerings: [{ id: "a", term: "A", status: "unknown", applicationDeadlineApprox: "mid-January (exact date not posted)" }] }, "Check the program's site for application status · Apply by mid-January (exact date not posted)"],
     ["open beats upcoming", { offerings: [{ id: "a", term: "A", status: "upcoming" }, { id: "b", term: "B", status: "open" }] }, "Open now"],

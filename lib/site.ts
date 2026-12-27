@@ -1,3 +1,4 @@
+export const SITE_NAME = "projectKillua";
 export const SITE_URL = "https://projectskillua.vercel.app";
 
 /** The page our crawler points website owners to. */

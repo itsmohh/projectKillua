@@ -129,10 +129,10 @@ export function formatTiming(program: Program) {
   const offering = currentOffering(program);
   if (!offering) return "Check with the program for dates";
 
-  if (offering.status === "upcoming" && offering.applicationOpens) {
-    return `Opens ${formatDate(offering.applicationOpens)}`;
-  }
-  const label = formatStatus(offering.status);
+  const label =
+    offering.status === "upcoming" && offering.applicationOpens
+      ? `Opens ${formatDate(offering.applicationOpens)}`
+      : formatStatus(offering.status);
   const deadline = formatDeadline(offering);
   return deadline ? `${label} · Apply by ${deadline}` : label;
 }
