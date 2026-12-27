@@ -251,16 +251,17 @@ Each run (`npm run schedule`):
 - [ ] Turn on **Web Analytics** in the Vercel dashboard (Analytics → Enable). Nothing is recorded until then.
 - [ ] Optional: email **TrainingEvaluationUnit@dol.nj.gov** to ask for an NJ ETPL data export
 - [ ] In GitHub: require CI checks on `main`. Leave **auto-merge** off
-- [ ] Create the Claude scheduled task once step 14 is merged
+- [ ] Create the Claude scheduled task once step 14 is merged (steps in `docs/UPDATER.md`)
 - [ ] **Before the site grows, have a lawyer review `/privacy`.** Ask about users under 18, New Jersey and US children's privacy rules, and whether the site needs terms of use
 
 ---
 
 ## 12. Updater run procedure (summary; full prompt in `docs/UPDATER.md`)
 
-1. `npm run schedule`: finds due programs and runs the cheap pass.
-2. Deep-check the top 25 flagged items with enrich + verify.
-3. Enrich up to 5 of the best new candidates as drafts, or as published if every required field is verified.
-4. Run `validate:data`, `test`, `lint`, `build` and `health`.
-5. Open at most two PRs: Routine (`auto-merge-ok`) and Review (`needs-review`), each starting with the health summary.
-6. Never merge. Never change code outside `data/` during an updater run.
+1. `npm run schedule` on a clean `main`: finds due listings and runs the cheap pass.
+2. Bring back changes still waiting in an open review PR.
+3. Deep-check the top 25 flagged items with enrich + verify.
+4. Enrich up to 5 of the best new candidates as drafts, or as published if every required field is verified.
+5. Run `validate:data`, `test`, `lint`, `build`, `health` and `changes`.
+6. Open or update at most two PRs: Routine (`auto-merge-ok`) and Review (`needs-review`), each with the health summary. `npm run changes -- --commit` makes their branches.
+7. Never merge. Never change code outside `data/` during an updater run.

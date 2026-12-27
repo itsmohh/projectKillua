@@ -50,7 +50,7 @@ npm run dev
 | `npm run verify` | Check every listing against its sources. Add slugs to check only those, and `--write` to blank what fails |
 | `npm run schedule` | Check the listings that are due. Unchanged ones get today's date, and the rest are listed to read again. Add `-- --dry-run` to save nothing |
 | `npm run health` | The data health report for updater runs. Out-of-date listings are errors here |
-| `npm run changes` | Sort your changes into the routine and review pull requests |
+| `npm run changes` | Sort your changes into the routine and review pull requests. Add `-- --commit` to save each as its own branch |
 
 The `ingest` commands need access to `download.bls.gov`, `www.trainingproviderresults.gov`, `nces.ed.gov` and `api.data.gov`. `ingest:scorecard` reads its key from the environment variable `DATA_GOV_API_KEY`.
 
@@ -81,6 +81,10 @@ The site works out whether each listing is open or closed when it's built, so `.
 3. To test it, open **Actions** → **Daily rebuild** → **Run workflow**, then check that a new deployment appears in Vercel.
 
 Treat the URL like a password: anyone who has it can trigger a deployment. GitHub turns off scheduled workflows in public repos after 60 days with no repo activity; if that happens, turn it back on from the **Actions** tab.
+
+### Listing updates
+
+A Claude scheduled task re-checks the listings every 3 days and opens pull requests. Setup and instructions are in [docs/UPDATER.md](docs/UPDATER.md).
 
 ### Weekly data refresh
 
