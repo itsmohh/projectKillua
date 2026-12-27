@@ -1,0 +1,118 @@
+name: Weekly data refresh
+
+# Pulls the official data again and opens a "Dataset refresh" pull request if
+# anything changed. See "Weekly data refresh" in README.md.
+on:
+  schedule:
+    # Mondays at 09:43 UTC, which is 4:43 or 5:43 am in New Jersey.
+    - cron: "43 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: ingest
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BRANCH: data/weekly-refresh
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          # Only the last step may push, so nothing before it gets the token.
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: cp -r data "$RUNNER_TEMP/before"
+
+      # If one source is down, still refresh the others. The last step reports it.
+      - id: bls
+        continue-on-error: true
+        run: npm run ingest:bls
+      - id: providers
+        continue-on-error: true
+        run: npm run ingest:training-providers
+      - id: scorecard
+        continue-on-error: true
+        env:
+          DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
+        run: npm run ingest:scorecard
+
+      - id: result
+        env:
+          BLS: ${{ steps.bls.outcome }}
+          PROVIDERS: ${{ steps.providers.outcome }}
+          SCORECARD: ${{ steps.scorecard.outcome }}
+        run: |
+          failed=()
+          [ "$BLS" = success ] || failed+=("BLS wages")
+          [ "$PROVIDERS" = success ] || failed+=("TrainingProviderResults.gov")
+          [ "$SCORECARD" = success ] || failed+=("College Scorecard")
+          npx tsx scripts/ingest/summary.ts "$RUNNER_TEMP/before" "${failed[@]}" > "$RUNNER_TEMP/summary.md"
+          cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          (IFS=,; echo "failed=${failed[*]}") >> "$GITHUB_OUTPUT"
+          if [ -n "$(git status --porcelain -- data)" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+
+      # GitHub holds back checks on pull requests a workflow opens, so run them here.
+      - if: steps.result.outputs.changed
+        run: npm run changes -- --base HEAD --routine-only
+      - if: steps.result.outputs.changed
+        run: npm run validate:data
+      - if: steps.result.outputs.changed
+        run: npm run test
+      - if: steps.result.outputs.changed
+        run: npm run lint
+      - if: steps.result.outputs.changed
+        run: npm run build
+
+      - name: Open or update the pull request
+        if: steps.result.outputs.changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --create "$BRANCH"
+          git add data
+          git commit --quiet --message "Refresh official data"
+          gh auth setup-git
+          git push --quiet --force origin "$BRANCH"
+
+          {
+            echo "The weekly refresh of our official data. **Nothing on the public site's listings changes.** These programs are leads to look into, and aren't shown to visitors."
+            echo
+            cat "$RUNNER_TEMP/summary.md"
+            echo
+            echo "## Checks"
+            echo
+            echo "\`validate:data\`, \`test\`, \`lint\` and \`build\` passed before this was opened. If GitHub shows **Approve workflows to run**, click it to run them again here."
+            echo
+            echo "The next weekly run replaces this branch, so don't edit it by hand."
+          } > "$RUNNER_TEMP/body.md"
+
+          title="Dataset refresh: $(TZ=America/New_York date '+%B %-d, %Y')"
+          number=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh pr edit "$number" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          elif ! gh pr create --head "$BRANCH" --base main --title "$title" --body-file "$RUNNER_TEMP/body.md" --label auto-merge-ok; then
+            echo "::error::Couldn't open the pull request. In Settings > Actions > General, turn on \"Allow GitHub Actions to create and approve pull requests\", then run this again."
+            exit 1
+          fi
+
+      # Fail at the end, so GitHub emails the owner but the good data still arrives.
+      - if: steps.result.outputs.failed
+        env:
+          FAILED: ${{ steps.result.outputs.failed }}
+        run: |
+          echo "::error::Couldn't update: $FAILED. The steps above say why."
+          exit 1
