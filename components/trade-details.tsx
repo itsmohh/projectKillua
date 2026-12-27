@@ -5,7 +5,6 @@ import { NO_FILTERS, exploreUrl, type ProgramSummary } from "@/lib/search";
 import { describeVerified } from "@/lib/verified";
 import { WAGE_SOURCE_PAGE } from "@/lib/wages";
 import { ProgramCard } from "./program-card";
-import { SourceList } from "./source-list";
 import { VerifiedBadge } from "./verified-badge";
 import { PageTitle, Section } from "@/components/ui/section";
 import { linkClass } from "@/components/ui/styles";
@@ -55,7 +54,7 @@ export function TradeDetails({
 
       <Section title="Programs">
         {programs.length === 0 ? (
-          <p>We don&apos;t have any programs for this trade yet.</p>
+          <p>No programs are listed for this trade yet.</p>
         ) : (
           <>
             <ul className="space-y-4">
@@ -79,13 +78,8 @@ export function TradeDetails({
         )}
       </Section>
 
-      {license.sources.length > 0 && (
-        <Section title="Sources">
-          <SourceList sources={license.sources} about="The license rules" />
-        </Section>
-      )}
-      <p className="mt-6">
-        See something wrong?{" "}
+      <p className="mt-12">
+        Found an error?{" "}
         <Link href="/report" className={linkClass}>
           Report a mistake
         </Link>
@@ -109,8 +103,8 @@ function Pay({ wages, year }: { wages: Occupation | null; year: number }) {
       </p>
       {annualMedian !== null && (
         <p>
-          This is the middle: half earn more and half earn less.
-          {hourlyMedian !== null && ` It's about ${formatUsd(hourlyMedian)} an hour.`}
+          Median pay: half of workers earn more and half earn less.
+          {hourlyMedian !== null && ` This is about ${formatUsd(hourlyMedian)} an hour.`}
         </p>
       )}
       <dl className="mt-3 space-y-2">
@@ -122,22 +116,23 @@ function Pay({ wages, year }: { wages: Occupation | null; year: number }) {
         ))}
       </dl>
       <p className="mt-3">
-        <strong>This isn&apos;t starting pay.</strong> It covers new and
-        experienced workers, but not people who work for themselves.
+        <strong>This is not starting pay.</strong> It covers new and
+        experienced workers, but not people who are self-employed.
       </p>
       <p className="mt-2 text-sm">
-        From the{" "}
+        Source:{" "}
         <a href={WAGE_SOURCE_PAGE} className={linkClass}>
           U.S. Bureau of Labor Statistics
         </a>
-        , May {year}. Its name for this job is &ldquo;{wages.title}.&rdquo;
+        , May {year}, for &ldquo;{wages.title}.&rdquo;
       </p>
     </>
   );
 }
 
 function LicenseRules({ license, today }: { license: License; today: string }) {
-  const { rule, name, steps, board, lastVerified } = license;
+  const { rule, name, steps, board, sources, lastVerified } = license;
+  const law = sources.flatMap((source) => ("url" in source ? [source.url] : []))[0];
   return (
     <>
       <p>{rule}</p>
@@ -153,8 +148,18 @@ function LicenseRules({ license, today }: { license: License; today: string }) {
       )}
       {board !== null && (
         <p className="mt-4">
-          This is a short version of the law. The state can add rules or change
-          them, so check with the {board} before you make plans.
+          This is a summary, and requirements can change. Confirm them with the{" "}
+          {board}
+          {law && (
+            <>
+              {" "}
+              or read the{" "}
+              <a href={law} className={linkClass}>
+                state law
+              </a>
+            </>
+          )}
+          .
         </p>
       )}
       {lastVerified !== null && (
@@ -171,7 +176,7 @@ function WaysToStart({ programs }: { programs: ProgramSummary[] }) {
   const kinds = Object.entries(CATEGORIES).filter(([kind]) =>
     programs.some(({ category }) => category === kind),
   );
-  if (kinds.length === 0) return <p>We don&apos;t have any programs for this trade yet.</p>;
+  if (kinds.length === 0) return <p>No programs are listed for this trade yet.</p>;
   return (
     <dl className="space-y-3">
       {kinds.map(([kind, { label, meaning }]) => (

@@ -7,7 +7,7 @@
   "category": "pre_college",
   "trades": [],
   "summary": "A free summer program at Rutgers where high school juniors live on campus and study engineering.",
-  "description": "You take college-style classes, do a research project with a team and visit companies. There are no grades and no college credit. It is hard to get in: fewer than 100 students are chosen, and your high school has to nominate you first. Ask your school counselor right away.",
+  "description": "You take college-style classes, do a research project with a team and visit companies. There are no grades and no college credit. Admission is competitive: fewer than 100 students are chosen, and your high school must nominate you. Contact your school counselor early.",
   "location": {
     "format": "in_person",
     "city": "Piscataway",
@@ -32,7 +32,7 @@
     "tuitionUsd": 0,
     "stipendOrWage": null,
     "financialAid": null,
-    "costNotes": "Tuition, room and meals are covered. You leave a $65 check as a key deposit and get it back at the end."
+    "costNotes": "Tuition, room and meals are covered. You leave a $65 key deposit, which is returned at the end."
   },
   "credentialEarned": null,
   "howToApply": {

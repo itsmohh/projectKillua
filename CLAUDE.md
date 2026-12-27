@@ -71,10 +71,11 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 
 ## Writing and design rules
 
-- Write site copy at about an 8th-grade reading level: short sentences, plain words, no jargon. Explain terms like "apprenticeship" the first time they appear.
+- Write site copy in a plain, professional tone at about an 8th-grade reading level: short sentences and no jargon, but not chatty or childish. Explain terms like "apprenticeship" the first time they appear.
 - Mobile-first. Most users will be on phones.
 - Accessible: WCAG 2.1 AA contrast, real labels on form fields, keyboard navigable, alt text on images.
-- Every listing page shows **Last verified [date]** and links to its sources.
+- Every listing page shows **Last verified [date]** and links to the program's official website. Pages don't show our `sources` (owner's decision), but every fact still needs them in the data.
+- When a fact isn't confirmed, say so and send people to the program's website. Don't leave it out silently on a program page.
 - Present college and trade paths with equal respect. Don't imply one is better.
 
 ## When unsure

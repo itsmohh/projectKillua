@@ -6,8 +6,8 @@
   "providerSlug": "drew-university",
   "category": "pre_college",
   "trades": [],
-  "summary": "A free three-week summer program at Drew University for high school juniors who love science and math.",
-  "description": "You live on campus, take science and math classes, and work on a research project with a team. There are no exams, grades or college credit. Your high school has to nominate you first, so talk to your school counselor right away. The exact deadline isn’t posted, so don’t wait for mid-January.",
+  "summary": "A free three-week summer program at Drew University for high school juniors interested in science and math.",
+  "description": "You live on campus, take science and math classes, and work on a research project with a team. There are no exams, grades or college credit. Your high school must nominate you, so contact your school counselor early. The exact deadline isn’t posted, so plan to apply before mid-January.",
   "location": {
     "format": "in_person",
     "city": "Madison",
@@ -32,13 +32,13 @@
     "tuitionUsd": 0,
     "stipendOrWage": null,
     "financialAid": null,
-    "costNotes": "Tuition, room, meals and books are covered. You pay for personal things like laundry and snacks."
+    "costNotes": "Tuition, room, meals and books are covered. You pay for personal expenses like laundry and snacks."
   },
   "credentialEarned": null,
   "howToApply": {
     "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/apply/",
     "steps": [
-      "Tell your school counselor you want to be nominated.",
+      "Ask your school counselor to nominate you.",
       "Fill out the student information form online.",
       "Write two one-page essays and finish the application packet.",
       "Your school uploads your application between mid-November and mid-January."

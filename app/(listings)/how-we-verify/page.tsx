@@ -35,8 +35,8 @@ export default async function HowWeVerifyPage() {
       <header>
         <PageTitle>How we verify</PageTitle>
         <p className="mt-2 text-lg">
-          Choosing what to do after high school is a big deal. You should be able
-          to trust the facts you use, and check them yourself.
+          Decisions about training and college depend on accurate information. This
+          page explains how we check ours.
         </p>
         {programs.length > 0 && (
           <p className="mt-4 rounded-control bg-sunken p-4 font-medium">
@@ -46,14 +46,17 @@ export default async function HowWeVerifyPage() {
         )}
       </header>
 
-      <Section title="The short version">
+      <Section title="Summary">
         <ul className="list-disc space-y-2 pl-5">
           <li>
             Every fact is checked against its official source, and a person
             reviews before anything goes live.
           </li>
-          <li>You can see the source of every fact.</li>
-          <li>If we can&apos;t confirm something, we say so. We don&apos;t guess.</li>
+          <li>Listings link to the program&apos;s official website, so you can check the details.</li>
+          <li>
+            If we can&apos;t confirm something, we say so and link to the
+            program&apos;s website. We don&apos;t guess.
+          </li>
           <li>Every program shows the date we last checked it.</li>
           <li>
             A person approves every new program and every change to cost,
@@ -83,9 +86,8 @@ export default async function HowWeVerifyPage() {
             the facts.
           </li>
           <li>
-            <strong>The exact words are saved.</strong> Each fact needs a short
-            quote that backs it up. You can read the quotes under
-            &ldquo;Sources&rdquo; on each program page.
+            <strong>The source is saved.</strong> For each fact, we keep the web
+            address, the date and a short quote that supports it.
           </li>
           <li>
             <strong>A separate computer check opens the page again.</strong> It
@@ -103,9 +105,9 @@ export default async function HowWeVerifyPage() {
         </ol>
         <p>
           Sometimes a program answers our questions in writing. A computer
-          can&apos;t check that, so we show the job title of the person who
-          answered, the date, and their exact words. An answer counts for{" "}
-          {CONFIRMATION_MONTHS} months. Then we have to ask again.
+          can&apos;t check that, so we keep the job title of the person who
+          answered, the date and their exact words on file. An answer counts for{" "}
+          {CONFIRMATION_MONTHS} months. Then we ask again.
         </p>
       </Section>
 
@@ -122,8 +124,8 @@ export default async function HowWeVerifyPage() {
             Checked {FRESH_DAYS + 1} to {STALE_DAYS} days ago.
           </BadgeRow>
           <BadgeRow daysAgo={STALE_DAYS + 1}>
-            Checked more than {STALE_DAYS} days ago. Look at the
-            program&apos;s own site before you count on anything here.
+            Checked more than {STALE_DAYS} days ago. Confirm the
+            details on the program&apos;s website.
           </BadgeRow>
         </ul>
         <p>
@@ -171,13 +173,13 @@ export default async function HowWeVerifyPage() {
           rows={[
             [
               NOT_CONFIRMED,
-              "It isn't on the official sources we checked. Ask the program.",
+              "The official sources we checked don't give this information. Check the program's website or contact the program.",
             ],
           ]}
         />
       </Section>
 
-      <Section title="What we can't promise">
+      <Section title="Limitations">
         <ul className="list-disc space-y-2 pl-5">
           <li>
             <strong>Programs change.</strong> A cost or deadline can change the
@@ -188,13 +190,13 @@ export default async function HowWeVerifyPage() {
             the words are on the page. It can&apos;t prove we understood them.
           </li>
           <li>
-            <strong>We don&apos;t list everything.</strong> If a program
-            isn&apos;t here, that doesn&apos;t mean it&apos;s bad.
+            <strong>We don&apos;t list every program.</strong> A program that
+            isn&apos;t listed may still be a good option.
           </li>
         </ul>
         <p>
           Always confirm the cost and deadline with the program before you apply
-          or pay for anything. If you find something wrong here, please{" "}
+          or pay for anything. If you find an error, please{" "}
           <Link href="/report" className={linkClass}>
             report it
           </Link>
@@ -202,7 +204,7 @@ export default async function HowWeVerifyPage() {
         </p>
       </Section>
 
-      <Section title="Who pays us">
+      <Section title="Payment and sponsorship">
         <p>
           Programs can&apos;t pay to be listed or to change what we say about
           them. Any sponsored placement will always be clearly labeled.

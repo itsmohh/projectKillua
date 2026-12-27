@@ -5,33 +5,33 @@ type Category = NonNullable<Program["category"]>;
 type CostType = NonNullable<Program["cost"]["type"]>;
 type Format = NonNullable<Program["location"]["format"]>;
 
-export const NOT_CONFIRMED = "Not confirmed yet";
+export const NOT_CONFIRMED = "Not confirmed";
 
 export const CATEGORIES: Record<Category, { label: string; meaning: string }> = {
   pre_college: {
     label: "Pre-college program",
-    meaning: "Try college classes or campus life while you're in high school.",
+    meaning: "College classes or campus programs for high school students.",
   },
   trade_school: {
     label: "Trade school",
-    meaning: "Classes and hands-on practice that teach you a skilled job.",
+    meaning: "Classes and hands-on training for a skilled job.",
   },
   pre_apprenticeship: {
     label: "Pre-apprenticeship",
     meaning:
-      "Training that gets you ready for an apprenticeship, which is a paid job where you learn a trade.",
+      "Training that prepares you for an apprenticeship, which is a paid job where you learn a trade.",
   },
   apprenticeship: {
     label: "Apprenticeship",
-    meaning: "A paid job where you learn a trade as you work.",
+    meaning: "A paid job where you learn a trade while you work.",
   },
   summer_trade_camp: {
     label: "Summer trade camp",
-    meaning: "A short summer program where you try out hands-on trades.",
+    meaning: "A short summer program that introduces hands-on trades.",
   },
   youth_program: {
     label: "Youth program",
-    meaning: "Help with school, job skills or finding work.",
+    meaning: "Support with school, job skills or finding work.",
   },
 };
 
@@ -52,7 +52,7 @@ const STATUS_LABELS: Record<Offering["status"], string> = {
   open: "Open now",
   upcoming: "Not open yet",
   closed: "Closed",
-  unknown: "Check the program's site for application status",
+  unknown: "Check the program's website for application status",
 };
 
 /** "Low cost" always comes with the price, so people can judge for themselves. */
@@ -147,7 +147,7 @@ export function formatLocation({ format, city, state }: Program["location"]) {
   const place = [city, state].filter(Boolean).join(", ");
   return (
     [place, format && FORMAT_LABELS[format]].filter(Boolean).join(" · ") ||
-    "Location not confirmed yet"
+    "Location not confirmed"
   );
 }
 
