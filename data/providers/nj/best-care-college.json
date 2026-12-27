@@ -1,0 +1,36 @@
+{
+  "slug": "best-care-college",
+  "name": "Best Care College",
+  "type": "private_school",
+  "website": "https://www.bestcarecollege.edu/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "East Orange",
+  "externalIds": {
+    "ipedsUnitId": "461865"
+  },
+  "sources": [
+    {
+      "url": "https://www.bestcarecollege.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Best Care College (BCC) is a post-secondary institution established in East Orange, New Jersey in 1997"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "68 S. Harrison St. East Orange, NJ 07018"
+    }
+  ],
+  "lastVerified": "2026-12-27"
+}

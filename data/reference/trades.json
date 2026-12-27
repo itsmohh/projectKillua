@@ -316,7 +316,7 @@
     "practical-nursing": {
       "name": "Practical nursing (LPN)",
       "group": "healthcare",
-      "onHold": true,
+      "onHold": false,
       "work": "Practical nurses care for people who are sick, injured or recovering, under a registered nurse or doctor.",
       "soc": {
         "29-2061": "Licensed Practical and Licensed Vocational Nurses"
@@ -328,7 +328,7 @@
     "massage-therapy": {
       "name": "Massage therapy",
       "group": "healthcare",
-      "onHold": true,
+      "onHold": false,
       "work": "Massage therapists work on the soft tissues and joints of the body.",
       "soc": {
         "31-9011": "Massage Therapists"

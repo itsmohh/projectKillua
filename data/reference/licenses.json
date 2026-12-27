@@ -590,5 +590,166 @@
     "board": null,
     "sources": [],
     "lastVerified": null
+  },
+  "practical-nursing": {
+    "rule": "You need a state license to work as a licensed practical nurse (LPN).",
+    "name": "practical nursing license",
+    "steps": [
+      "Be at least eighteen years old.",
+      "Finish at least 2 years of high school or the equivalent.",
+      "Finish an approved practical nursing program. Some military training also counts.",
+      "Pass the exam."
+    ],
+    "board": "New Jersey Board of Nursing",
+    "sources": [
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/18_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "rule",
+          "name",
+          "steps"
+        ],
+        "excerpt": "An applicant for a license to practice practical nursing shall submit to the board evidence",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/18_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "has attained his or her eighteenth birthday",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/18_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "has completed 2 years of high school or the equivalent thereof",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/18_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "completed a course of study in a school of practical nursing approved by the board and holds a diploma therefrom",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/18_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "has completed the Army Practical Nurse Program (68WM6)",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/18_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "rule",
+          "steps"
+        ],
+        "excerpt": "Upon successfully passing such examinations, the applicant shall be licensed by the board to practice practical nursing",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2012/PL12/76_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "board"
+        ],
+        "excerpt": "“Board” means the New Jersey Board of Nursing",
+        "apiRecordId": null
+      }
+    ],
+    "lastVerified": "2026-12-27"
+  },
+  "massage-therapy": {
+    "rule": "You need a state license to work as a massage therapist.",
+    "name": "massage and bodywork therapist license",
+    "steps": [
+      "Finish at least 600 hours of approved classes.",
+      "Pass a written exam.",
+      "Get professional liability insurance."
+    ],
+    "board": "New Jersey Board of Massage and Bodywork Therapy",
+    "sources": [
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2024/PL24/46_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "name",
+          "steps"
+        ],
+        "excerpt": "a. Successful completion of a minimum of 600 hours in class study in the field of massage and bodywork therapies",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2024/PL24/46_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "Successful completion of a written examination approved by the board",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2024/PL24/46_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "steps"
+        ],
+        "excerpt": "Coverage by a professional liability insurance policy",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/337_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "rule"
+        ],
+        "excerpt": "No person shall engage in the practice of massage and bodywork therapies as a licensed massage and bodywork therapist",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/337_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "rule"
+        ],
+        "excerpt": "No person shall assume, represent himself as, or use the title or designation “massage or bodywork therapist,”",
+        "apiRecordId": null
+      },
+      {
+        "url": "https://pub.njleg.state.nj.us/Bills/2006/PL07/337_.HTM",
+        "sourceType": "webpage",
+        "retrievedAt": "2026-12-27",
+        "supports": [
+          "board"
+        ],
+        "excerpt": "the New Jersey Board of Massage and Bodywork Therapy",
+        "apiRecordId": null
+      }
+    ],
+    "lastVerified": "2026-12-27"
   }
 }

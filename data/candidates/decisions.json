@@ -3,8 +3,9 @@
     {
       "provider": "Robotech CAD Solutions",
       "city": "Hoboken",
-      "reason": "Software training, not a trade program",
-      "decidedOn": "2026-12-26"
+      "trade": "plumbing",
+      "reason": "Design software courses, not plumbing training",
+      "decidedOn": "2026-12-27"
     },
     {
       "provider": "T Byrd Computer School",

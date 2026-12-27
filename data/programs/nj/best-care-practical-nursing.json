@@ -1,0 +1,196 @@
+{
+  "slug": "best-care-practical-nursing",
+  "status": "published",
+  "sponsored": false,
+  "title": "Licensed Practical Nursing",
+  "providerSlug": "best-care-college",
+  "category": "trade_school",
+  "trades": [
+    "practical-nursing"
+  ],
+  "summary": "A 52-week practical nursing (LPN) program in East Orange.",
+  "description": "The program has 1,500 hours of classes, lab practice and training with patients. Graduates can take the national licensing exam (NCLEX-PN).",
+  "location": {
+    "format": "in_person",
+    "city": "East Orange",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07018"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Show proof of citizenship, permanent residency or other legal status",
+      "Pass a reading and math test",
+      "Pass a background check and drug screening"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 28757,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "The price includes $2,000 for registration, uniforms and supplies. The application costs $50. Exam review, graduation and license fees are extra."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+    "steps": [
+      "Fill out the application and pay the $50 fee.",
+      "Apply in person with proof of citizenship or legal status.",
+      "Take a reading and math test.",
+      "Interview with the program."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "next-classes",
+      "term": "Next classes",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": "Day or evening",
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The Practical Nursing Program is a 52-week program (excluding holidays and vacation time) consisting of 1500 hours of academic and clinical coursework"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "Fundamentals of Practical Nursing NUR 101 235 (90 hours class, 40 hours lab and 105 hours clinical)"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "68 S. Harrison St. East Orange, NJ 07018"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "must be at least 18 years of age, submit a completed admissions application and requirements, copy of High school diploma, GED"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes",
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "pay a $50 application fee"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "Total: $28,757.00"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "$2,000.00 Registration fee, uniforms, shoes, scrubs"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "NCLEX Registration fee, and licensing fee"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Apply in person and provide proof of U. S. citizenship, permanent residency, or other legal status in the United States"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Complete a TABE 12 Assessment Test in Reading and Math"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Meet and be interviewed by the Director of the Licensed Practical Nurse program or a faculty member"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Submit a completed criminal background check performed by a qualified agency"
+    },
+    {
+      "url": "https://www.bestcarecollege.edu/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-27",
+      "supports": [
+        "offerings.next-classes.term",
+        "offerings.next-classes.status",
+        "offerings.next-classes.schedule"
+      ],
+      "excerpt": "Best Care College is now accepting applications to its LPN program classes. There are day and evening classes."
+    }
+  ],
+  "lastVerified": "2026-12-27",
+  "verificationNotes": null
+}
