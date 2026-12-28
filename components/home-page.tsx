@@ -39,15 +39,11 @@ export function HomePage({
     // data-wide gives this page more room. See app/(listings)/layout.tsx.
     <div data-wide>
       <Hero />
-      {programs.length > 0 && (
-        <Section title="Not sure where to start?">
-          <Finder counts={countAnswers(programs, today)} />
-        </Section>
-      )}
-      <Deadlines programs={programs} today={today} />
       <Section title="Browse by path">
         <Paths programs={programs} />
       </Section>
+      {programs.length > 0 && <Finder counts={countAnswers(programs, today)} />}
+      <Deadlines programs={programs} today={today} />
       <Fields programs={programs} />
       {pay && <Pay pay={pay} />}
       <Trust />
