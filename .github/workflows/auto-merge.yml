@@ -1,0 +1,99 @@
+name: Auto-merge
+
+# Merges the daily updater's routine pull request (dates, same-site links and
+# wording) once every check has passed. Nothing else is ever merged here.
+# See "Merging by itself" in docs/UPDATER.md.
+#
+# pull_request_target runs this file and the check from main, not from the pull
+# request, so a pull request can't change the rules it's judged by. Never check
+# out or run the pull request's own code in this workflow.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, labeled]
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: auto-merge-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  only-routine:
+    name: Only routine changes
+    if: >-
+      github.event.pull_request.head.ref == 'claude/updater-routine' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.draft == false &&
+      contains(github.event.pull_request.labels.*.name, 'auto-merge-ok') &&
+      !contains(github.event.pull_request.labels.*.name, 'needs-review')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      # Reads the pull request's files with git, without checking them out.
+      - env:
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch --quiet origin "$HEAD_SHA"
+          npm run changes -- --base origin/main --head "$HEAD_SHA" --auto-merge
+
+  merge:
+    name: Merge when checks pass
+    needs: only-routine
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+      checks: read
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          # Without this rule, GitHub would let a pull request with failing checks in.
+          required=$(gh api "repos/$REPO/rules/branches/main" \
+            --jq '[.[] | select(.type == "required_status_checks") | .parameters.required_status_checks[].context] | index("checks") != null')
+          if [ "$required" != true ]; then
+            echo "::error::Not merged. GitHub has to require the \"checks\" check on main first. See Part 1 of docs/UPDATER.md."
+            exit 1
+          fi
+
+          for _ in $(seq 60); do
+            results=$(gh api "repos/$REPO/commits/$HEAD_SHA/check-runs?check_name=checks" \
+              --jq '[.check_runs[] | .conclusion // "pending"] | unique | join(" ")')
+            case "$results" in
+              success) break ;;
+              "" | *pending*) sleep 15 ;;
+              *) echo "::error::Not merged. The checks didn't pass: $results"; exit 1 ;;
+            esac
+          done
+          if [ "$results" != success ]; then
+            echo "::error::Not merged. The checks took too long."
+            exit 1
+          fi
+
+          # The owner can stop a merge by taking the label off.
+          ok=$(gh api "repos/$REPO/pulls/$NUMBER" \
+            --jq '.state == "open" and ([.labels[].name] | index("auto-merge-ok") != null and index("needs-review") == null)')
+          if [ "$ok" != true ]; then
+            echo "Not merged. The pull request is closed or its label changed."
+            exit 0
+          fi
+
+          # "sha" makes GitHub refuse if anything was pushed since the check above.
+          gh api --method PUT "repos/$REPO/pulls/$NUMBER/merge" \
+            -f sha="$HEAD_SHA" -f merge_method=merge --jq .message

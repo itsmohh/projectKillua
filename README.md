@@ -51,7 +51,7 @@ npm run dev
 | `npm run verify` | Check every listing against its sources. Add slugs to check only those, and `--write` to blank what fails. `-- --reference` checks the license rules on the trade pages and the aid on `/paying-for-it` |
 | `npm run schedule` | Check the listings that are due. Unchanged ones get today's date, and the rest are listed to read again. Add `-- --dry-run` to save nothing |
 | `npm run health` | The data health report for updater runs. Out-of-date listings are errors here |
-| `npm run changes` | Sort your changes into the routine and review pull requests. Add `-- --commit` to save each as its own branch |
+| `npm run changes` | Sort your changes into routine ones and ones that need review. Add `-- --commit` to save each as its own branch |
 
 The `ingest` commands need access to `download.bls.gov`, `www.trainingproviderresults.gov`, `nces.ed.gov` and `api.data.gov`. `ingest:scorecard` reads its key from the environment variable `DATA_GOV_API_KEY`.
 
@@ -85,7 +85,7 @@ Treat the URL like a password: anyone who has it can trigger a deployment. GitHu
 
 ### Listing updates
 
-A Claude scheduled task re-checks the listings every 3 days and opens pull requests. Setup and instructions are in [docs/UPDATER.md](docs/UPDATER.md).
+A Claude scheduled task re-checks the listings every day. Its routine pull request merges by itself once the checks pass. Everything else waits for one review pull request a week. Setup and instructions are in [docs/UPDATER.md](docs/UPDATER.md).
 
 ### Weekly data refresh
 
@@ -97,7 +97,7 @@ One-time setup:
 2. In **Settings** → **Actions** → **General**, under **Workflow permissions**, turn on **Allow GitHub Actions to create and approve pull requests**, then click **Save**.
 3. To test it, open **Actions** → **Weekly data refresh** → **Run workflow**.
 
-If a source is down, its old data stays, the others still update, and the run is marked as failed so you hear about it. GitHub waits for you to click **Approve workflows to run** before it checks these pull requests, so the refresh runs the same checks before it opens one.
+If a source is down, its old data stays, the others still update, and the run is marked as failed so you hear about it. GitHub waits for you to click **Approve workflows to run** before it checks these pull requests, so the refresh runs the same checks before it opens one. This pull request never merges by itself: click that button, wait for the checks, then merge it.
 
 ## Analytics
 

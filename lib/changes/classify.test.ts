@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { classifyFile, reviewList } from "./classify";
+import { canAutoMerge, classifyFile, reviewList } from "./classify";
 
 const FILE = "data/programs/nj/american-institute-clifton-electrical.json";
 const original = readFileSync(path.join(__dirname, "../..", FILE), "utf8");
@@ -17,7 +17,7 @@ describe("classifyFile", () => {
     const result = edit((p) => {
       p.lastVerified = "2027-01-10";
       p.freshness = { tier: "warm", nextCheckDue: "2027-01-24" };
-      p.summary = "New wording.";
+      p.summary = "Pick up basic electrician skills in Clifton, with some classes online and labs on campus.";
       p.howToApply.url = "https://americaninstitute.edu/apply-now/";
       for (const source of p.sources) source.retrievedAt = "2027-01-10";
       p.sources[0].url = "https://www.americaninstitute.edu/clifton/";
@@ -30,6 +30,11 @@ describe("classifyFile", () => {
     ["eligibility", (p: { eligibility: object }) => Object.assign(p.eligibility, { minAge: 17 })],
     ["status", (p: { status: string }) => (p.status = "closed")],
     ["a link to another site", (p: { howToApply: { url: string } }) => (p.howToApply.url = "https://other.example/")],
+    ["a price in the summary", (p: { summary: string }) => (p.summary += " It's free.")],
+    ["a date in the summary", (p: { summary: string }) => (p.summary += " Hurry before May.")],
+    ["a link in the summary", (p: { summary: string }) => (p.summary += " See www.other.example.")],
+    ["a word that flips the meaning", (p: { summary: string }) => (p.summary = p.summary.replace("some classes", "no classes"))],
+    ["an insecure link", (p: { howToApply: { url: string } }) => (p.howToApply.url = "http://www.americaninstitute.edu/")],
     ["a removed summary", (p: { summary: null }) => (p.summary = null)],
     ["a removed check date", (p: { lastVerified: null }) => (p.lastVerified = null)],
     ["a source's words", (p: { sources: { excerpt: string }[] }) => (p.sources[0].excerpt = "Other words")],
@@ -46,6 +51,28 @@ describe("classifyFile", () => {
     expect(kind(aid("a", "2027-01-04"))).toBe("routine");
     expect(kind(aid("b", "2027-01-04"))).toBe("review");
     expect(kind(aid("a", null))).toBe("review");
+  });
+
+  it("sends a different form on a shared site to review", () => {
+    const at = (url: string) => {
+      const json = JSON.parse(original);
+      json.howToApply.url = url;
+      return JSON.stringify(json);
+    };
+    const [one, two] = ["a", "b"].map((id) => at(`https://docs.google.com/forms/d/${id}/viewform`));
+    expect(classifyFile(FILE, one, two).kind).toBe("review");
+    expect(classifyFile(FILE, one, one).kind).toBe("routine");
+  });
+
+  it("only auto-merges routine changes to files the daily updater owns", () => {
+    const auto = (path: string, kind: "routine" | "review" | "code") =>
+      canAutoMerge({ path, kind, changes: [] });
+    expect(auto(FILE, "routine")).toBe(true);
+    expect(auto("data/state/schedule.json", "routine")).toBe(true);
+    expect(auto(FILE, "review")).toBe(false);
+    expect(auto("data/reference/occupations.json", "routine")).toBe(false);
+    expect(auto("data/candidates/scorecard/a.json", "routine")).toBe(false);
+    expect(auto("package.json", "code")).toBe(false);
   });
 
   it("shows before, after and the source", () => {
