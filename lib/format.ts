@@ -154,6 +154,11 @@ export function formatDeadline(offering: Offering) {
     : offering.applicationDeadlineApprox;
 }
 
+/** "2027 details not posted yet", or null if the program has posted them. */
+export function formatNotPosted({ detailsNotPostedFor }: Offering) {
+  return detailsNotPostedFor === null ? null : `${detailsNotPostedFor} details not posted yet`;
+}
+
 /** The offering to feature: open, or else the next to open, or else unknown. */
 export function currentOffering(program: Program): Offering | null {
   const { offerings } = program;
@@ -175,6 +180,7 @@ export function formatKeyFact(program: Program, deadline: string | null) {
 
   const offering = currentOffering(program);
   if (offering?.applicationDeadlineApprox) return `Apply by ${offering.applicationDeadlineApprox}`;
+  if (offering?.detailsNotPostedFor) return formatNotPosted(offering);
   if (offering?.status === "open") return formatStatus("open");
   return offering?.status === "upcoming" && offering.applicationOpens
     ? `Opens ${formatShortDate(offering.applicationOpens)}`

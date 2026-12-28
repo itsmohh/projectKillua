@@ -117,6 +117,12 @@ export const offeringSchema = z
     applicationDeadline: unknownable(date),
     /** When the source gives no exact day, like "mid-January (exact date not posted)". */
     applicationDeadlineApprox: unknownable(text),
+    /**
+     * The year the program hasn't posted details for yet, like 2027. Use it when
+     * the page is out of date or gives dates with no year. It shows as "2027
+     * details not posted yet", and the offering can't have any dates.
+     */
+    detailsNotPostedFor: unknownable(z.int().min(2026).max(2100)),
     rollingAdmission: unknownable(z.boolean()),
     startDate: unknownable(date),
     endDate: unknownable(date),
@@ -132,6 +138,20 @@ export const offeringSchema = z
     path: ["applicationDeadlineApprox"],
     message: "Use either an exact or an approximate deadline, not both",
   })
+  .refine(
+    (o) =>
+      !o.detailsNotPostedFor ||
+      (o.status === "unknown" &&
+        !o.applicationOpens &&
+        !o.applicationDeadline &&
+        !o.applicationDeadlineApprox &&
+        !o.startDate &&
+        !o.endDate),
+    {
+      path: ["detailsNotPostedFor"],
+      message: "Leave out every date, and use the status \"unknown\", until the details are posted",
+    },
+  )
   .refine((o) => inOrder(o.applicationOpens, o.applicationDeadline), {
     path: ["applicationDeadline"],
     message: "Deadline is before applications open",

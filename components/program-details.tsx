@@ -11,6 +11,7 @@ import {
   formatAges,
   formatDate,
   formatDeadline,
+  formatNotPosted,
   formatKind,
   formatPrice,
   formatPriceNote,
@@ -199,6 +200,9 @@ function describeStatus(program: Program) {
   const offering = currentOffering(program);
   if (program.status === "closed") return "Not accepting applications";
   if (!offering) return formatStatus("unknown");
+
+  const notPosted = formatNotPosted(offering);
+  if (notPosted) return `${notPosted}. Check the program's site.`;
 
   const { status, applicationOpens, rollingAdmission } = offering;
   const deadline = formatDeadline(offering);

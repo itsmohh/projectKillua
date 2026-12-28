@@ -82,6 +82,7 @@ describe("formatting", () => {
     ["a deadline", offering({ status: "open" }), "2027-05-15", "Apply by May 15, 2027"],
     ["open", offering({ status: "open" }), null, "Open now"],
     ["upcoming", offering({ status: "upcoming", applicationOpens: "2027-02-01" }), null, "Opens Feb 1, 2027"],
+    ["details not posted yet", offering({ status: "unknown", detailsNotPostedFor: 2027 }), null, "2027 details not posted yet"],
     ["a rough deadline", offering({ status: "unknown", applicationDeadlineApprox: "mid-January (exact date not posted)" }), null, "Apply by mid-January (exact date not posted)"],
   ])("key fact: %s", (_name, changes, deadline, expected) => {
     expect(formatKeyFact(program(changes), deadline)).toBe(expected);

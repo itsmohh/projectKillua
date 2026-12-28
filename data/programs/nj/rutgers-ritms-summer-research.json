@@ -40,15 +40,15 @@
   "howToApply": {
     "url": "https://ritms.rutgers.edu/education-training/graduate-and-undergraduate-education-and-training/ritms-summer-research-program/",
     "steps": [
+      "Check the program's page for this year's dates before you apply.",
       "Fill out the online application with your resume, transcript and a personal statement.",
-      "Get two recommendation letters. At least one has to be from a science or math teacher.",
-      "Send everything by February 1. Scientists start choosing students in November, so apply early."
+      "Get two recommendation letters. At least one has to be from a science or math teacher."
     ]
   },
   "offerings": [
     {
       "id": "summer",
-      "term": "Mid-June to mid-August",
+      "term": "Summer",
       "applicationOpens": null,
       "applicationDeadline": null,
       "rollingAdmission": null,
@@ -57,7 +57,7 @@
       "duration": "8 weeks",
       "schedule": "9 am to 5 pm",
       "status": "unknown",
-      "applicationDeadlineApprox": "February 1 (year not posted, check the site)"
+      "detailsNotPostedFor": 2027
     }
   ],
   "sources": [
@@ -67,7 +67,8 @@
       "retrievedAt": "2026-12-27",
       "supports": [
         "title",
-        "location.state"
+        "location.state",
+        "offerings.summer.term"
       ],
       "excerpt": "Rutgers Institute for Translational Medicine and Science (RITMS) Summer Research Program"
     },
@@ -162,10 +163,9 @@
       "retrievedAt": "2026-12-27",
       "supports": [
         "howToApply.steps",
-        "howToApply.url",
-        "offerings.summer.applicationDeadlineApprox"
+        "howToApply.url"
       ],
-      "excerpt": "All Application Materials including recommendations Must be Submitted by February 1st"
+      "excerpt": "All Application Materials including recommendations Must be Submitted"
     },
     {
       "url": "https://ritms.rutgers.edu/education-training/graduate-and-undergraduate-education-and-training/ritms-summer-research-program/",
@@ -181,19 +181,9 @@
       "sourceType": "webpage",
       "retrievedAt": "2026-12-27",
       "supports": [
-        "howToApply.steps"
-      ],
-      "excerpt": "Applications are reviewed on a rolling basis from November through February 1st by the individual scientists."
-    },
-    {
-      "url": "https://ritms.rutgers.edu/education-training/graduate-and-undergraduate-education-and-training/ritms-summer-research-program/",
-      "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
-      "supports": [
-        "offerings.summer.term",
         "offerings.summer.duration"
       ],
-      "excerpt": "High School Student program (8 weeks) – third week of June until the second week of August"
+      "excerpt": "High School Student program (8 weeks)"
     },
     {
       "url": "https://ritms.rutgers.edu/education-training/graduate-and-undergraduate-education-and-training/ritms-summer-research-program/",
@@ -206,5 +196,5 @@
     }
   ],
   "lastVerified": "2026-12-27",
-  "verificationNotes": "The page gives February 1 with no year, and its footer says 2019-2020, so we can't tell which summer it means."
+  "verificationNotes": "The page gives a deadline with no year, and its footer says 2019-2020. We leave the dates out until it's updated."
 }
