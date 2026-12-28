@@ -1,11 +1,10 @@
 import Link from "next/link";
 import { cardLinkClass } from "@/components/ui/card";
-import { CLOSED_NOW } from "@/lib/format";
 import type { ProgramSummary } from "@/lib/search";
 
 /**
- * One program in the list on Explore, in four lines at most (owner's decision).
- * The panel or the program's page has the rest.
+ * One program in the list on Explore, in four short lines at most (owner's decision).
+ * The panel or the program's page has the rest, including what we couldn't confirm.
  */
 export function ProgramRow({
   program,
@@ -18,21 +17,18 @@ export function ProgramRow({
   /** Opens it in the panel. Without this, the link opens the program's page. */
   onChoose?: (event: React.MouseEvent<HTMLAnchorElement>) => void;
 }) {
-  const { slug, title, provider, price, who, location, keyFact, starts } = program;
+  const { slug, provider, price, location, keyFact, starts } = program;
+  // The line above already names the provider.
+  const title = provider ? program.title.replace(`, ${provider}`, "") : program.title;
   // Most programs meet in person, so the row only mentions the ones that are online.
   const place = location.replace(/ · In person$/, "").replace(/ · Online and in person$/, " + online");
+  const date = keyFact ?? starts;
   return (
     <article
-      className={`relative border-b border-l-4 border-b-line py-4 pr-3 pl-3 transition-colors hover:bg-sunken lg:pl-4 ${chosen ? "border-l-primary bg-sunken" : "border-l-transparent"}`}
+      className={`relative space-y-1.5 border-b border-line py-6 transition-colors lg:border-l-4 lg:px-6 lg:hover:bg-sunken ${chosen ? "bg-sunken lg:border-l-primary" : "lg:border-l-transparent"}`}
     >
-      <p className="flex gap-1.5 text-sm">
-        {provider && <span className="truncate">{provider}</span>}
-        <span className="shrink-0 text-muted">
-          {provider && "· "}
-          {place}
-        </span>
-      </p>
-      <h2 className="truncate leading-snug font-semibold">
+      {provider && <p className="truncate text-sm">{provider}</p>}
+      <h2 className="truncate text-lg leading-snug font-medium">
         <Link
           href={`/programs/${slug}`}
           onClick={onChoose}
@@ -42,14 +38,11 @@ export function ProgramRow({
           {title}
         </Link>
       </h2>
-      <p className="mt-0.5 truncate text-sm">
-        <span className="font-medium">{price ?? "Cost not confirmed"}</span>
-        {" · "}
-        <span className={keyFact !== null && keyFact !== CLOSED_NOW ? "font-medium" : "text-muted"}>
-          {keyFact ?? starts ?? "Deadline not confirmed"}
-        </span>
+      <p className="truncate">
+        {price ?? "Cost not confirmed"}
+        {date && ` · ${date}`}
       </p>
-      <p className="mt-0.5 truncate text-sm text-muted">{who ?? "Age and school rules not confirmed"}</p>
+      <p className="truncate text-sm text-muted">{place}</p>
     </article>
   );
 }

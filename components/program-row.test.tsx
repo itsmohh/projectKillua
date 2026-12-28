@@ -6,12 +6,10 @@ import { ProgramRow } from "./program-row";
 
 const [example] = await buildSearchIndex(repository);
 
-it("says so when it doesn't know something", () => {
-  const unknown = { ...example, price: null, who: null, keyFact: null, starts: null };
+it("says so when it doesn't know the cost", () => {
+  const unknown = { ...example, price: null };
   const html = renderToStaticMarkup(<ProgramRow program={unknown} />);
-  for (const text of ["Cost not confirmed", "Age and school rules not confirmed", "Deadline not confirmed"]) {
-    expect(html).toContain(text);
-  }
+  expect(html).toContain("Cost not confirmed");
 });
 
 it("says when a program is partly online, in few words", () => {
@@ -19,6 +17,11 @@ it("says when a program is partly online, in few words", () => {
   expect(place("Newark, NJ · Online and in person")).toContain("Newark, NJ + online");
   expect(place("Newark, NJ · In person")).not.toContain("In person");
   expect(place("Online")).toContain("Online");
+});
+
+it("doesn't repeat the provider in the name", () => {
+  const program = { ...example, title: "Electrical Apprenticeship, IBEW Local 164", provider: "IBEW Local 164" };
+  expect(renderToStaticMarkup(<ProgramRow program={program} />).match(/IBEW/g)).toHaveLength(1);
 });
 
 it("links to the program's page, and marks the chosen one for screen readers", () => {

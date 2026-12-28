@@ -51,32 +51,32 @@ export function ExploreResults({
 
   return (
     <>
-      <p role="status" className="mt-3 text-muted">
+      <p role="status" className="mt-4 text-muted lg:mt-0 lg:flex lg:min-h-11 lg:items-center lg:pr-52 lg:pl-7">
         {count === 0
           ? "No programs match."
           : `${count} ${count === 1 ? "program" : "programs"}`}
-        {pageCount > 1 && ` · Page ${page} of ${pageCount}`}
+        {pageCount > 1 && <span className="sr-only">, page {page} of {pageCount}</span>}
       </p>
       {corrected !== null && (
-        <p className="mt-1">
+        <p className="mt-1 lg:px-7">
           Nothing matches “{filters.q}”. Showing “{corrected}” instead.
         </p>
       )}
       {aboutYou && count > confirmed && (
-        <p className="mt-1 text-sm">
+        <p className="mt-1 text-sm lg:px-7">
           {confirmed === 0
-            ? "None of these programs post all their age and school rules"
-            : `${confirmed} of these programs confirm that you fit, and come first. The other ${count - confirmed} don't post all their age and school rules`}
-          , so ask before you apply.
+            ? "None of these post all their age and school rules."
+            : `${confirmed} confirm that you fit, and come first.`}{" "}
+          Ask {confirmed === 0 ? "" : "the others "}before you apply.
         </p>
       )}
       {sort === "price" && unknownPrices > 0 && (
-        <p className="mt-1 text-sm">
+        <p className="mt-1 text-sm lg:px-7">
           Programs without a confirmed price ({unknownPrices}) are listed last.
         </p>
       )}
       {nearFields.length > 0 && nearFields.length <= SHOWN_FIELDS && (
-        <p className="mt-2 flex flex-wrap items-center gap-x-5">
+        <p className="mt-2 flex flex-wrap items-center gap-x-5 lg:px-7">
           <span className="text-muted">Pay and how to start:</span>
           {nearFields.map(({ key, name }) => (
             <Link
@@ -91,7 +91,7 @@ export function ExploreResults({
       )}
       {count === 0 && <NothingFound filters={filters} />}
 
-      <ul className={count === 0 ? "hidden" : "mt-4 border-t border-line"}>
+      <ul className={count === 0 ? "hidden" : "mt-4 border-t border-line lg:mt-3"}>
         {items.map((program) => (
           <li key={program.slug}>
             <ProgramRow
@@ -104,16 +104,25 @@ export function ExploreResults({
       </ul>
 
       {pageCount > 1 && (
-        <nav aria-label="Pages" className="mt-6 flex justify-between lg:pr-4">
+        <nav aria-label="Pages" className="mt-6 grid grid-cols-[1fr_auto_1fr] items-center gap-3 lg:px-6">
           {page > 1 ? (
-            <Link href={exploreUrl(filters, sort, page - 1)} className={buttonClass("secondary")}>
+            <Link
+              href={exploreUrl(filters, sort, page - 1)}
+              className={`${buttonClass("secondary")} justify-self-start`}
+            >
               Previous
             </Link>
           ) : (
             <span />
           )}
+          <span className="text-sm text-muted">
+            Page {page} of {pageCount}
+          </span>
           {page < pageCount && (
-            <Link href={exploreUrl(filters, sort, page + 1)} className={buttonClass("secondary")}>
+            <Link
+              href={exploreUrl(filters, sort, page + 1)}
+              className={`${buttonClass("secondary")} justify-self-end`}
+            >
               Next
             </Link>
           )}

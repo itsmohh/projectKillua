@@ -207,14 +207,12 @@ export function FilterForm({
 
       {/* As wide as the page, with the list and the program side by side. */}
       <div
-        className={`mt-4 lg:border-t lg:border-line ${count === 0 ? "" : "lg:grid lg:grid-cols-[25rem_minmax(0,1fr)]"}`}
+        className={`mt-4 lg:border-t lg:border-line ${count === 0 ? "" : "lg:grid lg:grid-cols-[27rem_minmax(0,1fr)]"}`}
       >
-        <div className={`lg:pt-3 ${count === 0 ? "max-w-2xl" : "lg:border-r lg:border-line"}`}>
-          <div className={`hidden items-center justify-between gap-3 pr-4 ${count === 0 ? "" : "lg:flex"}`}>
-            <span aria-hidden="true" className="text-sm text-muted">
-              Sort by
-            </span>
-            <div className="w-56">{sortBox}</div>
+        <div className={`relative lg:pt-4 ${count === 0 ? "max-w-2xl" : "lg:border-r lg:border-line"}`}>
+          {/* On the same line as the count. */}
+          <div className={`absolute top-4 right-6 hidden w-48 ${count === 0 ? "" : "lg:block"}`}>
+            {sortBox}
           </div>
           {children}
         </div>
