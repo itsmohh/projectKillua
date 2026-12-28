@@ -1,7 +1,7 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { todayInNewJersey } from "@/lib/data/dates";
 import {
   DEFAULT_SORT,
@@ -10,6 +10,7 @@ import {
   correctSearch,
   countFilters,
   exploreUrl,
+  paginate,
   readFilters,
   readPage,
   readSort,
@@ -22,12 +23,28 @@ import {
 } from "@/lib/search";
 import { ExploreResults } from "./explore-results";
 import { FilterForm } from "./filter-form";
+import { PANEL_ID, ProgramPanel } from "./program-panel";
 import { buttonClass } from "@/components/ui/styles";
 
 type Index =
   | { state: "loading" }
   | { state: "failed" }
   | { state: "ready"; programs: ProgramSummary[]; today: string };
+
+const WIDE = "(min-width: 64rem)";
+
+/** Whether there's room for the panel. The same width as Tailwind's `lg`. */
+function useIsWide() {
+  return useSyncExternalStore(
+    (onChange) => {
+      const query = window.matchMedia(WIDE);
+      query.addEventListener("change", onChange);
+      return () => query.removeEventListener("change", onChange);
+    },
+    () => window.matchMedia(WIDE).matches,
+    () => false,
+  );
+}
 
 /** Search and filters. The URL holds every choice, so results can be shared. */
 export function Explorer({
@@ -49,6 +66,7 @@ export function Explorer({
     countFilters(filters) === 0 && sort === DEFAULT_SORT && page === 1;
   const [index, setIndex] = useState<Index>({ state: "loading" });
   const [attempt, setAttempt] = useState(0);
+  const isWide = useIsWide();
 
   useEffect(() => {
     const controller = new AbortController();
@@ -79,8 +97,30 @@ export function Explorer({
       ? confirmedFirst(sortPrograms(find(used), sort, index.today), used)
       : null;
 
+  // The program in the URL, or else the first one in the list.
+  const shown = results ? paginate(results, page).items : [];
+  const chosen = isWide
+    ? (shown.find(({ slug }) => slug === params.get("program")) ?? shown[0])
+    : undefined;
+  const choose = (slug: string, event: React.MouseEvent<HTMLAnchorElement>) => {
+    // Leave "open in a new tab" alone.
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const url = new URL(exploreUrl(filters, sort, page), window.location.origin);
+    url.searchParams.set("program", slug);
+    // Replaces the address, so Back leaves the page and doesn't step through every program.
+    window.history.replaceState(null, "", url);
+    // From a keyboard, go to the program. A click from a keyboard has no position.
+    if (event.detail === 0) document.getElementById(PANEL_ID)?.focus();
+  };
+
   return (
     <FilterForm
+      panel={
+        index.state === "ready" && chosen ? (
+          <ProgramPanel chosen={chosen} programs={index.programs} today={index.today} />
+        ) : undefined
+      }
       filters={filters}
       sort={sort}
       options={options}
@@ -123,6 +163,8 @@ export function Explorer({
           page={page}
           fields={fields}
           corrected={corrected}
+          chosen={chosen?.slug}
+          onChoose={isWide ? choose : undefined}
         />
       )}
     </FilterForm>

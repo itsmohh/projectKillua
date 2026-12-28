@@ -1,9 +1,17 @@
-import { CalendarPlus } from "lucide-react";
+import {
+  Banknote,
+  CalendarDays,
+  CalendarPlus,
+  Clock,
+  MapPin,
+  UserRound,
+  type LucideIcon,
+} from "lucide-react";
 import Link from "next/link";
 import { Card } from "@/components/ui/card";
 import { FactGrid, type Fact } from "@/components/ui/fact-grid";
 import { PageTitle, Section } from "@/components/ui/section";
-import { linkClass } from "@/components/ui/styles";
+import { buttonClass, linkClass } from "@/components/ui/styles";
 import type { Offering, Program, Provider } from "@/lib/data/schema";
 import {
   FORMAT_LABELS,
@@ -16,6 +24,7 @@ import {
   formatPrice,
   formatPriceNote,
   formatStatus,
+  formatWho,
   nextExactDeadline,
 } from "@/lib/format";
 import type { ProgramSummary } from "@/lib/search";
@@ -29,33 +38,37 @@ export function ProgramDetails({
   provider,
   similar,
   today,
+  panel = false,
 }: {
   program: Program;
   provider: Provider | null;
   similar: ProgramSummary[];
   today: string;
+  /** Beside the list on Explore, and not on its own page. */
+  panel?: boolean;
 }) {
   const { cost, howToApply, offerings } = program;
   const kind = formatKind(program);
-  const isOpen = program.status !== "closed" && currentOffering(program)?.status === "open";
   const hasPrice = cost.type === "paid" || cost.type === "low_cost";
   const hasCostSection =
     hasPrice ||
     cost.stipendOrWage !== null ||
     cost.costNotes !== null ||
     (cost.financialAid !== null && cost.financialAid.length > 0);
-  const priceNote = formatPriceNote(cost);
   const requirements = listRequirements(program.eligibility);
-  const deadline = nextExactDeadline(currentOffering(program), today);
 
   return (
     // On wide screens the price and the apply button sit beside the facts, and
     // stay in view. Everywhere else they come right after the title.
-    <article data-wide>
-      <div className="lg:grid lg:grid-cols-[1fr_23rem] lg:grid-rows-[auto_1fr] lg:gap-x-16">
+    <article data-wide className={panel ? "[&_section]:mt-8 [&_section_h2]:mb-3 [&_section_h2]:text-xl" : ""}>
+      <div className={panel ? "" : "lg:grid lg:grid-cols-[1fr_23rem] lg:grid-rows-[auto_1fr] lg:gap-x-16"}>
         <header>
           {kind && <p className="mb-1 text-muted">{kind}</p>}
-          <PageTitle long>{program.title}</PageTitle>
+          {panel ? (
+            <h2 className="text-3xl leading-tight font-semibold">{program.title}</h2>
+          ) : (
+            <PageTitle long>{program.title}</PageTitle>
+          )}
           {provider && (
             <p className="mt-2 text-lg">
               {provider.website ? (
@@ -69,53 +82,10 @@ export function ProgramDetails({
           )}
         </header>
 
-        <Card className="mt-6 lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0 lg:self-start lg:p-6">
-          <p className="text-3xl font-medium">
-            {formatPrice(cost) ?? "Cost not confirmed"}
-            {priceNote && "."}
-          </p>
-          {priceNote && <p className="mt-1 font-semibold">{priceNote}</p>}
-          <p className="mt-1">{describeStatus(program)}</p>
-          {howToApply.url && (
-            <p className="mt-4">
-              {program.status === "closed" ? (
-                <a href={howToApply.url} className={linkClass}>
-                  Visit the program&apos;s website
-                </a>
-              ) : (
-                <ApplyLink href={howToApply.url} slug={program.slug}>
-                  {isOpen
-                    ? "Apply on the program's website"
-                    : "See how to apply"}
-                </ApplyLink>
-              )}
-              {program.status !== "closed" && !isOpen && (
-                <span className="mt-2 block text-sm text-muted">Opens the program&apos;s website.</span>
-              )}
-            </p>
-          )}
-          {deadline && (
-            <p className="mt-2">
-              {/* A plain link, because it's a file and not a page. */}
-              <a
-                href={`/programs/${program.slug}/deadline.ics`}
-                download
-                className={`${linkClass} inline-flex min-h-11 items-center gap-2`}
-              >
-                <CalendarPlus aria-hidden="true" className="size-5" />
-                Add the deadline to my calendar
-              </a>
-            </p>
-          )}
-          {program.lastVerified && (
-            <p className="mt-4">
-              <VerifiedBadge verified={describeVerified(program.lastVerified, today)} />
-            </p>
-          )}
-        </Card>
+        <Actions program={program} today={today} panel={panel} />
 
         <div className="lg:col-start-1">
-          <KeyFacts program={program} />
+          <AtAGlance program={program} panel={panel} />
 
           <Section title="About">
             <p>{program.description ?? program.summary}</p>
@@ -209,7 +179,7 @@ export function ProgramDetails({
 
       {similar.length > 0 && (
         <Section title="Similar programs">
-          <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <ul className={`grid gap-4 md:grid-cols-2 ${panel ? "" : "lg:grid-cols-3"}`}>
             {similar.map((program) => (
               <li key={program.slug}>
                 <ProgramCard program={program} heading="h3" />
@@ -219,6 +189,73 @@ export function ProgramDetails({
         </Section>
       )}
     </article>
+  );
+}
+
+/** What to do next: apply, save the date, or open the page. */
+function Actions({ program, today, panel }: { program: Program; today: string; panel: boolean }) {
+  const { cost, howToApply, slug, status } = program;
+  const isClosed = status === "closed";
+  const isOpen = !isClosed && currentOffering(program)?.status === "open";
+  const priceNote = formatPriceNote(cost);
+  const deadline = nextExactDeadline(currentOffering(program), today);
+  const apply = howToApply.url && !isClosed && (
+    <ApplyLink href={howToApply.url} slug={slug} fit={panel}>
+      {isOpen ? "Apply on the program's website" : "See how to apply"}
+    </ApplyLink>
+  );
+  const visit = howToApply.url && isClosed && (
+    <a href={howToApply.url} className={`${linkClass} inline-flex min-h-11 items-center`}>
+      Visit the program&apos;s website
+    </a>
+  );
+  const opensSite = apply && !isOpen && (
+    <p className="mt-2 text-sm text-muted">Opens the program&apos;s website.</p>
+  );
+  const calendar = deadline && (
+    // A plain link, because it's a file and not a page.
+    <a
+      href={`/programs/${slug}/deadline.ics`}
+      download
+      className={`${linkClass} inline-flex min-h-11 items-center gap-2`}
+    >
+      <CalendarPlus aria-hidden="true" className="size-5" />
+      Add the deadline to my calendar
+    </a>
+  );
+  const verified = program.lastVerified && (
+    <VerifiedBadge verified={describeVerified(program.lastVerified, today)} />
+  );
+
+  if (panel) {
+    return (
+      <div className="mt-3 border-b border-line pb-6">
+        <p>{describeStatus(program)}</p>
+        <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+          {apply || visit}
+          <Link href={`/programs/${slug}`} className={buttonClass("secondary")}>
+            Open full page
+          </Link>
+          {calendar}
+        </div>
+        {opensSite}
+        {verified && <p className="mt-3">{verified}</p>}
+      </div>
+    );
+  }
+  return (
+    <Card className="mt-6 lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0 lg:self-start lg:p-6">
+      <p className="text-3xl font-medium">
+        {formatPrice(cost) ?? "Cost not confirmed"}
+        {priceNote && "."}
+      </p>
+      {priceNote && <p className="mt-1 font-semibold">{priceNote}</p>}
+      <p className="mt-1">{describeStatus(program)}</p>
+      {(apply || visit) && <div className="mt-4">{apply || visit}</div>}
+      {opensSite}
+      {calendar && <p className="mt-2">{calendar}</p>}
+      {verified && <p className="mt-4">{verified}</p>}
+    </Card>
   );
 }
 
@@ -243,25 +280,76 @@ function describeStatus(program: Program) {
     .join(" · ");
 }
 
-/** Everything short enough to scan. Unknown facts are left to NotConfirmed. */
-function KeyFacts({ program }: { program: Program }) {
-  const { eligibility, location, offerings } = program;
-  const [offering] = offerings;
-  const facts: Fact[] = [
-    ["Location", [location.city, location.state].filter(Boolean).join(", ") || null],
-    ["Format", location.format && FORMAT_LABELS[location.format]],
-    ["Ages", hasAges(eligibility) ? formatAges(eligibility) : null],
-    ["Grades", eligibility.gradeLevels && (eligibility.gradeLevels.join(", ") || "Any")],
-    // With more than one term, the dates get their own section.
-    ...(offerings.length === 1
-      ? [["Term", offering.term] satisfies Fact, ...offeringFacts(offering)]
-      : []),
+/**
+ * The facts people compare, one to a line. What we don't know is left out here,
+ * because "Ask before you apply" lists it.
+ */
+function AtAGlance({ program, panel }: { program: Program; panel: boolean }) {
+  const { cost, eligibility, location, offerings } = program;
+  // With more than one term, the dates get their own section.
+  const offering = offerings.length === 1 ? offerings[0] : null;
+  const deadline = offering && formatDeadline(offering);
+  const join = (...parts: (string | null | false | undefined)[]) =>
+    parts.filter(Boolean).join(" · ") || null;
+
+  const rows: [icon: LucideIcon, label: string, main: string | null, more: string | null][] = [
+    // Its own page has the price in the box with the apply button.
+    [Banknote, "Cost", panel ? (formatPrice(cost) ?? "Cost not confirmed") : null, formatPriceNote(cost)],
+    [
+      UserRound,
+      "Who can apply",
+      formatWho(eligibility),
+      // formatWho has room for grades or ages, not both.
+      eligibility.gradeLevels?.length && hasAges(eligibility)
+        ? `Ages ${formatAges(eligibility)}`
+        : null,
+    ],
+    [
+      MapPin,
+      "Where",
+      join([location.city, location.state].filter(Boolean).join(", "), location.format && FORMAT_LABELS[location.format]),
+      location.county && `${location.county} County`,
+    ],
+    [
+      CalendarDays,
+      "Dates",
+      join(
+        offering?.applicationOpens && `Applications open ${formatDate(offering.applicationOpens)}`,
+        deadline && `${offering.status === "closed" ? "Applications closed" : "Apply by"} ${deadline}`,
+      ) ?? offering?.term ?? null,
+      offering &&
+        join(
+          deadline || offering.applicationOpens ? offering.term : null,
+          offering.startDate && `Starts ${formatDate(offering.startDate)}`,
+          offering.endDate && `Ends ${formatDate(offering.endDate)}`,
+        ),
+    ],
+    [
+      Clock,
+      "Time",
+      offering && (offering.duration ?? offering.schedule),
+      offering?.duration ? offering.schedule : null,
+    ],
   ];
   return (
-    <Card className="mt-8">
-      <h2 className="sr-only">Key facts</h2>
-      <FactGrid facts={facts} />
-    </Card>
+    <Section title="At a glance">
+      <dl className="space-y-4">
+        {rows
+          .filter(([, , main]) => main !== null)
+          .map(([Icon, label, main, more]) => (
+            <div key={label} className="flex gap-4">
+              <dt className="pt-0.5">
+                <Icon aria-hidden="true" className="size-5 text-muted" />
+                <span className="sr-only">{label}</span>
+              </dt>
+              <dd>
+                <span className="block font-medium">{main}</span>
+                {more && <span className="mt-0.5 block text-sm text-muted">{more}</span>}
+              </dd>
+            </div>
+          ))}
+      </dl>
+    </Section>
   );
 }
 

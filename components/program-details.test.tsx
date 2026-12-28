@@ -67,6 +67,19 @@ describe("ProgramDetails", () => {
     expect(html).not.toContain(">Apply on the program");
   });
 
+  it("shows the same facts beside the list on Explore, with a link to the full page", async () => {
+    const program = (await whileOpen.getProgram(OPEN))!;
+    const html = renderToStaticMarkup(
+      <ProgramDetails panel program={program} provider={null} similar={[]} today={whileOpen.today} />,
+    );
+    // Explore already has the page's h1.
+    expect(html).not.toContain("<h1");
+    expect(html).toContain(`href="/programs/${OPEN}"`);
+    for (const text of ["Get paid to learn", "Ages 17 to 21", "Apply by May 15, 2027", "Apply on the program"]) {
+      expect(html).toContain(text);
+    }
+  });
+
   it("offers the deadline for a calendar only while there's one to come", async () => {
     expect(await render(OPEN)).toContain(`href="/programs/${OPEN}/deadline.ics"`);
     expect(await render(OPEN, createRepository(EXAMPLES, "2027-05-16"))).not.toContain("deadline.ics");

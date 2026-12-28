@@ -8,12 +8,15 @@ export function ApplyLink({
   href,
   slug,
   inline = false,
+  fit = false,
   children,
 }: {
   href: string;
   slug: string;
   /** For a second button lower on the page, in a quieter style. */
   inline?: boolean;
+  /** As wide as its words, even in the column beside a program. */
+  fit?: boolean;
   children: React.ReactNode;
 }) {
   return (
@@ -24,7 +27,7 @@ export function ApplyLink({
       className={
         inline
           ? `${buttonClass("secondary")} w-full sm:w-auto`
-          : `${buttonClass()} w-full sm:w-auto lg:w-full`
+          : `${buttonClass()} w-full sm:w-auto ${fit ? "" : "lg:w-full"}`
       }
     >
       {children}

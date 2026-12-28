@@ -6,7 +6,6 @@ import { FilterForm } from "@/components/filter-form";
 import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
 import { DEFAULT_SORT, NO_FILTERS, filterOptions, sortPrograms } from "@/lib/search";
-import { PageTitle } from "@/components/ui/section";
 
 export const metadata: Metadata = {
   title: "Explore programs",
@@ -33,7 +32,7 @@ export default async function ExplorePage() {
 
   return (
     <div data-wide>
-      <PageTitle>Explore programs</PageTitle>
+      <h1 className="headline text-2xl lg:-mt-6 lg:text-3xl">Explore programs</h1>
       {programs.length === 0 ? (
         <p className="mt-8">
           No programs yet. We&apos;re checking our first ones now, so please come
