@@ -4,20 +4,23 @@ import Link from "next/link";
 import { Card, cardLinkClass } from "@/components/ui/card";
 import { Section } from "@/components/ui/section";
 import { buttonClass, linkClass } from "@/components/ui/styles";
+import { Finder } from "@/components/finder";
 import { ProgramCard } from "@/components/program-card";
 import type { EntryNeeds } from "@/lib/data/reference";
 import { describeEntry } from "@/lib/entry-education";
+import { finderFilters } from "@/lib/finder";
 import { formatThousands } from "@/lib/format";
 import {
   NO_FILTERS,
   exploreUrl,
   isTraining,
   nextDeadline,
+  searchPrograms,
   type Filters,
   type ProgramSummary,
 } from "@/lib/search";
 
-const SHOWN_DEADLINES = 6;
+const SHOWN_DEADLINES = 3;
 const SHOWN_FIELDS = 8;
 
 /** A trade's pay, for the featured panel. */
@@ -36,14 +39,29 @@ export function HomePage({
     // data-wide gives this page more room. See app/(listings)/layout.tsx.
     <div data-wide>
       <Hero />
+      {programs.length > 0 && (
+        <Section title="Not sure where to start?">
+          <Finder counts={countAnswers(programs, today)} />
+        </Section>
+      )}
+      <Deadlines programs={programs} today={today} />
       <Section title="Browse by path">
         <Paths programs={programs} />
       </Section>
-      <Deadlines programs={programs} today={today} />
       <Fields programs={programs} />
       {pay && <Pay pay={pay} />}
       <Trust />
     </div>
+  );
+}
+
+/** How many programs each set of answers in the finder leads to. */
+function countAnswers(programs: ProgramSummary[], today: string) {
+  return Object.fromEntries(
+    finderFilters().map((filters) => [
+      exploreUrl(filters),
+      searchPrograms(programs, filters, today).length,
+    ]),
   );
 }
 
@@ -52,21 +70,25 @@ function Hero() {
   return (
     <div
       data-hero
-      className="relative left-1/2 -mt-10 w-screen -translate-x-1/2 px-4 pt-16 pb-20 sm:-mt-14 sm:pt-28 sm:pb-32"
+      className="relative left-1/2 -mt-10 w-screen -translate-x-1/2 px-4 pt-12 pb-12 sm:-mt-14 sm:pt-20 sm:pb-20"
     >
       <div className="mx-auto max-w-4xl sm:text-center">
         <h1 className="headline text-[2.5rem] leading-[1.02] sm:text-6xl lg:text-7xl">
           Find your next step after high school
         </h1>
+        <p className="mx-auto mt-5 max-w-2xl text-lg leading-snug sm:text-xl">
+          Paid apprenticeships, career training and college programs for New Jersey
+          teens and young adults. Compare costs, see if you can join, and learn how to apply.
+        </p>
 
-        <Form action="/explore" role="search" className="mx-auto mt-8 max-w-3xl sm:mt-10">
+        <Form action="/explore" role="search" className="mx-auto mt-7 max-w-3xl sm:mt-8">
           <div className="flex items-center gap-2 rounded-card border border-edge bg-surface p-2 has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-primary">
             <Search aria-hidden="true" className="ml-2 size-5 shrink-0" />
             <input
               name="q"
               type="search"
               aria-label="Search programs"
-              placeholder="Try welding"
+              placeholder="Try nursing"
               className="min-h-12 min-w-0 flex-1 bg-transparent text-lg outline-none placeholder:text-muted"
             />
             <button
@@ -114,7 +136,7 @@ function Paths({ programs }: { programs: ProgramSummary[] }) {
               </Link>
             </h3>
             <p className="mt-1 text-muted">{text}</p>
-            <p className="mt-auto flex items-center justify-between gap-2 pt-8 font-medium text-primary">
+            <p className="mt-auto flex items-center justify-between gap-2 pt-3 font-medium text-primary sm:pt-8">
               {link}
               <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
             </p>
@@ -167,7 +189,7 @@ function Deadlines({ programs, today }: { programs: ProgramSummary[]; today: str
           </li>
         ))}
       </ul>
-      <SeeAll href="/explore">See all {programs.length} programs</SeeAll>
+      <SeeAll href={exploreUrl({ ...NO_FILTERS, deadline: "open" })}>See everything open now</SeeAll>
     </Section>
   );
 }

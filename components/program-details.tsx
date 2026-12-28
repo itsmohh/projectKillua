@@ -1,3 +1,4 @@
+import { CalendarPlus } from "lucide-react";
 import Link from "next/link";
 import { Card } from "@/components/ui/card";
 import { FactGrid, type Fact } from "@/components/ui/fact-grid";
@@ -6,7 +7,6 @@ import { linkClass } from "@/components/ui/styles";
 import type { Offering, Program, Provider } from "@/lib/data/schema";
 import {
   FORMAT_LABELS,
-  NOT_CONFIRMED,
   currentOffering,
   formatAges,
   formatDate,
@@ -16,6 +16,7 @@ import {
   formatPrice,
   formatPriceNote,
   formatStatus,
+  nextExactDeadline,
 } from "@/lib/format";
 import type { ProgramSummary } from "@/lib/search";
 import { describeVerified } from "@/lib/verified";
@@ -45,6 +46,7 @@ export function ProgramDetails({
     (cost.financialAid !== null && cost.financialAid.length > 0);
   const priceNote = formatPriceNote(cost);
   const requirements = listRequirements(program.eligibility);
+  const deadline = nextExactDeadline(currentOffering(program), today);
 
   return (
     // On wide screens the price and the apply button sit beside the facts, and
@@ -84,9 +86,25 @@ export function ProgramDetails({
                 <ApplyLink href={howToApply.url} slug={program.slug}>
                   {isOpen
                     ? "Apply on the program's website"
-                    : "See how to apply on the program's website"}
+                    : "See how to apply"}
                 </ApplyLink>
               )}
+              {program.status !== "closed" && !isOpen && (
+                <span className="mt-2 block text-sm text-muted">Opens the program&apos;s website.</span>
+              )}
+            </p>
+          )}
+          {deadline && (
+            <p className="mt-2">
+              {/* A plain link, because it's a file and not a page. */}
+              <a
+                href={`/programs/${program.slug}/deadline.ics`}
+                download
+                className={`${linkClass} inline-flex min-h-11 items-center gap-2`}
+              >
+                <CalendarPlus aria-hidden="true" className="size-5" />
+                Add the deadline to my calendar
+              </a>
             </p>
           )}
           {program.lastVerified && (
@@ -112,6 +130,12 @@ export function ProgramDetails({
               </p>
             )}
           </Section>
+
+          {requirements.length > 0 && (
+            <Section title="Who can apply">
+              <Bullets items={requirements} />
+            </Section>
+          )}
 
           {offerings.length > 1 && (
             <Section title="Dates">
@@ -153,19 +177,22 @@ export function ProgramDetails({
             </Section>
           )}
 
-          {requirements.length > 0 && (
-            <Section title="Requirements">
-              <Bullets items={requirements} />
-            </Section>
-          )}
-
-          {howToApply.steps !== null && howToApply.steps.length > 0 && (
+          {program.status !== "closed" && howToApply.url && (
             <Section title="How to apply">
-              <ol className="list-decimal space-y-1 pl-5">
-                {howToApply.steps.map((step) => (
-                  <li key={step}>{step}</li>
-                ))}
-              </ol>
+              {howToApply.steps !== null && howToApply.steps.length > 0 ? (
+                <ol className="list-decimal space-y-2 pl-5">
+                  {howToApply.steps.map((step) => (
+                    <li key={step}>{step}</li>
+                  ))}
+                </ol>
+              ) : (
+                <p>We couldn&apos;t confirm the steps. Start on the program&apos;s website.</p>
+              )}
+              <p className="pt-2">
+                <ApplyLink href={howToApply.url} slug={program.slug} inline>
+                  Go to the program&apos;s website
+                </ApplyLink>
+              </p>
             </Section>
           )}
 
@@ -271,37 +298,49 @@ function listRequirements(eligibility: Program["eligibility"]) {
   ];
 }
 
-/** One line for every fact that matters here and that we couldn't confirm. */
+/** What we couldn't confirm, as questions to take to the program. */
 function NotConfirmed({ program, website }: { program: Program; website: string | null }) {
-  const { category, cost, eligibility, location, offerings } = program;
+  const { category, cost, eligibility, location, offerings, status } = program;
+  if (status === "closed") return null;
   const charges = cost.type !== "free" && cost.type !== "paid_to_learn";
-  const missing = [
-    charges && cost.tuitionUsd === null && cost.perCreditUsd === null && "tuition amount",
-    charges && cost.financialAid === null && "financial aid",
-    !hasAges(eligibility) && eligibility.gradeLevels === null && "ages",
+  const questions = [
+    charges && cost.tuitionUsd === null && cost.perCreditUsd === null && "How much does it cost in total?",
+    charges && cost.financialAid === null && "Is there financial aid?",
+    !hasAges(eligibility) && eligibility.gradeLevels === null && "What ages can apply?",
     // Pre-college programs are for people who are still in high school.
-    category !== "pre_college" && eligibility.diplomaOrGedRequired === null && "diploma or GED",
-    eligibility.residencyRequired === null && "residency rules",
-    location.city === null && location.format !== "online" && "location",
-    location.format === null && "format",
+    category !== "pre_college" &&
+      eligibility.diplomaOrGedRequired === null &&
+      "Do I need a diploma or GED?",
+    eligibility.residencyRequired === null && "Do I have to live in a certain place?",
+    location.city === null && location.format !== "online" && "Where are the classes?",
+    location.format === null && "Is it online or in person?",
     (offerings.length === 0 ||
       offerings.some((o) => formatDeadline(o) === null && !o.rollingAdmission)) &&
-      "application deadline",
-    (offerings.length === 0 || offerings.some((o) => o.startDate === null)) && "start date",
-  ].filter((name) => name !== false);
-  if (missing.length === 0) return null;
+      "When is the application deadline?",
+    (offerings.length === 0 || offerings.some((o) => o.startDate === null)) && "When does it start?",
+  ].filter((question) => question !== false);
+  if (questions.length === 0) return null;
   return (
-    <p className="mt-12 rounded-card bg-sunken p-4">
-      <strong>{NOT_CONFIRMED}:</strong> {missing.join(", ")}. Check{" "}
-      {website ? (
-        <a href={website} className={linkClass}>
-          the program&apos;s website
-        </a>
-      ) : (
-        "with the program"
-      )}
-      .
-    </p>
+    <Section title="Ask before you apply">
+      <div className="rounded-card bg-sunken p-5">
+        <p>
+          We couldn&apos;t confirm these. Check{" "}
+          {website ? (
+            <a href={website} className={linkClass}>
+              the program&apos;s website
+            </a>
+          ) : (
+            "with the program"
+          )}{" "}
+          or ask the program.
+        </p>
+        <ul className="mt-3 list-disc space-y-1 pl-5">
+          {questions.map((question) => (
+            <li key={question}>{question}</li>
+          ))}
+        </ul>
+      </div>
+    </Section>
   );
 }
 

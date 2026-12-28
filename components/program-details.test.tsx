@@ -4,13 +4,14 @@ import { describe, expect, it } from "vitest";
 import { createRepository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
 import type { ProgramSummary } from "@/lib/search";
+import type { Program } from "@/lib/data/schema";
 import { ProgramDetails } from "./program-details";
 
 const EXAMPLES = path.join(__dirname, "../data/_examples");
 const whileOpen = createRepository(EXAMPLES, "2027-03-01");
 
-async function render(slug: string, examples = whileOpen, similar: ProgramSummary[] = []) {
-  const program = (await examples.getProgram(slug))!;
+async function render(slug: string, examples = whileOpen, similar: ProgramSummary[] = [], changes: Partial<Program> = {}) {
+  const program = { ...(await examples.getProgram(slug))!, ...changes };
   const provider = await examples.getProvider(program.providerSlug);
   return renderToStaticMarkup(
     <ProgramDetails
@@ -62,19 +63,28 @@ describe("ProgramDetails", () => {
   it("doesn't say apply before applications open", async () => {
     const early = createRepository(EXAMPLES, "2027-01-31");
     const html = await render(OPEN, early);
-    expect(html).toContain("See how to apply on the program");
+    expect(html).toContain(">See how to apply<");
     expect(html).not.toContain(">Apply on the program");
+  });
+
+  it("offers the deadline for a calendar only while there's one to come", async () => {
+    expect(await render(OPEN)).toContain(`href="/programs/${OPEN}/deadline.ics"`);
+    expect(await render(OPEN, createRepository(EXAMPLES, "2027-05-16"))).not.toContain("deadline.ics");
+    expect(await render(CLOSED)).not.toContain("deadline.ics");
   });
 
   it("has no apply button when the program is closed", async () => {
     const html = await render(CLOSED);
+    expect(html).not.toContain("Go to the program");
     expect(html).toContain("Not accepting applications");
     expect(html).not.toContain("Apply on the program");
   });
 
   it("says which facts aren't confirmed, and links to the program's website", async () => {
-    const html = await render(CLOSED);
-    expect(html).toMatch(/Not confirmed:<\/strong>[^<]*residency rules[^<]*Check <a href="https:/);
+    expect(await render(OPEN)).not.toContain("Ask before you apply");
+    const html = await render(OPEN, whileOpen, [], { offerings: [] });
+    expect(html).toMatch(/couldn&#x27;t confirm these\. Check <a href="https:/);
+    expect(html).toContain("<li>When does it start?</li>");
     expect(html).not.toMatch(/<dd[^>]*><\/dd>/);
   });
 });

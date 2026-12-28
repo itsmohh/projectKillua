@@ -130,7 +130,7 @@ export function formatShortDate(date: string) {
   }).format(new Date(date));
 }
 
-export function formatAges({ minAge, maxAge }: Program["eligibility"]) {
+export function formatAges({ minAge, maxAge }: Pick<Program["eligibility"], "minAge" | "maxAge">) {
   if (minAge !== null && maxAge !== null) {
     return minAge === maxAge ? `${minAge}` : `${minAge} to ${maxAge}`;
   }
@@ -152,6 +152,36 @@ export function formatDeadline(offering: Offering) {
   return offering.applicationDeadline
     ? formatDate(offering.applicationDeadline)
     : offering.applicationDeadlineApprox;
+}
+
+/** The offering's exact deadline, if people can still make it. */
+export function nextExactDeadline(offering: Offering | null, today: string) {
+  const deadline = offering?.applicationDeadline ?? null;
+  return deadline !== null && offering?.status !== "closed" && deadline >= today ? deadline : null;
+}
+
+/**
+ * Who can apply, in a few words for cards, like "Ages 16 to 24 · No diploma
+ * needed". Null if the program posts none of it.
+ */
+export function formatWho({ minAge, maxAge, gradeLevels, diplomaOrGedRequired }: Program["eligibility"]) {
+  const facts = [
+    gradeLevels && gradeLevels.length > 0
+      ? formatGrades(gradeLevels)
+      : (minAge !== null || maxAge !== null) && `Ages ${formatAges({ minAge, maxAge })}`,
+    diplomaOrGedRequired === true && "Diploma or GED needed",
+    diplomaOrGedRequired === false && "No diploma needed",
+  ].filter(Boolean);
+  return facts.length > 0 ? facts.join(" · ") : null;
+}
+
+/** [10, 11, 12] becomes "Grades 10 to 12". */
+function formatGrades(grades: number[]) {
+  const sorted = grades.toSorted((a, b) => a - b);
+  const [first, last] = [sorted[0], sorted[sorted.length - 1]];
+  if (first === last) return `Grade ${first}`;
+  if (last - first === sorted.length - 1 && sorted.length > 2) return `Grades ${first} to ${last}`;
+  return `Grades ${sorted.slice(0, -1).join(", ")} and ${last}`;
 }
 
 /** "2027 details not posted yet", or null if the program has posted them. */

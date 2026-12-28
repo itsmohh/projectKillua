@@ -45,6 +45,8 @@ const base: ProgramSummary = {
   price: "Free",
   priceNote: null,
   keyFact: "Open now",
+  who: "Ages 16 to 19",
+  starts: null,
   location: "Newark, NJ · In person",
   verified: null,
 };
@@ -191,6 +193,12 @@ describe("similarPrograms", () => {
       program("closest"),
     ];
     expect(similar(programs)).toEqual(["closest", "other-county", "other-type"]);
+  });
+
+  it("puts free ones first when this one charges", () => {
+    const paid = { cost: "paid" } as const;
+    const programs = [program("this", paid), program("paid", paid), program("free", { category: "apprenticeship", county: null })];
+    expect(similar(programs)).toEqual(["free", "paid"]);
   });
 
   it("picks the same group when nothing shares the trade", () => {

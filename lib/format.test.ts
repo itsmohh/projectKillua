@@ -9,6 +9,7 @@ import {
   formatPriceNote,
   formatThousands,
   formatUsd,
+  formatWho,
 } from "./format";
 
 const program = (changes: object) =>
@@ -87,4 +88,18 @@ describe("formatting", () => {
   ])("key fact: %s", (_name, changes, deadline, expected) => {
     expect(formatKeyFact(program(changes), deadline)).toBe(expected);
   });
+});
+
+describe("formatWho", () => {
+  const nothing = { minAge: null, maxAge: null, gradeLevels: null, diplomaOrGedRequired: null, residencyRequired: null, otherRequirements: null };
+  it.each([
+    [{}, null],
+    [{ minAge: 16, maxAge: 24, diplomaOrGedRequired: false }, "Ages 16 to 24 · No diploma needed"],
+    [{ minAge: 18, diplomaOrGedRequired: true }, "Ages 18 and older · Diploma or GED needed"],
+    [{ minAge: 15, gradeLevels: [12, 10, 11] }, "Grades 10 to 12"],
+    [{ gradeLevels: [11, 12] }, "Grades 11 and 12"],
+    [{ gradeLevels: [9, 11, 12] }, "Grades 9, 11 and 12"],
+    [{ gradeLevels: [11] }, "Grade 11"],
+    [{ gradeLevels: [] }, null],
+  ])("%o is %j", (known, text) => expect(formatWho({ ...nothing, ...known })).toBe(text));
 });
