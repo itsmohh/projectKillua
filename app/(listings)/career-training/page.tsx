@@ -5,7 +5,7 @@ import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
 import { describeEntry } from "@/lib/entry-education";
 import { NOT_CONFIRMED, formatUsd } from "@/lib/format";
-import { WAGE_SOURCE_PAGE, wagesFor } from "@/lib/wages";
+import { WAGE_SOURCE_PAGE, wagesFor, type JobWages } from "@/lib/wages";
 import { Card, cardLinkClass } from "@/components/ui/card";
 import { PageTitle, Section } from "@/components/ui/section";
 import { linkClass } from "@/components/ui/styles";
@@ -44,11 +44,10 @@ export default async function TradesPage() {
             {fields
               .filter(([, field]) => field.group === group)
               .map(([key, field]) => {
-                const job = wagesFor(field, wages);
-                const pay = job?.annualMedian ?? null;
+                const jobs = wagesFor(field, wages);
                 const count = programs.filter((p) => p.trades.some((t) => t.key === key)).length;
                 return (
-                  <Card as="li" tappable key={key} className="flex flex-col sm:p-6">
+                  <Card as="li" tappable key={key} className="sm:p-6">
                     <h3 className="text-xl font-medium">
                       <Link href={`/career-training/${key}`} className={cardLinkClass}>
                         {field.name}
@@ -56,22 +55,9 @@ export default async function TradesPage() {
                     </h3>
                     <p className="mt-1 text-muted">{field.work}</p>
                     <p className="mt-2 text-sm font-medium text-primary">
-                      {count} {count === 1 ? "program" : "programs"}
+                      {count === 0 ? "No programs listed yet" : `${count} ${count === 1 ? "program" : "programs"}`}
                     </p>
-                    <dl className="mt-auto grid grid-cols-2 gap-4 pt-6 text-sm">
-                      <div>
-                        <dt className="text-muted">Median pay</dt>
-                        <dd className="mt-0.5 font-medium">
-                          {pay === null ? NOT_CONFIRMED : `${formatUsd(pay)} a year`}
-                        </dd>
-                      </div>
-                      <div>
-                        <dt className="text-muted">Typical education</dt>
-                        <dd className="mt-0.5 font-medium">
-                          {job ? describeEntry(job.entry).label : NOT_CONFIRMED}
-                        </dd>
-                      </div>
-                    </dl>
+                    <JobPay jobs={jobs} />
                   </Card>
                 );
               })}
@@ -95,5 +81,42 @@ export default async function TradesPage() {
         , {wages.educationYear}.
       </p>
     </div>
+  );
+}
+
+const yearly = (pay: number | null) => (pay === null ? NOT_CONFIRMED : `${formatUsd(pay)} a year`);
+
+/** A field with several jobs shows each one's pay, because they can differ a lot. */
+function JobPay({ jobs }: { jobs: JobWages[] }) {
+  if (jobs.length > 1) {
+    return (
+      <div className="pt-6 text-sm">
+        <p className="text-muted">Median pay and typical education</p>
+        <dl className="mt-2 divide-y divide-line border-t border-line">
+          {jobs.map((job) => (
+            <div key={job.soc} className="grid grid-cols-[1fr_auto] gap-x-4 py-2.5">
+              <dt className="font-medium">{job.name}</dt>
+              <dd className="font-medium">{yearly(job.annualMedian)}</dd>
+              <dd className="col-span-2 mt-0.5 text-muted">{describeEntry(job.entry).label}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    );
+  }
+  const [job] = jobs;
+  return (
+    <dl className="grid grid-cols-2 gap-4 pt-6 text-sm">
+      <div>
+        <dt className="text-muted">Median pay</dt>
+        <dd className="mt-0.5 font-medium">{yearly(job?.annualMedian ?? null)}</dd>
+      </div>
+      <div>
+        <dt className="text-muted">Typical education</dt>
+        <dd className="mt-0.5 font-medium">
+          {job ? describeEntry(job.entry).label : NOT_CONFIRMED}
+        </dd>
+      </div>
+    </dl>
   );
 }

@@ -41,6 +41,11 @@ describe("reference data", () => {
     expect(openTrades({ welding, cna: { ...cna, onHold: true } })).toEqual({ welding });
   });
 
+  it("needs a name for every job when a field has several", () => {
+    edit("trades.json", (json) => delete json.trades.masonry.jobNames["47-2051"]);
+    expect(checkReference(dir).join()).toContain("Name every job");
+  });
+
   it("notices a job with no wages", () => {
     edit("occupations.json", (json) => json.occupations.pop());
     expect(checkReference(dir).join()).toContain("Run npm run ingest:bls");

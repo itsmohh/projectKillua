@@ -26,22 +26,35 @@ export const FIELD_GROUPS = {
 };
 type FieldGroup = keyof typeof FIELD_GROUPS;
 
-const tradeSchema = z.strictObject({
-  name: text,
-  group: z.enum(Object.keys(FIELD_GROUPS) as [FieldGroup, ...FieldGroup[]]),
-  /**
-   * True while we only collect leads for it. It has no page, its leads are left
-   * out of the updater's list, and no program may use it yet.
-   */
-  onHold: z.boolean(),
-  /** What people in this trade do, in our words. From the BLS job description. */
-  work: text,
-  /** Job codes and their official titles. The first is the main job. */
-  soc: z.record(socCode, text).refine((codes) => Object.keys(codes).length > 0),
-  /** School program codes and their official titles. */
-  /** Empty when the government's list matches no school program to the job. */
-  cip: z.record(cipCode, text),
-});
+const tradeSchema = z
+  .strictObject({
+    name: text,
+    group: z.enum(Object.keys(FIELD_GROUPS) as [FieldGroup, ...FieldGroup[]]),
+    /**
+     * True while we only collect leads for it. It has no page, its leads are left
+     * out of the updater's list, and no program may use it yet.
+     */
+    onHold: z.boolean(),
+    /** What people in this trade do, in our words. From the BLS job description. */
+    work: text,
+    /** Job codes and their official titles. The first is the main job. */
+    soc: z.record(socCode, text).refine((codes) => Object.keys(codes).length > 0),
+    /** Our short name for each job, to label its pay. Needed if there's more than one. */
+    jobNames: z.record(socCode, text).optional(),
+    /**
+     * School program codes and their official titles. Empty when the government's
+     * list matches no school program to the job.
+     */
+    cip: z.record(cipCode, text),
+  })
+  .refine(
+    ({ soc, jobNames = {} }) => {
+      const jobs = Object.keys(soc);
+      const named = Object.keys(jobNames);
+      return named.every((code) => code in soc) && (jobs.length === 1 || named.length === jobs.length);
+    },
+    { path: ["jobNames"], message: "Name every job, so each one's pay has a label" },
+  );
 
 export const tradesSchema = z.strictObject({
   /** Where the official codes and titles come from. */

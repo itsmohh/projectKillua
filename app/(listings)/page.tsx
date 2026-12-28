@@ -25,8 +25,9 @@ export default async function Home() {
 async function featuredPay(): Promise<TradePay | null> {
   const trade = (await repository.getTrades())[FEATURED_TRADE];
   const occupations = await repository.getOccupations();
-  const wages = trade && wagesFor(trade, occupations);
-  if (!wages || wages.annualMedian === null) return null;
+  // The tile has room for one number, so the field must have only one job.
+  const [wages, ...others] = trade ? wagesFor(trade, occupations) : [];
+  if (!wages || others.length > 0 || wages.annualMedian === null) return null;
   return {
     href: `/career-training/${FEATURED_TRADE}/learn-more`,
     job: wages.title,

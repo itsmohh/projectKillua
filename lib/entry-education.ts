@@ -17,12 +17,12 @@ const EDUCATION: Record<EntryNeeds["education"], { label: string; sentence: stri
   ),
   "No formal educational credential": {
     label: "No diploma required",
-    sentence: "Many jobs in this field don't ask for a diploma or degree.",
+    sentence: "Many of these jobs don't ask for a diploma or degree.",
   },
 };
 
 function asksFor(label: string, what: string) {
-  return { label, sentence: `Many jobs in this field ask for ${what}.` };
+  return { label, sentence: `Many of these jobs ask for ${what}.` };
 }
 
 const EXPERIENCE: Record<EntryNeeds["experience"], string | null> = {

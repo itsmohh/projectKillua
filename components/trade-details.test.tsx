@@ -13,7 +13,7 @@ async function render(key: string, change: object = {}) {
     <TradeDetails
       tradeKey={key}
       trade={trade}
-      wages={{ ...wagesFor(trade, occupations)!, ...change }}
+      wages={wagesFor(trade, occupations).map((job) => ({ ...job, ...change }))}
       wageYear={occupations.year}
       educationSource={{ url: occupations.educationSourceUrl, year: occupations.educationYear }}
       license={(await repository.getLicenses())[key]}
@@ -36,6 +36,21 @@ describe("TradeDetails", () => {
       const html = await render(key);
       expect(html).toContain("Education and training to start");
       expect(html).toContain("education-and-training-by-occupation.htm");
+    }
+  });
+
+  it("shows every job's own pay, with its name", async () => {
+    const trades = await repository.getTrades();
+    const occupations = await repository.getOccupations();
+    for (const [key, trade] of Object.entries(trades)) {
+      const jobs = wagesFor(trade, occupations);
+      expect(jobs).toHaveLength(Object.keys(trade.soc).length);
+      if (jobs.length === 1) continue;
+      const html = await render(key);
+      for (const { name, annualMedian } of jobs) {
+        expect(html).toContain(`>${name}</h3>`);
+        if (annualMedian !== null) expect(html).toContain(`$${annualMedian.toLocaleString("en-US")} a year`);
+      }
     }
   });
 
