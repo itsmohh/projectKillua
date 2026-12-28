@@ -5,7 +5,9 @@
   "title": "Bricklayers Apprenticeship",
   "providerSlug": "bac-nj",
   "category": "apprenticeship",
-  "trades": [],
+  "trades": [
+    "masonry"
+  ],
   "summary": "A union apprenticeship in bricklaying and related trades that pays you after 12 weeks of unpaid training.",
   "description": "You start with a free 12-week training program, Monday to Friday, that isn't paid. After that you're paid to work while you take classes. The apprenticeship lasts two to four years. The union reviews applications three or four times a year.",
   "location": {

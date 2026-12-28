@@ -112,6 +112,132 @@
       ]
     },
     {
+      "soc": "47-2021",
+      "title": "Brickmasons and Blockmasons",
+      "employment": 520,
+      "hourlyMedian": 37.03,
+      "annual10th": 49680,
+      "annualMedian": 77010,
+      "annual90th": 111640,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Apprenticeship"
+      },
+      "seriesIds": [
+        "OEUS340000000000047202101",
+        "OEUS340000000000047202108",
+        "OEUS340000000000047202111",
+        "OEUS340000000000047202113",
+        "OEUS340000000000047202115"
+      ]
+    },
+    {
+      "soc": "47-2051",
+      "title": "Cement Masons and Concrete Finishers",
+      "employment": 2390,
+      "hourlyMedian": 29.52,
+      "annual10th": 44730,
+      "annualMedian": 61410,
+      "annual90th": 105920,
+      "entry": {
+        "education": "No formal educational credential",
+        "experience": "None",
+        "training": "Moderate-term on-the-job training"
+      },
+      "seriesIds": [
+        "OEUS340000000000047205101",
+        "OEUS340000000000047205108",
+        "OEUS340000000000047205111",
+        "OEUS340000000000047205113",
+        "OEUS340000000000047205115"
+      ]
+    },
+    {
+      "soc": "47-2211",
+      "title": "Sheet Metal Workers",
+      "employment": 2790,
+      "hourlyMedian": 44.64,
+      "annual10th": 46290,
+      "annualMedian": 92840,
+      "annual90th": 130630,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Apprenticeship"
+      },
+      "seriesIds": [
+        "OEUS340000000000047221101",
+        "OEUS340000000000047221108",
+        "OEUS340000000000047221111",
+        "OEUS340000000000047221113",
+        "OEUS340000000000047221115"
+      ]
+    },
+    {
+      "soc": "47-2061",
+      "title": "Construction Laborers",
+      "employment": 23590,
+      "hourlyMedian": 30.8,
+      "annual10th": 37980,
+      "annualMedian": 64060,
+      "annual90th": 106140,
+      "entry": {
+        "education": "No formal educational credential",
+        "experience": "None",
+        "training": "Short-term on-the-job training"
+      },
+      "seriesIds": [
+        "OEUS340000000000047206101",
+        "OEUS340000000000047206108",
+        "OEUS340000000000047206111",
+        "OEUS340000000000047206113",
+        "OEUS340000000000047206115"
+      ]
+    },
+    {
+      "soc": "49-2022",
+      "title": "Telecommunications Equipment Installers and Repairers, Except Line Installers",
+      "employment": 2690,
+      "hourlyMedian": 37.5,
+      "annual10th": 51590,
+      "annualMedian": 78000,
+      "annual90th": 104770,
+      "entry": {
+        "education": "Postsecondary nondegree award",
+        "experience": "None",
+        "training": "Moderate-term on-the-job training"
+      },
+      "seriesIds": [
+        "OEUS340000000000049202201",
+        "OEUS340000000000049202208",
+        "OEUS340000000000049202211",
+        "OEUS340000000000049202213",
+        "OEUS340000000000049202215"
+      ]
+    },
+    {
+      "soc": "49-9052",
+      "title": "Telecommunications Line Installers and Repairers",
+      "employment": 2540,
+      "hourlyMedian": 49.08,
+      "annual10th": 58690,
+      "annualMedian": 102090,
+      "annual90th": 115000,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Long-term on-the-job training"
+      },
+      "seriesIds": [
+        "OEUS340000000000049905201",
+        "OEUS340000000000049905208",
+        "OEUS340000000000049905211",
+        "OEUS340000000000049905213",
+        "OEUS340000000000049905215"
+      ]
+    },
+    {
       "soc": "31-1131",
       "title": "Nursing Assistants",
       "employment": 32400,

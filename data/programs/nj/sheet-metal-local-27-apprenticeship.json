@@ -5,7 +5,9 @@
   "title": "Sheet Metal Apprenticeship, Local 27",
   "providerSlug": "smart-local-27",
   "category": "apprenticeship",
-  "trades": [],
+  "trades": [
+    "sheet-metal"
+  ],
   "summary": "A union apprenticeship that pays you while you learn sheet metal work, for people in nine New Jersey counties.",
   "description": "You have to live in Atlantic, Burlington, Cape May, Cumberland, Hunterdon, Mercer, Middlesex, Monmouth or Ocean County. The 2026 application dates have passed, and the next ones aren't posted yet. You apply in person, so check the union's website for the dates.",
   "location": {

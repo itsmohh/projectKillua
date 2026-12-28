@@ -5,7 +5,9 @@
   "title": "Construction Craft Laborer Apprenticeship",
   "providerSlug": "nj-laborers",
   "category": "apprenticeship",
-  "trades": [],
+  "trades": [
+    "construction-laborer"
+  ],
   "summary": "A union apprenticeship that pays you while you learn construction work. No experience needed.",
   "description": "You learn skills like placing concrete, building roads and laying pipe, on the job and in class. The union isn't taking applications right now. You can join a list on its website to hear when it does.",
   "location": {
