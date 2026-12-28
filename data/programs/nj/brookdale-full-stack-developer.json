@@ -42,7 +42,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title",
         "location.format"
@@ -52,7 +52,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.city",
         "location.county",
@@ -64,7 +64,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.type",
         "cost.tuitionUsd"
@@ -74,15 +74,15 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "Full Stack Software Developer"
     }
   ],
-  "lastVerified": "2026-12-27",
-  "verificationNotes": null,
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-28).",
   "freshness": {
     "tier": "warm",
     "nextCheckDue": "2027-01-10"
