@@ -31,8 +31,8 @@
   },
   {
     "program": "rutgers-ritms-summer-research",
-    "checkBy": "2027-01-25",
-    "reason": "See whether the page gives a year for the February 1 deadline. If it does, use the exact date."
+    "checkBy": "2027-01-11",
+    "reason": "See whether the page has been updated for 2027. If it gives dates with a year, add them and remove detailsNotPostedFor."
   },
   {
     "aid": "fafsa",

@@ -88,7 +88,7 @@ data/
 ```
 
 ### Offering (one cycle; changes yearly)
-`{ id, term (e.g. "Summer 2027"), applicationOpens?, applicationDeadline? or applicationDeadlineApprox? (when no exact day is posted), rollingAdmission?, startDate?, endDate?, duration?, schedule?, status: "upcoming" | "open" | "closed" | "unknown" }`
+`{ id, term (e.g. "Summer 2027"), applicationOpens?, applicationDeadline? or applicationDeadlineApprox? (when no exact day is posted), detailsNotPostedFor? (a year, like 2027), rollingAdmission?, startDate?, endDate?, duration?, schedule?, status: "upcoming" | "open" | "closed" | "unknown" }`
 
 `unknown` shows as "Check the program's site for application status". We use it whenever a page doesn't clearly say applications are open. `open` needs a source that says so, or an opening date.
 

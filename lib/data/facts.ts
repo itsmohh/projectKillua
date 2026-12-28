@@ -23,6 +23,8 @@ export function programFacts(program: Program): string[] {
       filled(`offerings.${offering.id}.`, {
         ...offering,
         id: null,
+        // Says that something is missing, so there's nothing to quote.
+        detailsNotPostedFor: null,
         status:
           offering.status === "open" && offering.applicationOpens === null
             ? offering.status

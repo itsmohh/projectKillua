@@ -60,6 +60,7 @@ describe("validateData", () => {
     ["low cost with no price", CLOSED, (p) => Object.assign(p.cost, { type: "low_cost", tuitionUsd: null }), "needs cost.tuitionUsd or cost.perCreditUsd"],
     ["a cheap program marked as costing money", CLOSED, (p) => (p.cost.type = "paid"), "should be low_cost"],
     ["open with nothing that says so", PUBLISHED, (p) => Object.assign(p.offerings[0], { status: "open", applicationOpens: null }), "offerings.summer-2027.status has no source"],
+    ["a date when details aren't posted", PUBLISHED, (p) => (p.offerings[0].detailsNotPostedFor = 2027), "Leave out every date"],
     ["both an exact and a rough deadline", PUBLISHED, (p) => (p.offerings[0].applicationDeadlineApprox = "mid-May"), "not both"],
     ["a schema error", PUBLISHED, (p) => (p.cost.type = "cheap"), "cost.type"],
   ])("rejects %s", (_name, file, change, message) => {
