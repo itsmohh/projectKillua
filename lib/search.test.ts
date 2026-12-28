@@ -5,12 +5,15 @@ import { buildSearchIndex } from "./data/search-index";
 import {
   NO_FILTERS,
   PAGE_SIZE,
+  correctSearch,
   exploreUrl,
   filterOptions,
+  isConfirmedFit,
   paginate,
   readFilters,
   readPage,
   readSort,
+  searchFields,
   searchPrograms,
   similarPrograms,
   sortPrograms,
@@ -26,7 +29,7 @@ const base: ProgramSummary = {
   summary: "Learn to weld.",
   category: "trade_school",
   dualEnrollment: false,
-  trades: [{ key: "welding", name: "Welding" }],
+  trades: [{ key: "welding", name: "Welding", group: "skilled-trades" }],
   provider: "Peña Institute",
   cost: "free",
   priceUsd: 0,
@@ -34,6 +37,9 @@ const base: ProgramSummary = {
   county: "Essex",
   minAge: 16,
   maxAge: 19,
+  grades: null,
+  needsDiploma: null,
+  leftSchoolOnly: false,
   isOpen: true,
   deadlines: ["2027-05-15"],
   price: "Free",
@@ -79,6 +85,20 @@ describe("searchPrograms", () => {
     expect(paths({ category: "pre_college" })).toEqual(["pre_college"]);
   });
 
+  it.each(["welder", "welders", "welding classes in newark", "construction free", "fabrication"])(
+    "understands %j",
+    (q) => expect(matches({ q }, { trades: [...base.trades, { key: "carpentry", name: "Carpentry", group: "skilled-trades" }] })).toBe(true),
+  );
+
+  it.each(["it", "car", "art", "rn", "ear"])("doesn't find %j inside other words", (q) => {
+    const text = { title: "Career Start", summary: "It starts with learning a trade. It's hard." };
+    expect(matches({ q }, text)).toBe(false);
+  });
+
+  it("finds IT programs", () => {
+    expect(matches({ q: "it" }, { trades: [{ key: "it", name: "IT certifications", group: "tech" }] })).toBe(true);
+  });
+
   it("needs every word to match", () => {
     expect(matches({ q: "welding camden" })).toBe(false);
   });
@@ -100,6 +120,56 @@ describe("searchPrograms", () => {
   ])("deadline soon with %o: %s", (deadlines, expected) => {
     expect(matches({ deadline: "soon" }, { deadlines })).toBe(expected);
   });
+
+  it("open now leaves out programs whose last deadline has passed", () => {
+    expect(matches({ deadline: "open" })).toBe(true);
+    expect(matches({ deadline: "open" }, { deadlines: [] })).toBe(true);
+    expect(matches({ deadline: "open" }, { deadlines: ["2027-04-30"] })).toBe(false);
+    expect(matches({ deadline: "open" }, { isOpen: false })).toBe(false);
+  });
+
+  it("filters by a whole group of fields", () => {
+    expect(matches({ trade: "skilled-trades" })).toBe(true);
+    expect(matches({ trade: "healthcare" })).toBe(false);
+  });
+
+  it.each<[string, Partial<ProgramSummary>, string]>([
+    // Which of in school, finished, left it shows for, and which are confirmed.
+    ["needs a diploma", { needsDiploma: true }, "finished!"],
+    ["needs no diploma", { needsDiploma: false }, "in_school! finished! left!"],
+    ["doesn't say", { needsDiploma: null }, "in_school finished left"],
+    ["pre-college", { category: "pre_college" }, "in_school!"],
+    ["for some grades", { grades: [11, 12] }, "in_school!"],
+    ["for people who left school", { needsDiploma: false, leftSchoolOnly: true }, "left!"],
+  ])("school filter: %s", (_name, changes, expected) => {
+    const shown = ["in_school", "finished", "left"].filter((school) => matches({ school }, changes));
+    const program = { ...base, ...changes };
+    const text = shown.map((school) => school + (isConfirmedFit(program, { ...NO_FILTERS, school }) ? "!" : ""));
+    expect(text.join(" ")).toBe(expected);
+  });
+});
+
+describe("correctSearch", () => {
+  it.each([
+    ["wielding", "welding"],
+    ["weldign newark", "welding newark"],
+    ["wilding", "welding"],
+    ["xelding", null],
+    ["welding", null], // nothing to fix
+    ["zzzzzz", null],
+    ["law", null], // too short to guess
+  ])("%j becomes %j", (q, fixed) => expect(correctSearch([base], q)).toBe(fixed));
+});
+
+describe("searchFields", () => {
+  const fields = [
+    { key: "heavy-equipment", name: "Heavy equipment operation", group: "skilled-trades" },
+    { key: "culinary", name: "Culinary", group: "beauty-and-food" },
+  ];
+  it.each([["crane", "heavy-equipment"], ["chef", "culinary"], ["", undefined], ["law", undefined]])(
+    "%j finds %j",
+    (q, key) => expect(searchFields(fields, q)[0]?.key).toBe(key),
+  );
 });
 
 describe("similarPrograms", () => {
@@ -115,12 +185,18 @@ describe("similarPrograms", () => {
     const programs = [
       program("this"),
       program("other-type", { category: "apprenticeship" }),
-      program("other-trade", { trades: [{ key: "hvac", name: "HVAC" }] }),
+      program("other-trade", { trades: [{ key: "hvac", name: "HVAC", group: "skilled-trades" }] }),
       program("closed", { keyFact: "Closed right now" }),
       program("other-county", { county: "Bergen" }),
       program("closest"),
     ];
     expect(similar(programs)).toEqual(["closest", "other-county", "other-type"]);
+  });
+
+  it("picks the same group when nothing shares the trade", () => {
+    const trades = [{ key: "masonry", name: "Masonry", group: "skilled-trades" }];
+    const nurse = [{ key: "cna", name: "CNA", group: "healthcare" }];
+    expect(similar([program("this", { trades }), program("nurse", { trades: nurse }), program("weld")])).toEqual(["weld"]);
   });
 
   it("picks the same type when there's no trade", () => {
@@ -157,7 +233,7 @@ describe("URLs", () => {
   it("survives a round trip", () => {
     const filters = {
       q: "a & b", path: "trade_school", trade: "welding", cost: "free",
-      age: "16", county: "Essex", format: "in_person", deadline: "soon",
+      age: "16", school: "in_school", county: "Essex", format: "in_person", deadline: "soon",
     };
     const url = new URL(exploreUrl(filters, "price", 3), "https://example.com");
     expect(readFilters(url.searchParams, options)).toEqual(filters);
@@ -171,7 +247,7 @@ describe("URLs", () => {
   });
 
   it("ignores values we don't offer", () => {
-    const params = new URLSearchParams("path=x&trade=x&cost=paid&age=99&county=x&format=x&deadline=x");
+    const params = new URLSearchParams("path=x&trade=x&cost=paid&age=99&school=toString&county=x&format=x&deadline=x");
     expect(readFilters(params, options)).toEqual(NO_FILTERS);
   });
 
@@ -217,7 +293,9 @@ describe("buildSearchIndex", () => {
 
   it("offers only choices that match a program", async () => {
     const options = filterOptions(await examples(TODAY));
-    expect(options.trade).toEqual([{ value: "electrical", label: "Electrical" }]);
+    expect(options.trade).toEqual([
+      { value: "electrical", label: "Electrical", under: "Skilled trades" },
+    ]);
     expect(options.cost.map((o) => o.label)).toEqual(["Get paid to learn", "Low cost"]);
   });
 });

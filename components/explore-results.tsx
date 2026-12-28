@@ -1,7 +1,21 @@
 import Link from "next/link";
-import { exploreUrl, paginate, type Filters, type ProgramSummary, type Sort } from "@/lib/search";
-import { buttonClass } from "@/components/ui/styles";
+import {
+  NO_FILTERS,
+  countFilters,
+  exploreUrl,
+  isConfirmedFit,
+  paginate,
+  searchFields,
+  type Field,
+  type Filters,
+  type ProgramSummary,
+  type Sort,
+} from "@/lib/search";
+import { buttonClass, linkClass } from "@/components/ui/styles";
 import { ProgramCard } from "./program-card";
+
+/** "Medical" fits a dozen fields, which is too many to be useful links. */
+const SHOWN_FIELDS = 5;
 
 /** The count, one page of cards, and page links. */
 export function ExploreResults({
@@ -9,39 +23,69 @@ export function ExploreResults({
   filters,
   sort,
   page: requestedPage,
+  fields = [],
+  corrected = null,
 }: {
   results: ProgramSummary[];
   filters: Filters;
   sort: Sort;
   page: number;
+  fields?: Field[];
+  /** What we searched for instead, if the search looked misspelled. */
+  corrected?: string | null;
 }) {
   const { items, page, pageCount } = paginate(results, requestedPage);
   const count = results.length;
-  const unknownAges = results.filter((p) => p.minAge === null && p.maxAge === null).length;
+  const aboutYou = filters.age !== "" || filters.school !== "";
+  const confirmed = results.filter((p) => isConfirmedFit(p, filters)).length;
   const unknownPrices = results.filter((p) => p.priceUsd === null).length;
+  const q = corrected ?? filters.q;
+  const exactFields = searchFields(fields, q);
+  const nearFields = exactFields.length > 0 || count > 0 ? exactFields : searchFields(fields, q, true);
 
   return (
     <>
-      <p role="status" className="mt-4 text-muted">
+      <p role="status" className="mt-4 text-muted lg:pr-60">
         {count === 0
           ? "No programs match."
           : `${count} ${count === 1 ? "program" : "programs"}`}
         {pageCount > 1 && ` · Page ${page} of ${pageCount}`}
       </p>
-      {count === 0 && <p className="mt-2">Try removing a filter or searching for something else.</p>}
-      {filters.age !== "" && unknownAges > 0 && (
-        <p className="mt-1 text-sm">
-          Age requirements aren&apos;t confirmed for {unknownAges} of these programs.
-          Check the program&apos;s website before you apply.
+      {corrected !== null && (
+        <p className="mt-1 lg:pr-60">
+          Nothing matches “{filters.q}”. Showing “{corrected}” instead.
+        </p>
+      )}
+      {aboutYou && count > confirmed && (
+        <p className="mt-1 text-sm lg:pr-60">
+          {confirmed === 0
+            ? "None of these programs post all their age and school rules"
+            : `${confirmed} of these programs confirm that you fit, and come first. The other ${count - confirmed} don't post all their age and school rules`}
+          , so ask before you apply.
         </p>
       )}
       {sort === "price" && unknownPrices > 0 && (
-        <p className="mt-1 text-sm">
+        <p className="mt-1 text-sm lg:pr-60">
           Programs without a confirmed price ({unknownPrices}) are listed last.
         </p>
       )}
+      {nearFields.length > 0 && nearFields.length <= SHOWN_FIELDS && (
+        <p className="mt-2 flex flex-wrap items-center gap-x-5 lg:pr-60">
+          <span className="text-muted">Pay and how to start:</span>
+          {nearFields.map(({ key, name }) => (
+            <Link
+              key={key}
+              href={`/career-training/${key}/learn-more`}
+              className={`${linkClass} inline-block py-2`}
+            >
+              {name}
+            </Link>
+          ))}
+        </p>
+      )}
+      {count === 0 && <NothingFound filters={filters} />}
 
-      <ul className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-4 grid lg:mt-6 gap-4 md:grid-cols-2 lg:grid-cols-3">
         {items.map((program) => (
           <li key={program.slug}>
             <ProgramCard program={program} />
@@ -66,5 +110,32 @@ export function ExploreResults({
         </nav>
       )}
     </>
+  );
+}
+
+/** Ways out of an empty list. */
+function NothingFound({ filters }: { filters: Filters }) {
+  const hasFilters = countFilters({ ...filters, q: "" }) > 0;
+  return (
+    <div className="mt-4 rounded-card bg-sunken p-5">
+      <p>
+        {hasFilters
+          ? "Try removing a filter. Your choices may be too narrow together."
+          : "We may not list this yet. Try a job, a school or a town."}
+      </p>
+      <p className="mt-4 flex flex-wrap gap-3">
+        {hasFilters && filters.q !== "" && (
+          <Link href={exploreUrl({ ...NO_FILTERS, q: filters.q })} className={buttonClass()}>
+            Search without filters
+          </Link>
+        )}
+        <Link href="/explore" className={buttonClass("secondary")}>
+          See all programs
+        </Link>
+        <Link href="/career-training" className={buttonClass("secondary")}>
+          Browse career fields
+        </Link>
+      </p>
+    </div>
   );
 }

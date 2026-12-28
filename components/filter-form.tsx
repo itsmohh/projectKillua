@@ -7,7 +7,9 @@ import { buttonClass, fieldClass, linkClass } from "@/components/ui/styles";
 import {
   AGES,
   ALL_TRADES,
+  DEADLINES,
   NO_FILTERS,
+  SCHOOL,
   SORTS,
   countFilters,
   readSort,
@@ -17,12 +19,35 @@ import {
   type Sort,
 } from "@/lib/search";
 
-const QUICK: { label: string; name: "cost" | "path"; value: string }[] = [
+const QUICK: { label: string; name: "cost" | "path" | "deadline"; value: string }[] = [
+  { label: "Open now", name: "deadline", value: "open" },
   { label: "Free", name: "cost", value: "free" },
   { label: "Get paid", name: "cost", value: "paid_to_learn" },
   { label: "Career training", name: "path", value: ALL_TRADES },
   { label: "College", name: "path", value: "pre_college" },
 ];
+
+type Row = [name: keyof Filters, label: string, any: string, choices: Option[]];
+
+/** The questions that narrow the list most come first. The rest are under "More filters". */
+function filterRows(options: FilterOptions): { main: Row[]; more: Row[] } {
+  const list = (labels: Record<string, string>) =>
+    Object.entries(labels).map(([value, label]) => ({ value, label }));
+  return {
+    main: [
+      ["school", "Are you in high school?", "Show all", list(SCHOOL)],
+      ["age", "Your age", "Any age", AGES.map((age) => ({ value: `${age}`, label: `${age}` }))],
+      ["trade", "Career field", "Any field", options.trade],
+      ["cost", "Cost", "Any cost", options.cost],
+      ["county", "County", "Any county", options.county],
+    ],
+    more: [
+      ["path", "Type of program", "Any type", options.path],
+      ["format", "Online or in person", "Either one", options.format],
+      ["deadline", "Applications", "Any time", list(DEADLINES)],
+    ],
+  };
+}
 
 type Change = (filters: Filters, sort: Sort) => void;
 
@@ -32,6 +57,7 @@ export function FilterForm({
   sort,
   options,
   count,
+  countFor,
   onChange,
   children,
 }: {
@@ -40,6 +66,8 @@ export function FilterForm({
   options: FilterOptions;
   /** How many programs match, once we know. */
   count?: number;
+  /** How many would match with one filter changed, once we know. */
+  countFor?: (name: keyof Filters, value: string) => number;
   /** Missing until the page is ready to filter. */
   onChange?: Change;
   children: React.ReactNode;
@@ -65,7 +93,12 @@ export function FilterForm({
   // Typed words count even if nobody pressed Search.
   const change = (changes: Partial<Filters>) =>
     onChange?.({ ...filters, q: searchBox.current?.value.trim() ?? "", ...changes }, sort);
-  const fields = <Fields filters={filters} options={options} change={change} />;
+  const rows = filterRows(options);
+  const fields = (shown: Row[]) =>
+    shown.map((row) => (
+      <Field key={row[0]} row={row} value={filters[row[0]]} change={change} countFor={countFor} />
+    ));
+  const moreActive = rows.more.filter(([name]) => filters[name] !== "").length;
   const sortBox = (
     <select
       aria-label="Sort by"
@@ -89,6 +122,10 @@ export function FilterForm({
       Clear filters
     </button>
   );
+  const chosen = [...rows.main, ...rows.more].flatMap(([name, label, , choices]) => {
+    const choice = choices.find(({ value }) => value === filters[name]);
+    return choice ? [{ name, text: name === "age" ? `Age ${choice.label}` : choice.label, label }] : [];
+  });
 
   return (
     <>
@@ -107,7 +144,7 @@ export function FilterForm({
           type="search"
           aria-label="Search programs"
           defaultValue={filters.q}
-          placeholder="Welding, Newark, college…"
+          placeholder="Nursing, mechanic, Newark…"
           className={`${fieldClass} min-w-0 flex-1`}
         />
         <button type="submit" className={buttonClass()}>
@@ -115,10 +152,11 @@ export function FilterForm({
         </button>
       </form>
 
-      <fieldset className="mt-3 flex flex-wrap gap-2 lg:hidden">
+      <fieldset className="-mx-4 mt-3 flex min-w-0 gap-2 overflow-x-auto px-4 py-1 sm:mx-0 sm:flex-wrap sm:px-0">
         <legend className="sr-only">Quick filters</legend>
-        {QUICK.filter(({ name, value }) =>
-          options[name].some((option) => option.value === value),
+        {QUICK.filter(
+          ({ name, value }) =>
+            name === "deadline" || options[name].some((option) => option.value === value),
         ).map(({ label, name, value }) => (
           <Chip
             key={value}
@@ -126,25 +164,22 @@ export function FilterForm({
             checked={filters[name] === value}
             onChange={(event) => change({ [name]: event.target.checked ? value : "" })}
           >
-            {label}
+            <span className="whitespace-nowrap">{label}</span>
           </Chip>
         ))}
       </fieldset>
 
-      <section aria-label="Filters" className="mt-6 hidden lg:block">
-        <div className="grid grid-cols-4 gap-x-4 gap-y-5">
-          {fields}
-          <div>
-            <span aria-hidden="true" className="text-sm font-medium">
-              Sort by
-            </span>
-            <div className="mt-1">{sortBox}</div>
-          </div>
-        </div>
-        {active > 0 && <div className="mt-2">{clear}</div>}
+      <section aria-label="Filters" className="mt-5 hidden lg:block">
+        <div className="grid grid-cols-5 gap-4">{fields(rows.main)}</div>
+        <details className="group mt-3" open={moreActive > 0}>
+          <summary className={`${linkClass} inline-flex min-h-11 cursor-pointer items-center`}>
+            More filters
+          </summary>
+          <div className="mt-2 grid grid-cols-5 gap-4">{fields(rows.more)}</div>
+        </details>
       </section>
 
-      <div className="mt-6 flex items-center justify-between gap-3 lg:hidden">
+      <div className="mt-3 flex items-center justify-between gap-3 lg:hidden">
         <button
           type="button"
           aria-haspopup="dialog"
@@ -157,7 +192,29 @@ export function FilterForm({
         <div>{sortBox}</div>
       </div>
 
-      <div className="lg:mt-10 lg:border-t lg:border-line lg:pt-4">{children}</div>
+      {chosen.length > 0 && (
+        <ul aria-label="Your filters" className="mt-4 flex flex-wrap items-center gap-2">
+          {chosen.map(({ name, text, label }) => (
+            <li key={name}>
+              <button
+                type="button"
+                aria-label={`Remove filter: ${label}, ${text}`}
+                onClick={() => change({ [name]: "" })}
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-control bg-sunken px-3 text-sm font-medium hover:text-primary"
+              >
+                {text}
+                <X aria-hidden="true" className="size-4" />
+              </button>
+            </li>
+          ))}
+          <li className="ml-1">{clear}</li>
+        </ul>
+      )}
+
+      <div className="lg:relative lg:mt-5 lg:border-t lg:border-line lg:pt-2">
+        <div className="hidden w-56 lg:absolute lg:top-4 lg:right-0 lg:block">{sortBox}</div>
+        {children}
+      </div>
 
       <dialog
         ref={sheet}
@@ -179,7 +236,7 @@ export function FilterForm({
             <X aria-hidden="true" className="size-6" />
           </button>
         </div>
-        <div className="space-y-4 overflow-y-auto px-5 py-4">{fields}</div>
+        <div className="space-y-4 overflow-y-auto px-5 py-4">{fields([...rows.main, ...rows.more])}</div>
         <div className="flex items-center justify-between gap-4 border-t border-line px-5 py-3">
           {clear}
           <button
@@ -197,43 +254,52 @@ export function FilterForm({
   );
 }
 
-function Fields({
-  filters,
-  options,
+function Field({
+  row: [name, label, any, choices],
+  value,
   change,
+  countFor,
 }: {
-  filters: Filters;
-  options: FilterOptions;
+  row: Row;
+  value: string;
   change: (changes: Partial<Filters>) => void;
+  countFor?: (name: keyof Filters, value: string) => number;
 }) {
-  const rows: [keyof Filters, string, string, Option[]][] = [
-    ["path", "Type of program", "Any type", options.path],
-    ["trade", "Career field", "Any field", options.trade],
-    ["cost", "Cost", "Any cost", options.cost],
-    ["age", "Your age", "Any age", AGES.map((age) => ({ value: `${age}`, label: `${age}` }))],
-    ["county", "County", "Any county", options.county],
-    ["format", "Online or in person", "Either one", options.format],
-    ["deadline", "Deadline", "Any time", [{ value: "soon", label: "In the next 30 days" }]],
-  ];
+  const option = (choice: Option) => {
+    const count = countFor?.(name, choice.value);
+    return (
+      // Nobody can pick a choice that leads nowhere, unless they already have.
+      <option
+        key={choice.value}
+        value={choice.value}
+        disabled={count === 0 && choice.value !== value}
+      >
+        {choice.label}
+        {count !== undefined && ` (${count})`}
+      </option>
+    );
+  };
+  const headings = [...new Set(choices.map(({ under }) => under))];
   return (
-    <>
-      {rows.map(([name, label, any, choices]) => (
-        <label key={name} className="block">
-          <span className="text-sm font-medium">{label}</span>
-          <select
-            value={filters[name]}
-            onChange={(event) => change({ [name]: event.target.value })}
-            className={`${fieldClass} mt-1`}
-          >
-            <option value="">{any}</option>
-            {choices.map((choice) => (
-              <option key={choice.value} value={choice.value}>
-                {choice.label}
-              </option>
-            ))}
-          </select>
-        </label>
-      ))}
-    </>
+    <label className="block">
+      <span className="text-sm font-medium">{label}</span>
+      <select
+        value={value}
+        onChange={(event) => change({ [name]: event.target.value })}
+        className={`${fieldClass} mt-1`}
+      >
+        <option value="">{any}</option>
+        {headings.map((heading) => {
+          const inside = choices.filter(({ under }) => under === heading).map(option);
+          return heading ? (
+            <optgroup key={heading} label={heading}>
+              {inside}
+            </optgroup>
+          ) : (
+            inside
+          );
+        })}
+      </select>
+    </label>
   );
 }

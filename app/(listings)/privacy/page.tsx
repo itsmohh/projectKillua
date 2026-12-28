@@ -47,7 +47,7 @@ export default function PrivacyPage() {
         </ul>
         <p>
           We don&apos;t save what you search for, the filters you pick (like your
-          age) or the site you came from.
+          age or school) or the site you came from.
         </p>
         <p>
           Your filters do show in the page&apos;s web address, so you can save or

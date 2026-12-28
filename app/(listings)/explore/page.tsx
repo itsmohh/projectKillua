@@ -17,6 +17,11 @@ export const metadata: Metadata = {
 export default async function ExplorePage() {
   const programs = await buildSearchIndex(repository);
   const options = filterOptions(programs);
+  const fields = Object.entries(await repository.getTrades()).map(([key, { name, group }]) => ({
+    key,
+    name,
+    group,
+  }));
   const firstPage = (
     <ExploreResults
       results={sortPrograms(programs, DEFAULT_SORT, repository.today)}
@@ -44,7 +49,7 @@ export default async function ExplorePage() {
             </FilterForm>
           }
         >
-          <Explorer options={options} firstPage={firstPage} />
+          <Explorer options={options} fields={fields} firstPage={firstPage} />
         </Suspense>
       )}
     </div>

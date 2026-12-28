@@ -23,9 +23,9 @@ describe("nextDeadlines", () => {
 
 describe("topFields", () => {
   it("puts the fields with the most programs first", () => {
-    const [a, b] = [{ key: "a", name: "A" }, { key: "b", name: "B" }];
+    const [a, b] = [{ key: "a", name: "A", group: "x" }, { key: "b", name: "B", group: "x" }];
     const programs = [[a, b], [b], []].map((trades) => ({ ...example, trades }));
-    expect(topFields(programs)).toEqual([{ ...b, count: 2 }, { ...a, count: 1 }]);
+    expect(topFields(programs)).toMatchObject([{ key: "b", count: 2 }, { key: "a", count: 1 }]);
   });
 });
 

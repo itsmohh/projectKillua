@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FIELD_GROUPS } from "@/lib/data/reference";
+import { FIELD_GROUPS } from "@/lib/fields";
 import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
 import { describeEntry } from "@/lib/entry-education";

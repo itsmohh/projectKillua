@@ -5,6 +5,9 @@ import { useEffect, useState } from "react";
 import { todayInNewJersey } from "@/lib/data/dates";
 import {
   DEFAULT_SORT,
+  NO_FILTERS,
+  confirmedFirst,
+  correctSearch,
   countFilters,
   exploreUrl,
   readFilters,
@@ -12,7 +15,9 @@ import {
   readSort,
   searchPrograms,
   sortPrograms,
+  type Field,
   type FilterOptions,
+  type Filters,
   type ProgramSummary,
 } from "@/lib/search";
 import { ExploreResults } from "./explore-results";
@@ -27,9 +32,12 @@ type Index =
 /** Search and filters. The URL holds every choice, so results can be shared. */
 export function Explorer({
   options,
+  fields,
   firstPage,
 }: {
   options: FilterOptions;
+  /** Every career field, to link to from a search. */
+  fields: Field[];
   /** The unfiltered first page, shown while the index downloads. */
   firstPage: React.ReactNode;
 }) {
@@ -58,9 +66,17 @@ export function Explorer({
     return () => controller.abort();
   }, [attempt]);
 
+  const find = (wanted: Filters) =>
+    index.state === "ready" ? searchPrograms(index.programs, wanted, index.today) : [];
+  // If the search finds nothing at all, it may be misspelled.
+  const corrected =
+    index.state === "ready" && filters.q !== "" && find({ ...NO_FILTERS, q: filters.q }).length === 0
+      ? correctSearch(index.programs, filters.q)
+      : null;
+  const used = corrected === null ? filters : { ...filters, q: corrected };
   const results =
     index.state === "ready"
-      ? sortPrograms(searchPrograms(index.programs, filters, index.today), sort, index.today)
+      ? confirmedFirst(sortPrograms(find(used), sort, index.today), used)
       : null;
 
   return (
@@ -69,6 +85,9 @@ export function Explorer({
       sort={sort}
       options={options}
       count={results?.length}
+      countFor={
+        results ? (name, value) => find({ ...used, [name]: value }).length : undefined
+      }
       onChange={(nextFilters, nextSort) =>
         window.history.pushState(null, "", exploreUrl(nextFilters, nextSort))
       }
@@ -97,7 +116,14 @@ export function Explorer({
         </div>
       )}
       {results && (
-        <ExploreResults results={results} filters={filters} sort={sort} page={page} />
+        <ExploreResults
+          results={results}
+          filters={filters}
+          sort={sort}
+          page={page}
+          fields={fields}
+          corrected={corrected}
+        />
       )}
     </FilterForm>
   );
