@@ -39,7 +39,8 @@ const tradeSchema = z.strictObject({
   /** Job codes and their official titles. The first is the main job. */
   soc: z.record(socCode, text).refine((codes) => Object.keys(codes).length > 0),
   /** School program codes and their official titles. */
-  cip: z.record(cipCode, text).refine((codes) => Object.keys(codes).length > 0),
+  /** Empty when the government's list matches no school program to the job. */
+  cip: z.record(cipCode, text),
 });
 
 export const tradesSchema = z.strictObject({

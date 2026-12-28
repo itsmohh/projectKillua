@@ -5,7 +5,9 @@
   "title": "Telecommunications Apprenticeship, IBEW Local 164",
   "providerSlug": "ibew-local-164",
   "category": "apprenticeship",
-  "trades": [],
+  "trades": [
+    "telecommunications"
+  ],
   "summary": "A four-year union apprenticeship in northern New Jersey that pays you while you learn to install communication systems.",
   "description": "You work with experienced technicians and take classes in the evening. You learn about cabling, sound systems and fire safety. A lottery decides who gets to apply. You can't switch to the electrical program later.",
   "location": {

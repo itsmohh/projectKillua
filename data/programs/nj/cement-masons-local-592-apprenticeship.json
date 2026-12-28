@@ -5,7 +5,9 @@
   "title": "Cement Mason and Plasterer Apprenticeship, Local 592",
   "providerSlug": "opcmia-local-592",
   "category": "apprenticeship",
-  "trades": [],
+  "trades": [
+    "masonry"
+  ],
   "summary": "A union apprenticeship in cement masonry or plastering. The union covers most of central and southern New Jersey.",
   "description": "You train on the job and at the union's center in Philadelphia. It takes at least three years.",
   "location": {

@@ -82,6 +82,55 @@
         "15.0614": "Welding Engineering Technology/Technician"
       }
     },
+    "masonry": {
+      "name": "Masonry",
+      "group": "skilled-trades",
+      "onHold": false,
+      "work": "Masons build and repair walls and other structures with brick, block and concrete. Some pour concrete floors, sidewalks and roads and smooth the surface.",
+      "soc": {
+        "47-2021": "Brickmasons and Blockmasons",
+        "47-2051": "Cement Masons and Concrete Finishers"
+      },
+      "cip": {
+        "46.0101": "Mason/Masonry",
+        "46.0402": "Concrete Finishing/Concrete Finisher"
+      }
+    },
+    "sheet-metal": {
+      "name": "Sheet metal",
+      "group": "skilled-trades",
+      "onHold": false,
+      "work": "Sheet metal workers make, install and repair things made from thin metal, like the ducts used for heating and air conditioning.",
+      "soc": {
+        "47-2211": "Sheet Metal Workers"
+      },
+      "cip": {
+        "48.0506": "Sheet Metal Technology/Sheetworking"
+      }
+    },
+    "construction-laborer": {
+      "name": "Construction laborer",
+      "group": "skilled-trades",
+      "onHold": false,
+      "work": "Construction laborers do physical work at building sites. They clear and prepare the site, dig trenches, put up scaffolding and help other workers.",
+      "soc": {
+        "47-2061": "Construction Laborers"
+      },
+      "cip": {}
+    },
+    "telecommunications": {
+      "name": "Telecommunications",
+      "group": "skilled-trades",
+      "onHold": false,
+      "work": "Telecommunications technicians install and repair phone, cable TV and internet equipment, and the cables that connect it.",
+      "soc": {
+        "49-2022": "Telecommunications Equipment Installers and Repairers, Except Line Installers",
+        "49-9052": "Telecommunications Line Installers and Repairers"
+      },
+      "cip": {
+        "47.0103": "Communications Systems Installation and Repair Technology/Technician"
+      }
+    },
     "cna": {
       "name": "Nursing assistant (CNA)",
       "group": "healthcare",

@@ -5,7 +5,9 @@
   "title": "Sheet Metal Apprenticeship, Local 19",
   "providerSlug": "smart-local-19",
   "category": "apprenticeship",
-  "trades": [],
+  "trades": [
+    "sheet-metal"
+  ],
   "summary": "A union apprenticeship that pays you while you learn sheet metal work.",
   "description": "You train on the job and in class for four to five years. The union covers parts of New Jersey, Pennsylvania and Delaware.",
   "location": {

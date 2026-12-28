@@ -20,9 +20,11 @@ const TOO_BROAD = ["15.06"];
  * the school also has to report an award in one of our exact codes.
  */
 const MIXED = [
-  "10.02", "10.03", "11.01", "11.08", "11.10", "12.05", "30.70", "30.71", "47.06", "50.04", "50.06",
-  "51.06", "51.07", "51.08", "51.09", "51.10", "51.26", "51.39",
+  "10.02", "10.03", "11.01", "11.08", "11.10", "12.05", "30.70", "30.71", "46.04", "47.01", "47.06",
+  "50.04", "50.06", "51.06", "51.07", "51.08", "51.09", "51.10", "51.26", "51.39",
 ];
+/** Fields that need an exact code too. Sheet metal shares its four digits with welding. */
+const EXACT_ONLY = ["sheet-metal"];
 
 /** Fields where a degree is a different path: paramedic or computer science. */
 const CERTIFICATES_ONLY = ["emt", "it", "software", "web-design", "data-analytics"];
@@ -102,7 +104,8 @@ export function findTradePrograms(
           (level === CERTIFICATE || !CERTIFICATES_ONLY.includes(key)) &&
           Object.keys(trades[key].cip).some(
             (cip) =>
-              cip.startsWith(family) && (!MIXED.includes(family) || awarded.includes(cip)),
+              cip.startsWith(family) &&
+              (awarded.includes(cip) || !(MIXED.includes(family) || EXACT_ONLY.includes(key))),
           ),
       );
       if (matching.length === 0) return [];

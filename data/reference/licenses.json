@@ -252,6 +252,38 @@
     "sources": [],
     "lastVerified": null
   },
+  "masonry": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "sheet-metal": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "construction-laborer": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
+  "telecommunications": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
   "cna": {
     "rule": "New Jersey certifies nurse aides who work in long-term care, such as nursing homes.",
     "name": "nurse aide certification",
