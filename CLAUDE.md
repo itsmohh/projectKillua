@@ -74,7 +74,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 ## Writing and design rules
 
 - Write site copy in a plain, professional tone at about an 8th-grade reading level: short sentences and no jargon, but not chatty or childish. Explain terms like "apprenticeship" the first time they appear.
-- **Cards** answer the same questions in the same order: what it is, cost, who can apply, where, and by when. If we don't know, the card says so.
+- **Cards** answer the same questions in the same order: what it is, cost, who can apply, where, and by when. If we don't know, the card says so. **Rows on Explore** are four short lines at most: provider, name, cost and date, place. The rest is in the open program.
 - **Search words:** when students use a word our listings don't, like "mechanic", add it to `lib/search-words.ts`. Only add it if every program in that field is a fair answer.
 - **Eligibility:** never hide a program because its age or school rules are unknown. List the ones that confirm a fit first, and say how many don't.
 - **Look:** calm and professional. White pages, thin borders and one accent color (green). Two fonts: Inter for all text, and wide Archivo (the `headline` class) only for page titles and the big pay number on the home page. The top of the home page and the footer are light green. The site is always light, with no dark mode. No other color blocks, tilted shapes or decorative icons. Change colors, corners and the font only in `app/globals.css` and `app/layout.tsx`.

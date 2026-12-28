@@ -12,12 +12,12 @@ import {
   type Sort,
 } from "@/lib/search";
 import { buttonClass, linkClass } from "@/components/ui/styles";
-import { ProgramCard } from "./program-card";
+import { ProgramRow } from "./program-row";
 
 /** "Medical" fits a dozen fields, which is too many to be useful links. */
 const SHOWN_FIELDS = 5;
 
-/** The count, one page of cards, and page links. */
+/** The count, one page of programs, and page links. */
 export function ExploreResults({
   results,
   filters,
@@ -25,6 +25,8 @@ export function ExploreResults({
   page: requestedPage,
   fields = [],
   corrected = null,
+  chosen,
+  onChoose,
 }: {
   results: ProgramSummary[];
   filters: Filters;
@@ -33,6 +35,10 @@ export function ExploreResults({
   fields?: Field[];
   /** What we searched for instead, if the search looked misspelled. */
   corrected?: string | null;
+  /** The program open in the panel, on wide screens. */
+  chosen?: string;
+  /** Opens one in the panel. Without it, links open the program's page. */
+  onChoose?: (slug: string, event: React.MouseEvent<HTMLAnchorElement>) => void;
 }) {
   const { items, page, pageCount } = paginate(results, requestedPage);
   const count = results.length;
@@ -45,32 +51,32 @@ export function ExploreResults({
 
   return (
     <>
-      <p role="status" className="mt-4 text-muted lg:pr-60">
+      <p role="status" className="mt-4 text-muted lg:mt-0 lg:flex lg:min-h-11 lg:items-center lg:pr-52 lg:pl-7">
         {count === 0
           ? "No programs match."
           : `${count} ${count === 1 ? "program" : "programs"}`}
-        {pageCount > 1 && ` · Page ${page} of ${pageCount}`}
+        {pageCount > 1 && <span className="sr-only">, page {page} of {pageCount}</span>}
       </p>
       {corrected !== null && (
-        <p className="mt-1 lg:pr-60">
+        <p className="mt-1 lg:px-7">
           Nothing matches “{filters.q}”. Showing “{corrected}” instead.
         </p>
       )}
       {aboutYou && count > confirmed && (
-        <p className="mt-1 text-sm lg:pr-60">
+        <p className="mt-1 text-sm lg:px-7">
           {confirmed === 0
-            ? "None of these programs post all their age and school rules"
-            : `${confirmed} of these programs confirm that you fit, and come first. The other ${count - confirmed} don't post all their age and school rules`}
-          , so ask before you apply.
+            ? "None of these post all their age and school rules."
+            : `${confirmed} confirm that you fit, and come first.`}{" "}
+          Ask {confirmed === 0 ? "" : "the others "}before you apply.
         </p>
       )}
       {sort === "price" && unknownPrices > 0 && (
-        <p className="mt-1 text-sm lg:pr-60">
+        <p className="mt-1 text-sm lg:px-7">
           Programs without a confirmed price ({unknownPrices}) are listed last.
         </p>
       )}
       {nearFields.length > 0 && nearFields.length <= SHOWN_FIELDS && (
-        <p className="mt-2 flex flex-wrap items-center gap-x-5 lg:pr-60">
+        <p className="mt-2 flex flex-wrap items-center gap-x-5 lg:px-7">
           <span className="text-muted">Pay and how to start:</span>
           {nearFields.map(({ key, name }) => (
             <Link
@@ -85,25 +91,38 @@ export function ExploreResults({
       )}
       {count === 0 && <NothingFound filters={filters} />}
 
-      <ul className="mt-4 grid lg:mt-6 gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <ul className={count === 0 ? "hidden" : "mt-4 border-t border-line lg:mt-3"}>
         {items.map((program) => (
           <li key={program.slug}>
-            <ProgramCard program={program} />
+            <ProgramRow
+              program={program}
+              chosen={program.slug === chosen}
+              onChoose={onChoose && ((event) => onChoose(program.slug, event))}
+            />
           </li>
         ))}
       </ul>
 
       {pageCount > 1 && (
-        <nav aria-label="Pages" className="mt-8 flex justify-between">
+        <nav aria-label="Pages" className="mt-6 grid grid-cols-[1fr_auto_1fr] items-center gap-3 lg:px-6">
           {page > 1 ? (
-            <Link href={exploreUrl(filters, sort, page - 1)} className={buttonClass("secondary")}>
+            <Link
+              href={exploreUrl(filters, sort, page - 1)}
+              className={`${buttonClass("secondary")} justify-self-start`}
+            >
               Previous
             </Link>
           ) : (
             <span />
           )}
+          <span className="text-sm text-muted">
+            Page {page} of {pageCount}
+          </span>
           {page < pageCount && (
-            <Link href={exploreUrl(filters, sort, page + 1)} className={buttonClass("secondary")}>
+            <Link
+              href={exploreUrl(filters, sort, page + 1)}
+              className={`${buttonClass("secondary")} justify-self-end`}
+            >
               Next
             </Link>
           )}

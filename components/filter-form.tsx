@@ -29,24 +29,26 @@ const QUICK: { label: string; name: "cost" | "path" | "deadline"; value: string 
 
 type Row = [name: keyof Filters, label: string, any: string, choices: Option[]];
 
-/** The questions that narrow the list most come first. The rest are under "More filters". */
-function filterRows(options: FilterOptions): { main: Row[]; more: Row[] } {
+/** The filters most people need, which are beside the search box on wide screens. */
+const BAR_LABELS: Partial<Record<keyof Filters, string>> = {
+  school: "High school",
+  trade: "Career field",
+  county: "County",
+};
+
+function filterRows(options: FilterOptions): Row[] {
   const list = (labels: Record<string, string>) =>
     Object.entries(labels).map(([value, label]) => ({ value, label }));
-  return {
-    main: [
-      ["school", "Are you in high school?", "Show all", list(SCHOOL)],
-      ["age", "Your age", "Any age", AGES.map((age) => ({ value: `${age}`, label: `${age}` }))],
-      ["trade", "Career field", "Any field", options.trade],
-      ["cost", "Cost", "Any cost", options.cost],
-      ["county", "County", "Any county", options.county],
-    ],
-    more: [
-      ["path", "Type of program", "Any type", options.path],
-      ["format", "Online or in person", "Either one", options.format],
-      ["deadline", "Applications", "Any time", list(DEADLINES)],
-    ],
-  };
+  return [
+    ["school", "Are you in high school?", "Show all", list(SCHOOL)],
+    ["age", "Your age", "Any age", AGES.map((age) => ({ value: `${age}`, label: `${age}` }))],
+    ["trade", "Career field", "Any field", options.trade],
+    ["cost", "Cost", "Any cost", options.cost],
+    ["county", "County", "Any county", options.county],
+    ["path", "Type of program", "Any type", options.path],
+    ["format", "Online or in person", "Either one", options.format],
+    ["deadline", "Applications", "Any time", list(DEADLINES)],
+  ];
 }
 
 type Change = (filters: Filters, sort: Sort) => void;
@@ -59,6 +61,7 @@ export function FilterForm({
   count,
   countFor,
   onChange,
+  panel,
   children,
 }: {
   filters: Filters;
@@ -70,6 +73,8 @@ export function FilterForm({
   countFor?: (name: keyof Filters, value: string) => number;
   /** Missing until the page is ready to filter. */
   onChange?: Change;
+  /** The chosen program, beside the results on wide screens. */
+  panel?: React.ReactNode;
   children: React.ReactNode;
 }) {
   const searchBox = useRef<HTMLInputElement>(null);
@@ -82,23 +87,20 @@ export function FilterForm({
     if (searchBox.current) searchBox.current.value = filters.q;
   }, [filters.q]);
 
-  // The sheet is hidden on wide screens, but an open one would still block the page.
-  useEffect(() => {
-    const wide = window.matchMedia("(min-width: 64rem)");
-    const close = () => sheet.current?.close();
-    wide.addEventListener("change", close);
-    return () => wide.removeEventListener("change", close);
-  }, []);
-
   // Typed words count even if nobody pressed Search.
   const change = (changes: Partial<Filters>) =>
     onChange?.({ ...filters, q: searchBox.current?.value.trim() ?? "", ...changes }, sort);
   const rows = filterRows(options);
-  const fields = (shown: Row[]) =>
-    shown.map((row) => (
-      <Field key={row[0]} row={row} value={filters[row[0]]} change={change} countFor={countFor} />
-    ));
-  const moreActive = rows.more.filter(([name]) => filters[name] !== "").length;
+  const field = (row: Row, inBar = false) => (
+    <Field
+      key={row[0]}
+      row={row}
+      inBar={inBar}
+      value={filters[row[0]]}
+      change={change}
+      countFor={countFor}
+    />
+  );
   const sortBox = (
     <select
       aria-label="Sort by"
@@ -122,35 +124,50 @@ export function FilterForm({
       Clear filters
     </button>
   );
-  const chosen = [...rows.main, ...rows.more].flatMap(([name, label, , choices]) => {
+  const chosen = rows.flatMap(([name, label, , choices]) => {
     const choice = choices.find(({ value }) => value === filters[name]);
     return choice ? [{ name, text: name === "age" ? `Age ${choice.label}` : choice.label, label }] : [];
   });
 
   return (
     <>
-      <form
-        role="search"
-        action="/explore"
-        onSubmit={(event) => {
-          event.preventDefault();
-          change({});
-        }}
-        className="mt-6 flex gap-2"
-      >
-        <input
-          ref={searchBox}
-          name="q"
-          type="search"
-          aria-label="Search programs"
-          defaultValue={filters.q}
-          placeholder="Nursing, mechanic, Newark…"
-          className={`${fieldClass} min-w-0 flex-1`}
-        />
-        <button type="submit" className={buttonClass()}>
-          Search
+      <div className="mt-5 flex flex-wrap gap-2 lg:flex-nowrap">
+        <form
+          role="search"
+          action="/explore"
+          onSubmit={(event) => {
+            event.preventDefault();
+            change({});
+          }}
+          className="flex w-full min-w-0 gap-2 lg:flex-1"
+        >
+          <input
+            ref={searchBox}
+            name="q"
+            type="search"
+            aria-label="Search programs"
+            defaultValue={filters.q}
+            placeholder="Nursing, mechanic, Newark…"
+            className={`${fieldClass} min-w-0 flex-1`}
+          />
+          <button type="submit" className={buttonClass()}>
+            Search
+          </button>
+        </form>
+        <div className="hidden gap-2 lg:flex">
+          {rows.filter(([name]) => name in BAR_LABELS).map((row) => field(row, true))}
+        </div>
+        <button
+          type="button"
+          aria-haspopup="dialog"
+          onClick={() => sheet.current?.showModal()}
+          className={buttonClass("secondary")}
+        >
+          <SlidersHorizontal aria-hidden="true" className="size-5" />
+          Filters{active > 0 && ` (${active})`}
         </button>
-      </form>
+        <div className="max-lg:flex-1 lg:hidden">{sortBox}</div>
+      </div>
 
       <fieldset className="-mx-4 mt-3 flex min-w-0 gap-2 overflow-x-auto px-4 py-1 sm:mx-0 sm:flex-wrap sm:px-0">
         <legend className="sr-only">Quick filters</legend>
@@ -168,29 +185,6 @@ export function FilterForm({
           </Chip>
         ))}
       </fieldset>
-
-      <section aria-label="Filters" className="mt-5 hidden lg:block">
-        <div className="grid grid-cols-5 gap-4">{fields(rows.main)}</div>
-        <details className="group mt-3" open={moreActive > 0}>
-          <summary className={`${linkClass} inline-flex min-h-11 cursor-pointer items-center`}>
-            More filters
-          </summary>
-          <div className="mt-2 grid grid-cols-5 gap-4">{fields(rows.more)}</div>
-        </details>
-      </section>
-
-      <div className="mt-3 flex items-center justify-between gap-3 lg:hidden">
-        <button
-          type="button"
-          aria-haspopup="dialog"
-          onClick={() => sheet.current?.showModal()}
-          className={buttonClass("secondary")}
-        >
-          <SlidersHorizontal aria-hidden="true" className="size-5" />
-          Filters{active > 0 && ` (${active})`}
-        </button>
-        <div>{sortBox}</div>
-      </div>
 
       {chosen.length > 0 && (
         <ul aria-label="Your filters" className="mt-4 flex flex-wrap items-center gap-2">
@@ -211,9 +205,18 @@ export function FilterForm({
         </ul>
       )}
 
-      <div className="lg:relative lg:mt-5 lg:border-t lg:border-line lg:pt-2">
-        <div className="hidden w-56 lg:absolute lg:top-4 lg:right-0 lg:block">{sortBox}</div>
-        {children}
+      {/* As wide as the page, with the list and the program side by side. */}
+      <div
+        className={`mt-4 lg:border-t lg:border-line ${count === 0 ? "" : "lg:grid lg:grid-cols-[27rem_minmax(0,1fr)]"}`}
+      >
+        <div className={`relative lg:pt-4 ${count === 0 ? "max-w-2xl" : "lg:border-r lg:border-line"}`}>
+          {/* On the same line as the count. */}
+          <div className={`absolute top-4 right-6 hidden w-48 ${count === 0 ? "" : "lg:block"}`}>
+            {sortBox}
+          </div>
+          {children}
+        </div>
+        <div className="hidden lg:block">{panel}</div>
       </div>
 
       <dialog
@@ -221,7 +224,7 @@ export function FilterForm({
         aria-labelledby={sheetTitle}
         // The sheet fills the dialog, so a click on the dialog itself is outside it.
         onClick={(event) => event.target === event.currentTarget && sheet.current?.close()}
-        className="mx-auto mt-auto mb-0 max-h-[88dvh] w-full max-w-xl translate-y-0 flex-col rounded-t-card bg-background text-foreground transition-transform duration-200 backdrop:bg-black/50 open:flex starting:open:translate-y-full"
+        className="mx-auto mt-auto mb-0 max-h-[88dvh] w-full max-w-xl translate-y-0 flex-col rounded-t-card lg:my-auto lg:rounded-card bg-background text-foreground transition-transform duration-200 backdrop:bg-black/50 open:flex starting:open:translate-y-full"
       >
         <div className="flex items-center justify-between border-b border-line px-5 py-3">
           <h2 id={sheetTitle} className="text-xl font-semibold">
@@ -236,7 +239,7 @@ export function FilterForm({
             <X aria-hidden="true" className="size-6" />
           </button>
         </div>
-        <div className="space-y-4 overflow-y-auto px-5 py-4">{fields([...rows.main, ...rows.more])}</div>
+        <div className="space-y-4 overflow-y-auto px-5 py-4">{rows.map((row) => field(row))}</div>
         <div className="flex items-center justify-between gap-4 border-t border-line px-5 py-3">
           {clear}
           <button
@@ -256,11 +259,14 @@ export function FilterForm({
 
 function Field({
   row: [name, label, any, choices],
+  inBar,
   value,
   change,
   countFor,
 }: {
   row: Row;
+  /** In the bar beside the search box, where the first choice doubles as the label. */
+  inBar: boolean;
   value: string;
   change: (changes: Partial<Filters>) => void;
   countFor?: (name: keyof Filters, value: string) => number;
@@ -282,13 +288,13 @@ function Field({
   const headings = [...new Set(choices.map(({ under }) => under))];
   return (
     <label className="block">
-      <span className="text-sm font-medium">{label}</span>
+      <span className={inBar ? "sr-only" : "text-sm font-medium"}>{label}</span>
       <select
         value={value}
         onChange={(event) => change({ [name]: event.target.value })}
-        className={`${fieldClass} mt-1`}
+        className={inBar ? `${fieldClass} min-h-12 max-w-44 font-medium` : `${fieldClass} mt-1`}
       >
-        <option value="">{any}</option>
+        <option value="">{inBar ? BAR_LABELS[name] : any}</option>
         {headings.map((heading) => {
           const inside = choices.filter(({ under }) => under === heading).map(option);
           return heading ? (
