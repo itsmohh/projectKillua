@@ -89,16 +89,23 @@ function Paths({ programs }: { programs: ProgramSummary[] }) {
   const count = (n: number, kind: string) => `${n} ${kind}${n === 1 ? "program" : "programs"}`;
   const paths: [title: string, text: string, link: string, href: string, shown: boolean][] = [
     ["Career training", "Compare the pay, training and license rules for each field.", training > 0 ? count(training, "") : "See all fields", "/career-training", true],
+    ["Apprenticeships explained", "What they are, how they compare with other paths, and how to apply.", "See how it works", "/apprenticeships", true],
     ["Pre-college", "Summer and school-year programs at New Jersey colleges.", count(college, ""), see({ path: "pre_college" }), college > 0],
     ["Free to attend", "Programs with no tuition.", count(free, "free "), see({ cost: "free" }), free > 0],
     ["Paying for it", "Grants, paid training and other ways to cover the cost.", "See your options", "/paying-for-it", true],
   ];
   return (
-    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
       {paths
         .filter(([, , , , shown]) => shown)
         .map(([title, text, link, href]) => (
-          <Card as="li" tappable key={title} className="flex flex-col sm:p-6">
+          <Card
+            as="li"
+            tappable
+            key={title}
+            // Five cards: two on the first row and three on the next.
+            className="flex flex-col sm:last:odd:col-span-2 sm:p-6 lg:col-span-2 lg:nth-[-n+2]:col-span-3"
+          >
             <h3 className="text-xl font-medium">
               <Link href={href} className={cardLinkClass}>
                 {title}

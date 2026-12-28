@@ -36,6 +36,7 @@ describe("HomePage", () => {
     expect(html).not.toContain("free program");
     expect(html).not.toContain("median pay");
     expect(html).toContain("Paying for it");
+    expect(html).toContain('href="/apprenticeships"');
   });
 
   it("shows the pay, counts and deadlines it's given", () => {
