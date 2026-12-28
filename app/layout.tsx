@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import { Archivo, Inter } from "next/font/google";
 import { Suspense } from "react";
 import { Analytics } from "@/components/analytics";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 // Next.js downloads these when it builds, so browsers never contact Google.
-const body = Geist({ variable: "--font-body", subsets: ["latin"] });
+// They stand in for Suisse Int'l (text) and Ginto Nord (headlines), which need
+// paid web licenses. To switch, load the licensed files here with next/font/local
+// and keep the two variable names. This repo is public, so never commit them.
+const body = Inter({ variable: "--font-body", subsets: ["latin"] });
+const headline = Archivo({ variable: "--font-headline", subsets: ["latin"], axes: ["wdth"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -23,7 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${body.variable} h-full antialiased`}
+      className={`${body.variable} ${headline.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         {children}

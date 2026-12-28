@@ -53,7 +53,7 @@ export function ProgramDetails({
       <div className="lg:grid lg:grid-cols-[1fr_23rem] lg:grid-rows-[auto_1fr] lg:gap-x-16">
         <header>
           {kind && <p className="mb-1 text-muted">{kind}</p>}
-          <PageTitle>{program.title}</PageTitle>
+          <PageTitle long>{program.title}</PageTitle>
           {provider && (
             <p className="mt-2 text-lg">
               {provider.website ? (

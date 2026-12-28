@@ -1,22 +1,22 @@
 @import "tailwindcss";
 
 /* The design system. Change a color, font or corner here and every page follows.
-   lib/theme.test.ts checks that text stays readable in light and dark mode. */
+   lib/theme.test.ts checks that text stays readable. The site is always light, even on phones set to dark mode. */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   --background: #ffffff;
   --surface: #ffffff;
-  --sunken: #f4f6f5;
+  --sunken: #effaf3;
   --foreground: #14191a;
   --muted: #545d5f;
   /* line only separates things. edge outlines something you can use. */
-  --line: #dfe4e2;
-  --edge: #7a8486;
+  --line: #d8e6de;
+  --edge: #6f7f78;
 
-  --primary: #0b5c47;
-  --primary-hover: #074434;
+  --primary: #00784a;
+  --primary-hover: #005c38;
   --on-primary: #ffffff;
 
   --danger: #a8101c;
@@ -24,42 +24,16 @@
   --shadow: 0 1px 2px rgb(20 25 26 / 0.05), 0 4px 16px rgb(20 25 26 / 0.08);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #101413;
-    --surface: #181d1c;
-    --sunken: #1f2624;
-    --foreground: #eff3f1;
-    --muted: #a8b3af;
-    --line: #2e3735;
-    --edge: #7d8a86;
-
-    --primary: #72d3b1;
-    --primary-hover: #98e3c9;
-    --on-primary: #0c1713;
-
-    --danger: #ffa3a3;
-
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 16px rgb(0 0 0 / 0.3);
-  }
-}
-
-/* The dark green parts: the top of the home page with its header, and the footer. */
+/* The bright green parts: the top of the home page with its header, and the footer. */
 [data-hero],
 body > footer,
 body:has([data-hero]) > header {
-  --background: #0a3f32;
-  --surface: #0a3f32;
-  --sunken: #0f5241;
-  --foreground: #ffffff;
-  --muted: #cfe0d9;
-  --line: #2b6353;
-  --edge: #8bb5a6;
-  --primary: #8fe3c5;
-  --primary-hover: #b5f0db;
-  --on-primary: #0c1713;
+  --background: #c9f5da;
+  --surface: #ffffff;
+  --sunken: #dff9e9;
+  --muted: #3f4f48;
+  --line: #a5dfbc;
   background: var(--background);
-  color: var(--foreground);
 }
 
 @theme inline {
@@ -76,17 +50,25 @@ body:has([data-hero]) > header {
   --color-danger: var(--danger);
 
   --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-headline), var(--font-body), ui-sans-serif, system-ui, sans-serif;
   --shadow-card: var(--shadow);
 }
 
-/* The same in light and dark mode: notices, with ink on top. */
+/* Notices, with ink on top. */
 @theme {
   --color-ink: #14191a;
-  --color-forest: #0a3f32;
   --color-notice: #ffdf8a;
 
   --radius-control: 0.5rem;
   --radius-card: 0.75rem;
+}
+
+/* The wide, bold headline font. Only for page titles and one big number. */
+@utility headline {
+  font-family: var(--font-display);
+  font-stretch: 125%;
+  font-weight: 700;
+  letter-spacing: -0.03em;
 }
 
 /* Moving to another page: the new page fades in where the old one was. */
