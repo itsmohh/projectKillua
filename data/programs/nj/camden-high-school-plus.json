@@ -45,7 +45,7 @@
     {
       "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title",
         "credentialEarned",
@@ -56,7 +56,7 @@
     {
       "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.format"
       ],
@@ -65,7 +65,7 @@
     {
       "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -76,7 +76,7 @@
     {
       "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "howToApply.steps"
       ],
@@ -85,7 +85,7 @@
     {
       "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "howToApply.steps"
       ],
@@ -94,7 +94,7 @@
     {
       "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -103,14 +103,18 @@
     {
       "url": "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.state"
       ],
       "excerpt": "Burlington County Institute of Technology"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-28",
   "verificationNotes": null,
-  "dualEnrollment": true
+  "dualEnrollment": true,
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-31"
+  }
 }

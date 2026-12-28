@@ -62,7 +62,7 @@
     {
       "url": "https://ibew164.org/training.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title"
       ],
@@ -71,7 +71,7 @@
     {
       "url": "https://ibew164.org/training.aspx?zone=training&pID=5152",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title"
       ],
@@ -80,7 +80,7 @@
     {
       "url": "https://ibew164.org/training.aspx?zone=training&pID=5152",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.type",
         "cost.stipendOrWage"
@@ -90,7 +90,7 @@
     {
       "url": "https://ibew164.org/training.aspx?zone=training&pID=5152",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "offerings.winter-2027.duration"
       ],
@@ -99,7 +99,7 @@
     {
       "url": "https://ibew164.org/training.aspx?zone=training&pID=5150",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.city",
         "location.county",
@@ -110,7 +110,7 @@
     {
       "url": "https://ibew164.org/training.aspx?zone=training&pID=5150",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.format"
       ],
@@ -119,7 +119,7 @@
     {
       "url": "https://ibew164.org/training.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.state"
       ],
@@ -128,7 +128,7 @@
     {
       "url": "https://ibew164.org/training.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "offerings.winter-2027.applicationOpens",
         "offerings.winter-2027.applicationDeadline",
@@ -139,7 +139,7 @@
     {
       "url": "https://ibew164.org/training.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "offerings.winter-2027.term",
         "howToApply.url"
@@ -149,7 +149,7 @@
     {
       "url": "https://ibew164.org/training.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "howToApply.steps"
       ],
@@ -158,7 +158,7 @@
     {
       "url": "https://ibew164.org/training-faq.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.minAge"
       ],
@@ -167,7 +167,7 @@
     {
       "url": "https://ibew164.org/training-faq.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.diplomaOrGedRequired"
       ],
@@ -176,7 +176,7 @@
     {
       "url": "https://ibew164.org/training-faq.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -185,13 +185,17 @@
     {
       "url": "https://ibew164.org/training-faq.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.otherRequirements"
       ],
       "excerpt": "If I fail the aptitude test can I re-take it?"
     }
   ],
-  "lastVerified": "2026-12-27",
-  "verificationNotes": "The January dates are for a lottery number, not the full application. The union's FAQ gives a starting wage, but it's undated and other parts of it are out of date, so we left the amount out."
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "The January dates are for a lottery number, not the full application. The union's FAQ gives a starting wage, but it's undated and other parts of it are out of date, so we left the amount out.",
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-31"
+  }
 }

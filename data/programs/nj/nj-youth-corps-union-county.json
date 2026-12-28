@@ -44,7 +44,7 @@
     {
       "url": "https://www.uwguc.org/nj-youth-corps-union-county",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title",
         "location.county",
@@ -55,7 +55,7 @@
     {
       "url": "https://www.uwguc.org/nj-youth-corps-union-county",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.minAge",
         "eligibility.maxAge",
@@ -66,7 +66,7 @@
     {
       "url": "https://www.uwguc.org/nj-youth-corps-union-county",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.diplomaOrGedRequired",
         "howToApply.url",
@@ -77,7 +77,7 @@
     {
       "url": "https://www.uwguc.org/nj-youth-corps-union-county",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.format"
       ],
@@ -86,7 +86,7 @@
     {
       "url": "https://www.nj.gov/labor/career-services/special-services/youth/njyouthcorps.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.type",
         "cost.stipendOrWage"
@@ -94,6 +94,10 @@
       "excerpt": "Corpsmembers receive a stipend while enrolled in Youth Corps"
     }
   ],
-  "lastVerified": "2026-12-27",
-  "verificationNotes": "The stipend comes from the state's page about NJ Youth Corps, which covers every site. The local page doesn't mention it."
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "The stipend comes from the state's page about NJ Youth Corps, which covers every site. The local page doesn't mention it.",
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-31"
+  }
 }
