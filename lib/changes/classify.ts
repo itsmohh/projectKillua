@@ -16,7 +16,44 @@ const ROUTINE_FILES =
   /^data\/(state\/(pages|schedule)\.json|reference\/occupations\.json|candidates\/(training-provider-results|scorecard)\/[^/]+\.json)$/;
 
 /** Facts shown on the site. Only the days we checked them are routine. */
-const REFERENCE_FACTS = /^data\/reference\/(licenses|aid)\.json$/;
+const REFERENCE_FACTS = /^data\/reference\/(licenses|aid|apprenticeships)\.json$/;
+
+/** The only files the daily updater's routine pull request may change. */
+const DAILY_FILES =
+  /^data\/(state\/(pages|schedule)\.json|(programs|providers)\/[a-z]{2}\/[a-z0-9-]+\.json|reference\/(licenses|aid|apprenticeships)\.json)$/;
+
+/** Whether a change may go live without a person seeing it. */
+export function canAutoMerge({ path, kind }: FileChange) {
+  return kind === "routine" && DAILY_FILES.test(path);
+}
+
+/**
+ * Words that carry a fact: numbers, prices, dates, who can join and how to
+ * apply. If new wording changes any of these, it isn't only a wording change.
+ */
+const FACT_WORDS = new RegExp(
+  [
+    /[$%@#<>]|\d+(?:[.,]\d+)*|https?:|www\./,
+    /\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|half|once|twice|first|last)\b/,
+    /\b(?:january|february|march|april|may|june|july|august|september|october|november|december)\b/,
+    /\b(?:spring|summer|fall|autumn|winter|mornings?|evenings?|nights?|days?|weekends?|weeks?|months?|years?|hours?|terms?|semesters?)\b/,
+    /\b(?:free|paid|unpaid|pays?|paying|earn\w*|cost\w*|pric\w*|fees?|tuition|stipends?|wages?|salar\w*|aid|grants?|scholarships?|loans?|discount\w*|cheap\w*|affordable)\b/,
+    /\b(?:deadlines?|due|appl(?:y|ies|ied|ying|ications?)|open\w*|clos\w*|start\w*|begin\w*|end\w*|rolling|lottery|waitlist\w*|enroll\w*|regist\w*)\b/,
+    /\b(?:age[sd]?|old\w*|young\w*|teens?|adults?|minors?|grades?|freshm[ae]n|sophomores?|juniors?|seniors?|students?|graduat\w*|diplomas?|ged|citizen\w*|resident\w*|immigra\w*|wom[ae]n|m[ae]n|girls?|boys?)\b/,
+    /\b(?:must|need\w*|requir\w*|eligib\w*|qualif\w*|only|no|not|never|without|except|unless|guarantee\w*|every|all|any|some|most|up to|at least|optional)\b|n't\b/,
+    /\b(?:licens\w*|certif\w*|degrees?|credits?|credentials?|jobs?|hired|hiring|housing|online|in person|virtual|hybrid|campus)\b/,
+  ]
+    .map(({ source }) => source)
+    .join("|"),
+  "g",
+);
+
+const factWords = (text: string) =>
+  (text.normalize("NFKC").toLowerCase().replace(/[‘’]/g, "'").match(FACT_WORDS) ?? []).join(" ");
+
+/** Anyone can put a page on these, so the same address doesn't mean the same owner. */
+const SHARED_SITES =
+  /(^|\.)(google\.com|forms\.gle|goo\.gl|bit\.ly|tinyurl\.com|jotform\.com|typeform\.com|surveymonkey\.com|eventbrite\.com|airtable\.com|office\.com|office365\.com|sharepoint\.com|microsoft\.com|dropbox\.com|facebook\.com|instagram\.com|linktr\.ee|github\.io|wixsite\.com|weebly\.com|wordpress\.com|squarespace\.com|vercel\.app|netlify\.app)$/;
 
 type Json = Record<string, unknown>;
 
@@ -102,18 +139,24 @@ function compareListings(before: Json, after: Json): Change[] {
 
 function isRoutine(field: string, before: unknown, after: unknown) {
   if (field === "lastVerified" || field.startsWith("freshness")) return after !== null;
-  // Wording changes. validate:data and verify still check their numbers.
-  if (field === "summary" || field === "description") return Boolean(before && after);
+  if (field === "summary" || field === "description") {
+    if (typeof before !== "string" || typeof after !== "string") return false;
+    return before !== "" && after !== "" && factWords(before) === factWords(after);
+  }
   if (field === "howToApply.url" || field === "website") return sameSite(before, after);
   return false;
 }
 
 function sameSite(before: unknown, after: unknown) {
   if (typeof before !== "string" || typeof after !== "string") return false;
-  return site(before) === site(after);
+  return new URL(after).protocol === "https:" && site(before) === site(after);
 }
 
-const site = (url: string) => new URL(url).host.replace(/^www\./, "");
+/** The website an address belongs to, or the whole address on a shared one. */
+function site(url: string) {
+  const host = new URL(url).host.replace(/^www\./, "");
+  return SHARED_SITES.test(host) ? url : host;
+}
 
 /** Every field but the sources, by path. Offerings go by id, like in facts.ts. */
 function flatten(value: Json, prefix = ""): Map<string, unknown> {

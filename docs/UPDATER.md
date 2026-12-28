@@ -1,6 +1,6 @@
 # The updater
 
-A Claude scheduled task that keeps the listings fresh. Every 3 days it re-checks what's due, looks into a few new programs, and opens up to two pull requests for the owner to merge. Part 1 is for the owner. Part 2 is what Claude follows on each run.
+A Claude scheduled task that keeps the listings fresh. Every day it re-checks what's due and looks into a few new programs. Date refreshes, same-site link fixes and small wording changes go live by themselves. Everything else waits for one pull request a week, on Monday, for the owner to merge. Part 1 is for the owner. Part 2 is what Claude follows on each run.
 
 # Part 1: Set it up (owner)
 
@@ -17,13 +17,37 @@ Do this once, after the pull request that added this file is merged.
 9. Open the menu next to the task's name and choose **Edit**. Set the schedule to **Custom**, enter the line below, and click **Save changes**.
 
    ```
-   CRON_TZ=America/New_York 41 5 */3 * *
+   CRON_TZ=America/New_York 1 8 * * *
    ```
 
-   That's 5:41 am New Jersey time on the 1st, 4th, 7th and so on. At the end of a month, two runs can be a day apart. That's fine.
+   That's 8:01 am New Jersey time, every day.
 10. Click **Run now** to try it, and watch the first run.
 
 Runs use your Claude plan's usage, like any other session. To pause the updater, use the on/off switch at the top of the task's page.
+
+## Merging by itself
+
+The routine pull request merges by itself, with no one looking at it, only if all of this is true:
+
+- It comes from the updater's own branch, `claude/updater-routine`, and has the label `auto-merge-ok`.
+- `npm run changes` finds nothing but new check dates, links on the same website and small wording changes. New wording can't add, remove or change a number, price, date, age, rule or application word.
+- Every check GitHub requires on `main` has passed.
+
+**Turn it on once,** in the repository on GitHub:
+
+1. Go to **Settings** → **Rules** → **Rulesets** → **New ruleset** → **New branch ruleset**.
+2. **Ruleset Name:** `Protect main`. **Enforcement status:** **Active**. Leave the **Bypass list** empty.
+3. **Target branches:** **Add target** → **Include default branch**.
+4. Keep **Restrict deletions** and **Block force pushes** ticked.
+5. Tick **Require a pull request before merging**. Leave **Required approvals** at **0**. GitHub doesn't let you approve your own pull requests, so a higher number would lock you out.
+6. Tick **Require status checks to pass**. Click **Add checks**, type `checks`, and pick the one from **GitHub Actions**. Add only that one. Leave **Require branches to be up to date before merging** unticked.
+7. Click **Create**.
+
+Leave **Allow auto-merge** (Settings → General) off. We don't use it, so no other pull request can merge by itself.
+
+From then on, you can't change `main` directly. If you edit a file on GitHub, it offers to open a pull request.
+
+**To stop one merge,** take the `auto-merge-ok` label off. **To stop them all,** go to **Actions** → **Auto-merge** → **···** → **Disable workflow**.
 
 ## The prompt
 
@@ -45,9 +69,10 @@ You're done when the pull requests are open with passing checks, or when nothing
 
 ## What you do after a run
 
-- **Routine pull request (`auto-merge-ok`):** check that it's green, then merge it. It has only new check dates, small wording changes and same-site link fixes.
-- **Review pull request (`needs-review`):** read the before → after table, open the source links for costs and deadlines, then merge. To change something, leave a comment on it. The next run reads it.
-- Merge them in either order. If you don't get to them, the next run updates the same two pull requests.
+- **Routine pull request (`auto-merge-ok`):** nothing. It merges by itself a few minutes after it opens. If one is still open the next day, a check failed. Open it to see which.
+- **Review pull request (`needs-review`), once a week on Monday:** read the before → after table, open the source links for costs and deadlines, then merge. To change something, leave a comment on it. The next run reads it. To turn everything in it down, close it.
+- If you don't get to it, next Monday's run updates the same pull request.
+- **Something urgent?** Each run's summary lists changes that can't wait, like a deadline that moved and is less than 14 days away. Ask Claude to open the review pull request early.
 
 **To have a program re-checked sooner,** for example after someone reports a mistake, ask Claude to add it to `data/state/force-check.json`, or edit that file on GitHub. The program's name is the last part of its web address:
 
@@ -80,10 +105,11 @@ NODE_USE_ENV_PROXY=1 npm run schedule
 
 ## 3. Bring back what's still waiting for the owner
 
-Look for an open pull request from the branch `claude/updater-review`. If there is one:
+Changes that need the owner pile up on the branch `claude/updater-waiting`, and go into the review pull request on Monday. If that branch doesn't exist, skip this step.
 
-- Read the comments from `itsmohh`, and nobody else. Do what they ask if it's about a listing and follows `CLAUDE.md`.
-- Get the listing files it changes, and any `data/candidates/decisions.json` or `data/state/force-check.json` change, so the owner's review isn't lost. If `main` has changed the same file since, start from `main`'s version and make the change again.
+- If the newest pull request from `claude/updater-review` was closed without merging, the owner turned those changes down. Leave out every file that's the same on both branches, and don't propose the same change again unless the source has changed.
+- If one is open, read the comments from `itsmohh`, and nobody else. Do what they ask if it's about a listing and follows `CLAUDE.md`.
+- Get the listing files that `claude/updater-waiting` changes, and any `data/candidates/decisions.json` or `data/state/force-check.json` change, so the owner's review isn't lost. Skip a file that's now the same on `main`: it's been merged. If `main` has changed the same file since, start from `main`'s version and make the change again.
 - Its listings are still on the scheduler's list, because the old facts are still on `main`. Read them again like the others.
 
 Don't bring anything back from `claude/updater-routine`. The scheduler has just redone it.
@@ -101,7 +127,7 @@ For each one, in the order given, follow "Refreshing a listing the scheduler fla
 
 **Aid in `force-check.json`:** an entry with `aid` instead of `program` means something on `/paying-for-it` may change soon. Every run, read the official pages its reason names, then run `npm run verify -- --reference <aid> --write`. If a quote fails, that may be the change we're waiting for. The scheduler never removes these entries. Remove one yourself when its reason is settled, in the review pull request.
 
-**License rules, ways to pay and the Apprenticeships page:** if a `lastVerified` in `data/reference/licenses.json`, `aid.json` or `apprenticeships.json` is over 30 days old, run `npm run verify -- --reference --write`. If a quote fails, read the official page or law again, and look for anything newer that changes it. Leave out any rule you can't confirm is in effect now. These changes go in the review pull request.
+**License rules, ways to pay and the Apprenticeships page:** if a `lastVerified` in `data/reference/licenses.json`, `aid.json` or `apprenticeships.json` is over 30 days old, run `npm run verify -- --reference --write`. If a quote fails, read the official page or law again, and look for anything newer that changes it. Leave out any rule you can't confirm is in effect now. If only the dates change, `npm run changes` puts them in the routine pull request. Anything else goes to review.
 
 ## 5. Fill in missing ages, then look into new programs
 
@@ -148,15 +174,21 @@ Read the review table once more. For every cost, deadline, age and status, check
 npm run changes -- --commit
 ```
 
-This saves two branches, `claude/updater-routine` and `claude/updater-review`, each with one commit on top of `main`. Leave out a branch it didn't make. Add `--trailer "<line>"` for each line your session asks for at the end of commit messages.
+This saves two branches, `claude/updater-routine` and `claude/updater-waiting`, each with one commit on top of `main`. Leave out a branch it didn't make. Add `--trailer "<line>"` for each line your session asks for at the end of commit messages.
 
-- If the branch is already on GitHub, replace it with `git push --force-with-lease=<branch>:<its current commit> origin <branch>`. These two branches belong to the updater, so replacing them is expected. Never force-push any other branch.
+- If the branch is already on GitHub, replace it with `git push --force-with-lease=<branch>:<its current commit> origin <branch>`. `claude/updater-routine`, `claude/updater-waiting` and `claude/updater-review` belong to the updater, so replacing them is expected. Never force-push any other branch.
+- **Routine:** open it every day. GitHub merges it by itself once the checks pass, so never merge it yourself. If the check **Only routine changes** fails, don't work around it: say so in your summary.
+- **Review:** push `claude/updater-waiting` every day, but don't open a pull request from it. Open or update the review pull request only on a review day. That's when it's Monday in New Jersey (`TZ=America/New_York date +%A`), or when something has been waiting and there's been no review pull request in the last 7 days. On that day, also push the same commit to the review branch: `git push --force-with-lease=claude/updater-review:<its current commit> origin claude/updater-waiting:claude/updater-review`. On other days, leave that branch and its pull request alone, unless the owner has commented on it. Then make the change there too.
+- **Urgent:** if a change is waiting that moves a deadline less than 14 days away, closes a program or says one has ended, put it first in your summary with its source link, so the owner can ask for it early.
 - If a pull request is already open from the branch, update its title and description. Otherwise open one into `main`. If `gh pr create` isn't allowed, use `gh api repos/itsmohh/projectKillua/pulls`.
 - If one is open but its branch has nothing new this time, leave it open and say so in your summary.
+- Label a pull request when you open it. Never put `auto-merge-ok` on anything but the routine one.
 
 | | Routine | Review |
 |---|---|---|
-| Title | `Listing refresh: <Month D, YYYY>` | `Listing updates to review: <Month D, YYYY>` |
+| Branch | `claude/updater-routine` | `claude/updater-review` |
+| Opened | Every day | Mondays |
+| Title | `Listing refresh: <Month D, YYYY>` | `Listing updates to review: week of <Month D, YYYY>` |
 | Label | `auto-merge-ok` | `needs-review` |
 
 Write both in plain English, in this order:
@@ -167,4 +199,4 @@ Write both in plain English, in this order:
 4. Review only: the before → after table from `npm run changes`. For each new program, add its cost, ages, deadline and source links.
 5. **Couldn't check:** sites that were down or blocked, with the hosts to allow.
 
-Wait for the checks. If one fails because of your data, fix the data and go back to step 6. Never merge.
+Wait for the checks. If one fails because of your data, fix the data and go back to step 6. Never merge a pull request yourself.

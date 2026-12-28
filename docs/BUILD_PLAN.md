@@ -157,8 +157,8 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 - Any other failure → the field is set to `null` and the program is flagged under **Needs your decision**. It's never published on a failed check.
 
 **D. Propose (PRs)**
-- **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. Checks must pass. The owner merges these too: nothing goes live without a person. The label means "quick to review".
-- **Review PR** (`label: needs-review`): any change to cost, deadlines, eligibility or status, new or archived programs, source conflicts, and verifier failures. Each item shows before → after values and the source link.
+- **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. The daily updater's routine PR merges by itself once every required check passes (`.github/workflows/auto-merge.yml`). The check that decides runs from `main`, so a PR can't change its own rules. The owner merges any other.
+- **Review PR** (`label: needs-review`, once a week, on Monday): any change to cost, deadlines, eligibility or status, new or archived programs, source conflicts, and verifier failures. Each item shows before → after values and the source link.
 - `npm run changes` sorts the files and writes the before → after tables. A file with any change that needs review goes in the Review PR as a whole. Anything the script doesn't recognize goes to review.
 - CI fails a PR labeled `auto-merge-ok` if it contains anything that isn't routine.
 - If nothing changed, no PR is opened.
@@ -192,7 +192,7 @@ Each run (`npm run schedule`):
 - **GitHub Actions: CI on every PR.** Runs `validate:data`, `test` (Vitest), `lint` and `build`. Required to pass before merging. Passed deadlines and stale `lastVerified` dates only warn.
 - **GitHub Actions: daily rebuild** (`.github/workflows/daily-rebuild.yml`, just after midnight New Jersey time). Calls a Vercel deploy hook so open/closed status stays current. The hook URL is stored as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL`.
 - **GitHub Actions: weekly ingest** (`.github/workflows/ingest.yml`, Mondays). Runs step A with no AI and opens (or updates) one "Dataset refresh" PR if candidates or reference data changed, after running all the checks. If a source fails, its old data is kept and the run is marked as failed. API keys are stored as GitHub Actions secrets.
-- **Claude scheduled task: every 3 days.** Runs the freshness run in section 6 plus enrichment of the best new candidates (max 5 new programs per run). Prompt lives in `docs/UPDATER.md`. Its cloud environment needs network access to the APIs above and to provider websites. API keys are stored as network secrets, never in the repo.
+- **Claude scheduled task: every day.** Runs the freshness run in section 6 plus enrichment of the best new candidates (max 5 new programs per run). Prompt lives in `docs/UPDATER.md`. Its cloud environment needs network access to the APIs above and to provider websites. API keys are stored as network secrets, never in the repo.
 - **Data health report** (`npm run health`), included in every updater PR: share of published programs verified within 30 days, broken links, drafts waiting, deep checks done and carried over, and candidates waiting. Passed deadlines and `lastVerified` dates over 60 days old are errors here.
 
 **Later scale option:** if the volume of deep checks outgrows the scheduled task, move step B into a GitHub Action that calls the Claude API in batches. The pipeline design doesn't change.
@@ -258,7 +258,7 @@ Each run (`npm run schedule`):
 - [ ] Create the Vercel **deploy hook** for `main` and save its URL as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL` (steps in `README.md`)
 - [ ] Turn on **Web Analytics** in the Vercel dashboard (Analytics → Enable). Nothing is recorded until then.
 - [ ] Optional: email **TrainingEvaluationUnit@dol.nj.gov** to ask for an NJ ETPL data export
-- [ ] In GitHub: require CI checks on `main`. Leave **auto-merge** off
+- [ ] In GitHub: add the `main` ruleset (steps in `docs/UPDATER.md`, Part 1). The updater's routine PR can't merge by itself without it
 - [ ] Create the Claude scheduled task once step 14 is merged (steps in `docs/UPDATER.md`)
 - [ ] **Before the site grows, have a lawyer review `/privacy`.** Ask about users under 18, New Jersey and US children's privacy rules, and whether the site needs terms of use
 
@@ -267,9 +267,9 @@ Each run (`npm run schedule`):
 ## 12. Updater run procedure (summary; full prompt in `docs/UPDATER.md`)
 
 1. `npm run schedule` on a clean `main`: finds due listings and runs the cheap pass.
-2. Bring back changes still waiting in an open review PR.
+2. Bring back changes still waiting for the owner.
 3. Deep-check the top 25 flagged items with enrich + verify.
 4. Enrich up to 5 of the best new candidates as drafts, or as published if every required field is verified.
 5. Run `validate:data`, `test`, `lint`, `build`, `health` and `changes`.
-6. Open or update at most two PRs: Routine (`auto-merge-ok`) and Review (`needs-review`), each with the health summary. `npm run changes -- --commit` makes their branches.
+6. Open the Routine PR (`auto-merge-ok`), which merges by itself. Save anything for review on the branch `claude/updater-waiting`, and on Monday open it as one Review PR (`needs-review`). Each has the health summary. `npm run changes -- --commit` makes their branches.
 7. Never merge. Never change code outside `data/` during an updater run.

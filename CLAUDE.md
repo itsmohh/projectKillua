@@ -19,7 +19,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 - Write every PR description in plain English. Start with a 2–3 line summary of what changed and what the owner should check, then the details.
 - Put anything that needs the owner's decision at the top of the PR, under **Needs your decision**.
 - Keep PRs small and focused: one phase step per PR.
-- Never merge your own PRs. The owner merges.
+- Never merge your own PRs. The owner merges. The one exception is the daily updater's routine PR, which GitHub merges by itself (rule 10).
 
 ## Stack and commands
 
@@ -55,7 +55,9 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 7. **Removals:** never delete a program or provider file. Set `status: "archived"` with a reason.
 8. **Sponsored or paid placements** must have `sponsored: true` and are always labeled on the site. Sponsorship never changes the facts shown.
 9. **Yearly cycles:** add a new `offering` for a new term instead of overwriting the old dates.
-10. **PR risk labels:** a change to cost, deadlines, eligibility, status, or a new or archived program always goes in a `needs-review` PR. Only date refreshes, same-domain link fixes, wording changes and reference-data refreshes may go in an `auto-merge-ok` PR. **The owner merges both kinds.** Never turn on auto-merge: a person reviews before anything goes live. The label only means it's quick to review.
+10. **PR risk labels:** a change to cost, deadlines, eligibility, status, or a new or archived program always goes in a `needs-review` PR. Only date refreshes, same-domain link fixes, wording changes and reference-data refreshes may go in an `auto-merge-ok` PR. A wording change counts as one only if no number, price, date, age, rule or application word changes. `lib/changes/classify.ts` decides, never your own judgment.
+    - **The daily updater's `auto-merge-ok` PR merges by itself** once every required check passes (`.github/workflows/auto-merge.yml`). That's only for the branch `claude/updater-routine`. Never merge a PR yourself, turn on auto-merge for any other PR, put that label on a PR to get it merged, or loosen the check without the owner's approval in the PR.
+    - **`needs-review` changes wait for one weekly PR**, which the owner merges. The owner also merges every other PR.
 
 ## Safety and privacy rules
 
