@@ -46,31 +46,31 @@ export function HomePage({
   );
 }
 
-/** A dark band as wide as the window. Its colors are in app/globals.css. */
+/** A bright band as wide as the window. Its colors are in app/globals.css. */
 function Hero() {
   return (
     <div
       data-hero
       className="relative left-1/2 -mt-10 w-screen -translate-x-1/2 px-4 pt-16 pb-20 sm:-mt-14 sm:pt-28 sm:pb-32"
     >
-      <div className="mx-auto max-w-3xl sm:text-center">
-        <h1 className="text-[2.75rem] leading-[1.02] font-semibold tracking-[-0.045em] sm:text-7xl">
+      <div className="mx-auto max-w-4xl sm:text-center">
+        <h1 className="headline text-[2.5rem] leading-[1.02] sm:text-6xl lg:text-7xl">
           Find your next step after high school
         </h1>
 
-        <Form action="/explore" role="search" className="mt-8 sm:mt-10">
-          <div className="flex items-center gap-2 rounded-card bg-white p-2 text-ink has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-primary">
+        <Form action="/explore" role="search" className="mx-auto mt-8 max-w-3xl sm:mt-10">
+          <div className="flex items-center gap-2 rounded-card border border-edge bg-surface p-2 has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-primary">
             <Search aria-hidden="true" className="ml-2 size-5 shrink-0" />
             <input
               name="q"
               type="search"
               aria-label="Search programs"
               placeholder="Try welding"
-              className="min-h-12 min-w-0 flex-1 bg-transparent text-lg outline-none placeholder:text-ink/70"
+              className="min-h-12 min-w-0 flex-1 bg-transparent text-lg outline-none placeholder:text-muted"
             />
             <button
               type="submit"
-              className="min-h-12 rounded-control bg-forest px-5 font-medium text-white transition-colors hover:bg-ink focus-visible:outline-forest sm:px-6"
+              className="min-h-12 rounded-control bg-primary px-5 font-medium text-on-primary transition-colors hover:bg-primary-hover sm:px-6"
             >
               Search
             </button>
@@ -128,7 +128,7 @@ function Pay({ pay }: { pay: TradePay }) {
       <div className="grid gap-6 rounded-card border border-line bg-sunken p-6 md:grid-cols-[auto_1fr] md:items-center md:gap-16 md:p-12">
         <div>
           <p className="font-medium">{pay.job}</p>
-          <p className="text-5xl leading-tight font-medium tracking-[-0.03em] sm:text-7xl">
+          <p className="headline text-5xl leading-tight sm:text-7xl">
             {formatThousands(pay.annualMedian)}
           </p>
           <p className="text-muted">median pay in New Jersey</p>

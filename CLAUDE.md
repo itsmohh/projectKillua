@@ -74,7 +74,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 ## Writing and design rules
 
 - Write site copy in a plain, professional tone at about an 8th-grade reading level: short sentences and no jargon, but not chatty or childish. Explain terms like "apprenticeship" the first time they appear.
-- **Look:** calm and professional. White pages, thin borders, one font and one accent color (green). No bright color blocks, tilted shapes or decorative icons. Change colors, corners and the font only in `app/globals.css` and `app/layout.tsx`.
+- **Look:** calm and professional. White pages, thin borders and one accent color (green). Two fonts: Inter for all text, and wide Archivo (the `headline` class) only for page titles and the big pay number on the home page. The top of the home page and the footer are light green. The site is always light, with no dark mode. No other color blocks, tilted shapes or decorative icons. Change colors, corners and the font only in `app/globals.css` and `app/layout.tsx`.
 - **Career field pages show programs first.** Pay, license rules and ways to start go on the field's "Learn more" page.
 - Mobile-first. Most users will be on phones.
 - Accessible: WCAG 2.1 AA contrast, real labels on form fields, keyboard navigable, alt text on images.

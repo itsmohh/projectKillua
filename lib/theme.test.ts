@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { BRAND } from "./site";
 
 const css = readFileSync(path.join(__dirname, "../app/globals.css"), "utf8");
-const [light, dark, hero, fixed] = [/^:root \{([^}]*)\}/m, /^ {2}:root \{([^}]*)\}/m, /> header \{([^}]*)\}/m, /^@theme \{([^}]*)\}/m].map(
+const [light, hero, fixed] = [/^:root \{([^}]*)\}/m, /> header \{([^}]*)\}/m, /^@theme \{([^}]*)\}/m].map(
   (block) =>
     Object.fromEntries(
       [...css.match(block)![1].matchAll(/--(?:color-)?([\w-]+): (#[0-9a-f]{6});/g)].map(
@@ -27,7 +27,7 @@ function contrast(a: string, b: string) {
   return (bright + 0.05) / (dim + 0.05);
 }
 
-describe.each([["light", light], ["dark", dark], ["hero", { danger: "#ffffff", ...hero }]])("%s mode", (_name, colors) => {
+describe.each([["page", light], ["hero", { ...light, ...hero }]])("%s colors", (_name, colors) => {
   const panels = ["background", "surface", "sunken"];
 
   it.each([
@@ -47,10 +47,6 @@ describe.each([["light", light], ["dark", dark], ["hero", { danger: "#ffffff", .
 
 it("ink is readable on notices", () => {
   expect(contrast(fixed.ink, fixed.notice)).toBeGreaterThanOrEqual(4.5);
-});
-
-it("keeps the search button the same green as the hero", () => {
-  expect(fixed.forest).toBe(hero.background);
 });
 
 it("uses the same colors in pictures as on the site", () => {

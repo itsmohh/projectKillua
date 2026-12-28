@@ -1,6 +1,15 @@
-export function PageTitle({ children }: { children: React.ReactNode }) {
+/** `long` is for program names, which are too long for the wide headline font. */
+export function PageTitle({ long = false, children }: { long?: boolean; children: React.ReactNode }) {
   return (
-    <h1 className="text-4xl leading-tight font-medium tracking-[-0.03em] sm:text-5xl">{children}</h1>
+    <h1
+      className={
+        long
+          ? "text-3xl leading-tight font-semibold tracking-[-0.03em] sm:text-5xl"
+          : "headline text-[min(7vw,1.875rem)] leading-[1.1] sm:text-5xl"
+      }
+    >
+      {children}
+    </h1>
   );
 }
 
