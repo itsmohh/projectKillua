@@ -118,7 +118,7 @@ Or a written answer from the program: `{ sourceType: "provider_confirmation", co
 | Route | What it shows |
 |---|---|
 | `/` | Headline, paths (college / trades), featured free and paid-to-learn options |
-| `/explore` | Search and filters: path, trade, cost type, age, county, format, "deadline in next 30 days." Filters live in the URL. Paginated, 20 per page. The age filter keeps programs whose age rules are unknown, and says so. |
+| `/explore` | Search and filters: high school status, age, career field (or a whole group), cost, county, type, format, and "open now" or "due in the next 30 days." Each choice shows how many programs it leaves. Filters live in the URL. Paginated, 18 per page. Search knows everyday words (`lib/search-words.ts`) and fixes small typos. The age and school filters keep programs whose rules are unknown, list confirmed fits first, and say so. |
 | `/programs/[slug]` | Cost first, then eligibility, open offerings and deadlines, an apply button, a "Last verified" badge, links to the program's website for anything unconfirmed, and a report link. Sources stay in the data and are not shown |
 | `/apprenticeships` | What an apprenticeship is, how it compares with career training and college, what you need, and what to do at each age. Its facts are in `reference/apprenticeships.json` |
 | `/career-training`, `/career-training/[field]` | Career field explainers, grouped by `group` in `reference/trades.json`, with NJ wages from `reference/occupations.json` (BLS), the path to licensure, and related programs |

@@ -1,5 +1,6 @@
 import type { Trades } from "./data/reference";
 import type { Program, Provider } from "./data/schema";
+import { FIELD_GROUPS } from "./fields";
 import {
   CATEGORIES,
   CLOSED_NOW,
@@ -12,6 +13,7 @@ import {
   formatPrice,
   formatPriceNote,
 } from "./format";
+import { closestWord, queryWords, toWords, wordMatches, wordsForField } from "./search-words";
 import { describeVerified, type Verified } from "./verified";
 
 // This runs in the browser, so it must not import the schemas or repository
@@ -21,18 +23,37 @@ export const PAGE_SIZE = 18;
 export const AGES = [14, 15, 16, 17, 18, 19, 20, 21];
 const DEADLINE_DAYS = 30;
 
+/** How our listings say a program is for people who left high school. */
+const LEFT_SCHOOL = /^(haven't finished high school|left high school|out of school)/i;
+
+/** The choices for the "Applications" filter. */
+export const DEADLINES = { open: "Open now", soon: "Due in the next 30 days" };
+
+/** Where someone is with high school. It decides more than age does. */
+export const SCHOOL = {
+  in_school: "In high school",
+  finished: "Finished, or have a GED",
+  left: "Left without a diploma",
+};
+
 /** One entry in /search-index.json: only what the cards and filters need. */
 export type ProgramSummary = Pick<
   Program,
   "slug" | "title" | "summary" | "category" | "dualEnrollment"
 > & {
-  trades: { key: string; name: string }[];
+  trades: Field[];
   provider: string | null;
   cost: Program["cost"]["type"];
   format: Program["location"]["format"];
   county: string | null;
   minAge: number | null;
   maxAge: number | null;
+  /** School grades it's for. Null if we don't know. */
+  grades: number[] | null;
+  /** Needs a diploma or GED. Null if we don't know. */
+  needsDiploma: boolean | null;
+  /** Only for people who left high school without a diploma. */
+  leftSchoolOnly: boolean;
   /** For sorting. See comparablePrice. */
   priceUsd: number | null;
   /** Taking applications now, or all year. */
@@ -68,13 +89,16 @@ export function summarize(
     summary,
     category,
     dualEnrollment,
-    trades: program.trades.map((key) => ({ key, name: trades[key].name })),
+    trades: program.trades.map((key) => ({ key, name: trades[key].name, group: trades[key].group })),
     provider: provider?.name ?? null,
     cost: program.cost.type,
     format: program.location.format,
     county: program.location.county,
     minAge: eligibility.minAge,
     maxAge: eligibility.maxAge,
+    grades: eligibility.gradeLevels,
+    needsDiploma: eligibility.diplomaOrGedRequired,
+    leftSchoolOnly: (eligibility.otherRequirements ?? []).some((rule) => LEFT_SCHOOL.test(rule)),
     priceUsd: comparablePrice(program.cost),
     isOpen: program.offerings.some(
       ({ status, rollingAdmission }) =>
@@ -97,7 +121,8 @@ export function nextDeadline(deadlines: string[], today: string): string | null 
   return deadlines.filter((date) => date >= today).toSorted()[0] ?? null;
 }
 
-export type Option = { value: string; label: string };
+/** `under` is the heading it goes below in a long list. */
+export type Option = { value: string; label: string; under?: string };
 
 /** The value of the "path" filter that means career training and apprenticeships. */
 export const ALL_TRADES = "trades";
@@ -109,6 +134,11 @@ const TRADE_CATEGORIES: ProgramSummary["category"][] = [
   "apprenticeship",
   "summer_trade_camp",
 ];
+
+/** Career training and apprenticeships, but not pre-college or youth programs. */
+export function isTraining({ category }: ProgramSummary) {
+  return TRADE_CATEGORIES.includes(category);
+}
 
 /** The choices for each filter, limited to ones that match some program. */
 export type FilterOptions = Record<
@@ -127,13 +157,11 @@ export function filterOptions(programs: ProgramSummary[]): FilterOptions {
   const counties = new Set(
     programs.map((p) => p.county).filter((county) => county !== null),
   );
-  const trades = new Map(
-    programs.flatMap((p) => p.trades).map(({ key, name }) => [key, name]),
-  );
+  const fields = new Map(programs.flatMap((p) => p.trades).map((field) => [field.key, field]));
 
   return {
     path: [
-      ...(programs.some((p) => TRADE_CATEGORIES.includes(p.category))
+      ...(programs.some(isTraining)
         ? [{ value: ALL_TRADES, label: "Career training and apprenticeships" }]
         : []),
       ...labeled(
@@ -152,9 +180,15 @@ export function filterOptions(programs: ProgramSummary[]): FilterOptions {
           : [option],
       ),
     ],
-    trade: [...trades]
-      .map(([value, label]) => ({ value, label }))
-      .sort((a, b) => a.label.localeCompare(b.label)),
+    trade: Object.entries(FIELD_GROUPS).flatMap(([group, under]) => {
+      const inGroup = [...fields.values()]
+        .filter((field) => field.group === group)
+        .map(({ key, name }) => ({ value: key, label: name, under }))
+        .sort((a, b) => a.label.localeCompare(b.label));
+      return inGroup.length > 1
+        ? [{ value: group, label: `All ${under.toLowerCase()}`, under }, ...inGroup]
+        : inGroup;
+    }),
     cost: labeled(
       COST_LABELS,
       programs.map((p) => p.cost),
@@ -178,7 +212,7 @@ function mapValues<K extends string, A, B>(
 
 /** Filter values as they appear in the URL. An empty string means "any". */
 export type Filters = Record<
-  "q" | "path" | "trade" | "cost" | "age" | "county" | "format" | "deadline",
+  "q" | "path" | "trade" | "cost" | "age" | "school" | "county" | "format" | "deadline",
   string
 >;
 
@@ -188,6 +222,7 @@ export const NO_FILTERS: Filters = {
   trade: "",
   cost: "",
   age: "",
+  school: "",
   county: "",
   format: "",
   deadline: "",
@@ -213,9 +248,10 @@ export function readFilters(
     trade: pick("trade"),
     cost: pick("cost"),
     age: AGES.some((age) => String(age) === read("age")) ? read("age") : "",
+    school: Object.hasOwn(SCHOOL, read("school")) ? read("school") : "",
     county: pick("county"),
     format: pick("format"),
-    deadline: read("deadline") === "soon" ? "soon" : "",
+    deadline: Object.hasOwn(DEADLINES, read("deadline")) ? read("deadline") : "",
   };
 }
 
@@ -223,7 +259,8 @@ const SHOWN_SIMILAR = 3;
 
 /**
  * Others with a shared trade, or of the same type if the program has no trade.
- * The same type and then the same county come first.
+ * The same type and then the same county come first. If no other program shares
+ * the trade, ones from the same group of fields, like healthcare.
  */
 export function similarPrograms(programs: ProgramSummary[], slug: string) {
   const program = programs.find((p) => p.slug === slug);
@@ -232,13 +269,13 @@ export function similarPrograms(programs: ProgramSummary[], slug: string) {
   const isSameType = (p: ProgramSummary) => p.category === program.category;
   const closeness = (p: ProgramSummary) =>
     (isSameType(p) ? 2 : 0) + (p.county !== null && p.county === program.county ? 1 : 0);
-  return programs
-    .filter(
-      (p) =>
-        p.slug !== slug &&
-        p.keyFact !== CLOSED_NOW &&
-        (trades.length > 0 ? p.trades.some(({ key }) => trades.includes(key)) : isSameType(p)),
-    )
+  const others = programs.filter((p) => p.slug !== slug && p.keyFact !== CLOSED_NOW);
+  const sameTrade = others.filter((p) => p.trades.some(({ key }) => trades.includes(key)));
+  const groups = program.trades.map(({ group }) => group);
+  const sameGroup = () => others.filter((p) => p.trades.some(({ group }) => groups.includes(group)));
+  const similar =
+    trades.length === 0 ? others.filter(isSameType) : sameTrade.length > 0 ? sameTrade : sameGroup();
+  return similar
     .toSorted((a, b) => closeness(b) - closeness(a))
     .slice(0, SHOWN_SIMILAR);
 }
@@ -299,24 +336,63 @@ export function countFilters(filters: Filters) {
   return Object.values(filters).filter((value) => value !== "").length;
 }
 
+/** Whether a program is for someone at this point in school, as far as we know. */
+function fitsSchool(
+  { category, needsDiploma, leftSchoolOnly, grades }: ProgramSummary,
+  school: string,
+): "yes" | "no" | "unknown" {
+  // Pre-college programs are for people who are still in high school.
+  const forStudents = category === "pre_college" || grades !== null;
+  const known = needsDiploma === null ? "unknown" : "yes";
+  if (school === "in_school") {
+    if (needsDiploma || leftSchoolOnly) return "no";
+    return forStudents ? "yes" : known;
+  }
+  if (school === "finished") return forStudents || leftSchoolOnly ? "no" : known;
+  if (school === "left") return forStudents || needsDiploma ? "no" : known;
+  return "yes";
+}
+
+/** Whether the program posts rules that say this person fits. */
+export function isConfirmedFit(program: ProgramSummary, { age, school }: Filters) {
+  const knowsAge = program.minAge !== null || program.maxAge !== null;
+  return (age === "" || knowsAge) && fitsSchool(program, school) === "yes";
+}
+
+/** Programs that confirm this person fits go first. Otherwise keeps the order. */
+export function confirmedFirst(programs: ProgramSummary[], filters: Filters) {
+  return [
+    ...programs.filter((program) => isConfirmedFit(program, filters)),
+    ...programs.filter((program) => !isConfirmedFit(program, filters)),
+  ];
+}
+
+/** Open, and not past its last deadline since the site was built. */
+function canApplyNow({ isOpen, deadlines }: ProgramSummary, today: string) {
+  return isOpen && (deadlines.length === 0 || nextDeadline(deadlines, today) !== null);
+}
+
 /** `today` is YYYY-MM-DD. */
 export function searchPrograms(
   programs: ProgramSummary[],
   filters: Filters,
   today: string,
 ) {
-  const words = normalize(filters.q).split(/\s+/).filter(Boolean);
+  const words = queryWords(filters.q);
   const age = filters.age === "" ? null : Number(filters.age);
   const lastDeadline = addDays(today, DEADLINE_DAYS);
 
   return programs.filter((program) => {
     const { path, trade, cost, county, format, deadline } = filters;
     if (path === ALL_TRADES) {
-      if (!TRADE_CATEGORIES.includes(program.category)) return false;
+      if (!isTraining(program)) return false;
     } else if (path === DUAL_ENROLLMENT_PATH) {
       if (!program.dualEnrollment) return false;
     } else if (path && program.category !== path) return false;
-    if (trade && !program.trades.some(({ key }) => key === trade)) return false;
+    // A career field, or a whole group of them like "healthcare".
+    if (trade && !program.trades.some(({ key, group }) => key === trade || group === trade)) {
+      return false;
+    }
     if (cost && program.cost !== cost) return false;
     if (county && program.county !== county) return false;
     if (format && program.format !== format) return false;
@@ -324,45 +400,75 @@ export function searchPrograms(
     // note above the results says so.
     if (age !== null && program.minAge !== null && age < program.minAge) return false;
     if (age !== null && program.maxAge !== null && age > program.maxAge) return false;
+    if (fitsSchool(program, filters.school) === "no") return false;
+    if (deadline === "open" && !canApplyNow(program, today)) return false;
     if (
-      deadline &&
+      deadline === "soon" &&
       !program.deadlines.some((date) => date >= today && date <= lastDeadline)
     ) {
       return false;
     }
-    if (words.length === 0) return true;
-    const text = searchText(program);
-    return words.every((word) => text.includes(word));
+    const known = programWords(program);
+    return words.every((word) => known.some((inText) => wordMatches(word, inText)));
   });
 }
 
-function searchText(program: ProgramSummary) {
-  return normalize(
+/**
+ * The search with misspelled words fixed, or null if there's nothing to fix.
+ * Only for searches that find nothing.
+ */
+export function correctSearch(programs: ProgramSummary[], q: string) {
+  const known = new Set(programs.flatMap(programWords));
+  const words = queryWords(q);
+  const fixed = words.map((word) =>
+    [...known].some((inText) => wordMatches(word, inText)) ? word : closestWord(word, known),
+  );
+  return fixed.includes(null) || fixed.join(" ") === words.join(" ") ? null : fixed.join(" ");
+}
+
+export type Field = { key: string; name: string; group: string };
+
+/**
+ * Career fields that fit a search, even ones with no programs yet. `anyWord` also
+ * finds "welding" in "welding newark", for when nothing matches both.
+ */
+export function searchFields(fields: Field[], q: string, anyWord = false) {
+  const words = queryWords(q);
+  if (words.length === 0) return [];
+  return fields.filter(({ key, name, group }) => {
+    const known = toWords(`${name} ${wordsForField(key, group)}`);
+    const fits = (word: string) => known.some((inText) => wordMatches(word, inText));
+    return anyWord ? words.some(fits) : words.every(fits);
+  });
+}
+
+const wordCache = new WeakMap<ProgramSummary, string[]>();
+
+/** Every word a search can find this program by. */
+function programWords(program: ProgramSummary) {
+  const saved = wordCache.get(program);
+  if (saved) return saved;
+  const { category, cost } = program;
+  const words = toWords(
     [
       program.title,
       program.provider,
-      program.summary,
-      program.category && CATEGORIES[program.category].label,
-      // What many people still call it.
-      program.category === "trade_school" && "trade school",
+      // "It" is a word in almost every summary, and never means IT there.
+      program.summary?.replace(/\bit\b/gi, ""),
+      // What many people still call career training.
+      category === "trade_school" ? "trade vocational" : category && CATEGORIES[category].label,
       // Other names colleges use for it.
       program.dualEnrollment && `${DUAL_ENROLLMENT} concurrent enrollment dual credit`,
-      ...program.trades.map(({ name }) => name),
+      (cost === "free" || cost === "paid_to_learn") && COST_LABELS[cost],
+      ...program.trades.map(({ key, name, group }) => `${name} ${wordsForField(key, group)}`),
       program.location,
       program.county && `${program.county} County`,
     ]
       .filter(Boolean)
       .join(" "),
   );
-}
-
-/** Ignores capitals, accents and hyphens, so "pre college" finds "Pre-college". */
-function normalize(text: string) {
-  return text
-    .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "")
-    .replace(/[-–—]/g, " ")
-    .toLowerCase();
+  wordCache.set(program, words);
+  return words;
 }
 
 function addDays(date: string, days: number) {

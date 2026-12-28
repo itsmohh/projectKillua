@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { formatDate } from "../format";
+import { FIELD_GROUPS } from "../fields";
 import { daysBetween } from "./dates";
 import { FRESH_DAYS } from "./limits";
 import { sourceSchema, type Source } from "./schema";
@@ -16,14 +17,6 @@ export const socCode = z.string().regex(/^\d{2}-\d{4}$/, "Use a code like 47-211
 /** Classification of Instructional Programs: school programs. */
 export const cipCode = z.string().regex(/^\d{2}\.\d{4}$/, "Use a code like 46.0302");
 
-/** The sections of the Career training page, in order. */
-export const FIELD_GROUPS = {
-  "skilled-trades": "Skilled trades",
-  healthcare: "Healthcare",
-  tech: "Tech",
-  "design-and-media": "Design & media",
-  "beauty-and-food": "Beauty & food",
-};
 type FieldGroup = keyof typeof FIELD_GROUPS;
 
 const tradeSchema = z

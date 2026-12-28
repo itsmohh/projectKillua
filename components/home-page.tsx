@@ -11,6 +11,7 @@ import { formatThousands } from "@/lib/format";
 import {
   NO_FILTERS,
   exploreUrl,
+  isTraining,
   nextDeadline,
   type Filters,
   type ProgramSummary,
@@ -85,7 +86,8 @@ function Paths({ programs }: { programs: ProgramSummary[] }) {
   const see = (filters: Partial<Filters>) => exploreUrl({ ...NO_FILTERS, ...filters });
   const college = programs.filter(({ category }) => category === "pre_college").length;
   const free = programs.filter(({ cost }) => cost === "free").length;
-  const training = programs.length - college;
+  // Counts the same programs as the "Career training" filter on Explore.
+  const training = programs.filter(isTraining).length;
   const count = (n: number, kind: string) => `${n} ${kind}${n === 1 ? "program" : "programs"}`;
   const paths: [title: string, text: string, link: string, href: string, shown: boolean][] = [
     ["Career training", "Compare the pay, training and license rules for each field.", training > 0 ? count(training, "") : "See all fields", "/career-training", true],
