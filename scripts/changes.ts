@@ -2,7 +2,8 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { canAutoMerge, classifyFile, reviewList } from "../lib/changes/classify";
+import { todayInNewJersey } from "../lib/data/dates";
+import { canAutoMerge, classifyFile, reviewList, urgentChanges } from "../lib/changes/classify";
 
 // npm run changes [-- --base <branch>] [--head <commit>]
 //                    [--routine-only | --auto-merge | --commit [--trailer <line>]]
@@ -63,6 +64,18 @@ const print = (title: string, list: typeof files) => {
   if (list.length > 0) console.log(`${title}\n${list.map(({ path }) => `  ${path}`).join("\n")}\n`);
 };
 
+/** What can't wait for Monday, one per line. */
+const urgent = files.flatMap((file) =>
+  urgentChanges(file, todayInNewJersey()).map(
+    ({ what, before, after }) => `  ${file.path}: ${what}: ${before} → ${after}`,
+  ),
+);
+const printUrgent = () => {
+  if (urgent.length > 0) {
+    console.log(`Urgent. Open the review pull request today:\n${urgent.join("\n")}\n`);
+  }
+};
+
 /** One commit on top of main with only these files. */
 function commit(branch: string, message: string, list: typeof files) {
   const folder = mkdtempSync(path.join(tmpdir(), "changes-"));
@@ -96,6 +109,7 @@ if (args.includes("--commit") && head) {
     }
     if (of("review").length > 0) commit("claude/updater-waiting", "Update listings", of("review"));
     if (files.length === 0) console.log("Nothing changed, so there's no pull request to open.");
+    printUrgent();
   }
 } else if (args.includes("--routine-only") || args.includes("--auto-merge")) {
   const allowed = args.includes("--auto-merge")
@@ -109,6 +123,7 @@ if (args.includes("--commit") && head) {
   print("Routine pull request (auto-merge-ok):", of("routine"));
   print("Review pull request (needs-review):", of("review"));
   print("Not for an updater pull request:", of("code"));
+  printUrgent();
   if (files.length === 0) console.log("Nothing changed, so there's no pull request to open.");
   if (of("review").length > 0) console.log(`Paste into the review pull request:\n\n${reviewList(files)}`);
 }

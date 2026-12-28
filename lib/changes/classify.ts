@@ -1,3 +1,4 @@
+import { daysBetween } from "../data/dates";
 import { programSchema, providerSchema } from "../data/schema";
 
 /** One change a person has to look at. */
@@ -54,6 +55,26 @@ const factWords = (text: string) =>
 /** Anyone can put a page on these, so the same address doesn't mean the same owner. */
 const SHARED_SITES =
   /(^|\.)(google\.com|forms\.gle|goo\.gl|bit\.ly|tinyurl\.com|jotform\.com|typeform\.com|surveymonkey\.com|eventbrite\.com|airtable\.com|office\.com|office365\.com|sharepoint\.com|microsoft\.com|dropbox\.com|facebook\.com|instagram\.com|linktr\.ee|github\.io|wixsite\.com|weebly\.com|wordpress\.com|squarespace\.com|vercel\.app|netlify\.app)$/;
+
+/** A deadline this close can't wait for the weekly review. */
+const URGENT_DAYS = 14;
+
+/**
+ * Changes the owner should see before the weekly review: a deadline less than 14
+ * days away that moved, or a program that opened, closed or ended.
+ */
+export function urgentChanges({ changes }: FileChange, today: string) {
+  const isSoon = (date: string) =>
+    /^\d{4}-\d{2}-\d{2}$/.test(date) &&
+    date >= today &&
+    daysBetween(today, date) < URGENT_DAYS;
+  return changes.filter(({ what, before, after }) => {
+    const either = (values: string[]) => values.includes(before) || values.includes(after);
+    if (what === "status") return either(["closed", "archived"]);
+    if (/^offerings\.[^.]+\.status$/.test(what)) return either(["open", "closed"]);
+    return /\.applicationDeadline$/.test(what) && (isSoon(before) || isSoon(after));
+  });
+}
 
 type Json = Record<string, unknown>;
 

@@ -158,7 +158,7 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 
 **D. Propose (PRs)**
 - **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. The daily updater's routine PR merges by itself once every required check passes (`.github/workflows/auto-merge.yml`). The check that decides runs from `main`, so a PR can't change its own rules. The owner merges any other.
-- **Review PR** (`label: needs-review`, once a week, on Monday): any change to cost, deadlines, eligibility or status, new or archived programs, source conflicts, and verifier failures. Each item shows before → after values and the source link.
+- **Review PR** (`label: needs-review`, once a week on Monday, or right away for a deadline under 14 days off or a program that opened, closed or ended): any change to cost, deadlines, eligibility or status, new or archived programs, source conflicts, and verifier failures. Each item shows before → after values and the source link.
 - `npm run changes` sorts the files and writes the before → after tables. A file with any change that needs review goes in the Review PR as a whole. Anything the script doesn't recognize goes to review.
 - CI fails a PR labeled `auto-merge-ok` if it contains anything that isn't routine.
 - If nothing changed, no PR is opened.
@@ -271,5 +271,5 @@ Each run (`npm run schedule`):
 3. Deep-check the top 25 flagged items with enrich + verify.
 4. Enrich up to 5 of the best new candidates as drafts, or as published if every required field is verified.
 5. Run `validate:data`, `test`, `lint`, `build`, `health` and `changes`.
-6. Open the Routine PR (`auto-merge-ok`), which merges by itself. Save anything for review on the branch `claude/updater-waiting`, and on Monday open it as one Review PR (`needs-review`). Each has the health summary. `npm run changes -- --commit` makes their branches.
+6. Open the Routine PR (`auto-merge-ok`), which merges by itself. Save anything for review on the branch `claude/updater-waiting`, and on Monday open it as one Review PR (`needs-review`). `npm run changes` says if something is urgent, and then it opens that day. Each has the health summary. `npm run changes -- --commit` makes their branches.
 7. Never merge. Never change code outside `data/` during an updater run.
