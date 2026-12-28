@@ -57,7 +57,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 9. **Yearly cycles:** add a new `offering` for a new term instead of overwriting the old dates.
 10. **PR risk labels:** a change to cost, deadlines, eligibility, status, or a new or archived program always goes in a `needs-review` PR. Only date refreshes, same-domain link fixes, wording changes and reference-data refreshes may go in an `auto-merge-ok` PR. A wording change counts as one only if no number, price, date, age, rule or application word changes. `lib/changes/classify.ts` decides, never your own judgment.
     - **The daily updater's `auto-merge-ok` PR merges by itself** once every required check passes (`.github/workflows/auto-merge.yml`). That's only for the branch `claude/updater-routine`. Never merge a PR yourself, turn on auto-merge for any other PR, put that label on a PR to get it merged, or loosen the check without the owner's approval in the PR.
-    - **`needs-review` changes wait for one weekly PR**, which the owner merges. The owner also merges every other PR.
+    - **`needs-review` changes wait for one weekly PR**, which the owner merges. It opens early if a deadline less than 14 days away changes, or a program opens, closes or ends. The owner also merges every other PR.
 
 ## Safety and privacy rules
 

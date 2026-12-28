@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { canAutoMerge, classifyFile, reviewList } from "./classify";
+import { canAutoMerge, classifyFile, reviewList, urgentChanges } from "./classify";
 
 const FILE = "data/programs/nj/american-institute-clifton-electrical.json";
 const original = readFileSync(path.join(__dirname, "../..", FILE), "utf8");
@@ -73,6 +73,23 @@ describe("classifyFile", () => {
     expect(auto("data/reference/occupations.json", "routine")).toBe(false);
     expect(auto("data/candidates/scorecard/a.json", "routine")).toBe(false);
     expect(auto("package.json", "code")).toBe(false);
+  });
+
+  it.each([
+    ["a close deadline that moved", "offerings.a.applicationDeadline", "2027-01-10", "2027-01-20", true],
+    ["a new date that's close", "offerings.a.applicationDeadline", "2027-03-01", "2027-01-14", true],
+    ["a close deadline that's gone", "offerings.a.applicationDeadline", "2027-01-10", "not confirmed", true],
+    ["a deadline 14 days away", "offerings.a.applicationDeadline", "not confirmed", "2027-01-15", false],
+    ["a deadline that passed", "offerings.a.applicationDeadline", "2026-12-31", "2027-06-01", false],
+    ["a program that closed", "status", "published", "closed", true],
+    ["a program that ended", "status", "published", "archived", true],
+    ["a term that opened", "offerings.a.status", "unknown", "open", true],
+    ["a term that's now upcoming", "offerings.a.status", "unknown", "upcoming", false],
+    ["a published draft", "status", "draft", "published", false],
+    ["a price", "cost.tuitionUsd", "100", "200", false],
+  ])("knows if %s is urgent", (_name, what, before, after, urgent) => {
+    const file = { path: FILE, kind: "review" as const, changes: [{ what, before, after, sources: [] }] };
+    expect(urgentChanges(file, "2027-01-01")).toHaveLength(urgent ? 1 : 0);
   });
 
   it("shows before, after and the source", () => {

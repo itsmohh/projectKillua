@@ -1,6 +1,6 @@
 # The updater
 
-A Claude scheduled task that keeps the listings fresh. Every day it re-checks what's due and looks into a few new programs. Date refreshes, same-site link fixes and small wording changes go live by themselves. Everything else waits for one pull request a week, on Monday, for the owner to merge. Part 1 is for the owner. Part 2 is what Claude follows on each run.
+A Claude scheduled task that keeps the listings fresh. Every day it re-checks what's due and looks into a few new programs. Date refreshes, same-site link fixes and small wording changes go live by themselves. Everything else waits for one pull request a week, on Monday, for the owner to merge. Urgent changes open it early. Part 1 is for the owner. Part 2 is what Claude follows on each run.
 
 # Part 1: Set it up (owner)
 
@@ -72,7 +72,7 @@ You're done when the pull requests are open with passing checks, or when nothing
 - **Routine pull request (`auto-merge-ok`):** nothing. It merges by itself a few minutes after it opens. If one is still open the next day, a check failed. Open it to see which.
 - **Review pull request (`needs-review`), once a week on Monday:** read the before → after table, open the source links for costs and deadlines, then merge. To change something, leave a comment on it. The next run reads it. To turn everything in it down, close it.
 - If you don't get to it, next Monday's run updates the same pull request.
-- **Something urgent?** Each run's summary lists changes that can't wait, like a deadline that moved and is less than 14 days away. Ask Claude to open the review pull request early.
+- **It opens early** if a deadline less than 14 days away changes, or a program opens, closes or ends. It then has everything that's waiting, with the urgent changes first.
 
 **To have a program re-checked sooner,** for example after someone reports a mistake, ask Claude to add it to `data/state/force-check.json`, or edit that file on GitHub. The program's name is the last part of its web address:
 
@@ -178,8 +178,8 @@ This saves two branches, `claude/updater-routine` and `claude/updater-waiting`, 
 
 - If the branch is already on GitHub, replace it with `git push --force-with-lease=<branch>:<its current commit> origin <branch>`. `claude/updater-routine`, `claude/updater-waiting` and `claude/updater-review` belong to the updater, so replacing them is expected. Never force-push any other branch.
 - **Routine:** open it every day. GitHub merges it by itself once the checks pass, so never merge it yourself. If the check **Only routine changes** fails, don't work around it: say so in your summary.
-- **Review:** push `claude/updater-waiting` every day, but don't open a pull request from it. Open or update the review pull request only on a review day. That's when it's Monday in New Jersey (`TZ=America/New_York date +%A`), or when something has been waiting and there's been no review pull request in the last 7 days. On that day, also push the same commit to the review branch: `git push --force-with-lease=claude/updater-review:<its current commit> origin claude/updater-waiting:claude/updater-review`. On other days, leave that branch and its pull request alone, unless the owner has commented on it. Then make the change there too.
-- **Urgent:** if a change is waiting that moves a deadline less than 14 days away, closes a program or says one has ended, put it first in your summary with its source link, so the owner can ask for it early.
+- **Review:** push `claude/updater-waiting` every day, but don't open a pull request from it. Open or update the review pull request only on a review day. That's when it's Monday in New Jersey (`TZ=America/New_York date +%A`), when there's an urgent change, or when something has been waiting and there's been no review pull request in the last 7 days. On that day, also push the same commit to the review branch: `git push --force-with-lease=claude/updater-review:<its current commit> origin claude/updater-waiting:claude/updater-review`. On other days, leave that branch and its pull request alone, unless the owner has commented on it. Then make the change there too.
+- **Urgent:** `npm run changes` lists these under "Urgent": a deadline less than 14 days away that changed, or a program that opened, closed or ended. If the open review pull request doesn't have one of them yet, today is a review day. Put urgent changes first in the pull request and in your summary, and start the title with `Urgent: `.
 - If a pull request is already open from the branch, update its title and description. Otherwise open one into `main`. If `gh pr create` isn't allowed, use `gh api repos/itsmohh/projectKillua/pulls`.
 - If one is open but its branch has nothing new this time, leave it open and say so in your summary.
 - Label a pull request when you open it. Never put `auto-merge-ok` on anything but the routine one.
@@ -187,7 +187,7 @@ This saves two branches, `claude/updater-routine` and `claude/updater-waiting`, 
 | | Routine | Review |
 |---|---|---|
 | Branch | `claude/updater-routine` | `claude/updater-review` |
-| Opened | Every day | Mondays |
+| Opened | Every day | Mondays, or the day something urgent changes |
 | Title | `Listing refresh: <Month D, YYYY>` | `Listing updates to review: week of <Month D, YYYY>` |
 | Label | `auto-merge-ok` | `needs-review` |
 
