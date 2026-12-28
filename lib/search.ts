@@ -12,6 +12,8 @@ import {
   formatLocation,
   formatPrice,
   formatPriceNote,
+  formatShortDate,
+  formatWho,
 } from "./format";
 import { closestWord, queryWords, toWords, wordMatches, wordsForField } from "./search-words";
 import { describeVerified, type Verified } from "./verified";
@@ -67,6 +69,10 @@ export type ProgramSummary = Pick<
   priceNote: string | null;
   /** The next deadline, or "Open now". */
   keyFact: string | null;
+  /** Who can apply, or null if the program doesn't say. */
+  who: string | null;
+  /** The next start date, for programs with no deadline to show. */
+  starts: string | null;
   location: string;
   verified: Verified | null;
 };
@@ -108,12 +114,22 @@ export function summarize(
     price: formatPrice(program.cost),
     priceNote: formatPriceNote(program.cost),
     keyFact: formatKeyFact(program, nextDeadline(deadlines, today)),
+    who: formatWho(eligibility),
+    starts: formatNextStart(program, today),
     location: formatLocation(program.location),
     verified:
       program.lastVerified === null
         ? null
         : describeVerified(program.lastVerified, today),
   };
+}
+
+/** "Starts Mar 2, 2027", or null if we don't know of a start still to come. */
+function formatNextStart({ status, offerings }: Program, today: string) {
+  if (status === "closed") return null;
+  const dates = offerings.flatMap((o) => (o.status !== "closed" && o.startDate ? [o.startDate] : []));
+  const next = nextDeadline(dates, today);
+  return next && `Starts ${formatShortDate(next)}`;
 }
 
 /** The soonest deadline that hasn't passed. */
@@ -259,7 +275,8 @@ const SHOWN_SIMILAR = 3;
 
 /**
  * Others with a shared trade, or of the same type if the program has no trade.
- * The same type and then the same county come first. If no other program shares
+ * The same type and then the same county come first, and so do free and paid
+ * programs when this one charges. If no other program shares
  * the trade, ones from the same group of fields, like healthcare.
  */
 export function similarPrograms(programs: ProgramSummary[], slug: string) {
@@ -268,6 +285,7 @@ export function similarPrograms(programs: ProgramSummary[], slug: string) {
   const trades = program.trades.map(({ key }) => key);
   const isSameType = (p: ProgramSummary) => p.category === program.category;
   const closeness = (p: ProgramSummary) =>
+    (program.cost === "paid" && (p.cost === "free" || p.cost === "paid_to_learn") ? 4 : 0) +
     (isSameType(p) ? 2 : 0) + (p.county !== null && p.county === program.county ? 1 : 0);
   const others = programs.filter((p) => p.slug !== slug && p.keyFact !== CLOSED_NOW);
   const sameTrade = others.filter((p) => p.trades.some(({ key }) => trades.includes(key)));

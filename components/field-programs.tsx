@@ -30,7 +30,7 @@ export function FieldPrograms({
           <p className="mt-3 text-lg">{field.work}</p>
         </div>
         <Link href={`/career-training/${fieldKey}/learn-more`} className={buttonClass("secondary")}>
-          Learn more<span className="sr-only"> about {field.name}</span>
+          Learn more: pay and how to start
         </Link>
       </div>
 

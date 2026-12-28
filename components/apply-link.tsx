@@ -7,10 +7,13 @@ import { buttonClass } from "@/components/ui/styles";
 export function ApplyLink({
   href,
   slug,
+  inline = false,
   children,
 }: {
   href: string;
   slug: string;
+  /** For a second button lower on the page, in a quieter style. */
+  inline?: boolean;
   children: React.ReactNode;
 }) {
   return (
@@ -18,7 +21,11 @@ export function ApplyLink({
       href={href}
       // A beacon still arrives after the browser leaves for the other site.
       onClick={() => navigator.sendBeacon?.(APPLY_CLICK_PATH, slug)}
-      className={`${buttonClass()} w-full sm:w-auto lg:w-full`}
+      className={
+        inline
+          ? `${buttonClass("secondary")} w-full sm:w-auto`
+          : `${buttonClass()} w-full sm:w-auto lg:w-full`
+      }
     >
       {children}
     </a>
