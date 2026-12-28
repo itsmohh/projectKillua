@@ -5,7 +5,9 @@
   "title": "Heavy Equipment Operator Apprenticeship, Local 825",
   "providerSlug": "iuoe-local-825",
   "category": "apprenticeship",
-  "trades": [],
+  "trades": [
+    "heavy-equipment"
+  ],
   "summary": "A four-year union apprenticeship in running and repairing heavy construction equipment.",
   "description": "You train in class and on machines like cranes, bulldozers and backhoes. The union opens a limited number of applications online when it expects to need more people.",
   "location": {

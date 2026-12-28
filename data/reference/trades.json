@@ -118,6 +118,20 @@
       },
       "cip": {}
     },
+    "heavy-equipment": {
+      "name": "Heavy equipment operation",
+      "group": "skilled-trades",
+      "onHold": false,
+      "work": "Equipment operators run machines like bulldozers, graders and loaders to dig, move earth and pave. Crane operators lift and move heavy materials.",
+      "soc": {
+        "47-2073": "Operating Engineers and Other Construction Equipment Operators",
+        "53-7021": "Crane and Tower Operators"
+      },
+      "cip": {
+        "49.0202": "Construction/Heavy Equipment/Earthmoving Equipment Operation",
+        "49.0206": "Mobil Crane Operator/Operation"
+      }
+    },
     "telecommunications": {
       "name": "Telecommunications",
       "group": "skilled-trades",
