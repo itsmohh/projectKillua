@@ -44,7 +44,7 @@
     {
       "url": "https://www.njycphillipsburg.com/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title",
         "location.city",
@@ -56,7 +56,7 @@
     {
       "url": "https://www.njycphillipsburg.com/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.minAge",
         "eligibility.maxAge",
@@ -68,7 +68,7 @@
     {
       "url": "https://www.njycphillipsburg.com/apply-now",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -78,7 +78,7 @@
     {
       "url": "https://www.njycphillipsburg.com/overview",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.format"
       ],
@@ -87,7 +87,7 @@
     {
       "url": "https://www.nj.gov/labor/career-services/special-services/youth/njyouthcorps.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.type",
         "cost.stipendOrWage"
@@ -95,6 +95,10 @@
       "excerpt": "Corpsmembers receive a stipend while enrolled in Youth Corps"
     }
   ],
-  "lastVerified": "2026-12-27",
-  "verificationNotes": "The stipend comes from the state's page about NJ Youth Corps, which covers every site. The local pages we could read don't mention it."
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "The stipend comes from the state's page about NJ Youth Corps, which covers every site. The local pages we could read don't mention it.",
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-31"
+  }
 }

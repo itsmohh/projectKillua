@@ -44,7 +44,7 @@
     {
       "url": "https://www.warren.edu/academics/dual-enrollment/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title",
         "location.county"
@@ -54,7 +54,7 @@
     {
       "url": "https://www.warren.edu/academics/dual-enrollment/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.type",
         "cost.costNotes",
@@ -65,7 +65,7 @@
     {
       "url": "https://www.warren.edu/academics/dual-enrollment/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.otherRequirements",
         "location.state"
@@ -75,7 +75,7 @@
     {
       "url": "https://www.warren.edu/academics/dual-enrollment/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.format",
         "credentialEarned"
@@ -85,7 +85,7 @@
     {
       "url": "https://www.warren.edu/academics/dual-enrollment/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "howToApply.steps",
         "howToApply.url"
@@ -93,7 +93,11 @@
       "excerpt": "For more information about WCCC’s Dual Enrollment at your high school, contact your high school guidance counselor."
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-28",
   "verificationNotes": null,
-  "dualEnrollment": true
+  "dualEnrollment": true,
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-31"
+  }
 }

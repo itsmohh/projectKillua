@@ -58,7 +58,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title"
       ],
@@ -67,7 +67,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.costNotes"
       ],
@@ -76,7 +76,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title",
         "eligibility.minAge",
@@ -87,7 +87,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.otherRequirements",
         "eligibility.residencyRequired",
@@ -98,7 +98,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.type",
         "cost.stipendOrWage",
@@ -109,7 +109,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.costNotes"
       ],
@@ -118,7 +118,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "howToApply.steps",
         "howToApply.url",
@@ -130,7 +130,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/new-jersey-youth-corps",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.city",
         "location.county",
@@ -140,6 +140,10 @@
       "excerpt": "127 Mill Street, Newton, NJ 07860"
     }
   ],
-  "lastVerified": "2026-12-27",
-  "verificationNotes": null
+  "lastVerified": "2026-12-28",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-31"
+  }
 }

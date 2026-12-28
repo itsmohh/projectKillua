@@ -71,9 +71,36 @@
     "failures": 0,
     "broken": false
   },
+  "https://atlanticcape.edu/one-stop/student-types/high-school/concurrent-enrollment.php": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "94d8f55541415397",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://atlanticcape.edu/one-stop/student-types/high-school/dual-enrollment.php": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "34a2fa236dd130f5",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://centerforprecollege.newark.rutgers.edu/precollege-academy/": {
     "checkedOn": "2026-12-27",
     "fingerprint": "e729580a80c3ded1",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://docs.google.com/document/d/1AmjQKvRsCKJBtDS8oQsIiX11fjsCJ1J8QtiWJvKrC3E/mobilebasic": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "7cb9b1c6ae7c4a53",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -305,6 +332,69 @@
     "failures": 0,
     "broken": false
   },
+  "https://ibew164.org/training-faq.aspx": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "17e0f653081ae22d",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://ibew164.org/training.aspx": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "ff164a500b00e30f",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://ibew164.org/training.aspx?zone=training&pID=5150": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "4fc1e7f0dbb4a0b8",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://ibew164.org/training.aspx?zone=training&pID=5151": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "ddc212db6730772c",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://ibew164.org/training.aspx?zone=training&pID=5152": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "fc7cd156515f3af2",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://lsc.org/education/educators/partners-in-science": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "77ec904c8e4425f3",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://middlesexcollege.edu/admissions/high-school-dual-enrollment/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "d0fa3879f1919d21",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://precollegesummer.rutgers.edu/academies": {
     "checkedOn": "2026-12-27",
     "fingerprint": "11d4b1c80e2076a7",
@@ -371,6 +461,15 @@
   "https://precollegesummer.rutgers.edu/scholars/tuition": {
     "checkedOn": "2026-12-27",
     "fingerprint": "650f971a2edff2bd",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://ritms.rutgers.edu/education-training/graduate-and-undergraduate-education-and-training/ritms-summer-research-program/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "8c16b6d3a27221cd",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -494,6 +593,15 @@
     "failures": 0,
     "broken": false
   },
+  "https://www.bacnj.com/become-an-apprentice": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "508848aff1898a5c",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://www.bestcarecollege.edu/": {
     "checkedOn": "2026-12-27",
     "fingerprint": "73dd4e8418b38d30",
@@ -584,6 +692,15 @@
     "failures": 0,
     "broken": false
   },
+  "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "2b6bd56cb8347192",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://www.camdencc.edu/admissions-financial-aid/how-to-apply/": {
     "checkedOn": "2026-12-27",
     "fingerprint": "9b94a60800b82789",
@@ -657,19 +774,28 @@
     "broken": false
   },
   "https://www.ccm.edu/admissions/bursar/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "fingerprint": "3349dee49aa7b36a",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:03 GMT",
+    "lastModified": "Mon, 28 Dec 2026 13:01:18 GMT",
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.ccm.edu/admissions/high-school-dual-enrollment/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "4af358df4163de77",
+    "etag": null,
+    "lastModified": "Mon, 28 Dec 2026 13:01:54 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "fingerprint": "2ce11cf5d5620f9d",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:05 GMT",
+    "lastModified": "Mon, 28 Dec 2026 13:01:56 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -769,6 +895,42 @@
     "fingerprint": "6f6ef8ac25843aa9",
     "etag": "\"3d79f-6639881e71aea-gzip\"",
     "lastModified": "Sun, 27 Dec 2026 07:28:45 GMT",
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.htinj.edu/admissions/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "8b0e9d3e72fde560",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.htinj.edu/financial-aid/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "6a4be197dd6494c2",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.htinj.edu/medical-assistant-technician/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "9298f0c1fa0de0f1",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.htinj.edu/request-information/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": null,
+    "etag": null,
+    "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
@@ -881,6 +1043,15 @@
     "failures": 0,
     "broken": false
   },
+  "https://www.mccc.edu/community_youth_jkc_corps.shtml": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "527bcff1d319ab98",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://www.mccc.edu/workforce/information.shtml": {
     "checkedOn": "2026-12-27",
     "fingerprint": "b4581306a5d70126",
@@ -945,10 +1116,19 @@
     "broken": false
   },
   "https://www.nciedu.com/admissions/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "fingerprint": "f27a3f441ef60a29",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 03:24:16 GMT",
+    "lastModified": "Mon, 28 Dec 2026 11:28:44 GMT",
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.nciedu.com/allied-health-programs/clinical-medical-assistant-with-externship/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "acb01ec00d950404",
+    "etag": null,
+    "lastModified": "Mon, 28 Dec 2026 09:29:09 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -963,10 +1143,10 @@
     "broken": false
   },
   "https://www.nciedu.com/financial-aid/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "fingerprint": "c0770606f4160853",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 03:27:31 GMT",
+    "lastModified": "Mon, 28 Dec 2026 12:38:58 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -989,9 +1169,54 @@
     "failures": 0,
     "broken": false
   },
+  "https://www.nciedu.com/medical-billing-and-coding-specialist-training/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "87f56725f792bbe4",
+    "etag": null,
+    "lastModified": "Mon, 28 Dec 2026 11:28:41 GMT",
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.newarkyouthonestop.org/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "3aca4e2ae69ddaa4",
+    "etag": "W/\"9b62baf38a689d13494de82e4970a6a6--gzip\"",
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.newarkyouthonestop.org/faqs": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "4b20069052157433",
+    "etag": "W/\"181dcbad5adc89134c749f69e0418856\"",
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.newarkyouthonestop.org/syep": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "6e0ff12791cceab9",
+    "etag": "W/\"14586501d5a953398c7c65b69f50a7d7--gzip\"",
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://www.nj.gov/govschool/": {
     "checkedOn": "2026-12-27",
     "fingerprint": "ed7d9846372531be",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.nj.gov/labor/career-services/special-services/youth/njyouthcorps.shtml": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "ede7a6f693c74236",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -1021,6 +1246,69 @@
     "fingerprint": "de35a71dbb44d55a",
     "etag": "\"1798060531-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 21:15:31 GMT",
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.njlaborers.org/resources/become-a-laborer": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "2ec3eb5b6d2f10cf",
+    "etag": "W/\"1797448456\"",
+    "lastModified": "Wed, 16 Dec 2026 19:14:16 GMT",
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "d7849cc97d5640cf",
+    "etag": "W/\"1797448504\"",
+    "lastModified": "Wed, 16 Dec 2026 19:15:04 GMT",
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.njycphillipsburg.com/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "9ee8e9a5032ad5f9",
+    "etag": "W/\"46941d8136431c778a37cfa2a8ac505c\"",
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.njycphillipsburg.com/apply-now": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "ff403ba64ccabb8e",
+    "etag": "W/\"6649ff6fb360d5e938f9786e2af3ca34--gzip\"",
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.njycphillipsburg.com/overview": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "7b28154b5fc998e2",
+    "etag": "W/\"fad5d4fa9a7c8a17b79a4c1f948de701--gzip\"",
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "4359dd6f8cb85dc8",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.ocean.edu/how-to-pay/tuition-and-fees/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "495883852ed0dea5",
+    "etag": null,
+    "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
@@ -1106,9 +1394,90 @@
     "failures": 0,
     "broken": false
   },
+  "https://www.projectselfsufficiency.org/new-jersey-youth-corps": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "2f3faf3097d92ce6",
+    "etag": "W/\"d73788bd0e35b508510387c9380cf83d\"",
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.projectselfsufficiency.org/summer-youth-employment-program": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "a49d69a7b396a9ce",
+    "etag": "W/\"5883088e96d22407cf1d16a6a0cd5051\"",
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/": {
     "checkedOn": "2026-12-27",
     "fingerprint": "ab4c3e0c4b2194a6",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "db64cdfafc982dce",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "17221a6e24298965",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.raritanval.edu/paying-for-college/tuition-fees/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "4d0116bbc5befd0b",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "722c3e5a3d42d124",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.rcsj.edu/admissions-aid/paying-for-college/tuition-fees/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "9db42cc86ccd0db4",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "0134aef8dff0ab15",
+    "etag": null,
+    "lastModified": "Fri, 11 Sep 2026 18:01:00 GMT",
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.sprinklerfitters696.org/apprenticeship.aspx": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "f3437f62e6fce60b",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -1138,6 +1507,33 @@
     "fingerprint": "55e4d4386c53a768",
     "etag": null,
     "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.sussex.edu/admissions/paying-for-college/tuition-and-fees/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "bcd9c33fd628f9b2",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "61194f1495ddf2c1",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.ualocal9.org/training/apprenticeship": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "35d5038a1ac6b53d",
+    "etag": null,
+    "lastModified": "Fri, 06 Nov 2026 15:54:50 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -1209,6 +1605,24 @@
     "checkedOn": "2026-12-27",
     "fingerprint": "1b83cc6fb84d6d72",
     "etag": "W/\"f4u088qlogruv9\"",
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.uwguc.org/nj-youth-corps-union-county": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "dcba9f753cfeb3ee",
+    "etag": "W/\"1797938934\"",
+    "lastModified": "Tue, 22 Dec 2026 11:28:54 GMT",
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.warren.edu/academics/dual-enrollment/": {
+    "checkedOn": "2026-12-28",
+    "fingerprint": "1297a2b57d70b5f0",
+    "etag": null,
     "lastModified": null,
     "problem": null,
     "failures": 0,

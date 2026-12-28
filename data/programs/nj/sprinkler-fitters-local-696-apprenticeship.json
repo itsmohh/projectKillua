@@ -48,7 +48,7 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title"
       ],
@@ -57,7 +57,7 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "title",
         "howToApply.url"
@@ -67,7 +67,7 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.city",
         "location.county",
@@ -79,7 +79,7 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "location.format"
       ],
@@ -88,7 +88,7 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.minAge",
         "howToApply.steps"
@@ -98,7 +98,7 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -107,7 +107,7 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -116,7 +116,7 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.type",
         "cost.stipendOrWage"
@@ -126,7 +126,7 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.stipendOrWage"
       ],
@@ -135,7 +135,7 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "cost.costNotes"
       ],
@@ -144,13 +144,17 @@
     {
       "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-28",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "The Application for must be completed on site and must be legible."
     }
   ],
-  "lastVerified": "2026-12-27",
-  "verificationNotes": "The last application dates on the union's site are from June 2025."
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "The last application dates on the union's site are from June 2025.",
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2026-12-31"
+  }
 }
