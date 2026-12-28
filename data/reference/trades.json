@@ -91,6 +91,10 @@
         "47-2021": "Brickmasons and Blockmasons",
         "47-2051": "Cement Masons and Concrete Finishers"
       },
+      "jobNames": {
+        "47-2021": "Bricklayers and blockmasons",
+        "47-2051": "Cement masons and concrete finishers"
+      },
       "cip": {
         "46.0101": "Mason/Masonry",
         "46.0402": "Concrete Finishing/Concrete Finisher"
@@ -118,6 +122,24 @@
       },
       "cip": {}
     },
+    "heavy-equipment": {
+      "name": "Heavy equipment operation",
+      "group": "skilled-trades",
+      "onHold": false,
+      "work": "Equipment operators run machines like bulldozers, graders and loaders to dig, move earth and pave. Crane operators lift and move heavy materials.",
+      "soc": {
+        "47-2073": "Operating Engineers and Other Construction Equipment Operators",
+        "53-7021": "Crane and Tower Operators"
+      },
+      "jobNames": {
+        "47-2073": "Construction equipment operators",
+        "53-7021": "Crane and tower operators"
+      },
+      "cip": {
+        "49.0202": "Construction/Heavy Equipment/Earthmoving Equipment Operation",
+        "49.0206": "Mobil Crane Operator/Operation"
+      }
+    },
     "telecommunications": {
       "name": "Telecommunications",
       "group": "skilled-trades",
@@ -126,6 +148,10 @@
       "soc": {
         "49-2022": "Telecommunications Equipment Installers and Repairers, Except Line Installers",
         "49-9052": "Telecommunications Line Installers and Repairers"
+      },
+      "jobNames": {
+        "49-2022": "Telecom equipment installers",
+        "49-9052": "Telecom line installers"
       },
       "cip": {
         "47.0103": "Communications Systems Installation and Repair Technology/Technician"
@@ -190,6 +216,11 @@
         "49-3021": "Automotive Body and Related Repairers",
         "49-3031": "Bus and Truck Mechanics and Diesel Engine Specialists"
       },
+      "jobNames": {
+        "49-3023": "Automotive technicians and mechanics",
+        "49-3021": "Auto body repairers",
+        "49-3031": "Bus, truck and diesel mechanics"
+      },
       "cip": {
         "47.0604": "Automobile/Automotive Mechanics Technology/Technician",
         "47.0600": "Vehicle Maintenance and Repair Technology/Technician, General",
@@ -211,6 +242,11 @@
         "35-1011": "Chefs and Head Cooks",
         "51-3011": "Bakers"
       },
+      "jobNames": {
+        "35-2014": "Restaurant cooks",
+        "35-1011": "Chefs and head cooks",
+        "51-3011": "Bakers"
+      },
       "cip": {
         "12.0503": "Culinary Arts/Chef Training",
         "12.0500": "Cooking and Related Culinary Arts, General",
@@ -228,6 +264,12 @@
         "39-5011": "Barbers",
         "39-5092": "Manicurists and Pedicurists",
         "39-5094": "Skincare Specialists"
+      },
+      "jobNames": {
+        "39-5012": "Hairdressers and cosmetologists",
+        "39-5011": "Barbers",
+        "39-5092": "Manicurists and pedicurists",
+        "39-5094": "Skincare specialists"
       },
       "cip": {
         "12.0401": "Cosmetology/Cosmetologist, General",
@@ -250,6 +292,12 @@
         "15-1231": "Computer Network Support Specialists",
         "15-1244": "Network and Computer Systems Administrators",
         "15-1212": "Information Security Analysts"
+      },
+      "jobNames": {
+        "15-1232": "Computer user support specialists",
+        "15-1231": "Network support specialists",
+        "15-1244": "Network and systems administrators",
+        "15-1212": "Information security analysts"
       },
       "cip": {
         "11.1006": "Computer Support Specialist",
@@ -292,6 +340,10 @@
       "soc": {
         "29-2072": "Medical Records Specialists",
         "43-6013": "Medical Secretaries and Administrative Assistants"
+      },
+      "jobNames": {
+        "29-2072": "Medical records specialists",
+        "43-6013": "Medical secretaries and administrative assistants"
       },
       "cip": {
         "51.0713": "Medical Insurance Coding Specialist/Coder",
@@ -396,6 +448,11 @@
         "15-1251": "Computer Programmers",
         "15-1253": "Software Quality Assurance Analysts and Testers"
       },
+      "jobNames": {
+        "15-1252": "Software developers",
+        "15-1251": "Computer programmers",
+        "15-1253": "Software testers and quality analysts"
+      },
       "cip": {
         "11.0201": "Computer Programming/Programmer, General",
         "11.0202": "Computer Programming, Specific Applications",
@@ -412,6 +469,10 @@
       "soc": {
         "15-1254": "Web Developers",
         "15-1255": "Web and Digital Interface Designers"
+      },
+      "jobNames": {
+        "15-1254": "Web developers",
+        "15-1255": "Web and digital interface designers"
       },
       "cip": {
         "11.0801": "Web Page, Digital/Multimedia and Information Resources Design",
@@ -444,6 +505,10 @@
         "27-1024": "Graphic Designers",
         "27-1014": "Special Effects Artists and Animators"
       },
+      "jobNames": {
+        "27-1024": "Graphic designers",
+        "27-1014": "Special effects artists and animators"
+      },
       "cip": {
         "50.0409": "Graphic Design",
         "50.0402": "Commercial and Advertising Art",
@@ -461,6 +526,11 @@
         "17-3011": "Architectural and Civil Drafters",
         "17-3013": "Mechanical Drafters",
         "17-3012": "Electrical and Electronics Drafters"
+      },
+      "jobNames": {
+        "17-3011": "Architectural and civil drafters",
+        "17-3013": "Mechanical drafters",
+        "17-3012": "Electrical and electronics drafters"
       },
       "cip": {
         "15.1301": "Drafting and Design Technology/Technician, General",
@@ -481,6 +551,11 @@
         "27-4032": "Film and Video Editors",
         "27-4031": "Camera Operators, Television, Video, and Film",
         "27-4011": "Audio and Video Technicians"
+      },
+      "jobNames": {
+        "27-4032": "Film and video editors",
+        "27-4031": "Camera operators",
+        "27-4011": "Audio and video technicians"
       },
       "cip": {
         "50.0602": "Cinematography and Film/Video Production",

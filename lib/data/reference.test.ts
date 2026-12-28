@@ -27,17 +27,23 @@ describe("reference data", () => {
     expect(Object.keys(readTrades()).sort()).toEqual([
       "automotive", "cad-drafting", "carpentry", "cna", "construction-laborer",
       "cosmetology", "culinary", "data-analytics", "dental-assistant", "ekg-technician",
-      "electrical", "emt", "film-video", "graphic-design", "home-health-aide", "hvac", "it",
-      "masonry", "massage-therapy", "medical-assistant", "medical-billing",
-      "pharmacy-technician", "phlebotomy", "plumbing", "practical-nursing", "sheet-metal",
-      "software", "sterile-processing", "surgical-technology", "telecommunications",
-      "veterinary-assistant", "web-design", "welding",
+      "electrical", "emt", "film-video", "graphic-design", "heavy-equipment",
+      "home-health-aide", "hvac", "it", "masonry", "massage-therapy", "medical-assistant",
+      "medical-billing", "pharmacy-technician", "phlebotomy", "plumbing",
+      "practical-nursing", "sheet-metal", "software", "sterile-processing",
+      "surgical-technology", "telecommunications", "veterinary-assistant", "web-design",
+      "welding",
     ]);
   });
 
   it("leaves out fields on hold", () => {
     const { welding, cna } = readTrades();
     expect(openTrades({ welding, cna: { ...cna, onHold: true } })).toEqual({ welding });
+  });
+
+  it("needs a name for every job when a field has several", () => {
+    edit("trades.json", (json) => delete json.trades.masonry.jobNames["47-2051"]);
+    expect(checkReference(dir).join()).toContain("Name every job");
   });
 
   it("notices a job with no wages", () => {

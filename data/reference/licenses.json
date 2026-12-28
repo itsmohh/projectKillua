@@ -276,6 +276,14 @@
     "sources": [],
     "lastVerified": null
   },
+  "heavy-equipment": {
+    "rule": null,
+    "name": null,
+    "steps": null,
+    "board": null,
+    "sources": [],
+    "lastVerified": null
+  },
   "telecommunications": {
     "rule": null,
     "name": null,

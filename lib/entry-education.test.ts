@@ -31,7 +31,7 @@ describe("describeEntry", () => {
     expect(
       describeEntry({ education: "Bachelor's degree", experience: "Less than 5 years", training: "None" }).text,
     ).toBe(
-      "Many jobs in this field ask for a bachelor's degree. They also usually ask for some work experience in a related job.",
+      "Many of these jobs ask for a bachelor's degree. They also usually ask for some work experience in a related job.",
     );
   });
 });

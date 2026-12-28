@@ -16,12 +16,13 @@ const TOO_BROAD = ["15.06"];
 
 /**
  * These four digits mix our programs with very different ones: nursing
- * assistants with practical nurses, EMTs with radiology, cars with aircraft. So
- * the school also has to report an award in one of our exact codes.
+ * assistants with practical nurses, EMTs with radiology, cars with aircraft,
+ * excavators with trucks. So the school also has to report an award in one of
+ * our exact codes.
  */
 const MIXED = [
   "10.02", "10.03", "11.01", "11.08", "11.10", "12.05", "30.70", "30.71", "46.04", "47.01", "47.06",
-  "50.04", "50.06", "51.06", "51.07", "51.08", "51.09", "51.10", "51.26", "51.39",
+  "49.02", "50.04", "50.06", "51.06", "51.07", "51.08", "51.09", "51.10", "51.26", "51.39",
 ];
 /** Fields that need an exact code too. Sheet metal shares its four digits with welding. */
 const EXACT_ONLY = ["sheet-metal"];

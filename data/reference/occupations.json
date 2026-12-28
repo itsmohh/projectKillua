@@ -196,6 +196,48 @@
       ]
     },
     {
+      "soc": "47-2073",
+      "title": "Operating Engineers and Other Construction Equipment Operators",
+      "employment": 5980,
+      "hourlyMedian": 43.11,
+      "annual10th": 50760,
+      "annualMedian": 89660,
+      "annual90th": 133330,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "None",
+        "training": "Moderate-term on-the-job training"
+      },
+      "seriesIds": [
+        "OEUS340000000000047207301",
+        "OEUS340000000000047207308",
+        "OEUS340000000000047207311",
+        "OEUS340000000000047207313",
+        "OEUS340000000000047207315"
+      ]
+    },
+    {
+      "soc": "53-7021",
+      "title": "Crane and Tower Operators",
+      "employment": 1000,
+      "hourlyMedian": 48.39,
+      "annual10th": 65510,
+      "annualMedian": 100640,
+      "annual90th": 129570,
+      "entry": {
+        "education": "High school diploma or equivalent",
+        "experience": "Less than 5 years",
+        "training": "Moderate-term on-the-job training"
+      },
+      "seriesIds": [
+        "OEUS340000000000053702101",
+        "OEUS340000000000053702108",
+        "OEUS340000000000053702111",
+        "OEUS340000000000053702113",
+        "OEUS340000000000053702115"
+      ]
+    },
+    {
       "soc": "49-2022",
       "title": "Telecommunications Equipment Installers and Repairers, Except Line Installers",
       "employment": 2690,
