@@ -195,6 +195,7 @@ Each run (`npm run schedule`):
 ## 7. Automation setup
 
 - **GitHub Actions: CI on every PR.** Runs `validate:data`, `test` (Vitest), `lint` and `build`. Required to pass before merging. Passed deadlines and stale `lastVerified` dates only warn.
+- **GitHub Actions: Monday digest** (`.github/workflows/digest.yml`). Posts an issue with what went live that week, what's waiting, and five random listings for the owner to spot-check. The owner's comments on it lead to fixes on the next updater run.
 - **GitHub Actions: daily rebuild** (`.github/workflows/daily-rebuild.yml`, just after midnight New Jersey time). Calls a Vercel deploy hook so open/closed status stays current. The hook URL is stored as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL`.
 - **GitHub Actions: weekly ingest** (`.github/workflows/ingest.yml`, Mondays). Runs step A with no AI and opens (or updates) one "Dataset refresh" PR if candidates or reference data changed, after running all the checks. If a source fails, its old data is kept and the run is marked as failed. API keys are stored as GitHub Actions secrets.
 - **Claude scheduled task: every day.** Runs the freshness run in section 6 plus enrichment of the best new candidates (max 15 new programs per day December–March, 5 the rest of the year). Prompt lives in `docs/UPDATER.md`. Its cloud environment needs network access to the APIs above and to provider websites. API keys are stored as network secrets, never in the repo.
