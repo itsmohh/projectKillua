@@ -1,0 +1,34 @@
+{
+  "slug": "bergen-county-job-center",
+  "name": "Bergen County Job Center",
+  "type": "government",
+  "website": "https://bergenjobcenter.com/",
+  "state": "NJ",
+  "county": "Bergen",
+  "city": "Hackensack",
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://bergenjobcenter.com/contact/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Bergen County Job Center"
+    },
+    {
+      "url": "https://bergenjobcenter.com/contact/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "60 STATE STREET, HACKENSACK, NJ 07601"
+    }
+  ],
+  "lastVerified": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "listing": "bergen-youth-career-services",
+  "reviewed": "c616e896d55b5f570bead51d6824daf7d826a5610c63b8de77a163e2c5322fa4",
+  "reviewedOn": "2026-12-29",
+  "agrees": true,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": true,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://bergenjobcenter.com/specialized-support/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "title",
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.otherRequirements",
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "youth program provides FREE educational and employment services for eligible youth (16-24) not attending school.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://bergenjobcenter.com/specialized-support/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The Workforce Innovation Opportunity Act (WIOA) youth program",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://bergenjobcenter.com/specialized-support/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Call (201) 329-9600 to connect to the appropriate department or complete the Service Request Form to book an appointment.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://bergenjobcenter.com/contact/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "60 STATE STREET, HACKENSACK, NJ 07601",
+      "apiRecordId": null
+    }
+  ],
+  "problems": []
+}

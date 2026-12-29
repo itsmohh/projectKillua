@@ -1,0 +1,91 @@
+{
+  "slug": "bergen-youth-career-services",
+  "status": "published",
+  "sponsored": false,
+  "title": "Bergen County Youth Program (WIOA)",
+  "providerSlug": "bergen-county-job-center",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Free help with school, job training and finding work for people ages 16 to 24 who are not in school.",
+  "description": "You work with staff at the county job center to make a plan that fits you. It can include education, job training, work experience and help finding a job. The program is paid for by a federal law called the Workforce Innovation and Opportunity Act, or WIOA. You have to be eligible, so ask what you need to qualify.",
+  "location": {
+    "format": null,
+    "city": "Hackensack",
+    "county": "Bergen",
+    "state": "NJ",
+    "zip": "07601"
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Not attending school"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://bergenjobcenter.com/specialized-support/",
+    "steps": [
+      "Call the job center, or fill out its Service Request Form to book an appointment."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://bergenjobcenter.com/specialized-support/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The Workforce Innovation Opportunity Act (WIOA) youth program"
+    },
+    {
+      "url": "https://bergenjobcenter.com/specialized-support/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "provides FREE educational and employment services for eligible youth (16-24) not attending school."
+    },
+    {
+      "url": "https://bergenjobcenter.com/specialized-support/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "to connect to the appropriate department or complete the Service Request Form to book an appointment"
+    },
+    {
+      "url": "https://bergenjobcenter.com/contact/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "60 STATE STREET, HACKENSACK, NJ 07601"
+    }
+  ],
+  "lastVerified": "2026-12-29",
+  "verificationNotes": "The page doesn't say if you have to live in Bergen County, or if meetings are in person."
+}
