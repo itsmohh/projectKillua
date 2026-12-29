@@ -1,4 +1,5 @@
 import { Parser } from "htmlparser2";
+import { extractLinks, extractText, getDocumentProxy } from "unpdf";
 
 export type Page = {
   /** Where the page was after any redirects. */
@@ -57,4 +58,20 @@ export function readPage(html: string, url: string): Page {
       ),
     ],
   };
+}
+
+/** The text and links in a PDF, like a school's handbook. */
+export async function readPdf(bytes: Uint8Array, url: string): Promise<Page> {
+  const pdf = await getDocumentProxy(bytes, { verbosity: 0 });
+  try {
+    const { text } = await extractText(pdf);
+    const { links } = await extractLinks(pdf);
+    return {
+      url,
+      text: text.join("\n").trim(),
+      links: [...new Set(links.flat().filter((link) => /^https?:/.test(link)))],
+    };
+  } finally {
+    await pdf.loadingTask.destroy();
+  }
 }

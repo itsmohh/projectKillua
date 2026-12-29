@@ -52,6 +52,7 @@ describe("valuesCoverage", () => {
     ["Open to ages 14–17", program({}, { gradeLevels: [9, 10] }), 1],
     ["Open to ages 14–17", program({}, { gradeLevels: [6, 7, 8] }), 0],
     ["Open to ages 14–17", program({}), 0],
+    ["Open to ages 14–17", program({ category: "vocational_high_school" }), 1],
     ["Summer programs", program({ category: "summer_trade_camp" }), 1],
     ["Summer programs", program({ category: "pre_college", title: "Summer Scholars" }), 1],
     ["Summer programs", program({ category: "pre_college", ...term("Summer 2027") }), 1],

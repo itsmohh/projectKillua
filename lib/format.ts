@@ -17,6 +17,10 @@ export const CATEGORIES: Record<Category, { label: string; meaning: string }> = 
     label: "Career training",
     meaning: "Classes and hands-on training for a skilled job.",
   },
+  vocational_high_school: {
+    label: "Vocational high school",
+    meaning: "Public high school programs where you learn a career along with your regular classes.",
+  },
   pre_apprenticeship: {
     label: "Pre-apprenticeship",
     meaning:
@@ -164,7 +168,14 @@ export function nextExactDeadline(offering: Offering | null, today: string) {
  * Who can apply, in a few words for cards, like "Ages 16 to 24 · No diploma
  * needed". Null if the program posts none of it.
  */
-export function formatWho({ minAge, maxAge, gradeLevels, diplomaOrGedRequired }: Program["eligibility"]) {
+export function formatWho({
+  whoApplies,
+  minAge,
+  maxAge,
+  gradeLevels,
+  diplomaOrGedRequired,
+}: Program["eligibility"]) {
+  if (whoApplies !== null) return whoApplies;
   const facts = [
     gradeLevels && gradeLevels.length > 0
       ? formatGrades(gradeLevels)
@@ -200,6 +211,11 @@ export function currentOffering(program: Program): Offering | null {
   );
 }
 
+/** These have a cutoff even when the school doesn't post it, so we always say so. */
+export function formatNoDeadline({ category }: Program) {
+  return category === "vocational_high_school" ? "Deadline not posted" : null;
+}
+
 /**
  * The one date fact a card shows: the next deadline, or else whether it's open.
  * Null if we don't know. `deadline` is the next exact one, as YYYY-MM-DD.
@@ -211,7 +227,9 @@ export function formatKeyFact(program: Program, deadline: string | null) {
   const offering = currentOffering(program);
   if (offering?.applicationDeadlineApprox) return `Apply by ${offering.applicationDeadlineApprox}`;
   if (offering?.detailsNotPostedFor) return formatNotPosted(offering);
-  if (offering?.status === "open") return formatStatus("open");
+  if (offering?.status === "open") {
+    return [formatStatus("open"), formatNoDeadline(program)].filter(Boolean).join(" · ");
+  }
   return offering?.status === "upcoming" && offering.applicationOpens
     ? `Opens ${formatShortDate(offering.applicationOpens)}`
     : null;

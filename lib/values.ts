@@ -9,15 +9,16 @@ const isSummer = ({ title, category, offerings }: Program) =>
     [title, ...offerings.map(({ term }) => term)].some((words) => /summer/i.test(words ?? "")));
 
 /** Whether the listing's own ages or grades say someone aged 14 to 17 can join. */
-function takesAges14To17({ eligibility }: Program) {
+function takesAges14To17({ category, eligibility }: Program) {
+  if (category === "vocational_high_school") return true;
   const { minAge, maxAge, gradeLevels, diplomaOrGedRequired } = eligibility;
   if (diplomaOrGedRequired) return false;
   if (minAge !== null || maxAge !== null) return (minAge ?? 0) <= 17 && (maxAge ?? 99) >= 14;
   return gradeLevels?.some((grade) => grade >= 9) ?? false;
 }
 
-const hasNoAges = ({ eligibility: { minAge, maxAge, gradeLevels, diplomaOrGedRequired } }: Program) =>
-  minAge === null && maxAge === null && gradeLevels === null && !diplomaOrGedRequired;
+const hasNoAges = ({ eligibility: { whoApplies, minAge, maxAge, gradeLevels, diplomaOrGedRequired } }: Program) =>
+  whoApplies === null && minAge === null && maxAge === null && gradeLevels === null && !diplomaOrGedRequired;
 
 const VALUES: { name: string; matches: (program: Program) => boolean }[] = [
   { name: "Free", matches: ({ cost }) => cost.type === "free" },

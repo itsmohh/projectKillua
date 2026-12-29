@@ -57,10 +57,10 @@ describe("values", () => {
   );
 
   it("only takes clear words that applications are open", () => {
-    for (const yes of ["SUMMER 2027 APPLICATIONS NOW OPEN!", "Applications for Summer 2027 open now!", "Spring 2027: Apply Now!", "Registration is open", "may be submitted at any time before the application deadline"]) {
+    for (const yes of ["SUMMER 2027 APPLICATIONS NOW OPEN!", "Applications for Summer 2027 open now!", "Spring 2027: Apply Now!", "Registration is open", "Online Applications for the school year 2027 - 2028 are available now!", "may be submitted at any time before the application deadline"]) {
       expect(saysOpen(yes), yes).toBe(true);
     }
-    for (const no of ["Spend Summer 2027 with us", "Applications open March 1", "The application will open on Monday", "Reviewed on a rolling basis", "Applications are not yet open"]) {
+    for (const no of ["Spend Summer 2027 with us", "Applications open March 1", "The application will open on Monday", "Reviewed on a rolling basis", "Applications are not yet open", "Applications are available from the office"]) {
       expect(saysOpen(no), no).toBe(false);
     }
   });
@@ -216,7 +216,7 @@ describe("crawler", () => {
   it("tells a missing page from a passing problem", async () => {
     const { getPage } = crawl({
       "https://a.example/down": { status: 503 },
-      "https://a.example/file": { type: "application/pdf" },
+      "https://a.example/file": { type: "application/zip" },
       "https://b.example/robots.txt": { status: 500 },
     });
     const gone = async (url: string) => ((await getPage(url)) as { gone: boolean }).gone;
@@ -224,6 +224,28 @@ describe("crawler", () => {
     expect(await gone("https://a.example/file")).toBe(true);
     expect(await gone("https://a.example/down")).toBe(false);
     expect(await gone("https://b.example/")).toBe(false);
+  });
+
+  it("reads the words and links in a PDF", async () => {
+    const page = "BT /F1 12 Tf 10 50 Td (Apply by January 29, 2027) Tj ET";
+    const link = "<</Type/Annot/Subtype/Link/Rect[0 0 9 9]/A<</S/URI/URI(https://a.example/apply)>>>>";
+    const objects = [
+      "<</Type/Catalog/Pages 2 0 R>>",
+      "<</Type/Pages/Kids[3 0 R]/Count 1>>",
+      `<</Type/Page/Parent 2 0 R/MediaBox[0 0 300 100]/Contents 4 0 R/Resources<</Font<</F1 5 0 R>>>>/Annots[${link}]>>`,
+      `<</Length ${page.length}>>stream\n${page}\nendstream`,
+      "<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>",
+    ];
+    const body = `%PDF-1.4\n${objects.map((o, i) => `${i + 1} 0 obj${o} endobj\n`).join("")}trailer<</Size 6/Root 1 0 R>>\n%%EOF`;
+    const { getPage } = crawl({
+      "https://a.example/book.pdf": { type: "application/pdf", body },
+      "https://a.example/broken.pdf": { type: "application/pdf", body: "oops" },
+    });
+    expect(await getPage("https://a.example/book.pdf")).toMatchObject({
+      ok: true,
+      page: { text: "Apply by January 29, 2027", links: ["https://a.example/apply"] },
+    });
+    expect(await getPage("https://a.example/broken.pdf")).toMatchObject({ ok: false, gone: true });
   });
 
   it("asks only for what changed since last time", async () => {

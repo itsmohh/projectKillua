@@ -91,7 +91,7 @@ describe("formatting", () => {
 });
 
 describe("formatWho", () => {
-  const nothing = { minAge: null, maxAge: null, gradeLevels: null, diplomaOrGedRequired: null, residencyRequired: null, otherRequirements: null };
+  const nothing = { whoApplies: null, minAge: null, maxAge: null, gradeLevels: null, diplomaOrGedRequired: null, residencyRequired: null, otherRequirements: null };
   it.each([
     [{}, null],
     [{ minAge: 16, maxAge: 24, diplomaOrGedRequired: false }, "Ages 16 to 24 · No diploma needed"],
@@ -101,5 +101,6 @@ describe("formatWho", () => {
     [{ gradeLevels: [9, 11, 12] }, "Grades 9, 11 and 12"],
     [{ gradeLevels: [11] }, "Grade 11"],
     [{ gradeLevels: [] }, null],
+    [{ gradeLevels: [8], whoApplies: "8th graders applying for 9th grade" }, "8th graders applying for 9th grade"],
   ])("%o is %j", (known, text) => expect(formatWho({ ...nothing, ...known })).toBe(text));
 });

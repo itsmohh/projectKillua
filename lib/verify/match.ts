@@ -123,6 +123,7 @@ export function saysOpen(evidence: string) {
     /\b(apply|register|enroll) (now|today|any ?time)\b/i.test(text) ||
     /\b(applications?|registration|enrollment)\b[^.!?]{0,40}\b(now open|open now|(is|are) (now )?open)\b/i.test(text) ||
     /\bapplications open!/i.test(text) ||
+    /\bapplications?\b[^.!?]{0,40}\b(is|are) (available now|now available)\b/i.test(text) ||
     /\b(now|currently) accepting applications\b/i.test(text) ||
     /\bat any time before the (application )?deadline\b/i.test(text)
   );
