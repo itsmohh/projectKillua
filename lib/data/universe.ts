@@ -35,12 +35,12 @@ export const CATEGORIES = {
   "workforce-boards": {
     name: "Workforce boards (youth programs)",
     short: "Workforce board",
-    counts: ({ category }) => category === "youth_program",
+    counts: ({ category }) => category === "youth_program" || category === "summer_job",
   },
   "summer-jobs": {
     name: "State-funded summer youth jobs",
     short: "Summer jobs",
-    counts: ({ category, title }) => category === "youth_program" && /summer/i.test(title),
+    counts: ({ category }) => category === "summer_job",
   },
   colleges: {
     name: "Colleges and universities (pre-college)",

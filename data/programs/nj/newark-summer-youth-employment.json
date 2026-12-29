@@ -4,7 +4,7 @@
   "sponsored": false,
   "title": "Newark Summer Youth Employment Program",
   "providerSlug": "newark-youth-one-stop",
-  "category": "youth_program",
+  "category": "summer_job",
   "trades": [],
   "summary": "Paid summer jobs for Newark residents ages 14 to 24. The application for next summer isn't posted yet.",
   "description": "You get a summer job plus paid workshops on job skills and managing money. The program runs every summer. The 2026 application closed on April 27, 2026. More people apply than there are jobs, and a lottery picks who gets in. If you did it before, you have to apply again.",
@@ -29,9 +29,17 @@
   "cost": {
     "type": "paid_to_learn",
     "tuitionUsd": null,
-    "stipendOrWage": "Paid every two weeks, amount not posted",
+    "stipendOrWage": null,
     "financialAid": null,
-    "costNotes": "Free to apply and take part."
+    "costNotes": "Free to apply and take part. You're paid every two weeks."
+  },
+  "job": {
+    "payType": null,
+    "payUsd": null,
+    "payMaxUsd": null,
+    "payYear": null,
+    "hours": "Usually 15 to 25 hours a week",
+    "workingPapers": true
   },
   "credentialEarned": null,
   "howToApply": {
@@ -60,7 +68,7 @@
     {
       "url": "https://www.newarkyouthonestop.org/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "title"
       ],
@@ -69,7 +77,7 @@
     {
       "url": "https://www.newarkyouthonestop.org/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "eligibility.minAge",
         "eligibility.maxAge",
@@ -80,7 +88,7 @@
     {
       "url": "https://www.newarkyouthonestop.org/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -89,7 +97,7 @@
     {
       "url": "https://www.newarkyouthonestop.org/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps"
@@ -99,7 +107,7 @@
     {
       "url": "https://www.newarkyouthonestop.org/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "cost.type"
       ],
@@ -108,16 +116,16 @@
     {
       "url": "https://www.newarkyouthonestop.org/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
-        "cost.stipendOrWage"
+        "cost.costNotes"
       ],
       "excerpt": "to be paid directly every 2 weeks"
     },
     {
       "url": "https://www.newarkyouthonestop.org/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "cost.costNotes"
       ],
@@ -126,7 +134,7 @@
     {
       "url": "https://www.newarkyouthonestop.org/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "location.format"
       ],
@@ -135,7 +143,7 @@
     {
       "url": "https://www.newarkyouthonestop.org/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "howToApply.steps"
       ],
@@ -144,7 +152,7 @@
     {
       "url": "https://www.newarkyouthonestop.org/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "howToApply.steps"
       ],
@@ -153,7 +161,7 @@
     {
       "url": "https://www.newarkyouthonestop.org/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "location.city",
         "location.county",
@@ -165,7 +173,7 @@
     {
       "url": "https://www.newarkyouthonestop.org/syep",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "offerings.summer-2026.term",
         "offerings.summer-2026.applicationDeadline",
@@ -173,9 +181,27 @@
         "howToApply.url"
       ],
       "excerpt": "APPLICATION DEADLINE: APRIL 27, 2026 @ 11:59 PM"
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "job.hours"
+      ],
+      "excerpt": "Most programs are between 15 and 25 hours per week."
+    },
+    {
+      "url": "https://www.newarkyouthonestop.org/faqs",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "job.workingPapers"
+      ],
+      "excerpt": "OR WORK ELIGIBILITY (for youth 17 and under) Working papers"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-29",
   "verificationNotes": "We say it runs every summer because the home page says \"Each year we have more applicants than job openings\" and the FAQ tells people who took part last year to apply again. The site still says the 2026 application is \"now open\", but its deadline has passed. The in-person line is about 2024.",
   "freshness": {
     "tier": "hot",

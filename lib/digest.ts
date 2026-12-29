@@ -98,7 +98,7 @@ export function digestBody(input: DigestInput) {
     const offering = currentOffering(program);
     const status = program.status === "closed" ? "closed" : (offering?.status ?? "unknown");
     const facts = [
-      ["Cost", formatPrice(program.cost)],
+      ["Cost", formatPrice(program.cost, program.job)],
       ["Who can apply", formatWho(program.eligibility)],
       ["Deadline", offering && formatDeadline(offering)],
       ["Status", status === "unknown" ? null : formatStatus(status)],

@@ -21,6 +21,7 @@ import {
   formatDeadline,
   formatNotPosted,
   formatKind,
+  formatPay,
   formatPrice,
   formatPriceNote,
   formatStatus,
@@ -38,17 +39,20 @@ export function ProgramDetails({
   program,
   provider,
   similar,
+  workingPapersRule = null,
   today,
   panel = false,
 }: {
   program: Program;
   provider: Provider | null;
   similar: ProgramSummary[];
+  /** For summer jobs. */
+  workingPapersRule?: string | null;
   today: string;
   /** Beside the list on Explore, and not on its own page. */
   panel?: boolean;
 }) {
-  const { cost, howToApply, offerings } = program;
+  const { cost, howToApply, job, offerings } = program;
   const kind = formatKind(program);
   const hasPrice = cost.type === "paid" || cost.type === "low_cost";
   const hasCostDetails =
@@ -57,6 +61,8 @@ export function ProgramDetails({
     cost.costNotes !== null ||
     (cost.financialAid !== null && cost.financialAid.length > 0);
   const requirements = listRequirements(program.eligibility);
+  // Someone who's 18 doesn't need them.
+  const papers = job && (program.eligibility.minAge ?? 0) < 18 ? workingPapersRule : null;
 
   return (
     // On wide screens the price and the apply button sit beside the facts, and
@@ -110,6 +116,24 @@ export function ProgramDetails({
             )}
           </Section>
 
+          {job && (
+            <Section title="Pay and hours">
+              <p>
+                <strong>Pay:</strong> {formatPay(job)}
+              </p>
+              <p>
+                <strong>Hours:</strong> {job.hours ?? "Not confirmed"}
+              </p>
+              {papers && (
+                <p>
+                  <strong>Working papers:</strong> {papers}
+                  {job.workingPapers && " This program asks to see them."}
+                </p>
+              )}
+              {cost.costNotes !== null && <p>{cost.costNotes}</p>}
+            </Section>
+          )}
+
           {offerings.length > 1 && (
             <Section title="Dates">
               <ul className="space-y-6">
@@ -125,29 +149,31 @@ export function ProgramDetails({
             </Section>
           )}
 
-          <Section title="Cost and aid">
-            {!hasCostDetails && <p>{formatPrice(cost) ?? "Cost not confirmed"}</p>}
-            {cost.stipendOrWage !== null && (
-              <p>
-                <strong>Pay:</strong> {cost.stipendOrWage}
-              </p>
-            )}
-            {cost.costNotes !== null && <p>{cost.costNotes}</p>}
-            {cost.financialAid !== null && (
-              <Bullets
-                items={
-                  cost.financialAid.length > 0 ? cost.financialAid : ["No financial aid offered"]
-                }
-              />
-            )}
-            {hasPrice && (
-              <p>
-                <Link href="/paying-for-it" className={`${linkClass} inline-block py-1`}>
-                  See ways to pay for training or college
-                </Link>
-              </p>
-            )}
-          </Section>
+          {!job && (
+            <Section title="Cost and aid">
+              {!hasCostDetails && <p>{formatPrice(cost) ?? "Cost not confirmed"}</p>}
+              {cost.stipendOrWage !== null && (
+                <p>
+                  <strong>Pay:</strong> {cost.stipendOrWage}
+                </p>
+              )}
+              {cost.costNotes !== null && <p>{cost.costNotes}</p>}
+              {cost.financialAid !== null && (
+                <Bullets
+                  items={
+                    cost.financialAid.length > 0 ? cost.financialAid : ["No financial aid offered"]
+                  }
+                />
+              )}
+              {hasPrice && (
+                <p>
+                  <Link href="/paying-for-it" className={`${linkClass} inline-block py-1`}>
+                    See ways to pay for training or college
+                  </Link>
+                </p>
+              )}
+            </Section>
+          )}
 
           {program.status !== "closed" && howToApply.url && (
             <Section title="How to apply">
@@ -196,7 +222,7 @@ export function ProgramDetails({
 
 /** What to do next: apply, save the date, or open the page. */
 function Actions({ program, today, panel }: { program: Program; today: string; panel: boolean }) {
-  const { cost, howToApply, slug, status } = program;
+  const { cost, howToApply, job, slug, status } = program;
   const isClosed = status === "closed";
   const isOpen = !isClosed && currentOffering(program)?.status === "open";
   const priceNote = formatPriceNote(cost);
@@ -248,7 +274,7 @@ function Actions({ program, today, panel }: { program: Program; today: string; p
   return (
     <Card className="mt-6 lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0 lg:self-start lg:p-6">
       <p className="text-3xl font-medium">
-        {formatPrice(cost) ?? "Cost not confirmed"}
+        {formatPrice(cost, job) ?? "Cost not confirmed"}
         {priceNote && "."}
       </p>
       {priceNote && <p className="mt-1 font-semibold">{priceNote}</p>}
@@ -287,7 +313,7 @@ function describeStatus(program: Program) {
  * compare. A line says so when we don't know.
  */
 function AtAGlance({ program }: { program: Program }) {
-  const { cost, eligibility, location, offerings } = program;
+  const { cost, eligibility, job, location, offerings } = program;
   // With more than one term, the dates get their own section.
   const offering = offerings.length === 1 ? offerings[0] : null;
   const deadline = offering && formatDeadline(offering);
@@ -295,7 +321,7 @@ function AtAGlance({ program }: { program: Program }) {
     parts.filter(Boolean).join(" · ") || null;
 
   const rows: [icon: LucideIcon, label: string, main: string | null, more: string | null, unknown: string | null][] = [
-    [Banknote, "Cost", formatPrice(cost), formatPriceNote(cost), "Cost not confirmed"],
+    [Banknote, job ? "Pay" : "Cost", formatPrice(cost, job), formatPriceNote(cost), "Cost not confirmed"],
     [
       UserRound,
       "Who can apply",
@@ -332,8 +358,8 @@ function AtAGlance({ program }: { program: Program }) {
     [
       Clock,
       "Time",
-      offering && (offering.duration ?? offering.schedule),
-      offering?.duration ? offering.schedule : null,
+      job?.hours ?? (offering && (offering.duration ?? offering.schedule)),
+      job?.hours ? offering && join(offering.duration, offering.schedule) : offering?.duration ? offering.schedule : null,
       // Left out when missing, because the description sometimes covers it.
       null,
     ],
@@ -403,12 +429,14 @@ function listRequirements(eligibility: Program["eligibility"]) {
 
 /** What we couldn't confirm, as questions to take to the program. */
 function NotConfirmed({ program, website }: { program: Program; website: string | null }) {
-  const { category, cost, eligibility, location, offerings, status } = program;
+  const { category, cost, eligibility, job, location, offerings, status } = program;
   if (status === "closed") return null;
   const charges = cost.type !== "free" && cost.type !== "paid_to_learn";
   const questions = [
     charges && cost.tuitionUsd === null && cost.perCreditUsd === null && "How much does it cost in total?",
     charges && cost.financialAid === null && "Is there financial aid?",
+    job && job.payUsd === null && "How much does it pay?",
+    job && job.hours === null && "How many hours would I work?",
     !hasAges(eligibility) &&
       eligibility.gradeLevels === null &&
       eligibility.whoApplies === null &&
@@ -419,13 +447,13 @@ function NotConfirmed({ program, website }: { program: Program; website: string 
       eligibility.diplomaOrGedRequired === null &&
       "Do I need a diploma or GED?",
     eligibility.residencyRequired === null && "Do I have to live in a certain place?",
-    location.city === null && location.format !== "online" && "Where are the classes?",
+    location.city === null && location.format !== "online" && (job ? "Where would I work?" : "Where are the classes?"),
     location.format === null && "Is it online or in person?",
     (offerings.length === 0 ||
       offerings.some((o) => formatDeadline(o) === null && !o.rollingAdmission)) &&
       "When is the application deadline?",
     (offerings.length === 0 || offerings.some((o) => o.startDate === null)) && "When does it start?",
-  ].filter((question) => question !== false);
+  ].filter((question) => typeof question === "string");
   if (questions.length === 0) return null;
   return (
     <Section title="Ask before you apply">

@@ -192,7 +192,7 @@ function filled(fields: Record<string, unknown>) {
   return Object.fromEntries(Object.entries(fields).filter(([, value]) => value !== null));
 }
 
-/** One thing the "Apprenticeships explained" page says. */
+/** One thing a page of ours explains, like "Apprenticeships explained". */
 const guideFactSchema = z.strictObject({
   id: tradeKey,
   /** A list when the page shows it as bullets. */
@@ -203,9 +203,14 @@ const guideFactSchema = z.strictObject({
 
 export type GuideFact = z.infer<typeof guideFactSchema>;
 
+/** Each file of them. */
+export const GUIDES = ["apprenticeships", "working-under-18"] as const;
+export type GuideName = (typeof GUIDES)[number];
+export type Guides = Partial<Record<GuideName, GuideFact[]>>;
+
 /** Reference records nobody has checked for a while, as messages. */
 export function staleReference(
-  { licenses, aid, guide }: { licenses: Licenses; aid: Aid[]; guide: GuideFact[] },
+  { licenses, aid, guides }: { licenses: Licenses; aid: Aid[]; guides: Guides },
   today: string,
 ): string[] {
   const records: [string, string | null][] = [
@@ -214,10 +219,9 @@ export function staleReference(
       lastVerified,
     ]),
     ...aid.map(({ id, lastVerified }): [string, string] => [`aid.json: ${id}`, lastVerified]),
-    ...guide.map(({ id, lastVerified }): [string, string] => [
-      `apprenticeships.json: ${id}`,
-      lastVerified,
-    ]),
+    ...Object.entries(guides).flatMap(([name, facts]) =>
+      facts.map(({ id, lastVerified }): [string, string] => [`${name}.json: ${id}`, lastVerified]),
+    ),
   ];
   return records.flatMap(([name, lastVerified]) =>
     lastVerified !== null && daysBetween(lastVerified, today) > FRESH_DAYS
@@ -252,8 +256,12 @@ export function readAid(referenceDir = REFERENCE_DIR): Aid[] {
   return z.array(aidSchema).parse(readJson(referenceDir, "aid.json"));
 }
 
-export function readGuide(referenceDir = REFERENCE_DIR): GuideFact[] {
-  return z.array(guideFactSchema).parse(readJson(referenceDir, "apprenticeships.json"));
+export function readGuide(name: GuideName, referenceDir = REFERENCE_DIR): GuideFact[] {
+  return z.array(guideFactSchema).parse(readJson(referenceDir, `${name}.json`));
+}
+
+export function readGuides(): Guides {
+  return Object.fromEntries(GUIDES.map((name) => [name, readGuide(name)]));
 }
 
 /** Problems with the reference files, as messages. */
@@ -281,12 +289,13 @@ export function checkReference(referenceDir = REFERENCE_DIR): string[] {
     if (aid.filter(({ id }) => id === item.id).length > 1) fail("used more than once");
   }
 
-  const guide = check("apprenticeships.json", z.array(guideFactSchema)) ?? [];
-  for (const item of guide) {
-    const fail = (message: string) =>
-      errors.push(`reference/apprenticeships.json: ${item.id}: ${message}`);
-    checkSupports(["text"], item, fail);
-    if (guide.filter(({ id }) => id === item.id).length > 1) fail("used more than once");
+  for (const name of GUIDES) {
+    const guide = check(`${name}.json`, z.array(guideFactSchema)) ?? [];
+    for (const item of guide) {
+      const fail = (message: string) => errors.push(`reference/${name}.json: ${item.id}: ${message}`);
+      checkSupports(["text"], item, fail);
+      if (guide.filter(({ id }) => id === item.id).length > 1) fail("used more than once");
+    }
   }
 
   const licenses = check("licenses.json", licensesSchema);

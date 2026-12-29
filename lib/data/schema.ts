@@ -161,6 +161,35 @@ export const offeringSchema = z
     message: "End date is before the start date",
   });
 
+/** What a summer job or paid internship pays and asks for. */
+export const jobSchema = z
+  .strictObject({
+    /** Hourly pay, or one amount for the whole program. */
+    payType: unknownable(z.enum(["hourly", "stipend"])),
+    /** The lowest pay, if it depends. In dollars an hour, or for the whole program. */
+    payUsd: unknownable(z.number().positive()),
+    /** The highest, if the page gives a range. */
+    payMaxUsd: unknownable(z.number().positive()),
+    /** The year the pay is from, if this year's isn't posted yet. */
+    payYear: unknownable(z.int().min(2020).max(2100)),
+    /** Like "25 hours a week" or "Up to 200 hours in total". */
+    hours: unknownable(text),
+    /** The program's own page asks for them. New Jersey's rule for minors is in reference/working-under-18.json. */
+    workingPapers: unknownable(z.boolean()),
+  })
+  .refine((j) => j.payUsd === null || j.payType !== null, {
+    path: ["payType"],
+    message: "Say if the pay is hourly or a stipend",
+  })
+  .refine((j) => j.payMaxUsd === null || (j.payUsd !== null && j.payMaxUsd > j.payUsd), {
+    path: ["payMaxUsd"],
+    message: "Needs a lower payUsd",
+  })
+  .refine((j) => j.payYear === null || j.payUsd !== null, {
+    path: ["payYear"],
+    message: "There's no pay for this year to describe",
+  });
+
 export const programSchema = z
   .strictObject({
     slug,
@@ -179,6 +208,7 @@ export const programSchema = z
         "apprenticeship",
         "summer_trade_camp",
         "youth_program",
+        "summer_job",
       ]),
     ),
     /**
@@ -247,6 +277,8 @@ export const programSchema = z
         path: ["tuitionUsd"],
         message: "A free program can't charge tuition",
       }),
+    /** Only for summer_job, which always has it. */
+    job: unknownable(jobSchema),
     credentialEarned: unknownable(text),
     outcomes: unknownable(text),
     howToApply: z.strictObject({
@@ -271,6 +303,10 @@ export const programSchema = z
   .refine((p) => !p.dualEnrollment || p.category === "pre_college", {
     path: ["dualEnrollment"],
     message: "Only a pre_college program can be dual enrollment",
+  })
+  .refine((p) => (p.category === "summer_job") === (p.job !== null), {
+    path: ["job"],
+    message: "Every summer_job needs a job, and nothing else can have one",
   });
 
 /** data/state/force-check.json: what to re-check, whatever the schedule says. */
@@ -290,4 +326,5 @@ export const forceCheckSchema = z.array(
 export type Source = z.infer<typeof sourceSchema>;
 export type Provider = z.infer<typeof providerSchema>;
 export type Offering = z.infer<typeof offeringSchema>;
+export type Job = z.infer<typeof jobSchema>;
 export type Program = z.infer<typeof programSchema>;

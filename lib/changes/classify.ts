@@ -17,11 +17,11 @@ const ROUTINE_FILES =
   /^data\/(state\/(pages|schedule|watch)\.json|universe\/watchlist\.json|candidates\/watchlist\.json|reference\/occupations\.json|candidates\/(training-provider-results|scorecard)\/[^/]+\.json)$/;
 
 /** Facts shown on the site. Only the days we checked them are routine. */
-const REFERENCE_FACTS = /^data\/reference\/(licenses|aid|apprenticeships)\.json$/;
+const REFERENCE_FACTS = /^data\/reference\/(licenses|aid|apprenticeships|working-under-18)\.json$/;
 
 /** The only files the daily updater's routine pull request may change. */
 const DAILY_FILES =
-  /^data\/(state\/(pages|schedule|watch)\.json|(universe|candidates)\/watchlist\.json|(programs|providers)\/[a-z]{2}\/[a-z0-9-]+\.json|reference\/(licenses|aid|apprenticeships)\.json)$/;
+  /^data\/(state\/(pages|schedule|watch)\.json|(universe|candidates)\/watchlist\.json|(programs|providers)\/[a-z]{2}\/[a-z0-9-]+\.json|reference\/(licenses|aid|apprenticeships|working-under-18)\.json)$/;
 
 /** Whether a change may go live without a person seeing it. */
 export function canAutoMerge({ path, kind }: FileChange) {

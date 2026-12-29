@@ -1,5 +1,6 @@
 import type { ProgramFile } from "@/components/program-panel";
 import { repository } from "@/lib/data/repository";
+import { workingPapersRule } from "@/lib/data/working-papers";
 
 export async function generateStaticParams() {
   const programs = await repository.listPrograms();
@@ -14,6 +15,7 @@ export async function GET(_request: Request, { params }: RouteContext<"/programs
   // Sources are never shown, so they aren't sent either.
   const file: ProgramFile = {
     program: { ...program, sources: [] },
+    workingPapersRule: program.job && (await workingPapersRule(repository)),
     provider: provider && { ...provider, sources: [] },
   };
   return Response.json(file);

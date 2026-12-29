@@ -18,6 +18,7 @@ export function programFacts(program: Program): string[] {
     ...filled("location.", program.location),
     ...filled("eligibility.", program.eligibility),
     ...filled("cost.", program.cost),
+    ...filled("job.", program.job ?? {}),
     ...filled("howToApply.", program.howToApply),
     ...program.offerings.flatMap((offering) =>
       filled(`offerings.${offering.id}.`, {

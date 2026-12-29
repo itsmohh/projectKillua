@@ -149,6 +149,14 @@ export function hasAmount(evidence: string, amount: number) {
   ].some(([, number]) => Number(number.replaceAll(",", "")) === amount);
 }
 
+/** Whether the evidence says the pay is by the hour, or a stipend. */
+export function saysPayType(evidence: string, type: string) {
+  const text = normalize(evidence);
+  return type === "hourly"
+    ? /(\b(per|an|a|each) |\/ ?)(hour|hr)\b|\bhourly\b/i.test(text)
+    : /\bstipends?\b/i.test(text);
+}
+
 /** Whether the evidence gives these school grades, as "9-12", "9th" or "juniors". */
 export function hasGrades(evidence: string, grades: number[]) {
   const text = normalize(evidence).toLowerCase();

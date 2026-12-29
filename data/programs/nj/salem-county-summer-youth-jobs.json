@@ -4,7 +4,7 @@
   "sponsored": false,
   "title": "Salem County Summer Youth Work Experience",
   "providerSlug": "salem-county-workforce-development",
-  "category": "youth_program",
+  "category": "summer_job",
   "trades": [],
   "summary": "Paid summer jobs for Salem County residents ages 16 to 24. Details for next summer aren't posted yet.",
   "description": "You get job-readiness training, then a summer job. In 2026, it ran from June through August.",
@@ -28,9 +28,17 @@
   "cost": {
     "type": "paid_to_learn",
     "tuitionUsd": null,
-    "stipendOrWage": "$17 an hour in 2026, for up to 200 hours",
+    "stipendOrWage": null,
     "financialAid": null,
     "costNotes": null
+  },
+  "job": {
+    "payType": "hourly",
+    "payUsd": 17,
+    "payMaxUsd": null,
+    "payYear": 2026,
+    "hours": "Up to 200 hours in total",
+    "workingPapers": null
   },
   "credentialEarned": null,
   "howToApply": {
@@ -55,18 +63,18 @@
     {
       "url": "https://scvts.org/scwd-summer-youth-internship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "title",
         "offerings.summer-2026.term",
-        "cost.stipendOrWage"
+        "job.payYear"
       ],
       "excerpt": "Summer Youth Work Experience Program Dates: June 2026 through August 2026"
     },
     {
       "url": "https://scvts.org/scwd-summer-youth-internship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "eligibility.minAge",
         "eligibility.maxAge",
@@ -80,24 +88,26 @@
     {
       "url": "https://scvts.org/scwd-summer-youth-internship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "cost.type",
-        "cost.stipendOrWage"
+        "job.payType",
+        "job.payUsd",
+        "job.hours"
       ],
       "excerpt": "Participants will be paid a stipend of $17.00 per hour for a maximum of 200 hours"
     },
     {
       "url": "https://scvts.org/scwd-summer-youth-internship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "follow the link Salem County Summer Youth Internship to submit your application."
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-29",
   "verificationNotes": "The page doesn't say where the jobs are or if they're in person. The 2026 program is over and 2027 isn't posted yet.",
   "freshness": {
     "tier": "warm",
