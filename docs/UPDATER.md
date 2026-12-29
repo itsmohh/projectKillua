@@ -91,7 +91,7 @@ git fetch origin main && git checkout --detach FETCH_HEAD
 npm ci
 ```
 
-In the cloud environment, put `NODE_USE_ENV_PROXY=1` before `npm run schedule`, `page` and `verify`.
+In the cloud environment, put `NODE_USE_ENV_PROXY=1` before `npm run schedule`, `watch`, `page` and `verify`.
 
 Check that `npm run validate:data` passes. If it doesn't, or a script crashes, don't try to fix code. Stop and explain it in your summary.
 
@@ -140,7 +140,21 @@ Only if every flagged listing is done.
 - If the site doesn't say, leave them `null` and add this to `verificationNotes`: "No age or grade on the provider's site (looked on YYYY-MM-DD)."
 - Run `npm run verify -- <slug> --write`.
 
-**Then new programs.** Run `npm run leads` and take up to **5**. Choose them in this order:
+**Then the watchlist.** `data/universe/watchlist.json` has the pages where each place lists its programs.
+
+```bash
+NODE_USE_ENV_PROXY=1 npm run watch
+```
+
+It reads the pages that are due and prints what's new on each, in the order to look at them: summer and pre-college pages first. For each page it prints:
+
+- Open links that look like programs, and decide if each program is worth listing (step 1 of `docs/ENRICH.md`).
+- Add each one that is, and that we don't list yet, to `data/candidates/watchlist.json`: `institution` (its ID in the watchlist), `title`, `url`, `foundOn` (today), `program: null`, `skipped: null`. Check that it isn't there already, or listed under another name.
+- If someone could mistake it for a program for us, but it isn't, add it with the reason in `skipped`. Ignore everything else that's new, like news and events.
+- Once you've handled everything new on a page, run `npm run watch -- --done <address>`. Pages you don't get to come back in the next run.
+- If a page on the watchlist is gone or lists nothing useful, replace it with the right one from the same official site. If you find a new institution's page, add it.
+
+**Then new programs.** Run `npm run leads`. It says how many new listings you may add today: **15** a day December–March, **5** the rest of the year. Don't go over it, and don't rush to reach it. Leads from the watchlist come first. When one has a listing, put the listing's slug in its `program`, even if the listing is still waiting for the owner. Within each group, choose in this order:
 
 1. Pays you to learn, including apprenticeships.
 2. Free.

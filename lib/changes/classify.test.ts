@@ -69,6 +69,10 @@ describe("classifyFile", () => {
       canAutoMerge({ path, kind, changes: [] });
     expect(auto(FILE, "routine")).toBe(true);
     expect(auto("data/state/schedule.json", "routine")).toBe(true);
+    expect(auto("data/state/watch.json", "routine")).toBe(true);
+    expect(auto("data/universe/watchlist.json", "routine")).toBe(true);
+    expect(auto("data/candidates/watchlist.json", "routine")).toBe(true);
+    expect(auto("data/universe/checks.json", "routine")).toBe(false);
     expect(auto(FILE, "review")).toBe(false);
     expect(auto("data/reference/occupations.json", "routine")).toBe(false);
     expect(auto("data/candidates/scorecard/a.json", "routine")).toBe(false);

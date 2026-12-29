@@ -53,6 +53,7 @@ data/
   candidates/<source>/<id>.json             # raw normalized records from ingest, not published
   candidates/decisions.json                 # leads a person ruled out, or checked for duplicates
   universe/<category>.json                  # every place on official NJ lists that could have a program for us
+  universe/watchlist.json                   # the pages where each of those lists its programs, read again on a schedule
   universe/checks.json                      # what we found at each. "Listed" and "draft" come from our listings
   reference/occupations.json                # SOC codes, titles, NJ wages (from BLS)
   reference/trades.json                     # our trade taxonomy mapped to SOC and CIP codes. `onHold` fields only collect leads
@@ -184,9 +185,10 @@ Each run (`npm run schedule`):
 1. **Cheap pass (no AI), every listing due:** ask each source page whether it changed (a conditional HTTP request and a fingerprint of its words), check that every excerpt is still there, and check the apply link. If nothing changed, `lastVerified` moves to today. Providers are checked every 14 days.
 2. **Deep pass (AI), only listings with a reason:** a page changed, an excerpt or page is gone, the apply link broke, a deadline passed, someone asked for a re-check, or a site failed 3 checks in a row. Run steps B and C. When a shared page changes, every program that uses it is flagged.
 3. **Per-run cap:** at most 25 deep checks per run, closest date first (a deadline or a `checkBy` day), then oldest `lastVerified`. Leftovers carry over to the next run. Clicks aren't used for the order yet, because reading them needs privileged database access (section 9).
-4. Bulk ingest (step A) runs **weekly**, not every run. BLS data updates **yearly**.
+4. **Watchlist** (`npm run watch`): read the pages where each place in `data/universe/` lists its programs. Summer, pre-college and youth pages weekly December–March, everything else monthly. It prints only the lines and links that are new. New programs become leads in `data/candidates/watchlist.json`, and then listings.
+5. Bulk ingest (step A) runs **weekly**, not every run. BLS data updates **yearly**.
 
-**What it remembers** is in `data/state/`: `pages.json` (each page's fingerprint and last answer) and `schedule.json` (the deep-check queue, and when each program's facts last changed). A listing leaves the queue only when its own `lastVerified` changes on `main`. So if a correction is still waiting in a review PR, the old facts are never marked as checked.
+**What it remembers** is in `data/state/`: `pages.json` (each page's fingerprint and last answer), `schedule.json` (the deep-check queue, and when each program's facts last changed), and `watch.json` (short codes for what we've already looked at on each watchlist page, never its words). A listing leaves the queue only when its own `lastVerified` changes on `main`. So if a correction is still waiting in a review PR, the old facts are never marked as checked.
 
 ---
 
@@ -195,7 +197,7 @@ Each run (`npm run schedule`):
 - **GitHub Actions: CI on every PR.** Runs `validate:data`, `test` (Vitest), `lint` and `build`. Required to pass before merging. Passed deadlines and stale `lastVerified` dates only warn.
 - **GitHub Actions: daily rebuild** (`.github/workflows/daily-rebuild.yml`, just after midnight New Jersey time). Calls a Vercel deploy hook so open/closed status stays current. The hook URL is stored as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL`.
 - **GitHub Actions: weekly ingest** (`.github/workflows/ingest.yml`, Mondays). Runs step A with no AI and opens (or updates) one "Dataset refresh" PR if candidates or reference data changed, after running all the checks. If a source fails, its old data is kept and the run is marked as failed. API keys are stored as GitHub Actions secrets.
-- **Claude scheduled task: every day.** Runs the freshness run in section 6 plus enrichment of the best new candidates (max 5 new programs per run). Prompt lives in `docs/UPDATER.md`. Its cloud environment needs network access to the APIs above and to provider websites. API keys are stored as network secrets, never in the repo.
+- **Claude scheduled task: every day.** Runs the freshness run in section 6 plus enrichment of the best new candidates (max 15 new programs per day December–March, 5 the rest of the year). Prompt lives in `docs/UPDATER.md`. Its cloud environment needs network access to the APIs above and to provider websites. API keys are stored as network secrets, never in the repo.
 - **Data health report** (`npm run health`), included in every updater PR: share of published programs verified within 30 days, broken links, drafts waiting, deep checks done and carried over, candidates waiting, and how much of New Jersey we cover by category and county. Passed deadlines and `lastVerified` dates over 60 days old are errors here.
 
 **Later scale option:** if the volume of deep checks outgrows the scheduled task, move step B into a GitHub Action that calls the Claude API in batches. The pipeline design doesn't change.
@@ -272,7 +274,8 @@ Each run (`npm run schedule`):
 1. `npm run schedule` on a clean `main`: finds due listings and runs the cheap pass.
 2. Bring back changes still waiting for the owner.
 3. Deep-check the top 25 flagged items with enrich + verify.
-4. Enrich up to 5 of the best new candidates as drafts, or as published if every required field is verified.
-5. Run `validate:data`, `test`, `lint`, `build`, `health` and `changes`.
-6. Open the Routine PR (`auto-merge-ok`), which merges by itself. Save anything for review on the branch `claude/updater-waiting`, and on Monday open it as one Review PR (`needs-review`). `npm run changes` says if something is urgent, and then it opens that day. Each has the health summary. `npm run changes -- --commit` makes their branches.
-7. Never merge. Never change code outside `data/` during an updater run.
+4. Read the watchlist pages that are due, and save the new programs on them as leads.
+5. Enrich the best new candidates, up to 15 a day December–March and 5 otherwise, as drafts, or as published if every required field is verified.
+6. Run `validate:data`, `test`, `lint`, `build`, `health` and `changes`.
+7. Open the Routine PR (`auto-merge-ok`), which merges by itself. Save anything for review on the branch `claude/updater-waiting`, and on Monday open it as one Review PR (`needs-review`). `npm run changes` says if something is urgent, and then it opens that day. Each has the health summary. `npm run changes -- --commit` makes their branches.
+8. Never merge. Never change code outside `data/` during an updater run.
