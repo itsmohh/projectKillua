@@ -1,6 +1,6 @@
 {
   "slug": "acit-evening-trade-classes",
-  "status": "draft",
+  "status": "published",
   "sponsored": false,
   "title": "Evening Trade Classes",
   "providerSlug": "atlantic-county-institute-of-technology",
@@ -142,7 +142,7 @@
     }
   ],
   "lastVerified": "2026-12-28",
-  "verificationNotes": "Prices, course lengths and class times are only in a brochure on Google Drive, which our reader can't check. No age on the provider's site (looked on 2026-12-28).",
+  "verificationNotes": "The page doesn't say if classes are online or in person, so the listing tells people to ask. Prices, course lengths and class times are only in a brochure on Google Drive, which our reader can't check. No age on the provider's site (looked on 2026-12-28).",
   "freshness": {
     "tier": "warm",
     "nextCheckDue": "2027-01-11"

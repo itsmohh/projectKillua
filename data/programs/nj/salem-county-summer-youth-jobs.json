@@ -1,13 +1,13 @@
 {
   "slug": "salem-county-summer-youth-jobs",
-  "status": "draft",
+  "status": "closed",
   "sponsored": false,
   "title": "Salem County Summer Youth Work Experience",
   "providerSlug": "salem-county-workforce-development",
   "category": "youth_program",
   "trades": [],
   "summary": "Paid summer jobs for Salem County residents ages 16 to 24. Details for next summer aren't posted yet.",
-  "description": "You get training on how to work, then a summer job. In 2026, it ran from June through August.",
+  "description": "You get job-readiness training, then a summer job. In 2026, it ran from June through August.",
   "location": {
     "format": null,
     "state": "NJ",
@@ -98,7 +98,7 @@
     }
   ],
   "lastVerified": "2026-12-28",
-  "verificationNotes": null,
+  "verificationNotes": "The page doesn't say where the jobs are or if they're in person. The 2026 program is over and 2027 isn't posted yet.",
   "freshness": {
     "tier": "warm",
     "nextCheckDue": "2027-01-11"
