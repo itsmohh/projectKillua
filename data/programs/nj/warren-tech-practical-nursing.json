@@ -1,0 +1,198 @@
+{
+  "slug": "warren-tech-practical-nursing",
+  "status": "published",
+  "sponsored": false,
+  "title": "Licensed Practical Nursing",
+  "providerSlug": "warren-county-technical-school",
+  "category": "trade_school",
+  "trades": [
+    "practical-nursing"
+  ],
+  "summary": "An 11-month evening practical nursing (LPN) program for ages 18 and up. The next class starts in August.",
+  "description": "You take classes and train with patients to get ready for the license exam (NCLEX-PN). You have to go to one information session before you apply. Sessions are planned each month through April.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Phillipsburg",
+    "county": "Warren",
+    "zip": "08865"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to one information session",
+      "Score 58 or higher on the TEAS entrance test"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 20000,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "This is the price for the whole program. You pay $1,000 of it as a deposit once you're accepted, and you don't get the deposit back. Textbooks are included."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+    "steps": [
+      "Go to one information session.",
+      "Take the TEAS test in person at the school.",
+      "Turn in the application with your diploma or GED."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "august-2027",
+      "term": "August 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-08-02",
+      "endDate": null,
+      "duration": "11 months",
+      "schedule": "Monday to Thursday, 3:30 PM to 9:00 PM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Classroom Location: Phillipsburg Education Center (PEC) 445 Marshall Street, Phillipsburg, NJ 08865"
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Licensed Practical Nursing Program Warren County Technical School"
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.format",
+        "offerings.august-2027.schedule"
+      ],
+      "excerpt": "Full-time Evenings, In-Person Monday, Tuesday, Wednesday, and Thursday Evenings 3:30 pm – 9:00 pm"
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "The program is suitable for any applicant age 18+ with a valid high school diploma."
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps",
+        "howToApply.url"
+      ],
+      "excerpt": "you must first attend an Information Session"
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "The required score for entry is at least 58 or above."
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "For entry into this program, the TEAS exam MUST be taken IN PERSON at our testing site."
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Must submit a valid High School Diploma or GED with official application."
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "The cost of the entire 11-month program is a flat rate of $ 20,000"
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "$1,000 Deposit – SUBMIT ONLY UPON ACCEPTANCE!"
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "This deposit is non-refundable per institution policy."
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "utilized for the majority of the program’s curriculum content Textbooks"
+    },
+    {
+      "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.august-2027.term",
+        "offerings.august-2027.startDate",
+        "offerings.august-2027.duration"
+      ],
+      "excerpt": "Program Duration: 11 Months (August to June) Class of 2028: August 2, 2027 – June 2028"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}

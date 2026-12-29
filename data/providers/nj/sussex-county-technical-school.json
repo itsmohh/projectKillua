@@ -1,0 +1,34 @@
+{
+  "slug": "sussex-county-technical-school",
+  "name": "Sussex County Technical School",
+  "type": "vocational_school",
+  "website": "https://www.sussextech.org/",
+  "state": "NJ",
+  "county": "Sussex",
+  "city": "Sparta",
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638240",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "General Information – Adult Career Center – Sussex County Technical School"
+    },
+    {
+      "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638240",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "105 North Church Rd, Sparta, NJ 07871"
+    }
+  ],
+  "lastVerified": "2026-12-28"
+}

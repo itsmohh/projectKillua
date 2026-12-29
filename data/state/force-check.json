@@ -47,5 +47,40 @@
   {
     "aid": "fafsa",
     "reason": "The state's aid website (NJFAMS) is down, and the state may change its February 15, April 15 and September 15, 2027 deadlines. Read hesaa.org's deadline pages every run. Once the website is back, update the dates, set deadlinesUnderReview to false, remove its sources, and remove this entry."
+  },
+  {
+    "program": "acit-evening-trade-classes",
+    "checkBy": "2027-01-26",
+    "reason": "The spring 2027 classes start January 25, 2027. Look for the next ones."
+  },
+  {
+    "program": "sussex-tech-welding",
+    "checkBy": "2027-08-15",
+    "reason": "Look for the fall 2027 sign-up dates and a current price. The page still shows 2025 class dates."
+  },
+  {
+    "program": "salem-county-summer-youth-jobs",
+    "checkBy": "2027-04-15",
+    "reason": "Look for the summer 2027 application. The 2026 one was posted May 1, 2026."
+  },
+  {
+    "program": "hudson-tech-carpentry",
+    "checkBy": "2027-07-15",
+    "reason": "Sign-up for the next school year starts in July. Look for the new class dates and price."
+  },
+  {
+    "program": "hudson-tech-cosmetology",
+    "checkBy": "2027-07-15",
+    "reason": "Sign-up for the next school year starts in July. Look for the new class dates and price."
+  },
+  {
+    "program": "hudson-tech-electrical",
+    "checkBy": "2027-07-15",
+    "reason": "Sign-up for the next school year starts in July. Look for the new class dates and price."
+  },
+  {
+    "program": "hudson-tech-plumbing",
+    "checkBy": "2027-07-15",
+    "reason": "Sign-up for the next school year starts in July. Look for the new class dates and price."
   }
 ]

@@ -1,0 +1,34 @@
+{
+  "slug": "salem-county-vocational-technical-schools",
+  "name": "Salem County Vocational Technical Schools",
+  "type": "vocational_school",
+  "website": "https://scvts.org/",
+  "state": "NJ",
+  "county": "Salem",
+  "city": "Woodstown",
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Salem County Vocational Technical Schools has created an all-encompassing, allied health professional program"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "SCVTS 880 Route 45 Woodstown, NJ 08098"
+    }
+  ],
+  "lastVerified": "2026-12-28"
+}

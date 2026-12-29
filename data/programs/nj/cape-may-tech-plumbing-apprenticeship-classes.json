@@ -1,0 +1,164 @@
+{
+  "slug": "cape-may-tech-plumbing-apprenticeship-classes",
+  "status": "published",
+  "sponsored": false,
+  "title": "Plumbing Apprenticeship Classes",
+  "providerSlug": "cape-may-county-technical-school",
+  "category": "apprenticeship",
+  "trades": [
+    "plumbing"
+  ],
+  "summary": "Evening classes for people training on the job as a plumber, ages 18 and up.",
+  "description": "This is the classroom side of an apprenticeship. You pay the school for the classes, and get your training hours at a job. The school takes people who already work in the trade first. If you're still looking for a job, you may get in if there's room. You have to turn 18 by October 15 of the year you start.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Cape May Court House",
+    "county": "Cape May",
+    "zip": "08210"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Get a qualifying score on the CASAS test",
+      "Work full time in the trade, with an employer or union as your sponsor. People looking for a job may get a leftover seat"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 3500,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$3,500 is for one year. The classes take four years."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/plumbing-rti-apprenticeship/",
+    "steps": null
+  },
+  "offerings": [
+    {
+      "id": "next-class",
+      "term": "Next class",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": "4 years",
+      "schedule": "Two evenings a week, 5:00 PM to 9:00 PM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/plumbing-rti-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Cape May Tech offers related technical classes that can help earn the status of NJ"
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/plumbing-rti-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "188 Crest Haven Road Cape May Court House, NJ 08210"
+    },
+    {
+      "url": "https://capemaytech.com/admissions/adult-community-education/how-to-apply-to-post-secondary/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "An applicant must be 18 years of age by October 15 of the enrolling year"
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/plumbing-rti-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Candidates are required to have a high school diploma or equivalent."
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/plumbing-rti-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "They must also take the CASAS exam and achieve a qualifying score."
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/plumbing-rti-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Prospective students should be employed full-time in the field under the supervision of a licensed professional"
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Students who are actively seeking employment may be allowed to enroll if seats remain available after priority placement."
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/plumbing-rti-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Tuition is $3,500/year"
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/plumbing-rti-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.format",
+        "cost.costNotes",
+        "offerings.next-class.duration"
+      ],
+      "excerpt": "Students in this program must take a minimum of 144 hours of classroom instruction per year for four years"
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/plumbing-rti-apprenticeship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.next-class.term",
+        "offerings.next-class.schedule"
+      ],
+      "excerpt": "TUESDAY & THURSDAY - 5:00pm to 9:00pm"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "hudson-tech-electrical",
+  "status": "closed",
+  "sponsored": false,
+  "title": "Electricity Basics",
+  "providerSlug": "hudson-county-schools-of-technology",
+  "category": "trade_school",
+  "trades": [
+    "electrical"
+  ],
+  "summary": "A 10-month evening electrical course in Bayonne for ages 18 and up. This year's class is full.",
+  "description": "You learn about circuits, wiring, blueprints and safety. After this course, you can go on to higher levels that count toward an electrical apprenticeship's class hours. An OSHA safety exam is included.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Bayonne",
+    "county": "Hudson",
+    "zip": "07002"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 2040,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "This is the price for Hudson County residents. Everyone else pays 20% more. You pay in full when you register. The textbook is extra.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://hudson-technical.hcstonline.us/product/electricity-basics-level-1-180-hours-10-month-program-course-118154-411-start-date-copy/",
+    "steps": [
+      "Fill out the registration form on the school's website. You need a photo ID and your diploma or GED.",
+      "Sign up for the course online.",
+      "Pay online to hold your place."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "fall-2026",
+      "term": "Fall 2026",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2026-09-28",
+      "endDate": "2027-06-02",
+      "duration": "10 months",
+      "schedule": "Monday and Wednesday, 6:30 PM to 9:30 PM",
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/electricity-basics-level-1-180-hours-10-month-program-course-118154-411-start-date-copy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "This course provides an introduction to the fundamental hand and power tools commonly utilized in the electrical trade"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/electricity-basics-level-1-180-hours-10-month-program-course-118154-411-start-date-copy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip",
+        "location.format"
+      ],
+      "excerpt": "Bayonne Campus / Bayonne HS 669 Avenue A Between 29th & 30th St (Door #18) Bayonne, NJ 07002"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/information/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Must be 18 years of age or older (>18) Have a High School Diploma/Transcript or Equivalent"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/electricity-basics-level-1-180-hours-10-month-program-course-118154-411-start-date-copy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "Course Tuition $2,040.00"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/information/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes",
+        "cost.hasHigherPrices"
+      ],
+      "excerpt": "Out of County Residency a 20% increase will be added to your tuition fee."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/information/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "Tuition must be paid online and in full at the time of registration via credit card or debit card."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/registration/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "you will need an image of your photo identification and High School Diploma or Equivalent to complete the registration."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/registration/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "payment is required to secure your spot in the course."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/electricity-basics-level-1-180-hours-10-month-program-course-118154-411-start-date-copy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.fall-2026.term",
+        "offerings.fall-2026.startDate",
+        "offerings.fall-2026.endDate",
+        "offerings.fall-2026.duration"
+      ],
+      "excerpt": "Electricity Basics Level I -180 Hours 10 Month Program – Course #118154.411 Start Date 9/28/26-6/2/27"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/electricity-basics-level-1-180-hours-10-month-program-course-118154-411-start-date-copy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.fall-2026.term"
+      ],
+      "excerpt": "Interested in future dates? Click here for our Interest Form. Semester Fall Registration Only"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/electricity-basics-level-1-180-hours-10-month-program-course-118154-411-start-date-copy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.fall-2026.schedule"
+      ],
+      "excerpt": "Monday & Wednesday Time 6:30 p.m. – 9:30 p.m."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/electricity-basics-level-1-180-hours-10-month-program-course-118154-411-start-date-copy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Textbook not included speak with instructor first day of class"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "This year's class is full (shown as \"Out of stock\").",
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}

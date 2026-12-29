@@ -183,13 +183,16 @@ function checkPublicProgram(
   const required = {
     category: program.category,
     summary: program.summary,
-    "location.format": program.location.format,
     "cost.type": program.cost.type,
     "howToApply.url": program.howToApply.url,
     lastVerified: program.lastVerified,
   };
   for (const [field, value] of Object.entries(required)) {
     if (value === null) fail(`${field} is required once a program is public`);
+  }
+  // Pages tell people to ask, so this may be missing if someone wrote down why.
+  if (program.location.format === null && program.verificationNotes === null) {
+    fail("location.format is required once a program is public, unless verificationNotes says why it's missing");
   }
 
   if (

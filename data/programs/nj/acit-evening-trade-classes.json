@@ -1,0 +1,150 @@
+{
+  "slug": "acit-evening-trade-classes",
+  "status": "published",
+  "sponsored": false,
+  "title": "Evening Trade Classes",
+  "providerSlug": "atlantic-county-institute-of-technology",
+  "category": "trade_school",
+  "trades": [
+    "automotive",
+    "carpentry",
+    "cosmetology",
+    "electrical",
+    "phlebotomy",
+    "welding"
+  ],
+  "summary": "Evening classes for adults in Mays Landing. The next ones start on January 25, 2027.",
+  "description": "You pick one course, such as automotive, carpentry, electrical, phlebotomy or welding. The next cosmetology course starts in fall 2027. You don't pay until the school emails you to confirm your course.",
+  "location": {
+    "format": null,
+    "state": "NJ",
+    "city": "Mays Landing",
+    "county": "Atlantic",
+    "zip": "08330"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Prices are in the brochure linked on the school's page. Payment is due once your course is confirmed."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460656",
+    "steps": [
+      "Read the course brochure on the school's website.",
+      "Fill out the online registration form.",
+      "Wait for an email confirming your course, on or before January 14.",
+      "Pay for the course."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "spring-2027",
+      "term": "Spring 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-01-25",
+      "endDate": null,
+      "duration": null,
+      "schedule": "Evenings",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460657",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "ACIT offers programs in a number of trades specifically designed with the adult learner in mind."
+    },
+    {
+      "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460656",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "5080 Atlantic Ave, Mays Landing, NJ 08330"
+    },
+    {
+      "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460657",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.spring-2027.term"
+      ],
+      "excerpt": "SPRING 2027 courses include:"
+    },
+    {
+      "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460657",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.spring-2027.startDate"
+      ],
+      "excerpt": "Classes begin Monday, January 25, 2027"
+    },
+    {
+      "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460657",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.spring-2027.schedule"
+      ],
+      "excerpt": "Evening Adult Programs"
+    },
+    {
+      "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460656",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "CLICK HERE for Spring 2027 course details. CLICK HERE to register for courses."
+    },
+    {
+      "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460656",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "Payment is NOT due until the course is confirmed via email on or before January 14."
+    },
+    {
+      "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460656",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "You will be provided course details upon receipt of complete registration and payment."
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "The page doesn't say if classes are online or in person, so the listing tells people to ask. Prices, course lengths and class times are only in a brochure on Google Drive, which our reader can't check. No age on the provider's site (looked on 2026-12-28).",
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}

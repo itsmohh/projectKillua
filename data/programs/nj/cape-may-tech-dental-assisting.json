@@ -1,0 +1,191 @@
+{
+  "slug": "cape-may-tech-dental-assisting",
+  "status": "published",
+  "sponsored": false,
+  "title": "Dental Assisting",
+  "providerSlug": "cape-may-county-technical-school",
+  "category": "trade_school",
+  "trades": [
+    "dental-assistant"
+  ],
+  "summary": "A full-time, 10-month dental assisting program for ages 18 and up.",
+  "description": "You take classes and do an internship, and get ready for New Jersey's dental assistant license. The program includes dental X-rays. You have to turn 18 by September 1 of the year you start.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Cape May Court House",
+    "county": "Cape May",
+    "zip": "08210"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Take the CASAS entrance test",
+      "Have CPR certification from the American Heart Association",
+      "Pass a background check and a physical exam"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Grants through the Cape May One-Stop Career Center, if you qualify"
+    ],
+    "costNotes": "The school doesn't post its price. Call for the current tuition. Payment plans are available."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/dental-assisting/",
+    "steps": null
+  },
+  "offerings": [
+    {
+      "id": "next-class",
+      "term": "Starts each September",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": "10 months",
+      "schedule": "Monday to Friday, 8:00 AM to 2:30 PM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/dental-assisting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "The Dental Assisting Program prepares students to meet the NJ licensing and certification requirements to become Dental Assistants"
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/dental-assisting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "188 Crest Haven Road Cape May Court House, NJ 08210"
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/dental-assisting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "18 years of age or older by September 1st of the enrolling year"
+    },
+    {
+      "url": "https://capemaytech.com/admissions/adult-community-education/how-to-apply-to-post-secondary/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Applicants must be in possession of high school diploma or its equivalent."
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/dental-assisting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Mandatory Dental Assisting Entrance Exam, click here to complete the CASAS Testing Registration Form"
+    },
+    {
+      "url": "https://capemaytech.com/admissions/adult-community-education/how-to-apply-to-post-secondary/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Dental Assisting and Practical Nursing candidates must be CPR certified in Adult, Child & Infant BLS (Basic Life Saver) American Heart Association"
+    },
+    {
+      "url": "https://capemaytech.com/admissions/adult-community-education/how-to-apply-to-post-secondary/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "All candidates are required to undergo a thorough physical examination upon conditional acceptance"
+    },
+    {
+      "url": "https://capemaytech.com/admissions/adult-community-education/how-to-apply-to-post-secondary/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "demographic information required for a criminal background check"
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/dental-assisting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "Call for current tuition prices. Payment plans are available."
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/dental-assisting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Tuition Grants are available through the One-Stop Career Center"
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/dental-assisting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.next-class.duration"
+      ],
+      "excerpt": "The Dental Assisting Program is a full-time, ten month."
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/dental-assisting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.next-class.schedule",
+        "location.format"
+      ],
+      "excerpt": "The classroom hours are Monday through Friday, 8:00am to 2:30pm."
+    },
+    {
+      "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/dental-assisting/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.next-class.term"
+      ],
+      "excerpt": "The Dental program is scheduled to begin in September and end in June."
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}

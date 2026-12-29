@@ -1,0 +1,201 @@
+{
+  "slug": "salem-vo-tech-phlebotomy",
+  "status": "published",
+  "sponsored": false,
+  "title": "Phlebotomy",
+  "providerSlug": "salem-county-vocational-technical-schools",
+  "category": "trade_school",
+  "trades": [
+    "phlebotomy"
+  ],
+  "summary": "A 4-week morning course in drawing blood, in Carneys Point.",
+  "description": "You learn to draw blood, prepare patients and handle samples. It gets you ready for a national phlebotomy certification.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Carneys Point",
+    "county": "Salem",
+    "zip": "08069"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Pass a background check",
+      "Get medical clearance and a drug screen"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 700,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "The price includes lab fees, books and supplies. Medical exams and the background check cost extra."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://scvts.org/program-schedule/",
+    "steps": [
+      "Fill out the registration form on the school's website.",
+      "Meet with the career counselor in person or on Zoom.",
+      "Pay $50 to hold your place. You don't get it back."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "february-2027",
+      "term": "February 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-02-08",
+      "endDate": "2027-03-09",
+      "duration": null,
+      "schedule": "Monday to Friday, 8:30 AM to 11:30 AM",
+      "status": "unknown"
+    },
+    {
+      "id": "april-2027",
+      "term": "April 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-04-12",
+      "endDate": "2027-05-17",
+      "duration": null,
+      "schedule": "Monday to Friday, 8:30 AM to 11:30 AM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "The Phlebotomist is a vital member of the clinical laboratory team"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Salem Community College 460 Hollywood Ave Carney's Point, NJ 08069"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Students must have a high school diploma or GED."
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Criminal background checks are required (additional fee to student)."
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Medical Clearance, Laboratory Blood Work, PPD’s and Urine Drug Screen Are Required."
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.format",
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "$700.00 45 Hours 4 Weeks P/T Salem Community College - Tillis Building"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.february-2027.term",
+        "offerings.april-2027.term",
+        "offerings.february-2027.startDate",
+        "offerings.april-2027.startDate"
+      ],
+      "excerpt": "2/8/2027 4/12/2027 6/21/2027 10/8/2026"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.february-2027.endDate",
+        "offerings.april-2027.endDate",
+        "offerings.february-2027.schedule",
+        "offerings.april-2027.schedule"
+      ],
+      "excerpt": "12/21/2026 3/9/2027 5/17/2027 7/19/2027 8:30 am - 11:30 am M-F $700.00"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Total Cost includes Tuition, Lab, Books, and Supplies. Uniforms, medical exams, and criminal background not included."
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "You must complete the online registration form under the Adult Education tab."
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "You must schedule a Zoom or in-person meeting with the career counselor"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "A non-refundable $50.00 payment will be required to confirm enrollment"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-28).",
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}
