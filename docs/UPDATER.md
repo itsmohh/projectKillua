@@ -153,6 +153,14 @@ Within each step, start with whichever value the health report's **Values covera
 - If a lead isn't worth listing, add it to `exclude` in `data/candidates/decisions.json` with the reason.
 - If a website is blocked by the cloud environment, skip that lead and note the host. Don't look for another way in.
 
+**Keep the coverage map current.** If you looked at a place that's in `data/universe/`, record what you found under its ID in `data/universe/checks.json`. "Listed" and "draft" are worked out from our listings, so only record these:
+
+- `blocked`: its website refused us or couldn't be read.
+- `no_program`: you read its site and it has nothing for ages 14–21. Say which page showed that. Not finding a page isn't enough.
+- `not_checked`: you looked at part of it. Say what's left. Use this too if our own network settings block the site.
+
+If a new listing's provider has no federal school ID, add it to `links` there. These changes go in the review pull request.
+
 ## 6. Check everything
 
 ```bash
@@ -195,7 +203,7 @@ Write both in plain English, in this order:
 
 1. Two or three lines: what changed and what to look at first. Put any deadline in the next 14 days here.
 2. **Needs your decision** (review only): failed facts, sources that disagree, and anything you weren't sure about. Leave it out if it's empty.
-3. The report from `npm run health`, including **Values coverage**.
+3. The report from `npm run health`, including **Values coverage** and **Coverage of New Jersey**.
 4. Review only: the before → after table from `npm run changes`. For each new program, add its cost, ages, deadline and source links.
 5. **Couldn't check:** sites that were down or blocked, with the hosts to allow.
 

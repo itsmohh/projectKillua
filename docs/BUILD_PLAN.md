@@ -52,6 +52,8 @@ data/
   programs/<state>/<program-slug>.json      # includes its offerings (cycles)
   candidates/<source>/<id>.json             # raw normalized records from ingest, not published
   candidates/decisions.json                 # leads a person ruled out, or checked for duplicates
+  universe/<category>.json                  # every place on official NJ lists that could have a program for us
+  universe/checks.json                      # what we found at each. "Listed" and "draft" come from our listings
   reference/occupations.json                # SOC codes, titles, NJ wages (from BLS)
   reference/trades.json                     # our trade taxonomy mapped to SOC and CIP codes. `onHold` fields only collect leads
   reference/licenses.json                   # NJ license rules for each trade, with sources
@@ -138,6 +140,7 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 
 **A. Ingest (scripts, no AI)**: `scripts/ingest/*.ts`
 - `training-provider-results.ts`: NJ training programs filtered to our trade SOC or CIP codes, noting which matched → `data/candidates/training-provider-results/`. Discovery only: nothing from it is published without checking the provider's own site. Its website links are often another provider's, so links and costs aren't saved.
+- `universe.ts` (`npm run ingest:universe`): the coverage lists of vocational districts, colleges and apprenticeship sponsors → `data/universe/`. Run it by hand about once a year. It leaves out the contact people in the federal sponsor file.
 - `careeronestop.ts`: paused, add if registrations reopen.
 - `scorecard.ts`: NJ institutions and fields of study for our CIP codes → `data/candidates/scorecard/`. Scorecard has only 4-digit codes, so a match may turn out to be a related program.
 - `bls-oews.ts` (`npm run ingest:bls`): NJ wages for our SOC codes → `data/reference/occupations.json`. Reads the bulk file, not the API, whose daily limit without a key is easy to hit. It also reads the typical entry-level education, experience and training for each job from the BLS education table (national).
@@ -193,7 +196,7 @@ Each run (`npm run schedule`):
 - **GitHub Actions: daily rebuild** (`.github/workflows/daily-rebuild.yml`, just after midnight New Jersey time). Calls a Vercel deploy hook so open/closed status stays current. The hook URL is stored as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL`.
 - **GitHub Actions: weekly ingest** (`.github/workflows/ingest.yml`, Mondays). Runs step A with no AI and opens (or updates) one "Dataset refresh" PR if candidates or reference data changed, after running all the checks. If a source fails, its old data is kept and the run is marked as failed. API keys are stored as GitHub Actions secrets.
 - **Claude scheduled task: every day.** Runs the freshness run in section 6 plus enrichment of the best new candidates (max 5 new programs per run). Prompt lives in `docs/UPDATER.md`. Its cloud environment needs network access to the APIs above and to provider websites. API keys are stored as network secrets, never in the repo.
-- **Data health report** (`npm run health`), included in every updater PR: share of published programs verified within 30 days, broken links, drafts waiting, deep checks done and carried over, and candidates waiting. Passed deadlines and `lastVerified` dates over 60 days old are errors here.
+- **Data health report** (`npm run health`), included in every updater PR: share of published programs verified within 30 days, broken links, drafts waiting, deep checks done and carried over, candidates waiting, and how much of New Jersey we cover by category and county. Passed deadlines and `lastVerified` dates over 60 days old are errors here.
 
 **Later scale option:** if the volume of deep checks outgrows the scheduled task, move step B into a GitHub Action that calls the Claude API in batches. The pipeline design doesn't change.
 

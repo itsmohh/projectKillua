@@ -1,7 +1,9 @@
+import { coverageReport } from "./coverage";
 import type { Candidate, Decisions } from "./data/candidates";
 import { daysBetween } from "./data/dates";
 import { FRESH_DAYS } from "./data/limits";
 import type { Program, Provider } from "./data/schema";
+import type { Universe } from "./data/universe";
 import type { ValidationResult } from "./data/validate";
 import { applyDecisions, findLeads } from "./ingest/leads";
 import { MAX_DEEP_CHECKS } from "./schedule/run";
@@ -28,6 +30,7 @@ export function healthReport({
   validation,
   candidates,
   decisions,
+  universe,
   today,
 }: {
   programs: Program[];
@@ -36,6 +39,7 @@ export function healthReport({
   validation: ValidationResult;
   candidates: Candidate[];
   decisions: Decisions;
+  universe: Universe;
   today: string;
 }) {
   const listings = new Map([...programs, ...providers].map((record) => [record.slug, record]));
@@ -67,6 +71,8 @@ export function healthReport({
     `| Last scheduler run | ${state.schedule.lastRun ?? "never"} |`,
     "",
     ...valuesCoverage(programs),
+    "",
+    ...coverageReport(universe, providers, programs),
   ];
   const list = (title: string, items: string[]) => {
     if (items.length > 0) lines.push("", `**${title}**`, "", ...items.map((item) => `- ${item}`));

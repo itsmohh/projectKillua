@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "name": "Common Core of Data, 2024-25 district directory, US Department of Education",
+      "url": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_029_2425_w_1a_073025.zip",
+      "retrievedAt": "2026-12-28"
+    }
+  ],
+  "notes": [],
+  "institutions": [
+    {"id":"nces-3400050","name":"Hunterdon County Vocational School District","city":"Flemington","counties":["Hunterdon"],"website":"http://www.hcpolytech.org/"},
+    {"id":"nces-3400990","name":"Atlantic County Vocational School District","city":"Mays Landing","counties":["Atlantic"],"website":"http://www.acitech.org/"},
+    {"id":"nces-3401470","name":"Bergen County Vocational Technical School District","city":"Paramus","counties":["Bergen"],"website":"http://bcts.bergen.org/"},
+    {"id":"nces-3402490","name":"Burlington County Institute of Technology School District","city":"Westampton","counties":["Burlington"],"website":"http://www.burlcoschools.org/"},
+    {"id":"nces-3402670","name":"Camden County Technical School District","city":"Sicklerville","counties":["Camden"],"website":"http://www.ccts.org/"},
+    {"id":"nces-3402730","name":"Cape May County Technical High School District","city":"Cape May Court House","counties":["Cape May"],"website":"http://www.capemaytech.com/"},
+    {"id":"nces-3403610","name":"Cumberland County Board of Vocational Education","city":"Vineland","counties":["Cumberland"],"website":"http://www.cctecnj.org/"},
+    {"id":"nces-3404800","name":"Essex County Schools of Technology","city":"Newark","counties":["Essex"],"website":"http://www.essextech.org/"},
+    {"id":"nces-3406040","name":"Gloucester County Vocational-Technical School District","city":"Sewell","counties":["Gloucester"],"website":"http://www.gcit.org/"},
+    {"id":"nces-3407570","name":"Hudson County Schools of Technology School District","city":"Secaucus","counties":["Hudson"],"website":"http://www.hcstonline.org/"},
+    {"id":"nces-3409950","name":"Area Vocational Technical School District of Mercer County","city":"Trenton","counties":["Mercer"],"website":"http://www.mcts.edu/"},
+    {"id":"nces-3410080","name":"Middlesex County Vocational and Technical School District","city":"East Brunswick","counties":["Middlesex"],"website":"http://www.mcmsnj.net/"},
+    {"id":"nces-3410720","name":"Morris County Vocational School District","city":"Denville","counties":["Morris"],"website":"http://www.mcvts.org/"},
+    {"id":"nces-3411980","name":"Ocean County Vocational Technical School District","city":"Toms River","counties":["Ocean"],"website":"http://www.ocvts.org/"},
+    {"id":"nces-3412630","name":"Passaic County Technical-Vocational School District","city":"Wayne","counties":["Passaic"],"website":"http://www.pctvs.org/"},
+    {"id":"nces-3414580","name":"Salem County Vocational Technical School District","city":"Woodstown","counties":["Salem"],"website":"http://www.scvts.org/"},
+    {"id":"nces-3415060","name":"Somerset County Vocational and Technical School District","city":"Bridgewater","counties":["Somerset"],"website":"http://www.scvths.org/"},
+    {"id":"nces-3415930","name":"Sussex County Technical School District","city":"Sparta","counties":["Sussex"],"website":"http://www.sussextech.org/"},
+    {"id":"nces-3417500","name":"Monmouth County Vocational School District","city":"Freehold","counties":["Monmouth"],"website":"http://www.mcvsd.org/"},
+    {"id":"nces-3417920","name":"Warren County Vocational Technical School","city":"Washington","counties":["Warren"],"website":"http://www.wctech.org/"},
+    {"id":"nces-3418040","name":"Union County Vocational-Technical School District","city":"Scotch Plains","counties":["Union"],"website":"http://www.ucvts.org/"}
+  ]
+}

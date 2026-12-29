@@ -1,6 +1,8 @@
 import path from "node:path";
 import { todayInNewJersey } from "../lib/data/dates";
 import { checkCandidates } from "../lib/data/candidates";
+import { readDataFiles } from "../lib/data/files";
+import { checkUniverse, readUniverse } from "../lib/data/universe";
 import { validateData } from "../lib/data/validate";
 
 // The examples are frozen, so check them against the day they were written.
@@ -32,5 +34,13 @@ const candidateErrors = checkCandidates();
 console.log(`data/candidates: ${candidateErrors.length} errors`);
 for (const error of candidateErrors) console.error(`  error    ${error}`);
 if (candidateErrors.length > 0) process.exitCode = 1;
+
+// A listing is named after its file, which validateData checks.
+const slugs = (folder: "programs" | "providers") =>
+  readDataFiles(dataDir, folder).map((file) => ({ slug: path.basename(file.path, ".json") }));
+const universeErrors = checkUniverse(readUniverse(), slugs("providers"), slugs("programs"));
+console.log(`data/universe: ${universeErrors.length} errors`);
+for (const error of universeErrors) console.error(`  error    ${error}`);
+if (universeErrors.length > 0) process.exitCode = 1;
 
 if (runs.some(({ result }) => result.errors.length > 0)) process.exitCode = 1;
