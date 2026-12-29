@@ -200,16 +200,21 @@ For each one, in the order given, follow "Refreshing a listing the scheduler fla
 
 **License rules, ways to pay and the Apprenticeships page:** if a `lastVerified` in `data/reference/licenses.json`, `aid.json` or `apprenticeships.json` is over 30 days old, run `npm run verify -- --reference --write`. If a quote fails, read the official page or law again, and look for anything newer that changes it. Leave out any rule you can't confirm is in effect now. If only the dates change, `npm run changes` puts them in the routine pull request. Anything else goes to review.
 
-## 5. Fill in missing ages, then look into new programs
+## 5. Fill in missing ages and deadlines, then look into new programs
 
 Only if every flagged listing is done.
 
-**Missing ages come first.** Run `npm run health` and take up to **5** programs from the "Missing an age or grade" line, in the order given. Skip any whose `verificationNotes` say we looked for the ages in the last 90 days. For each one:
+**Missing ages and deadlines come first.** Run `npm run health` and take up to **10** programs from its **Missing facts** list, in the order given. Paid and summer programs are at the top. It already leaves out ones we looked at recently. For each one:
 
-- Read its sources again, then the provider's admissions, requirements, FAQ and catalog pages.
-- Fill in `minAge`, `maxAge`, `gradeLevels` or `diplomaOrGedRequired` only if the page says it about this program, or about every student at that school. Never work out an age from a grade, or the other way around.
-- If the site doesn't say, leave them `null` and add this to `verificationNotes`: "No age or grade on the provider's site (looked on YYYY-MM-DD)."
+- Read its sources again, then the provider's admissions, requirements, FAQ, calendar and catalog pages.
+- **Ages:** fill in `minAge`, `maxAge`, `gradeLevels` or `diplomaOrGedRequired` only if the page says it about this program, or about every student at that school. Never work out an age from a grade, or the other way around.
+- **Deadlines:** fill in `applicationDeadline` only if the page gives the day and the year. Use `applicationDeadlineApprox` for a rough one, and `rollingAdmission` only if the page says people can apply at any time or there's no deadline. Never use a start date or last year's deadline.
+- **If the site doesn't say,** leave them `null` and add the sentence that fits to `verificationNotes`, exactly like this, with today's date. Replace the old one if there is one:
+  - `No age or grade on the provider's site (looked on YYYY-MM-DD).`
+  - `No deadline on the provider's site (looked on YYYY-MM-DD).`
 - Run `npm run verify -- <slug> --write`.
+
+The list then leaves it alone for 90 days, or 30 for the deadline of a paid or summer program.
 
 **Then the watchlist.** `data/universe/watchlist.json` has the pages where each place lists its programs.
 

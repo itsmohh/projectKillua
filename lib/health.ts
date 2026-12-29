@@ -5,6 +5,7 @@ import { FRESH_DAYS } from "./data/limits";
 import type { Program, Provider } from "./data/schema";
 import type { Universe } from "./data/universe";
 import type { ValidationResult } from "./data/validate";
+import { gapsReport } from "./gaps";
 import { applyDecisions, findLeads } from "./ingest/leads";
 import { MAX_DEEP_CHECKS } from "./schedule/run";
 import { isDone, type State } from "./schedule/state";
@@ -71,6 +72,8 @@ export function healthReport({
     `| Last scheduler run | ${state.schedule.lastRun ?? "never"} |`,
     "",
     ...valuesCoverage(programs),
+    "",
+    ...gapsReport(programs, today),
     "",
     ...coverageReport(universe, providers, programs),
   ];
