@@ -11,8 +11,10 @@ import { describeEntry } from "@/lib/entry-education";
 import { finderFilters } from "@/lib/finder";
 import { formatThousands } from "@/lib/format";
 import {
+  ALL_TRADES,
   NO_FILTERS,
   exploreUrl,
+  isTraining,
   nextDeadline,
   searchPrograms,
   type Filters,
@@ -104,7 +106,7 @@ function Paths({ programs }: { programs: ProgramSummary[] }) {
   const see = (filters: Partial<Filters>) => exploreUrl({ ...NO_FILTERS, ...filters });
   const has = (matches: (program: ProgramSummary) => boolean) => programs.some(matches);
   const paths: [title: string, href: string, shown: boolean][] = [
-    ["Career training", "/career-training", true],
+    ["Career training", see({ path: ALL_TRADES }), has(isTraining)],
     ["Apprenticeships", see({ path: "apprenticeship" }), has(({ category }) => category === "apprenticeship")],
     ["Pre-college", see({ path: "pre_college" }), has(({ category }) => category === "pre_college")],
     ["Free to attend", see({ cost: "free" }), has(({ cost }) => cost === "free")],
@@ -126,6 +128,9 @@ function Paths({ programs }: { programs: ProgramSummary[] }) {
           ))}
       </ul>
       <p className="flex flex-wrap gap-x-6">
+        <Link href="/career-training" className={`${linkClass} inline-block py-2`}>
+          Compare careers and pay
+        </Link>
         <Link href="/apprenticeships" className={`${linkClass} inline-block py-2`}>
           How apprenticeships work
         </Link>

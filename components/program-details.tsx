@@ -51,7 +51,7 @@ export function ProgramDetails({
   const { cost, howToApply, offerings } = program;
   const kind = formatKind(program);
   const hasPrice = cost.type === "paid" || cost.type === "low_cost";
-  const hasCostSection =
+  const hasCostDetails =
     hasPrice ||
     cost.stipendOrWage !== null ||
     cost.costNotes !== null ||
@@ -86,7 +86,7 @@ export function ProgramDetails({
         <Actions program={program} today={today} panel={panel} />
 
         <div className="lg:col-start-1">
-          <AtAGlance program={program} panel={panel} />
+          <AtAGlance program={program} />
 
           <Section title="About">
             <p>{program.description ?? program.summary}</p>
@@ -102,11 +102,13 @@ export function ProgramDetails({
             )}
           </Section>
 
-          {requirements.length > 0 && (
-            <Section title="Who can apply">
+          <Section title="Who can apply">
+            {requirements.length > 0 ? (
               <Bullets items={requirements} />
-            </Section>
-          )}
+            ) : (
+              <p>We couldn&apos;t confirm the age and school rules.</p>
+            )}
+          </Section>
 
           {offerings.length > 1 && (
             <Section title="Dates">
@@ -123,30 +125,29 @@ export function ProgramDetails({
             </Section>
           )}
 
-          {hasCostSection && (
-            <Section title="Cost and aid">
-              {cost.stipendOrWage !== null && (
-                <p>
-                  <strong>Pay:</strong> {cost.stipendOrWage}
-                </p>
-              )}
-              {cost.costNotes !== null && <p>{cost.costNotes}</p>}
-              {cost.financialAid !== null && (
-                <Bullets
-                  items={
-                    cost.financialAid.length > 0 ? cost.financialAid : ["No financial aid offered"]
-                  }
-                />
-              )}
-              {hasPrice && (
-                <p>
-                  <Link href="/paying-for-it" className={`${linkClass} inline-block py-1`}>
-                    See ways to pay for training or college
-                  </Link>
-                </p>
-              )}
-            </Section>
-          )}
+          <Section title="Cost and aid">
+            {!hasCostDetails && <p>{formatPrice(cost) ?? "Cost not confirmed"}</p>}
+            {cost.stipendOrWage !== null && (
+              <p>
+                <strong>Pay:</strong> {cost.stipendOrWage}
+              </p>
+            )}
+            {cost.costNotes !== null && <p>{cost.costNotes}</p>}
+            {cost.financialAid !== null && (
+              <Bullets
+                items={
+                  cost.financialAid.length > 0 ? cost.financialAid : ["No financial aid offered"]
+                }
+              />
+            )}
+            {hasPrice && (
+              <p>
+                <Link href="/paying-for-it" className={`${linkClass} inline-block py-1`}>
+                  See ways to pay for training or college
+                </Link>
+              </p>
+            )}
+          </Section>
 
           {program.status !== "closed" && howToApply.url && (
             <Section title="How to apply">
@@ -282,10 +283,10 @@ function describeStatus(program: Program) {
 }
 
 /**
- * The facts people compare, one to a line. What we don't know is left out here,
- * because "Ask before you apply" lists it.
+ * The facts people compare: the same lines on every program, so they're easy to
+ * compare. A line says so when we don't know.
  */
-function AtAGlance({ program, panel }: { program: Program; panel: boolean }) {
+function AtAGlance({ program }: { program: Program }) {
   const { cost, eligibility, location, offerings } = program;
   // With more than one term, the dates get their own section.
   const offering = offerings.length === 1 ? offerings[0] : null;
@@ -293,9 +294,8 @@ function AtAGlance({ program, panel }: { program: Program; panel: boolean }) {
   const join = (...parts: (string | null | false | undefined)[]) =>
     parts.filter(Boolean).join(" · ") || null;
 
-  const rows: [icon: LucideIcon, label: string, main: string | null, more: string | null][] = [
-    // Its own page has the price in the box with the apply button.
-    [Banknote, "Cost", panel ? (formatPrice(cost) ?? "Cost not confirmed") : null, formatPriceNote(cost)],
+  const rows: [icon: LucideIcon, label: string, main: string | null, more: string | null, unknown: string | null][] = [
+    [Banknote, "Cost", formatPrice(cost), formatPriceNote(cost), "Cost not confirmed"],
     [
       UserRound,
       "Who can apply",
@@ -304,47 +304,53 @@ function AtAGlance({ program, panel }: { program: Program; panel: boolean }) {
       eligibility.gradeLevels?.length && hasAges(eligibility)
         ? `Ages ${formatAges(eligibility)}`
         : null,
+      "Age and school rules not confirmed",
     ],
     [
       MapPin,
       "Where",
       join([location.city, location.state].filter(Boolean).join(", "), location.format && FORMAT_LABELS[location.format]),
       location.county && `${location.county} County`,
+      "Location not confirmed",
     ],
     [
       CalendarDays,
       "Dates",
       join(
-        offering?.applicationOpens && `Applications open ${formatDate(offering.applicationOpens)}`,
+        offering?.applicationOpens &&
+          `Applications ${offering.status === "upcoming" ? "open" : "opened"} ${formatDate(offering.applicationOpens)}`,
         deadline && `${offering.status === "closed" ? "Applications closed" : "Apply by"} ${deadline}`,
-      ) ?? offering?.term ?? null,
+      ) ?? (offerings.length > 1 ? "More than one term. See the dates below." : (offering?.term ?? null)),
       offering &&
         join(
           deadline || offering.applicationOpens ? offering.term : null,
           offering.startDate && `Starts ${formatDate(offering.startDate)}`,
           offering.endDate && `Ends ${formatDate(offering.endDate)}`,
         ),
+      "Dates not confirmed",
     ],
     [
       Clock,
       "Time",
       offering && (offering.duration ?? offering.schedule),
       offering?.duration ? offering.schedule : null,
+      // Left out when missing, because the description sometimes covers it.
+      null,
     ],
   ];
   return (
     <Section title="At a glance">
       <dl className="space-y-4">
         {rows
-          .filter(([, , main]) => main !== null)
-          .map(([Icon, label, main, more]) => (
+          .filter(([, , main, , unknown]) => main !== null || unknown !== null)
+          .map(([Icon, label, main, more, unknown]) => (
             <div key={label} className="flex gap-4">
               <dt className="pt-0.5">
                 <Icon aria-hidden="true" className="size-5 text-muted" />
                 <span className="sr-only">{label}</span>
               </dt>
               <dd>
-                <span className="block font-medium">{main}</span>
+                <span className={`block ${main ? "font-medium" : "text-muted"}`}>{main ?? unknown}</span>
                 {more && <span className="mt-0.5 block text-sm text-muted">{more}</span>}
               </dd>
             </div>
@@ -377,10 +383,17 @@ function Bullets({ items }: { items: string[] }) {
 }
 
 function listRequirements(eligibility: Program["eligibility"]) {
-  const { whoApplies, diplomaOrGedRequired, residencyRequired, otherRequirements } = eligibility;
+  const { whoApplies, gradeLevels, diplomaOrGedRequired, residencyRequired, otherRequirements } = eligibility;
   const yesNo = (value: boolean | null, yes: string, no: string) =>
     value === null ? [] : [value ? yes : no];
   return [
+    // Ages or grades alone. The diploma has its own line.
+    ...(whoApplies !== null || gradeLevels?.length || hasAges(eligibility)
+      ? [formatWho({ ...eligibility, diplomaOrGedRequired: null }) ?? ""]
+      : []),
+    ...(whoApplies === null && gradeLevels?.length && hasAges(eligibility)
+      ? [`Ages ${formatAges(eligibility)}`]
+      : []),
     ...yesNo(diplomaOrGedRequired, "High school diploma or GED", "No diploma or GED needed"),
     // Who applies already names the place.
     ...yesNo(whoApplies !== null ? null : residencyRequired, "Must live in the area served", "Open to people from any area"),

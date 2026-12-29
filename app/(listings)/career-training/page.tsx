@@ -25,7 +25,11 @@ export default async function TradesPage() {
     <div data-wide>
       <PageTitle>Career training</PageTitle>
       <p className="mt-2 text-lg">
-        Compare the pay, education, license rules and training for each field in New Jersey.
+        Compare careers by pay and education, then choose one to see its programs in New Jersey.
+        Ready to apply?{" "}
+        <Link href="/explore" className={linkClass}>
+          Explore all programs
+        </Link>
       </p>
       <nav aria-label="Career areas" className="mt-6 flex flex-wrap gap-2">
         {Object.entries(FIELD_GROUPS).map(([group, title]) => (

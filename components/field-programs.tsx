@@ -30,15 +30,15 @@ export function FieldPrograms({
           <p className="mt-3 text-lg">{field.work}</p>
         </div>
         <Link href={`/career-training/${fieldKey}/learn-more`} className={buttonClass("secondary")}>
-          Learn more: pay and how to start
+          About this career: pay and how to start
         </Link>
       </div>
 
       <section aria-labelledby="programs" className="mt-8 border-t border-line pt-6">
-        <h2 id="programs" className="text-muted">
+        <h2 id="programs" className="text-2xl leading-tight font-medium">
           {count === 0
             ? "No programs are listed for this field yet."
-            : "Programs"}
+            : "Programs in New Jersey"}
         </h2>
         <ul className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {programs.map((program) => (
