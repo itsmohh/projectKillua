@@ -50,6 +50,8 @@ describe("validateData", () => {
     ["an unsourced provider fact", PROVIDER, (p) => (p.sources = []), "name has no source"],
     ["a missing required field", PUBLISHED, (p) => (p.summary = null), "summary is required"],
     ["a missing format nobody explained", PUBLISHED, (p) => Object.assign(p, { verificationNotes: null, location: { ...p.location, format: null } }), "location.format is required"],
+    ["a missing cost", PUBLISHED, (p) => Object.assign(p, { verificationNotes: "The page doesn't give the cost.", cost: { ...p.cost, type: null } }), "cost.type is required"],
+    ["a vocational high school whose missing cost nobody explained", PUBLISHED, (p) => Object.assign(p, { category: "vocational_high_school", verificationNotes: "No deadline posted.", cost: { ...p.cost, type: null } }), "cost.type is required"],
     ["a vocational high school that doesn't say who applies", PUBLISHED, (p) => (p.category = "vocational_high_school"), "whoApplies is required"],
     ["a closed program missing one too", CLOSED, (p) => (p.lastVerified = null), "lastVerified is required"],
     ["a provider that doesn't exist", PUBLISHED, (p) => (p.providerSlug = "nobody"), 'provider "nobody" doesn\'t exist'],

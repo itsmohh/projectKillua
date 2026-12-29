@@ -1,6 +1,6 @@
 {
   "slug": "essex-tech-shared-time",
-  "status": "draft",
+  "status": "published",
   "sponsored": false,
   "title": "Essex County Schools of Technology: Shared-Time Program",
   "providerSlug": "essex-county-schools-of-technology",
@@ -51,10 +51,10 @@
   "offerings": [
     {
       "id": "ongoing",
-      "term": "Ongoing",
+      "term": "Ongoing for some programs",
       "applicationOpens": null,
       "applicationDeadline": null,
-      "rollingAdmission": true,
+      "rollingAdmission": null,
       "startDate": null,
       "endDate": null,
       "duration": null,
@@ -109,7 +109,6 @@
       "sourceType": "webpage",
       "retrievedAt": "2026-12-28",
       "supports": [
-        "offerings.ongoing.rollingAdmission",
         "offerings.ongoing.term"
       ],
       "excerpt": "admissions is on an ongoing basis if space is available, for some programs."
@@ -134,7 +133,7 @@
     }
   ],
   "lastVerified": "2026-12-28",
-  "verificationNotes": "No set deadline: some programs take students all year if there's space. The page doesn't say whether it's free or whether you have to live in Essex County.",
+  "verificationNotes": "Some programs take students all year if there's space. The page gives no deadline for the others. The page doesn't say whether it's free or whether you have to live in Essex County.",
   "freshness": {
     "tier": "warm",
     "nextCheckDue": "2027-01-12"

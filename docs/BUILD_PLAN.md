@@ -106,7 +106,7 @@ Or a written answer from the program: `{ sourceType: "provider_confirmation", co
 ### Validation (`npm run validate:data`)
 - Every file matches its schema, slugs are unique, every `providerSlug` exists, and every trade is in `reference/trades.json`.
 - `reference/occupations.json` covers exactly the jobs in `reference/trades.json`.
-- A `published` program has: title, provider, category, summary, location.format (or a `verificationNotes` that says why it's missing), cost.type, howToApply.url, at least one source, and lastVerified.
+- A `published` program has: title, provider, category, summary, location.format (or a `verificationNotes` that says why it's missing), cost.type (a vocational high school may leave it out if `verificationNotes` says why, and the site shows "Cost not confirmed"), howToApply.url, at least one source, and lastVerified.
 - Every non-null factual field appears in some source's `supports` list.
 - `low_cost` means $500 or less for the whole program, or for a 3-credit course if it's priced per credit, and it needs the actual price. A `paid` program that cheap has to be `low_cost`.
 - Time-based checks are **warnings** here, so an out-of-date listing never blocks an unrelated PR: an offering still marked open or upcoming after its deadline, `lastVerified` older than 30 days, a program's written answer older than 6 months, and a program in `force-check.json` whose `checkBy` day has come.
