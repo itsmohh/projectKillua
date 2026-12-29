@@ -1,7 +1,7 @@
 import type { Program } from "./data/schema";
 
 /** "summer" anywhere in the title or in one of the terms. */
-const isSummer = ({ title, category, offerings }: Program) =>
+export const isSummer = ({ title, category, offerings }: Program) =>
   category === "summer_trade_camp" ||
   // A trade school that starts a class in June isn't a summer program.
   (category !== "trade_school" &&
@@ -17,7 +17,7 @@ function takesAges14To17({ category, eligibility }: Program) {
   return gradeLevels?.some((grade) => grade >= 9) ?? false;
 }
 
-const hasNoAges = ({ eligibility: { whoApplies, minAge, maxAge, gradeLevels, diplomaOrGedRequired } }: Program) =>
+export const hasNoAges = ({ eligibility: { whoApplies, minAge, maxAge, gradeLevels, diplomaOrGedRequired } }: Program) =>
   whoApplies === null && minAge === null && maxAge === null && gradeLevels === null && !diplomaOrGedRequired;
 
 const VALUES: { name: string; matches: (program: Program) => boolean }[] = [
@@ -43,11 +43,7 @@ export function valuesCoverage(programs: Program[]): string[] {
   }));
   const fewest = Math.min(...rows.map(({ listed }) => listed));
   const weakest = rows.filter(({ listed }) => listed === fewest).map(({ name }) => name);
-  // Oldest check first, so the updater works through all of them.
-  const noAges = published
-    .filter(hasNoAges)
-    .toSorted((a, b) => (a.lastVerified ?? "").localeCompare(b.lastVerified ?? ""))
-    .map(({ slug }) => slug);
+  const noAges = published.filter(hasNoAges);
 
   return [
     "## Values coverage",
@@ -61,6 +57,5 @@ export function valuesCoverage(programs: Program[]): string[] {
     "A program can count in more than one row.",
     "",
     `- Ages 14–17 counts only programs whose listing gives an age or grade that fits. ${noAges.length} more don't give either.`,
-    `- Missing an age or grade, longest since checked first: ${noAges.join(", ") || "none"}.`,
   ];
 }
