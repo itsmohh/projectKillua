@@ -183,12 +183,18 @@ function checkPublicProgram(
   const required = {
     category: program.category,
     summary: program.summary,
-    "cost.type": program.cost.type,
     "howToApply.url": program.howToApply.url,
     lastVerified: program.lastVerified,
   };
   for (const [field, value] of Object.entries(required)) {
     if (value === null) fail(`${field} is required once a program is public`);
+  }
+  // The site then shows "Cost not confirmed". Only for these schools, see BUILD_PLAN.md.
+  const costExplained =
+    program.category === "vocational_high_school" &&
+    /\b(free|costs?|tuition)\b/i.test(program.verificationNotes ?? "");
+  if (program.cost.type === null && !costExplained) {
+    fail("cost.type is required once a program is public, unless it's a vocational high school and verificationNotes says why it's missing");
   }
   // Pages tell people to ask, so this may be missing if someone wrote down why.
   if (program.location.format === null && program.verificationNotes === null) {

@@ -48,7 +48,7 @@ Create `data/providers/nj/<slug>.json` if we don't have the provider yet, then `
 - The excerpt has to contain the fact's number or date. If the page gives a deadline with no year, add another excerpt that shows the year. If there isn't one, leave the date `null`: it could be last year's.
 - `howToApply.url` has to be the source page or a link on it.
 - The county can come from the town in the address the source gives. Check it against the school's federal record or a map, since some New Jersey towns share a name.
-- `cost.type` needs words on the page. Don't call a program free, or say it pays, just because programs like it usually do. If no page says, leave it `null` and keep the listing as a draft.
+- `cost.type` needs words on the page. Don't call a program free, or say it pays, just because programs like it usually do. If no page says, leave it `null` and keep the listing as a draft. The one exception is a vocational high school: it can be published if `verificationNotes` says its site doesn't give the cost.
 - Check that dates and requirements belong to this program and this campus, not to the whole school or an advanced course.
 - Set `dualEnrollment` to `true` for college classes a student takes during the school year while still in high school. Colleges also call it concurrent enrollment, dual credit or early college. Summer programs don't count, even if they give credit. Make one listing for each option that has its own price, such as classes at your high school and classes on campus.
 - For pre-college programs, `trades` is empty. `gradeLevels` is the grade a student is in when they apply. If the page gives the grade they're going into ("rising juniors"), put that in `otherRequirements` instead.
