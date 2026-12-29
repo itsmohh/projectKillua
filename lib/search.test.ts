@@ -87,6 +87,14 @@ describe("searchPrograms", () => {
     expect(paths({ category: "pre_college" })).toEqual(["pre_college"]);
   });
 
+  it("shows vocational high schools as training, only to people still in school", () => {
+    const school = { category: "vocational_high_school", minAge: null, maxAge: null } as const;
+    expect(matches({ path: "vocational_high_school" }, school)).toBe(true);
+    expect(matches({ path: "trades", school: "in_school" }, school)).toBe(true);
+    expect(matches({ school: "finished" }, school)).toBe(false);
+    expect(matches({ q: "vocational high school" }, school)).toBe(true);
+  });
+
   it.each(["welder", "welders", "welding classes in newark", "construction free", "fabrication"])(
     "understands %j",
     (q) => expect(matches({ q }, { trades: [...base.trades, { key: "carpentry", name: "Carpentry", group: "skilled-trades" }] })).toBe(true),

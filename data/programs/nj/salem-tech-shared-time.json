@@ -1,0 +1,208 @@
+{
+  "slug": "salem-tech-shared-time",
+  "status": "published",
+  "sponsored": false,
+  "title": "Salem Tech: Shared-Time Career Programs",
+  "providerSlug": "salem-county-vocational-technical-schools",
+  "category": "vocational_high_school",
+  "trades": [
+    "automotive",
+    "cad-drafting",
+    "carpentry",
+    "cosmetology",
+    "culinary",
+    "electrical",
+    "hvac",
+    "welding"
+  ],
+  "summary": "Free career classes in Woodstown for students who are already in high school. You split your time between Salem Tech and your own school. Apply by January 29, 2027.",
+  "description": "You pick one career program, such as welding, HVAC, electrical, cosmetology or automotive. You keep going to your regular high school for your other classes. You don't have to take an admission test. Decisions come by mail in early April.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Woodstown",
+    "county": "Salem",
+    "zip": "08098"
+  },
+  "eligibility": {
+    "whoApplies": "Current 10th and 11th graders who live in Salem County",
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      10,
+      11
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Live in Salem County, or in a county that doesn't offer the program you want. If you live outside Salem County, your home district has to agree to pay"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Free for Salem County residents. Your home school district provides the bus."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://scvts.org/admissions/",
+    "steps": [
+      "Download the Salem Tech application from the school's website, or ask the admissions office for one.",
+      "Pick one career program.",
+      "Mail, email or drop off the signed application by January 29, 2027. Late ones aren't accepted."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "2027-2028",
+      "term": "2027–28 school year",
+      "applicationOpens": null,
+      "applicationDeadline": "2027-01-29",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": "Part of the school day",
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "eligibility.gradeLevels",
+        "eligibility.whoApplies"
+      ],
+      "excerpt": "Applicants for shared-time enrollment must currently be in 10th or 11th grade as of September 2026."
+    },
+    {
+      "url": "https://scvts.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.format",
+        "offerings.2027-2028.schedule"
+      ],
+      "excerpt": "programs are offered at the Salem Tech campus as both full and shared-time options."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.whoApplies"
+      ],
+      "excerpt": "Applicants must be residents of Salem County"
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Applicants must be residents of Salem County or from a county that does not offer the specific career & technical program"
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "provide proof of tuition and transportation payment from their resident district."
+    },
+    {
+      "url": "https://scvts.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Tuition for all our high school offerings is free to county residents, and transportation is provided by the student’s resident school district."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "SCVTS, Attn: Office of Admissions, 880 Route 45, Woodstown, NJ 08098"
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.2027-2028.applicationDeadline",
+        "howToApply.steps"
+      ],
+      "excerpt": "11:59 p.m. on January 29, 2027. Applications will not be accepted after the deadline."
+    },
+    {
+      "url": "https://scvts.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.url",
+        "offerings.2027-2028.term",
+        "offerings.2027-2028.status"
+      ],
+      "excerpt": "We are currently accepting applications for 2027-28 SCVTS enrollment."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "applicants must apply to only one career program."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "The Salem Tech and Host-Site Academy applications can be downloaded directly from the district website"
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Completed, signed applications may be submitted to the SCVTS office of admissions by any of the following means"
+    },
+    {
+      "url": "https://scvts.org/admission-procedures/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Automotive Studies Child Care & Early Childhood Education Computer Assisted Design & Drafting Construction Technology Cosmetology Culinary & Pastry Arts Electrical Technology"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}

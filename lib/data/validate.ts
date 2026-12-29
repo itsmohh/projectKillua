@@ -195,6 +195,16 @@ function checkPublicProgram(
     fail("location.format is required once a program is public, unless verificationNotes says why it's missing");
   }
 
+  if (program.category === "vocational_high_school") {
+    if (program.eligibility.whoApplies === null) {
+      fail("eligibility.whoApplies is required for a vocational high school");
+    }
+    const posted = program.offerings.some((o) => o.applicationDeadline || o.applicationDeadlineApprox);
+    if (!posted && program.verificationNotes === null) {
+      fail("a vocational high school needs its application deadline, or verificationNotes that say why it's missing");
+    }
+  }
+
   if (
     program.status === "published" &&
     program.offerings.length > 0 &&

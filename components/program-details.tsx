@@ -24,6 +24,7 @@ import {
   formatPrice,
   formatPriceNote,
   formatStatus,
+  formatNoDeadline,
   formatWho,
   nextExactDeadline,
 } from "@/lib/format";
@@ -274,7 +275,7 @@ function describeStatus(program: Program) {
     status === "upcoming" && applicationOpens
       ? `Applications open ${formatDate(applicationOpens)}`
       : formatStatus(status),
-    deadline ? `Apply by ${deadline}` : rollingAdmission && "No set deadline",
+    deadline ? `Apply by ${deadline}` : rollingAdmission ? "No set deadline" : formatNoDeadline(program),
   ]
     .filter(Boolean)
     .join(" · ");
@@ -376,12 +377,13 @@ function Bullets({ items }: { items: string[] }) {
 }
 
 function listRequirements(eligibility: Program["eligibility"]) {
-  const { diplomaOrGedRequired, residencyRequired, otherRequirements } = eligibility;
+  const { whoApplies, diplomaOrGedRequired, residencyRequired, otherRequirements } = eligibility;
   const yesNo = (value: boolean | null, yes: string, no: string) =>
     value === null ? [] : [value ? yes : no];
   return [
     ...yesNo(diplomaOrGedRequired, "High school diploma or GED", "No diploma or GED needed"),
-    ...yesNo(residencyRequired, "Must live in the area served", "Open to people from any area"),
+    // Who applies already names the place.
+    ...yesNo(whoApplies !== null ? null : residencyRequired, "Must live in the area served", "Open to people from any area"),
     ...(otherRequirements ?? []),
   ];
 }
@@ -394,9 +396,13 @@ function NotConfirmed({ program, website }: { program: Program; website: string 
   const questions = [
     charges && cost.tuitionUsd === null && cost.perCreditUsd === null && "How much does it cost in total?",
     charges && cost.financialAid === null && "Is there financial aid?",
-    !hasAges(eligibility) && eligibility.gradeLevels === null && "What ages can apply?",
-    // Pre-college programs are for people who are still in high school.
+    !hasAges(eligibility) &&
+      eligibility.gradeLevels === null &&
+      eligibility.whoApplies === null &&
+      "What ages can apply?",
+    // These are for people who are still in school.
     category !== "pre_college" &&
+      category !== "vocational_high_school" &&
       eligibility.diplomaOrGedRequired === null &&
       "Do I need a diploma or GED?",
     eligibility.residencyRequired === null && "Do I have to live in a certain place?",

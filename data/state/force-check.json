@@ -82,5 +82,20 @@
     "program": "hudson-tech-plumbing",
     "checkBy": "2027-07-15",
     "reason": "Sign-up for the next school year starts in July. Look for the new class dates and price."
+  },
+  {
+    "program": "salem-tech-full-time",
+    "checkBy": "2027-01-22",
+    "reason": "Check that the January 29, 2027 deadline hasn't changed."
+  },
+  {
+    "program": "salem-tech-shared-time",
+    "checkBy": "2027-01-22",
+    "reason": "Check that the January 29, 2027 deadline hasn't changed."
+  },
+  {
+    "program": "cape-may-tech-high-school",
+    "checkBy": "2027-01-15",
+    "reason": "The school doesn't post an application deadline. Look again, and check that applications are still open."
   }
 ]

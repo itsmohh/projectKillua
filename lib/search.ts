@@ -146,6 +146,7 @@ export const ALL_TRADES = "trades";
 export const DUAL_ENROLLMENT_PATH = "dual_enrollment";
 const TRADE_CATEGORIES: ProgramSummary["category"][] = [
   "trade_school",
+  "vocational_high_school",
   "pre_apprenticeship",
   "apprenticeship",
   "summer_trade_camp",
@@ -359,8 +360,9 @@ function fitsSchool(
   { category, needsDiploma, leftSchoolOnly, grades }: ProgramSummary,
   school: string,
 ): "yes" | "no" | "unknown" {
-  // Pre-college programs are for people who are still in high school.
-  const forStudents = category === "pre_college" || grades !== null;
+  // These are for people who are still in school.
+  const forStudents =
+    category === "pre_college" || category === "vocational_high_school" || grades !== null;
   const known = needsDiploma === null ? "unknown" : "yes";
   if (school === "in_school") {
     if (needsDiploma || leftSchoolOnly) return "no";
@@ -475,6 +477,7 @@ function programWords(program: ProgramSummary) {
       program.summary?.replace(/\bit\b/gi, ""),
       // What many people still call career training.
       category === "trade_school" ? "trade vocational" : category && CATEGORIES[category].label,
+      category === "vocational_high_school" && "trade vo-tech shared-time",
       // Other names colleges use for it.
       program.dualEnrollment && `${DUAL_ENROLLMENT} concurrent enrollment dual credit`,
       (cost === "free" || cost === "paid_to_learn") && COST_LABELS[cost],

@@ -47,6 +47,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 4. **Source priority:** official government sources and APIs (NJ Training Explorer / ETPL, apprenticeship.gov, NJ Department of Labor, College Scorecard, BLS) first, then the program's own official website or written answer, then reputable news. Never use forums, review sites or SEO directories as a source.
    - **TrainingProviderResults.gov is for discovery only.** The US Department of Labor flags New Jersey's data quality. Use it to find programs, never as the source for a published fact. Verify every published fact on the provider's own site.
    - **CareerOneStop is paused:** it isn't accepting new API registrations. Don't scrape careeronestop.org pages, because their `robots.txt` blocks it.
+   - **Vocational high schools** must say who applies in one line (`eligibility.whoApplies`) and give the application deadline, or say the school doesn't post one.
    - **"Low cost" has a limit.** `low_cost` means $500 or less for the whole program, or for one typical 3-credit course if it's priced per credit. Anything above that is `paid`. Always show the actual price. `validate:data` enforces this.
 5. **When sources disagree,** use the more official one and add a note in the PR under **Needs your decision**.
 6. **Dates:** if a deadline has passed, set that offering to `closed` and add the next cycle if the official site shows one. If no future offering exists, the program shows as closed. Never show a past deadline as upcoming.

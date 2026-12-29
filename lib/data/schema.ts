@@ -174,6 +174,7 @@ export const programSchema = z
       z.enum([
         "pre_college",
         "trade_school",
+        "vocational_high_school",
         "pre_apprenticeship",
         "apprenticeship",
         "summer_trade_camp",
@@ -211,6 +212,11 @@ export const programSchema = z
     }),
     eligibility: z
       .strictObject({
+        /**
+         * Who applies, in one line, when an age or grade alone would mislead.
+         * Always set for vocational high schools.
+         */
+        whoApplies: unknownable(text),
         minAge: unknownable(age),
         maxAge: unknownable(age),
         gradeLevels: unknownable(z.array(z.int().min(1).max(12))),

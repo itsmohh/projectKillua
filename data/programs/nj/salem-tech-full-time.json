@@ -1,0 +1,248 @@
+{
+  "slug": "salem-tech-full-time",
+  "status": "published",
+  "sponsored": false,
+  "title": "Salem Tech: Full-Time High School",
+  "providerSlug": "salem-county-vocational-technical-schools",
+  "category": "vocational_high_school",
+  "trades": [
+    "automotive",
+    "cad-drafting",
+    "carpentry",
+    "cosmetology",
+    "culinary",
+    "electrical",
+    "hvac",
+    "welding"
+  ],
+  "summary": "A free public high school in Woodstown where you learn a career along with your regular classes. Apply by January 29, 2027.",
+  "description": "You pick one career program, such as welding, HVAC, electrical, cosmetology or automotive, and go to Salem Tech for all of high school. Everyone who applies takes a reading and math test. The school also looks at your grades and attendance. Decisions come by mail in early April.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Woodstown",
+    "county": "Salem",
+    "zip": "08098"
+  },
+  "eligibility": {
+    "whoApplies": "8th graders applying for 9th grade, or 9th graders transferring for 10th grade, who live in Salem County",
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      8,
+      9
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Live in Salem County, or in a county that doesn't offer the program you want. If you live outside Salem County, your home district has to agree to pay",
+      "Take the school's reading and math test",
+      "Send your grades and attendance record"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Free for Salem County residents. Your home school district provides the bus."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://scvts.org/admissions/",
+    "steps": [
+      "Download the Salem Tech application from the school's website, or ask the admissions office for one.",
+      "Pick one career program.",
+      "Mail, email or drop off the signed application by January 29, 2027. Late ones aren't accepted.",
+      "Take the admission test in late winter, at your school or at Salem Tech."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "2027-2028",
+      "term": "2027–28 school year",
+      "applicationOpens": null,
+      "applicationDeadline": "2027-01-29",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": "Full time",
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "eligibility.gradeLevels",
+        "eligibility.whoApplies"
+      ],
+      "excerpt": "Applicants for full-time enrollment must currently be in 8th or 9th grade as of September 2026."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.whoApplies"
+      ],
+      "excerpt": "9th grade are welcome to apply for a full-time transfer to SCVTS for the beginning of their 10th grade year."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.whoApplies"
+      ],
+      "excerpt": "Admitted applicants for full-time enrollment will begin their ninth-grade year in September 2027."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "applicants are required to take the SCVTS admission test which consists of the 8th Grade LinkIt ELA and Math assessments."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Testing may be conducted at your child’s current school during the late winter, or you will be contacted to register"
+    },
+    {
+      "url": "https://scvts.org/admission-procedures/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "copies of report cards and attendance records from the last two school years"
+    },
+    {
+      "url": "https://scvts.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.format",
+        "offerings.2027-2028.schedule"
+      ],
+      "excerpt": "programs are offered at the Salem Tech campus as both full and shared-time options."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Applicants must be residents of Salem County or from a county that does not offer the specific career & technical program"
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "provide proof of tuition and transportation payment from their resident district."
+    },
+    {
+      "url": "https://scvts.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Tuition for all our high school offerings is free to county residents, and transportation is provided by the student’s resident school district."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "SCVTS, Attn: Office of Admissions, 880 Route 45, Woodstown, NJ 08098"
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.2027-2028.applicationDeadline",
+        "howToApply.steps"
+      ],
+      "excerpt": "11:59 p.m. on January 29, 2027. Applications will not be accepted after the deadline."
+    },
+    {
+      "url": "https://scvts.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.url",
+        "offerings.2027-2028.term",
+        "offerings.2027-2028.status"
+      ],
+      "excerpt": "We are currently accepting applications for 2027-28 SCVTS enrollment."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "applicants must apply to only one career program."
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "The Salem Tech and Host-Site Academy applications can be downloaded directly from the district website"
+    },
+    {
+      "url": "https://scvts.org/wp-content/uploads/2026/09/SCVTS-Admissions-Handbook-27-28_Optimized.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Completed, signed applications may be submitted to the SCVTS office of admissions by any of the following means"
+    },
+    {
+      "url": "https://scvts.org/admission-procedures/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Automotive Studies Child Care & Early Childhood Education Computer Assisted Design & Drafting Construction Technology Cosmetology Culinary & Pastry Arts Electrical Technology"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}

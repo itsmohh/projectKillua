@@ -71,14 +71,14 @@ data/
   slug, status: "published" | "draft" | "closed" | "archived", archivedReason?,
   sponsored: false,
   title, providerSlug,
-  category: "pre_college" | "trade_school" | "pre_apprenticeship" | "apprenticeship" | "summer_trade_camp" | "youth_program",
+  category: "pre_college" | "trade_school" | "vocational_high_school" | "pre_apprenticeship" | "apprenticeship" | "summer_trade_camp" | "youth_program",
   dualEnrollment: boolean,          // college classes during the school year, while in high school. Only for pre_college
   trades: string[],                 // keys from reference/trades.json
   codes: { cip?: string[], soc?: string[], rapidsOccupation?: string[] },
   externalIds: { careerOneStopProgramId?, etplProgramId?, apprenticeshipGovId? },
   summary, description,             // plain-language text; must not state facts absent from the fields
   location: { format, city, county, state, zip? },
-  eligibility: { minAge, maxAge, gradeLevels, diplomaOrGedRequired, residencyRequired, otherRequirements[] },
+  eligibility: { whoApplies, minAge, maxAge, gradeLevels, diplomaOrGedRequired, residencyRequired, otherRequirements[] },
   cost: { type: "paid_to_learn" | "free" | "low_cost" | "paid", tuitionUsd (whole program), perCreditUsd, hasHigherPrices, stipendOrWage, financialAid[], costNotes },
   credentialEarned, outcomes,       // outcomes only from official data
   howToApply: { url, steps[] },

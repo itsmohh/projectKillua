@@ -1,6 +1,6 @@
 import { setTimeout as sleep } from "node:timers/promises";
 import { CRAWLER_NAME, CRAWLER_PAGE } from "../site";
-import { readPage, type Page } from "./page";
+import { readPage, readPdf, type Page } from "./page";
 import { isAllowed, parseRobots, type Robots } from "./robots";
 
 export const CRAWLER_USER_AGENT = `${CRAWLER_NAME}/1.0 (+${CRAWLER_PAGE})`;
@@ -134,14 +134,15 @@ export function createCrawler({
         throw new CrawlError(`the page answered HTTP ${response.status}`, gone, response.status);
       }
       const type = response.headers.get("content-type") ?? "";
-      if (!/^(text\/html|application\/xhtml\+xml|text\/plain)\b/i.test(type)) {
+      const isPdf = /^application\/pdf\b/i.test(type);
+      if (!isPdf && !/^(text\/html|application\/xhtml\+xml|text\/plain)\b/i.test(type)) {
         throw new CrawlError(`it isn't a web page (${type || "unknown type"})`, true);
       }
       const bytes = new Uint8Array(await response.arrayBuffer());
       if (bytes.length > MAX_BYTES) throw new CrawlError("the page is too big", true);
       return {
         ok: true,
-        page: readPage(decodeBytes(bytes, type), url.href),
+        page: isPdf ? await openPdf(bytes, url.href) : readPage(decodeBytes(bytes, type), url.href),
         validators: {
           etag: response.headers.get("etag"),
           lastModified: response.headers.get("last-modified"),
@@ -170,6 +171,14 @@ export function createCrawler({
 }
 
 export type GetPage = ReturnType<typeof createCrawler>;
+
+async function openPdf(bytes: Uint8Array, url: string) {
+  const page = await readPdf(bytes, url).catch(() => null);
+  if (!page) throw new CrawlError("the PDF is damaged or locked", true);
+  // Some PDFs are only pictures of pages.
+  if (!page.text) throw new CrawlError("the PDF has no text we can read", true);
+  return page;
+}
 
 function redirectTarget(response: Response, from: URL) {
   if (response.status < 300 || response.status >= 400) return null;
