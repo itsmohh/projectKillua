@@ -132,7 +132,7 @@
     "pages": [
       {
         "url": "https://scvts.org/scwd-summer-youth-internship/",
-        "kind": "summer"
+        "kind": "jobs"
       },
       {
         "url": "https://scvts.org/program-schedule/",
@@ -489,7 +489,7 @@
     "pages": [
       {
         "url": "https://www.ccwib.com/summeryouthworkexp.html",
-        "kind": "summer"
+        "kind": "jobs"
       },
       {
         "url": "https://www.ccwib.com/",
@@ -617,7 +617,7 @@
     "pages": [
       {
         "url": "https://www.newarkyouthonestop.org/syep",
-        "kind": "summer"
+        "kind": "jobs"
       }
     ]
   },
@@ -629,7 +629,7 @@
     "pages": [
       {
         "url": "https://www.uwguc.org/comprehensive-career-one-stop-youth-programs",
-        "kind": "summer"
+        "kind": "jobs"
       }
     ]
   },
@@ -1174,5 +1174,641 @@
   "sponsor-united-union-of-roofers-local-4-jatc-08863": {
     "pages": [],
     "note": "We haven't found its website yet."
+  },
+  "city-atlantic-city": {
+    "pages": [
+      {
+        "url": "https://www.acnj.gov/News/View/2512/atlantic-city-train-to-work-program",
+        "kind": "jobs"
+      }
+    ],
+    "note": "This is the 2026 notice. The city posts a new one each spring, so look for it on its news page."
+  },
+  "city-bayonne": {
+    "pages": [],
+    "note": "We read its home page and found no summer job page. Look again in the spring."
+  },
+  "city-belleville": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "city-camden": {
+    "pages": [
+      {
+        "url": "https://www.camdennj.gov/summer-youth-internship-program/",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "city-east-orange": {
+    "pages": [
+      {
+        "url": "https://eastorange-nj.gov/jobs.aspx",
+        "kind": "jobs"
+      }
+    ],
+    "note": "Every city job is here, so look only for summer and youth jobs."
+  },
+  "city-elizabeth": {
+    "pages": [],
+    "note": "We read its home page and found no summer job page. Look again in the spring."
+  },
+  "city-garfield": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "city-hackensack": {
+    "pages": [],
+    "note": "We read its home page and found no summer job page. Look again in the spring."
+  },
+  "city-irvington": {
+    "pages": [
+      {
+        "url": "https://irvingtonnj.gov/category/employment/",
+        "kind": "jobs"
+      }
+    ],
+    "note": "Every city job is here, so look only for summer and youth jobs."
+  },
+  "city-jersey-city": {
+    "pages": [],
+    "note": "Its youth jobs page, jerseycitynj.gov/youthworks, shows no text without JavaScript."
+  },
+  "city-kearny": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "city-lakewood": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "city-linden": {
+    "pages": [
+      {
+        "url": "https://linden-nj.gov/documents/open-job-opportunities-with-the-city-of-linden/",
+        "kind": "jobs"
+      }
+    ],
+    "note": "Every city job is here, so look only for summer and youth jobs."
+  },
+  "city-long-branch": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "city-new-brunswick": {
+    "pages": [],
+    "note": "We couldn't connect to its website."
+  },
+  "city-north-bergen": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "city-orange": {
+    "pages": [
+      {
+        "url": "https://orangenj.gov/jobs.aspx",
+        "kind": "jobs"
+      }
+    ],
+    "note": "Every city job is here, so look only for summer and youth jobs."
+  },
+  "city-passaic": {
+    "pages": [],
+    "note": "We read its home page and found no summer job page. Look again in the spring."
+  },
+  "city-paterson": {
+    "pages": [],
+    "note": "We read its home page and found no summer job page. Look again in the spring."
+  },
+  "city-pennsauken": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "city-perth-amboy": {
+    "pages": [],
+    "note": "We couldn't connect to its website."
+  },
+  "city-plainfield": {
+    "pages": [],
+    "note": "We couldn't connect to its website."
+  },
+  "city-trenton": {
+    "pages": [
+      {
+        "url": "https://www.trentonnj.org/jobs.aspx",
+        "kind": "jobs"
+      }
+    ],
+    "note": "Every city job is here, so look only for summer and youth jobs."
+  },
+  "city-union-city": {
+    "pages": [],
+    "note": "We read its home page and found no summer job page. Look again in the spring."
+  },
+  "city-vineland": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "city-west-new-york": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "city-willingboro": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-atlantic-health": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-atlanticare": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-bergen-new-bridge": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-capital-health": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-carewell": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-centrastate": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-cooper": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "hospital-deborah": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-englewood": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-hackensack-meridian": {
+    "pages": [],
+    "note": "We couldn't connect to its jobs site, which has its high school Explorer program."
+  },
+  "hospital-holy-name": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-hudson-regional": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-hunterdon": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-inspira": {
+    "pages": [],
+    "note": "Not checked yet. It has a page for high school programs at inspirahealthnetwork.org/high-school-programs, but the site isn't on our network's allowed list."
+  },
+  "hospital-jefferson": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-princeton": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-rwjbarnabas": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "hospital-saint-clares": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-saint-michaels": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-saint-peters": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-shore": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-st-josephs": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-st-lukes": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-st-marys": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-university-hospital": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-valley": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "hospital-virtua": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "utility-atlantic-city-electric": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "utility-aqua": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "utility-elizabethtown-gas": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "utility-jcpl": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "utility-middlesex-water": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "utility-new-jersey-american-water": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "utility-new-jersey-natural-gas": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "utility-pseg": {
+    "pages": [],
+    "note": "Its internships are for college students, from what we found. Not checked in full, because its website isn't on our network's allowed list."
+  },
+  "utility-rockland-electric": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "utility-south-jersey-gas": {
+    "pages": [
+      {
+        "url": "https://jobs.sjindustries.com/early-careers",
+        "kind": "jobs"
+      }
+    ],
+    "note": "Its high school internships are only for seniors at the Atlantic County Institute of Technology."
+  },
+  "utility-veolia": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-american-labor": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-barnegat-decoy": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-grounds-for-sculpture": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-harriet-tubman": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-hoboken": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "museum-hunterdon-art": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-macculloch-hall": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-monmouth": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-montclair": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "museum-morris": {
+    "pages": [],
+    "note": "Not checked yet. Its internships page, morrismuseum.org/internships, includes high school students, but the site isn't on our network's allowed list."
+  },
+  "museum-early-trades": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-wildwood-aviation": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "museum-newark": {
+    "pages": [
+      {
+        "url": "https://newarkmuseumart.org/program/explorers/",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "museum-noyes": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-red-mill": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-roebling": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-rowan-contemporary": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-stickley": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-stone-harbor": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-stoutsburg": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-wheaton": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "museum-zimmerli": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "park-atlantic": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "park-bergen": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "park-burlington": {
+    "pages": [],
+    "note": "We read its home page. The county's jobs are at burlingtoncountynj.gov/Jobs.aspx, not checked yet."
+  },
+  "park-camden": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "park-cape-may": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "park-cumberland": {
+    "pages": [],
+    "note": "Not checked yet."
+  },
+  "park-essex": {
+    "pages": [],
+    "note": "Its home page sends job seekers to countystat.info, which isn't on our network's allowed list. The zoo's jobs we found start at 18."
+  },
+  "park-gloucester": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "park-hudson": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "park-hunterdon": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "park-mercer": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "park-middlesex": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "park-monmouth": {
+    "pages": [
+      {
+        "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+        "kind": "jobs"
+      }
+    ],
+    "note": "Other summer jobs are under Jobs in the Parks on the same site."
+  },
+  "park-morris": {
+    "pages": [
+      {
+        "url": "https://www.morrisparks.net/about/jobs/",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "park-ocean": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "park-passaic": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "park-salem": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "park-somerset": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "park-sussex": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "park-union": {
+    "pages": [
+      {
+        "url": "https://ucnj.org/seasonal-park-employment",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "park-warren": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-camp-mason": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-capital-area": {
+    "pages": [],
+    "note": "The jobs page the state YMCA links to is gone. Look for a new one."
+  },
+  "ymca-cumberland-cape-atlantic": {
+    "pages": [
+      {
+        "url": "https://www.vinelandymca.org/about_us/working-at-the-y.php",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "ymca-fanwood-scotch-plains": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-garfield": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-gateway": {
+    "pages": [
+      {
+        "url": "https://tgfymca.org/mission-values/work-at-the-y/",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "ymca-greater-morristown": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-greater-philadelphia": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-greater-somerset": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "ymca-hamilton": {
+    "pages": [
+      {
+        "url": "https://www.hamiltonymca.org/about-us/we-are-hiring",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "ymca-hopewell-valley": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "ymca-jersey-shore": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "ymca-lakeland-hills": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-madison": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "ymca-meadowlands": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "ymca-metropolitan": {
+    "pages": [
+      {
+        "url": "https://metroymcas.org/jobs",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "ymca-mewsa": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-montclair": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "ymca-newark": {
+    "pages": [
+      {
+        "url": "https://www.newarkymca.org/main/employment/",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "ymca-ocean-county": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "ymca-paterson": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "ymca-pines": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "ymca-raritan-bay": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-raritan-valley": {
+    "pages": [
+      {
+        "url": "https://raritanvalleyymca.org/employment",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "ymca-ridgewood": {
+    "pages": [
+      {
+        "url": "https://www.ridgewoodymca.org/about-us/employment/",
+        "kind": "jobs"
+      }
+    ]
+  },
+  "ymca-river-crossing": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "ymca-summit": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-west-morris": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
+  },
+  "ymca-westfield": {
+    "pages": [],
+    "note": "Not checked yet. The official list doesn't give its website."
+  },
+  "ymca-wyckoff": {
+    "pages": [],
+    "note": "Not checked yet. Its website isn't on our network's allowed list."
   }
 }

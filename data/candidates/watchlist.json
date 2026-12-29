@@ -206,5 +206,45 @@
     "foundOn": "2026-12-29",
     "program": null,
     "skipped": "Help enrolling for graduating seniors who will attend the college, not a separate program"
+  },
+  {
+    "institution": "museum-newark",
+    "title": "Explorers Teen Program",
+    "url": "https://newarkmuseumart.org/program/explorers/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "city-camden",
+    "title": "Summer Youth Internship Program",
+    "url": "https://www.camdennj.gov/summer-youth-internship-program/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "park-monmouth",
+    "title": "Seasonal Maintenance Worker, Grounds",
+    "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ymca-raritan-valley",
+    "title": "Summer Day Camp Junior Counselor",
+    "url": "https://raritanvalleyymca.org/employment",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "city-atlantic-city",
+    "title": "Train to Work summer jobs",
+    "url": "https://www.acnj.gov/News/View/2512/atlantic-city-train-to-work-program",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
   }
 ]

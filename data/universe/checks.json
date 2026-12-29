@@ -361,6 +361,81 @@
       "status": "blocked",
       "note": "Adults 18 and up can take classes, but the course list and prices are on a sign-up site that refuses our reader.",
       "checkedOn": "2026-12-28"
+    },
+    "city-jersey-city": {
+      "status": "blocked",
+      "note": "Its youth jobs page, jerseycitynj.gov/youthworks, shows no text without JavaScript.",
+      "checkedOn": "2026-12-29"
+    },
+    "city-new-brunswick": {
+      "status": "blocked",
+      "note": "We couldn't connect to its website.",
+      "checkedOn": "2026-12-29"
+    },
+    "city-plainfield": {
+      "status": "blocked",
+      "note": "We couldn't connect to its website.",
+      "checkedOn": "2026-12-29"
+    },
+    "city-perth-amboy": {
+      "status": "blocked",
+      "note": "We couldn't connect to its website.",
+      "checkedOn": "2026-12-29"
+    },
+    "hospital-rwjbarnabas": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-29"
+    },
+    "hospital-cooper": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-29"
+    },
+    "hospital-hackensack-meridian": {
+      "status": "blocked",
+      "note": "We couldn't connect to its jobs site, which has its high school Explorer program.",
+      "checkedOn": "2026-12-29"
+    },
+    "park-atlantic": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-29"
+    },
+    "park-camden": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-29"
+    },
+    "park-mercer": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-29"
+    },
+    "park-middlesex": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-29"
+    },
+    "park-passaic": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-29"
+    },
+    "park-somerset": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-29"
+    },
+    "ymca-jersey-shore": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-29"
+    },
+    "ymca-montclair": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-29"
     }
   }
 }

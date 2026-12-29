@@ -67,6 +67,27 @@ describe("the watchlist", () => {
     expect(await checked("2027-06-01", "2027-07-01")).toBe(2);
   });
 
+  it("reads job pages weekly January to April, even if they're also something else", async () => {
+    const jobs: Watchlist = {
+      city: { pages: [{ url: SUMMER, kind: "jobs" }] },
+      board: { pages: [{ url: SUMMER, kind: "other" }] },
+    };
+    const checked = async (last: string, today: string, list = jobs) =>
+      (await runWatch(list, seen(SUMMER, "Jobs", last), today, web({ [SUMMER]: "Jobs" }))).checked;
+    expect(await checked("2026-12-01", "2026-12-08")).toBe(0);
+    expect(await checked("2027-01-01", "2027-01-08")).toBe(1);
+    expect(await checked("2027-04-01", "2027-04-08")).toBe(1);
+    expect(await checked("2027-05-01", "2027-05-08")).toBe(0);
+    const both = { ...jobs, college: { pages: [{ url: SUMMER, kind: "summer" as const }] } };
+    expect(await checked("2026-12-01", "2026-12-08", both)).toBe(1);
+  });
+
+  it("puts paid jobs first", async () => {
+    const list: Watchlist = { ...watchlist, city: { pages: [{ url: TRADES, kind: "jobs" }] } };
+    const { changed } = await runWatch(list, {}, "2027-01-15", web(both));
+    expect(changed.map(({ url }) => url)).toEqual([TRADES, SUMMER]);
+  });
+
   it("tries a page that was down again, without forgetting what we saw", async () => {
     const down = await runWatch(watchlist, upToDate("2027-01-01"), "2027-01-15", web({ [TRADES]: "Welding" }));
     expect(down.unreachable).toEqual([{ url: SUMMER, reason: "the site is down" }]);

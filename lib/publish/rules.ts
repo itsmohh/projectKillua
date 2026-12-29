@@ -2,7 +2,7 @@ import { SHARED_SITES } from "../changes/classify";
 import type { Candidate } from "../data/candidates";
 import { newListingsPerDay } from "../data/limits";
 import type { Program, Provider } from "../data/schema";
-import { CATEGORY_KEYS, type Universe } from "../data/universe";
+import { CATEGORY_KEYS, isPrivateEmployer, type Universe } from "../data/universe";
 import type { GetPage } from "../verify/crawler";
 import { verifyRecord } from "../verify/verify";
 import { reviewCode, type Review } from "./review";
@@ -38,10 +38,15 @@ export function organization(address: string): string | null {
 
 const isGovernment = (address: string) => new URL(address).hostname.endsWith(".gov");
 
-/** Sites on our official lists, and sites of providers that are already live. */
+/**
+ * Sites on our official lists, and sites of providers we already have. Private
+ * employers aren't official until the owner has approved their first listing.
+ */
 export function officialSites({ universe, providers }: Site) {
   const websites = [
-    ...CATEGORY_KEYS.flatMap((key) => universe.lists[key].institutions.map(({ website }) => website)),
+    ...CATEGORY_KEYS.flatMap((key) =>
+      universe.lists[key].institutions.filter((place) => !isPrivateEmployer(place)).map(({ website }) => website),
+    ),
     ...providers.map(({ website }) => website),
   ];
   return new Set(websites.flatMap((website) => (website && organization(website)) || []));
