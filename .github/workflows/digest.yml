@@ -1,0 +1,37 @@
+name: Monday digest
+
+# Posts an issue that says what went live this week, with five listings for the
+# owner to spot-check. See "The Monday digest" in docs/UPDATER.md.
+on:
+  schedule:
+    # Mondays at 16:23 UTC, which is 11:23 am or 12:23 pm in New Jersey. The updater is done by then.
+    - cron: "23 16 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+concurrency:
+  group: digest
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          # It compares with last week.
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: npm run digest -- --post
