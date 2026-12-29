@@ -4,25 +4,28 @@ import Link from "next/link";
 import { Card, cardLinkClass } from "@/components/ui/card";
 import { Section } from "@/components/ui/section";
 import { buttonClass, linkClass } from "@/components/ui/styles";
-import { Finder } from "@/components/finder";
 import { ProgramCard } from "@/components/program-card";
 import type { EntryNeeds } from "@/lib/data/reference";
 import { describeEntry } from "@/lib/entry-education";
-import { finderFilters } from "@/lib/finder";
-import { formatThousands } from "@/lib/format";
+import { FIELD_GROUPS } from "@/lib/fields";
+import { CLOSED_NOW, formatThousands } from "@/lib/format";
 import {
+  AGES,
   ALL_TRADES,
   NO_FILTERS,
   exploreUrl,
   isTraining,
   nextDeadline,
-  searchPrograms,
+  sortPrograms,
   type Filters,
   type ProgramSummary,
 } from "@/lib/search";
 
+const SHOWN_PAID = 3;
 const SHOWN_DEADLINES = 3;
-const SHOWN_FIELDS = 8;
+const SHOWN_FIELDS = 4;
+/** The groups of career fields students ask for most. */
+const TOP_GROUPS = ["healthcare", "tech"] as const;
 
 /** A trade's pay, for the featured panel. */
 export type TradePay = { href: string; job: string; annualMedian: number; year: number; entry: EntryNeeds };
@@ -36,29 +39,21 @@ export function HomePage({
   pay: TradePay | null;
   today: string;
 }) {
+  const paid = paidPicks(programs, today);
   return (
     // data-wide gives this page more room. See app/(listings)/layout.tsx.
     <div data-wide>
       <Hero />
+      <GetPaid programs={programs} picks={paid} />
+      <TopFields programs={programs} />
       <Section title="Browse by path">
         <Paths programs={programs} />
       </Section>
-      {programs.length > 0 && <Finder counts={countAnswers(programs, today)} />}
-      <Deadlines programs={programs} today={today} />
-      <Fields programs={programs} />
+      {/* Not the ones already shown under "Get paid". */}
+      <Deadlines programs={programs.filter((program) => !paid.includes(program))} today={today} />
       {pay && <Pay pay={pay} />}
       <Trust />
     </div>
-  );
-}
-
-/** How many programs each set of answers in the finder leads to. */
-function countAnswers(programs: ProgramSummary[], today: string) {
-  return Object.fromEntries(
-    finderFilters().map((filters) => [
-      exploreUrl(filters),
-      searchPrograms(programs, filters, today).length,
-    ]),
   );
 }
 
@@ -74,7 +69,7 @@ function Hero() {
           Find your next step after high school
         </h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-snug sm:text-xl">
-          Paid apprenticeships, career training and college programs for New Jersey
+          Paid jobs and apprenticeships, career training and college programs for New Jersey
           teens and young adults. Compare costs, see if you can join, and learn how to apply.
         </p>
 
@@ -96,14 +91,39 @@ function Hero() {
             </button>
           </div>
         </Form>
+        <Ages />
       </div>
     </div>
   );
 }
 
+const see = (filters: Partial<Filters>) => exploreUrl({ ...NO_FILTERS, ...filters });
+
+/** The quickest way in: one tap to what's open to your age. The age is only in the address. */
+function Ages() {
+  return (
+    <nav aria-labelledby="your-age" className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 sm:justify-center">
+      <p id="your-age" className="text-lg font-medium max-sm:w-full">
+        See what&apos;s open to your age. I&apos;m
+      </p>
+      <ul className="grid grid-cols-4 gap-2 max-sm:w-full sm:flex">
+        {AGES.map((age) => (
+          <li key={age}>
+            <Link
+              href={see({ age: `${age}` })}
+              className="flex min-h-11 min-w-12 items-center justify-center rounded-control border border-edge bg-surface font-medium transition-colors hover:border-primary hover:text-primary"
+            >
+              {age}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
+
 /** Paths with something in them. We don't show how many (see CLAUDE.md). */
 function Paths({ programs }: { programs: ProgramSummary[] }) {
-  const see = (filters: Partial<Filters>) => exploreUrl({ ...NO_FILTERS, ...filters });
   const has = (matches: (program: ProgramSummary) => boolean) => programs.some(matches);
   const paths: [title: string, href: string, shown: boolean][] = [
     ["Career training", see({ path: ALL_TRADES }), has(isTraining)],
@@ -178,51 +198,110 @@ function Deadlines({ programs, today }: { programs: ProgramSummary[]; today: str
   if (deadlines.length === 0) return null;
   return (
     <Section title="Next deadlines">
-      <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        {deadlines.map(({ program }) => (
-          <li key={program.slug}>
-            <ProgramCard program={program} heading="h3" />
-          </li>
-        ))}
-      </ul>
-      <SeeAll href={exploreUrl({ ...NO_FILTERS, deadline: "open" })}>See everything open now</SeeAll>
+      <Cards programs={deadlines.map(({ program }) => program)} />
+      <p className="pt-3">
+        <Link href={see({ deadline: "open" })} className={buttonClass("secondary")}>
+          See everything open now
+        </Link>
+      </p>
     </Section>
   );
 }
 
-/** The career fields with the most programs. */
-function Fields({ programs }: { programs: ProgramSummary[] }) {
-  const fields = topFields(programs);
-  if (fields.length === 0) return null;
+/** Programs that pay, a few to start with and ways to see the rest. */
+function GetPaid({ programs, picks }: { programs: ProgramSummary[]; picks: ProgramSummary[] }) {
+  if (!programs.some(isPaid)) return null;
+  const links = [
+    ["summer_job", "Summer jobs and paid internships"],
+    ["apprenticeship", "Apprenticeships"],
+  ].filter(([path]) => programs.some(({ category }) => category === path));
   return (
-    <Section title="Popular career fields">
-      <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-        {fields.map(({ key, name }) => (
-          <Card as="li" tappable key={key}>
-            <Link href={`/career-training/${key}`} className={`${cardLinkClass} leading-snug font-medium`}>
-              {name}
+    <Section title="Get paid">
+      <Cards programs={picks} />
+      <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-3">
+        <Link href={see({ cost: "paid_to_learn" })} className={buttonClass()}>
+          See everything that pays
+        </Link>
+        {links.map(([path, label]) => (
+          <Link key={path} href={see({ path })} className={`${linkClass} inline-block py-2`}>
+            {label}
+          </Link>
+        ))}
+      </div>
+    </Section>
+  );
+}
+
+/** Healthcare and tech, side by side, with the fields that have the most programs. */
+function TopFields({ programs }: { programs: ProgramSummary[] }) {
+  const groups = TOP_GROUPS.map((group) => ({ group, fields: topFields(programs, group) })).filter(
+    ({ fields }) => fields.length > 0,
+  );
+  if (groups.length === 0) return null;
+  return (
+    <Section title="Healthcare and tech">
+      <div className="grid gap-4 md:grid-cols-2">
+        {groups.map(({ group, fields }) => (
+          <Card key={group} className="sm:p-6">
+            <h3 className="text-xl font-medium">{FIELD_GROUPS[group]}</h3>
+            <ul className="mt-3 divide-y divide-line border-y border-line">
+              {fields.map(({ key, name }) => (
+                <li key={key}>
+                  <Link
+                    href={`/career-training/${key}`}
+                    className="flex min-h-12 items-center justify-between gap-3 py-2 hover:text-primary"
+                  >
+                    {name}
+                    <ArrowRight aria-hidden="true" className="size-4 shrink-0 text-primary" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link href={see({ trade: group })} className={`${linkClass} mt-3 inline-block py-2`}>
+              See all {FIELD_GROUPS[group].toLowerCase()} programs
             </Link>
           </Card>
         ))}
-      </ul>
-      <SeeAll href="/career-training">See all career fields</SeeAll>
+      </div>
     </Section>
   );
 }
 
-function SeeAll({ href, children }: { href: string; children: React.ReactNode }) {
+function Cards({ programs }: { programs: ProgramSummary[] }) {
   return (
-    <p className="pt-3">
-      <Link href={href} className={buttonClass("secondary")}>
-        {children}
-      </Link>
-    </p>
+    <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      {programs.map((program) => (
+        <li key={program.slug}>
+          <ProgramCard program={program} heading="h3" />
+        </li>
+      ))}
+    </ul>
   );
 }
 
-export function topFields(programs: ProgramSummary[]) {
+const isPaid = ({ cost }: ProgramSummary) => cost === "paid_to_learn";
+
+/** Programs that pay and aren't closed: summer jobs, then the soonest deadlines. One from each place. */
+export function paidPicks(programs: ProgramSummary[], today: string) {
+  const open = sortPrograms(
+    programs.filter((program) => isPaid(program) && program.applications !== CLOSED_NOW),
+    "deadline",
+    today,
+  );
+  // A job with nothing posted yet isn't a good first thing to see.
+  const isPosted = ({ applications, keyFact }: ProgramSummary) => Boolean(applications || keyFact);
+  const jobs = open.filter((program) => program.category === "summer_job" && isPosted(program));
+  return [...new Set([...jobs, ...open])]
+    .filter((program, i, all) => all.findIndex(({ provider }) => provider === program.provider) === i)
+    .slice(0, SHOWN_PAID);
+}
+
+/** The fields in a group with the most programs. */
+export function topFields(programs: ProgramSummary[], group: string) {
   const fields = new Map<string, { key: string; name: string; count: number }>();
-  for (const { key, name } of programs.flatMap(({ trades }) => trades)) {
+  for (const field of programs.flatMap(({ trades }) => trades)) {
+    if (field.group !== group) continue;
+    const { key, name } = field;
     fields.set(key, { key, name, count: (fields.get(key)?.count ?? 0) + 1 });
   }
   return [...fields.values()]

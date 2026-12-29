@@ -10,7 +10,7 @@ What we found by using the site as a student would, and what to do about it. We 
 | 2 | Search matched parts of words | "it" found 87 programs, "car" 79, "ai" 88 | Fixed |
 | 3 | High school students saw programs they can't join | 50 programs need a diploma, and there was no way to leave them out. The age filter for 16 showed 24 of them | Fixed |
 | 4 | Cards didn't say who can apply, or what the program is | We know age, grade or diploma rules for 79 programs, but no card showed them | Fixed |
-| 5 | Nothing for students who don't know what they want | The home page started with a search box, so you needed to know a word to type | Fixed |
+| 5 | Nothing for students who don't know what they want | The home page started with a search box, so you needed to know a word to type | Fixed. Now one tap on your age, or "Get paid", healthcare and tech |
 | 6 | Filters led to dead ends | 447 of 527 field and county pairs match nothing, and an empty page offered no way out | Fixed |
 | 7 | Program pages hid the next step | Requirements were near the bottom, and 38 programs had no "How to apply" section | Fixed |
 | 8 | Missing facts | 72 programs have no ages, 62 no price, and 94 no confirmed application status | Ongoing. It's the updater's job, and the biggest one left |

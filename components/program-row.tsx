@@ -12,12 +12,15 @@ export function ProgramRow({
   program,
   chosen = false,
   onChoose,
+  heading: Heading = "h2",
 }: {
   program: ProgramSummary;
   /** It's the one open in the panel. */
   chosen?: boolean;
   /** Opens it in the panel. Without this, the link opens the program's page. */
   onChoose?: (event: React.MouseEvent<HTMLAnchorElement>) => void;
+  /** "h3" under a heading of its own. */
+  heading?: "h2" | "h3";
 }) {
   const { slug, provider, price, location, keyFact, starts, who, applications } = program;
   // The line above already names the provider.
@@ -36,7 +39,7 @@ export function ProgramRow({
         <span className="truncate text-muted">{provider}</span>
         <ApplicationStatus program={program} />
       </p>
-      <h2 className="truncate text-lg leading-snug font-medium">
+      <Heading className="truncate text-lg leading-snug font-medium">
         <Link
           href={`/programs/${slug}`}
           onClick={onChoose}
@@ -45,7 +48,7 @@ export function ProgramRow({
         >
           {title}
         </Link>
-      </h2>
+      </Heading>
       <p className="truncate">
         {price ?? "Cost not confirmed"}
         {date && ` · ${date}`}

@@ -160,6 +160,12 @@ describe("searchPrograms", () => {
   });
 });
 
+it("only counts an age as confirmed if the program posts a youngest age", () => {
+  const at16 = { ...NO_FILTERS, age: "16" };
+  expect(isConfirmedFit({ ...base, minAge: 14, maxAge: null }, at16)).toBe(true);
+  expect(isConfirmedFit({ ...base, minAge: null, maxAge: 24 }, at16)).toBe(false);
+});
+
 describe("correctSearch", () => {
   it.each([
     ["wielding", "welding"],
