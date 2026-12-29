@@ -303,8 +303,8 @@
       "checkedOn": "2026-12-28"
     },
     "nces-3400050": {
-      "status": "not_checked",
-      "note": "Its website now sends visitors to polytech.hcvsd.org, which our own network settings block.",
+      "status": "blocked",
+      "note": "Its new site, polytech.hcvsd.org, has a robots.txt that doesn't allow our reader.",
       "checkedOn": "2026-12-28"
     },
     "board-cumberland-salem-cape-may": {
