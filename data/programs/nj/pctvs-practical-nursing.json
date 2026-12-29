@@ -1,0 +1,152 @@
+{
+  "slug": "pctvs-practical-nursing",
+  "status": "published",
+  "sponsored": false,
+  "title": "Licensed Practical Nursing",
+  "providerSlug": "passaic-county-technical-vocational-schools",
+  "category": "trade_school",
+  "trades": [
+    "practical-nursing"
+  ],
+  "summary": "A practical nursing (LPN) program in Haskell for adults. Go full time during the day for one year, or in the evening for 22 months. Applications open January 4, 2027.",
+  "description": "You take classes and train with patients to get ready for the state practical nursing license exam.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Haskell",
+    "county": "Passaic",
+    "zip": null
+  },
+  "eligibility": {
+    "whoApplies": null,
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "The school charges tuition. Check the school's website or contact the school for the current amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
+    "steps": [
+      "Read the admission rules on the school's page.",
+      "Apply once applications open on January 4, 2027."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "day",
+      "term": "Full-time day program",
+      "applicationOpens": "2027-01-04",
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": "1 year",
+      "schedule": "Monday to Friday, days",
+      "status": "upcoming"
+    },
+    {
+      "id": "evening",
+      "term": "Part-time evening program",
+      "applicationOpens": "2027-01-04",
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": "22 months",
+      "schedule": "Monday to Thursday evenings",
+      "status": "upcoming"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "offers qualified adult men and women the opportunity to enter the rewarding field of practical nursing"
+    },
+    {
+      "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.day.applicationOpens",
+        "offerings.evening.applicationOpens",
+        "howToApply.steps"
+      ],
+      "excerpt": "Applications for the 2027–2029 program year will reopen on: January 4, 2027"
+    },
+    {
+      "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.day.duration",
+        "offerings.day.schedule",
+        "offerings.day.term"
+      ],
+      "excerpt": "Full-Time Day Program – A one-year program that begins in August and runs Monday through Friday."
+    },
+    {
+      "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.evening.duration",
+        "offerings.evening.schedule",
+        "offerings.evening.term"
+      ],
+      "excerpt": "Part-Time Evening Program – A 22-month program held Monday through Thursday evenings."
+    },
+    {
+      "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.state",
+        "location.format"
+      ],
+      "excerpt": "All classes are conducted at the PCCC Wanaque Academic Center, 500 Union Avenue, Haskell, New Jersey."
+    },
+    {
+      "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.county"
+      ],
+      "excerpt": "Passaic County Technical-Vocational Schools"
+    },
+    {
+      "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "Tuition Fees TEAS ATI Application Form"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "Prices, ages and entry rules are in PDFs our reader isn't allowed to open (their host's robots.txt blocks crawlers).",
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-12"
+  }
+}

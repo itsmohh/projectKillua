@@ -159,6 +159,21 @@
       "providers": [
         "hudson-county-schools-of-technology"
       ]
+    },
+    "nces-3404800": {
+      "providers": [
+        "essex-county-schools-of-technology"
+      ]
+    },
+    "nces-3417500": {
+      "providers": [
+        "monmouth-county-vocational-school-district"
+      ]
+    },
+    "nces-3412630": {
+      "providers": [
+        "passaic-county-technical-vocational-schools"
+      ]
     }
   },
   "checks": {
@@ -340,21 +355,6 @@
     "board-cumberland-salem-cape-may": {
       "status": "not_checked",
       "note": "The page the state links to is gone. Find the new one.",
-      "checkedOn": "2026-12-28"
-    },
-    "nces-3417500": {
-      "status": "blocked",
-      "note": "Its pages load their text with JavaScript, which our reader can't see.",
-      "checkedOn": "2026-12-28"
-    },
-    "nces-3412630": {
-      "status": "blocked",
-      "note": "Its pages load their text with JavaScript, which our reader can't see.",
-      "checkedOn": "2026-12-28"
-    },
-    "nces-3404800": {
-      "status": "blocked",
-      "note": "Its pages load their text with JavaScript, which our reader can't see.",
       "checkedOn": "2026-12-28"
     },
     "nces-3402490": {

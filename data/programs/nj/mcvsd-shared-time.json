@@ -1,0 +1,155 @@
+{
+  "slug": "mcvsd-shared-time",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Monmouth County Vocational Schools: Shared-Time Programs",
+  "providerSlug": "monmouth-county-vocational-school-district",
+  "category": "vocational_high_school",
+  "trades": [
+    "automotive",
+    "carpentry",
+    "cosmetology",
+    "culinary",
+    "dental-assistant",
+    "electrical",
+    "hvac",
+    "plumbing",
+    "welding"
+  ],
+  "summary": "Career classes for part of the school day while you stay at your own high school. The school hasn't said when the online application opens.",
+  "description": "You pick one career program, such as welding, HVAC, plumbing, electricity or cosmetology. Classes are at different sites around Monmouth County. 10th graders who apply by the deadline get priority.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": null,
+    "county": "Monmouth",
+    "zip": null
+  },
+  "eligibility": {
+    "whoApplies": "Current 10th and 11th graders",
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      10,
+      11
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Have a C average",
+      "Miss fewer than 15 school days a year",
+      "Go to an open house or take a tour"
+    ]
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mcvsd.org/page/shared-time-admissions",
+    "steps": [
+      "Go to an open house or schedule a tour of the program you want. Most open houses are in February 2027.",
+      "Apply online once the application opens.",
+      "Ask your school to send your grades and attendance records."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.mcvsd.org/page/shared-time-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "howToApply.url",
+        "eligibility.whoApplies",
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "To apply to one of the Shared Time programs applicants should be in grade 10 or grade 11."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/shared-time-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "programs operated by the Monmouth County Vocational School District on a geographic basis"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/shared-time-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Online application opening to be determined."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/shared-time-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Attend an open house or schedule a tour of the program of interest."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/shared-time-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Pupils must have a \"C\" grade point average."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/shared-time-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "excellent attendance record (less than fifteen days absent per year)"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/shared-time-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "It is the applicant's responsibility to request/send records."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/information-sessions-open-house",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Thursday, February 18, 2027 - 6:00 - 7:00 PM"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/information-sessions-open-house",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "450 Atlantic Avenue, Aberdeen, NJ"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "The page says there's an application deadline but doesn't give it, and says the online application opening is still to be determined (looked on 2026-12-29). It doesn't say whether it's free.",
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-12"
+  }
+}

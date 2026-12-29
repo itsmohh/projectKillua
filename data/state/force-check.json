@@ -97,5 +97,30 @@
     "program": "cape-may-tech-high-school",
     "checkBy": "2027-01-15",
     "reason": "The school doesn't post an application deadline. Look again, and check that applications are still open."
+  },
+  {
+    "program": "pctvs-practical-nursing",
+    "checkBy": "2027-01-05",
+    "reason": "Applications were due to open January 4, 2027. Check that they did, and look for a deadline."
+  },
+  {
+    "program": "essex-tech-high-schools",
+    "checkBy": "2027-01-12",
+    "reason": "Look for a 2027 application deadline. The admissions page did not give one."
+  },
+  {
+    "program": "pctvs-high-school",
+    "checkBy": "2027-01-12",
+    "reason": "Look for a 2027-2028 application deadline. The apply page did not give one."
+  },
+  {
+    "program": "mcvsd-shared-time",
+    "checkBy": "2027-01-19",
+    "reason": "Look for the application opening date and deadline. The page said \"to be determined\"."
+  },
+  {
+    "program": "mcvsd-career-academies",
+    "checkBy": "2027-09-01",
+    "reason": "Look for the next application. The last one closed November 30, 2026."
   }
 ]

@@ -1,0 +1,26 @@
+{
+  "slug": "passaic-county-technical-vocational-schools",
+  "name": "Passaic County Technical-Vocational Schools",
+  "type": "vocational_school",
+  "website": "https://www.pctvs.org/",
+  "state": "NJ",
+  "county": "Passaic",
+  "city": "Wayne",
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://www.pctvs.org/page/apply",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "name",
+        "website",
+        "city",
+        "county",
+        "state"
+      ],
+      "excerpt": "Passaic County Technical-Vocational Schools | 45 Reinhardt Road, Wayne, NJ 07470"
+    }
+  ],
+  "lastVerified": "2026-12-28"
+}
