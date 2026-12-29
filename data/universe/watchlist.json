@@ -1,0 +1,1178 @@
+{
+  "nces-3400050": {
+    "pages": [],
+    "note": "Its new site, polytech.hcvsd.org, has a robots.txt that doesn't allow our reader."
+  },
+  "nces-3400990": {
+    "pages": [
+      {
+        "url": "https://www.acitech.org/",
+        "kind": "other"
+      }
+    ]
+  },
+  "nces-3401470": {
+    "pages": [],
+    "note": "The site's robots.txt doesn't allow our reader."
+  },
+  "nces-3402490": {
+    "pages": [
+      {
+        "url": "https://www.burlcoschools.org/",
+        "kind": "other"
+      }
+    ],
+    "note": "The adult course list is on a sign-up site that refuses our reader."
+  },
+  "nces-3402670": {
+    "pages": [],
+    "note": "The site's robots.txt doesn't allow our reader."
+  },
+  "nces-3402730": {
+    "pages": [
+      {
+        "url": "https://capemaytech.com/community/summertime-adventures/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/",
+        "kind": "other"
+      },
+      {
+        "url": "https://capemaytech.com/programs-departments/adult-community-education/free-adult-education-classes/",
+        "kind": "other"
+      },
+      {
+        "url": "https://capemaytech.com/admissions/high-school/how-to-apply-to-cape-tech/",
+        "kind": "other"
+      }
+    ]
+  },
+  "nces-3403610": {
+    "pages": [],
+    "note": "The site's robots.txt doesn't allow our reader."
+  },
+  "nces-3404800": {
+    "pages": [
+      {
+        "url": "https://www.essextech.org/",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.essextech.org/page/admissions",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.essextech.org/page/shared-time-program",
+        "kind": "other"
+      }
+    ]
+  },
+  "nces-3406040": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "nces-3409950": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "nces-3410080": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "nces-3410720": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "nces-3415060": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "nces-3418040": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "nces-3407570": {
+    "pages": [
+      {
+        "url": "https://hcstonline.org/adult-high-school/",
+        "kind": "other"
+      },
+      {
+        "url": "https://explore.hcstonline.org/admissions/",
+        "kind": "other"
+      },
+      {
+        "url": "https://hudson-technical.hcstonline.us/",
+        "kind": "other"
+      }
+    ]
+  },
+  "nces-3411980": {
+    "pages": [
+      {
+        "url": "https://www.ocvts.org/adultevening",
+        "kind": "other"
+      }
+    ]
+  },
+  "nces-3412630": {
+    "pages": [
+      {
+        "url": "https://www.pctvs.org/page/adult-career-continuing-education",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.pctvs.org/page/apply",
+        "kind": "other"
+      }
+    ]
+  },
+  "nces-3414580": {
+    "pages": [
+      {
+        "url": "https://scvts.org/scwd-summer-youth-internship/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://scvts.org/program-schedule/",
+        "kind": "other"
+      },
+      {
+        "url": "https://scvts.org/admissions/",
+        "kind": "other"
+      }
+    ]
+  },
+  "nces-3415930": {
+    "pages": [
+      {
+        "url": "https://www.sussextech.org/",
+        "kind": "other"
+      }
+    ]
+  },
+  "nces-3417500": {
+    "pages": [
+      {
+        "url": "https://www.mcvsd.org/page/summer-camps",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.mcvsd.org/page/adult-education",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.mcvsd.org/page/shared-time-admissions",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.mcvsd.org/page/career-academy-admissions",
+        "kind": "other"
+      }
+    ]
+  },
+  "nces-3417920": {
+    "pages": [
+      {
+        "url": "https://wctech.org/adult-ed/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-183655": {
+    "pages": [
+      {
+        "url": "https://atlanticcape.edu/one-stop/student-types/high-school/index.php",
+        "kind": "summer"
+      },
+      {
+        "url": "https://workforce.atlanticcape.edu/online-training/career-training.php",
+        "kind": "other"
+      },
+      {
+        "url": "https://workforce.atlanticcape.edu/professional-development/addl-programs.php",
+        "kind": "other"
+      },
+      {
+        "url": "https://workforce.atlanticcape.edu/funded-programs.php",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-183743": {
+    "pages": [
+      {
+        "url": "https://bergen.edu/",
+        "kind": "summer"
+      }
+    ],
+    "note": "Its kids and teens page moves to ce.bergen.edu, which our network settings block."
+  },
+  "ipeds-183859": {
+    "pages": [
+      {
+        "url": "https://www.brookdalecc.edu/summer-camps-for-kids/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.brookdalecc.edu/continuinged/trades/",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.brookdalecc.edu/continuinged/healthcare/",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.brookdalecc.edu/continuinged/youth-ged-career-pathways-program/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-183938": {
+    "pages": [
+      {
+        "url": "https://www.camdencc.edu/academics-1/high-school-students/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.camdencc.edu/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-184180": {
+    "pages": [
+      {
+        "url": "https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.ccm.edu/workforce-development/workforce-programs/",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.ccm.edu/programs/apprenticeships/",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.ccm.edu/programs/pre-apprenticeships/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-184481": {
+    "pages": [
+      {
+        "url": "https://www.essex.edu/pre-college-readiness/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.essex.edu/continuing-ed/",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.essex.edu/workforce-training-business-solutions/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-184995": {
+    "pages": [
+      {
+        "url": "https://www.hccc.edu/programs-courses/continuing-education/programs/events/summer-camp-youth.html",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.hccc.edu/programs-courses/continuing-education/index.html",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.hccc.edu/programs-courses/workforce-development/index.html",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.hccc.edu/programs-courses/workforce-development/apprenticeship/index.html",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-185509": {
+    "pages": [
+      {
+        "url": "https://www.mccc.edu/community_youth.shtml",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.mccc.edu/workforce/",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.mccc.edu/services_noncredit.shtml",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-185536": {
+    "pages": [
+      {
+        "url": "https://middlesexcollege.edu/youth-programs/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://middlesexcollege.edu/admissions/high-school-dual-enrollment/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://middlesexcollege.edu/workforce-development/trade-courses/",
+        "kind": "other"
+      },
+      {
+        "url": "https://middlesexcollege.edu/workforce-development/professional-certifications/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-185873": {
+    "pages": [
+      {
+        "url": "https://www.ocean.edu/parents-guardian/camps-for-kids/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.ocean.edu/admissions/how-to-apply/early-college-for-high-school-students/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.ocean.edu/programs-courses/career-training/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-186034": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "ipeds-186645": {
+    "pages": [
+      {
+        "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.raritanval.edu/programs/career-enhancement/career-training/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-183877": {
+    "pages": [
+      {
+        "url": "https://rcbc.edu/high-school-students",
+        "kind": "summer"
+      },
+      {
+        "url": "https://rcbc.edu/continuing-education",
+        "kind": "other"
+      },
+      {
+        "url": "https://rcbc.edu/academics/career-certificate-programs",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-184791": {
+    "pages": [
+      {
+        "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.rcsj.edu/degrees-programs/career-technical-ed-cte/career-training/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-186469": {
+    "pages": [
+      {
+        "url": "https://www.salemcc.edu/admissions/current-high-school",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.salemcc.edu/programs/continuing-education",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.salemcc.edu/programs/certificate-programs",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-247603": {
+    "pages": [
+      {
+        "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.sussex.edu/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-187198": {
+    "pages": [
+      {
+        "url": "https://www.ucc.edu/admissions/admissions-process/high-school-dual-enrollment/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.ucc.edu/continuing-and-professional-education-and-workforce-development/continuing-education/current-catalog-and-registration/",
+        "kind": "other"
+      },
+      {
+        "url": "https://www.ucc.edu/continuing-and-professional-education-and-workforce-development/industry-business-institute/talent-development-center/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-245625": {
+    "pages": [
+      {
+        "url": "https://www.warren.edu/academics/dual-enrollment/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.warren.edu/continuing-education/",
+        "kind": "other"
+      }
+    ]
+  },
+  "board-atlantic": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "board-mercer": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "board-middlesex": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "board-bergen": {
+    "pages": [
+      {
+        "url": "https://bergenjobcenter.com/specialized-support/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://bergenjobcenter.com/exploring-careers-that-build-america-construction-and-skilled-trades/",
+        "kind": "other"
+      }
+    ]
+  },
+  "board-burlington": {
+    "pages": [
+      {
+        "url": "https://www.burlingtoncountynj.gov/327/Workforce-Development-Board",
+        "kind": "summer"
+      }
+    ]
+  },
+  "board-camden": {
+    "pages": [
+      {
+        "url": "https://www.ccwib.com/summeryouthworkexp.html",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.ccwib.com/",
+        "kind": "other"
+      }
+    ]
+  },
+  "board-cumberland-salem-cape-may": {
+    "pages": [],
+    "note": "The page the state links to is gone, and we haven't found the new one."
+  },
+  "board-essex": {
+    "pages": [
+      {
+        "url": "https://essexcountynj.org/division-of-training-employment/",
+        "kind": "summer"
+      }
+    ]
+  },
+  "board-gloucester": {
+    "pages": [
+      {
+        "url": "https://www.gloucestercountynj.gov/1471/For-Youth",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.gloucestercountynj.gov/1517/Apprenticeships",
+        "kind": "other"
+      }
+    ]
+  },
+  "board-greater-raritan": {
+    "pages": [],
+    "note": "Its website's security certificate is wrong, so we can't open it safely."
+  },
+  "board-hudson": {
+    "pages": [
+      {
+        "url": "https://hcwdb.org/",
+        "kind": "summer"
+      }
+    ]
+  },
+  "board-monmouth": {
+    "pages": [],
+    "note": "Its website shows no text without JavaScript, so we can't read it yet."
+  },
+  "board-morris-sussex-warren": {
+    "pages": [
+      {
+        "url": "https://wdbnnj.org/youth-16-to-24/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://wdbnnj.org/apprenticeship/",
+        "kind": "other"
+      }
+    ]
+  },
+  "board-newark": {
+    "pages": [
+      {
+        "url": "https://www.newarkyouthonestop.org/youth",
+        "kind": "summer"
+      }
+    ]
+  },
+  "board-ocean": {
+    "pages": [
+      {
+        "url": "https://oceancountycareers.com/young-adults/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://oceancountycareers.com/category/career-training/",
+        "kind": "other"
+      }
+    ]
+  },
+  "board-passaic": {
+    "pages": [],
+    "note": "Its website shows no text without JavaScript, so we can't read it yet."
+  },
+  "board-union": {
+    "pages": [
+      {
+        "url": "https://www.uwguc.org/comprehensive-career-one-stop-youth-programs",
+        "kind": "summer"
+      }
+    ]
+  },
+  "summer-jobs-camden": {
+    "pages": [],
+    "note": "Watched under board-camden."
+  },
+  "summer-jobs-essex": {
+    "pages": [],
+    "note": "Watched under board-essex."
+  },
+  "summer-jobs-monmouth": {
+    "pages": [],
+    "note": "Its board's website shows no text without JavaScript, so we can't read it yet."
+  },
+  "summer-jobs-atlantic": {
+    "pages": [],
+    "note": "The county's website refuses our reader."
+  },
+  "summer-jobs-cumberland": {
+    "pages": [],
+    "note": "We haven't found its page. Salem's is watched under nces-3414580."
+  },
+  "summer-jobs-hudson": {
+    "pages": [],
+    "note": "Watched under nces-3407570."
+  },
+  "summer-jobs-mercer": {
+    "pages": [],
+    "note": "The county's website refuses our reader."
+  },
+  "summer-jobs-middlesex": {
+    "pages": [],
+    "note": "The county's website refuses our reader."
+  },
+  "summer-jobs-newark": {
+    "pages": [
+      {
+        "url": "https://www.newarkyouthonestop.org/syep",
+        "kind": "summer"
+      }
+    ]
+  },
+  "summer-jobs-somerset": {
+    "pages": [],
+    "note": "Its board's website has a wrong security certificate, so we can't open it safely."
+  },
+  "summer-jobs-union": {
+    "pages": [
+      {
+        "url": "https://www.uwguc.org/comprehensive-career-one-stop-youth-programs",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-183488": {
+    "pages": [
+      {
+        "url": "https://eastwick.edu/high-school-shared-time/",
+        "kind": "other"
+      },
+      {
+        "url": "https://eastwick.edu/hohokus-school-of-trades/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-184959": {
+    "pages": [],
+    "note": "Same website as ipeds-183488."
+  },
+  "ipeds-185721": {
+    "pages": [],
+    "note": "Same website as ipeds-183488."
+  },
+  "ipeds-183600": {
+    "pages": [],
+    "note": "Its web address moves to one our network settings block."
+  },
+  "ipeds-183789": {
+    "pages": [
+      {
+        "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+        "kind": "summer"
+      },
+      {
+        "url": "https://berkeleycollege.edu/admissions/high-school/index.html",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-183822": {
+    "pages": [
+      {
+        "url": "https://www.montclair.edu/academics/schools-colleges/bloomfield-college",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-183910": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "ipeds-183974": {
+    "pages": [
+      {
+        "url": "https://www.centenaryuniversity.edu/",
+        "kind": "summer"
+      }
+    ],
+    "note": "We found no link to pre-college or career training pages, so we watch this page for one."
+  },
+  "ipeds-184348": {
+    "pages": [
+      {
+        "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-184603": {
+    "pages": [
+      {
+        "url": "https://www.fdu.edu/admissions/summer/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.fdu.edu/academics/adult-continuing-ed/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-184694": {
+    "pages": [],
+    "note": "Same website as ipeds-184603."
+  },
+  "ipeds-184612": {
+    "pages": [
+      {
+        "url": "https://www.felician.edu/",
+        "kind": "summer"
+      }
+    ],
+    "note": "We found no link to pre-college or career training pages, so we watch this page for one."
+  },
+  "ipeds-184773": {
+    "pages": [
+      {
+        "url": "https://georgian.edu/",
+        "kind": "summer"
+      }
+    ],
+    "note": "We found no link to pre-college or career training pages, so we watch this page for one."
+  },
+  "ipeds-184782": {
+    "pages": [
+      {
+        "url": "https://sites.rowan.edu/steam/programs/navigators.html",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.rowan.edu/",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-185129": {
+    "pages": [],
+    "note": "Its website now sends visitors to Kean University, ipeds-185262."
+  },
+  "ipeds-185262": {
+    "pages": [
+      {
+        "url": "https://www.kean.edu/upwardbound",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.kean.edu/",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-185572": {
+    "pages": [
+      {
+        "url": "https://www.monmouth.edu/summer/",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-185590": {
+    "pages": [
+      {
+        "url": "https://www.montclair.edu/academics/opportunities-high-school-students",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-185828": {
+    "pages": [
+      {
+        "url": "https://www.njit.edu/precollege/",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-186131": {
+    "pages": [],
+    "note": "Its main site and the summer journalism and science outreach sites refuse our reader."
+  },
+  "ipeds-186201": {
+    "pages": [
+      {
+        "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.ramapo.edu/",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-186283": {
+    "pages": [
+      {
+        "url": "https://www.rider.edu/",
+        "kind": "summer"
+      }
+    ],
+    "note": "We found no link to pre-college or career training pages, so we watch this page for one."
+  },
+  "ipeds-186371": {
+    "pages": [
+      {
+        "url": "https://camden.rutgers.edu/community-visitors",
+        "kind": "summer"
+      },
+      {
+        "url": "https://camden.rutgers.edu/prospective-students-parents",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-186380": {
+    "pages": [
+      {
+        "url": "https://precollegesummer.rutgers.edu/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://scarletfirst.rutgers.edu/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://soe.rutgers.edu/gset",
+        "kind": "summer"
+      },
+      {
+        "url": "https://ritms.rutgers.edu/education-training/graduate-and-undergraduate-education-and-training/ritms-summer-research-program/",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-186399": {
+    "pages": [
+      {
+        "url": "https://centerforprecollege.newark.rutgers.edu/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.newark.rutgers.edu/academics/continuing-education",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-186432": {
+    "pages": [
+      {
+        "url": "https://www.saintpeters.edu/",
+        "kind": "summer"
+      }
+    ],
+    "note": "We found no link to pre-college or career training pages, so we watch this page for one."
+  },
+  "ipeds-186584": {
+    "pages": [
+      {
+        "url": "https://www.shu.edu/summer/index.html",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.shu.edu/continuing-education/index.html",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-186618": {
+    "pages": [
+      {
+        "url": "https://www.steu.edu/",
+        "kind": "summer"
+      },
+      {
+        "url": "https://www.steu.edu/admissions/continuing-studies/index.html",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-186867": {
+    "pages": [
+      {
+        "url": "https://www.stevens.edu/admissions/pre-college-programs",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-186876": {
+    "pages": [
+      {
+        "url": "https://www.stockton.edu/",
+        "kind": "summer"
+      }
+    ],
+    "note": "We found no link to pre-college or career training pages, so we watch this page for one."
+  },
+  "ipeds-187046": {
+    "pages": [
+      {
+        "url": "https://www.tesu.edu/",
+        "kind": "other"
+      }
+    ],
+    "note": "We found no link to pre-college or career training pages, so we watch this page for one."
+  },
+  "ipeds-187134": {
+    "pages": [],
+    "note": "Its main site and both pre-college program sites refuse our reader."
+  },
+  "ipeds-187444": {
+    "pages": [
+      {
+        "url": "https://www.wpunj.edu/academics/special-programs.html",
+        "kind": "summer"
+      }
+    ]
+  },
+  "ipeds-421878": {
+    "pages": [],
+    "note": "Its web address moves to one our network settings block."
+  },
+  "ipeds-440794": {
+    "pages": [
+      {
+        "url": "https://www.pillar.edu/academics/pillar-academy-of-continuing-education",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-446224": {
+    "pages": [],
+    "note": "Its web address moves to one our network settings block."
+  },
+  "ipeds-453215": {
+    "pages": [
+      {
+        "url": "https://www.strayer.edu/campus-locations/",
+        "kind": "other"
+      }
+    ],
+    "note": "We found no link to pre-college or career training pages, so we watch this page for one."
+  },
+  "ipeds-455196": {
+    "pages": [
+      {
+        "url": "https://www.jerseycollege.edu/nursing-programs/practical-nursing/lpn",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-461865": {
+    "pages": [
+      {
+        "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+        "kind": "other"
+      }
+    ]
+  },
+  "ipeds-482556": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "ipeds-486956": {
+    "pages": [
+      {
+        "url": "https://www.chamberlain.edu/",
+        "kind": "other"
+      }
+    ],
+    "note": "We found no link to pre-college or career training pages, so we watch this page for one."
+  },
+  "ipeds-495314": {
+    "pages": [
+      {
+        "url": "https://www.hmsom.edu/en",
+        "kind": "summer"
+      }
+    ],
+    "note": "We found no link to pre-college or career training pages, so we watch this page for one."
+  },
+  "sponsor-bricklayers-and-allied-crafts-local-4-07004": {
+    "pages": [
+      {
+        "url": "https://www.bacnj.com/become-an-apprentice",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-composition-roofers-local-no-10-07508": {
+    "pages": [],
+    "note": "We haven't found its website yet."
+  },
+  "sponsor-eastern-atlantic-states-carpenters-technical-centers-07033": {
+    "pages": [
+      {
+        "url": "https://eascarpenters.org/training-centers/",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-iatse-north-jersey-district-07071": {
+    "pages": [],
+    "note": "We haven't found its website yet."
+  },
+  "sponsor-insulation-and-asbestos-workers-local-89-jatc-08610": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "sponsor-insulators-local-32-jatc-08904": {
+    "pages": [],
+    "note": "Its website refuses our reader."
+  },
+  "sponsor-international-association-of-machinists-iam-district-15-07071": {
+    "pages": [],
+    "note": "We haven't found its website yet."
+  },
+  "sponsor-international-brotherhood-of-electrical-workers-ibew-local-102-jatc-07054": {
+    "pages": [],
+    "note": "Its website drops our connection."
+  },
+  "sponsor-international-brotherhood-of-electrical-workers-ibew-local-269-08648": {
+    "pages": [],
+    "note": "Our own network settings block ibew269.com."
+  },
+  "sponsor-international-brotherhood-of-electrical-workers-ibew-local-351-jatc-08037": {
+    "pages": [],
+    "note": "Its website dropped our connection. On December 27 the home page opened, but had no application details."
+  },
+  "sponsor-international-brotherhood-of-electrical-workers-ibew-local-400-07719": {
+    "pages": [
+      {
+        "url": "https://www.ibew400.org/",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-international-brotherhood-of-electrical-workers-ibew-local-union-164-jatc-07652": {
+    "pages": [
+      {
+        "url": "https://ibew164.org/training.aspx",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-international-brotherhood-of-electrical-workers-ibew-local-union-456-jatc-08902": {
+    "pages": [],
+    "note": "Its website dropped our connection. On December 27 the home page opened, but had no application details."
+  },
+  "sponsor-international-union-of-operating-engineers-iuoe-local-68-education-fund-jatc-07006": {
+    "pages": [],
+    "note": "We haven't found its website yet."
+  },
+  "sponsor-international-union-of-operating-engineers-iuoe-local-825-08810": {
+    "pages": [
+      {
+        "url": "https://www.iuoe825.org/home/join/apprenticeship/",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-iron-workers-local-399-jac-08093": {
+    "pages": [],
+    "note": "Its website shows no text without JavaScript, so we can't read it yet."
+  },
+  "sponsor-ironworkers-local-11-07081": {
+    "pages": [],
+    "note": "Its website dropped our connection. On December 27 the home page opened, but had no application details."
+  },
+  "sponsor-iupat-finishing-trades-institute-of-new-jersey-07081": {
+    "pages": [
+      {
+        "url": "https://www.fti.edu/apply-admissions/",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-nj-construction-craft-laborers-apprenticeship-program-08831": {
+    "pages": [
+      {
+        "url": "https://www.njlaborers.org/resources/become-a-laborer",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-opcmia-local-29-jatc-07306": {
+    "pages": [],
+    "note": "Its website's security certificate is wrong, so we can't open it safely."
+  },
+  "sponsor-plumbers-and-pipefitters-ua-local-322-jatc-08037": {
+    "pages": [],
+    "note": "Its website dropped our connection. On December 27 the home page opened, but had no application details."
+  },
+  "sponsor-sheet-metal-workers-local-22-jatc-07033": {
+    "pages": [
+      {
+        "url": "https://www.smwialu22.org/join-local-22/",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-sheet-metal-workers-local-25-jatc-07072": {
+    "pages": [],
+    "note": "Our own network settings block smw25.net."
+  },
+  "sponsor-sheet-metal-workers-local-27-jatc-07727": {
+    "pages": [
+      {
+        "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-the-bricklayers-and-allied-craftworkers-union-of-new-jersey-local-5-jatc-08505": {
+    "pages": [],
+    "note": "Watched under sponsor-bricklayers-and-allied-crafts-local-4-07004."
+  },
+  "sponsor-united-association-ua-new-jersey-refrigeration-and-air-conditioning-education-fund-07730": {
+    "pages": [],
+    "note": "We haven't found its website yet."
+  },
+  "sponsor-united-association-ua-pipefitters-local-274-07054": {
+    "pages": [],
+    "note": "Its website dropped our connection. On December 27 the home page opened, but had no application details."
+  },
+  "sponsor-united-association-ua-plumbers-and-pipefitters-local-9-jatc-07726": {
+    "pages": [
+      {
+        "url": "https://www.ualocal9.org/training/apprenticeship",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-united-association-ua-plumbers-local-24-jatc-07006": {
+    "pages": [
+      {
+        "url": "https://plumbers24.org/training/apprenticeship/",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-united-association-ua-sprinkler-fitters-local-696-jac-07041": {
+    "pages": [
+      {
+        "url": "https://www.sprinklerfitters696.org/apprenticeship.aspx",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-united-association-ua-steamfitters-local-475-07059": {
+    "pages": [
+      {
+        "url": "https://ualocal475.org/training/apprenticeship/",
+        "kind": "other"
+      }
+    ]
+  },
+  "sponsor-united-steel-workers-local-318-08817": {
+    "pages": [],
+    "note": "We haven't found its website yet."
+  },
+  "sponsor-united-union-of-roofers-local-4-jatc-08863": {
+    "pages": [],
+    "note": "We haven't found its website yet."
+  }
+}

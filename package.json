@@ -17,6 +17,7 @@
     "ingest:scorecard": "tsx scripts/ingest/scorecard.ts",
     "ingest:universe": "tsx scripts/ingest/universe.ts",
     "coverage": "tsx scripts/coverage.ts",
+    "watch": "tsx scripts/watch.ts",
     "leads": "tsx scripts/leads.ts",
     "verify": "tsx scripts/verify.ts",
     "page": "tsx scripts/page.ts"

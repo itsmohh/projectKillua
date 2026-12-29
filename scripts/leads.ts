@@ -3,7 +3,10 @@ import { readCandidates, readDecisions } from "../lib/data/candidates";
 import { readDataFiles } from "../lib/data/files";
 import { readTrades } from "../lib/data/reference";
 import { programSchema, providerSchema } from "../lib/data/schema";
+import { todayInNewJersey } from "../lib/data/dates";
+import { newListingsPerDay } from "../lib/data/limits";
 import { applyDecisions, findLeads } from "../lib/ingest/leads";
+import { readWatchLeads } from "../lib/watch";
 
 // Drafts and archived programs count as already handled, so this reads the
 // files directly. repository.ts returns only what the public can see.
@@ -41,6 +44,16 @@ if (process.argv.includes("--counts")) {
     );
   }
   process.exit();
+}
+
+console.log(`Add up to ${newListingsPerDay(todayInNewJersey())} new listings today.\n`);
+const fromWatchlist = readWatchLeads().filter(({ program, skipped }) => !program && !skipped);
+if (fromWatchlist.length > 0) {
+  console.log(`${fromWatchlist.length} leads from the watchlist. Take these first:`);
+  for (const { title, institution, url, foundOn } of fromWatchlist) {
+    console.log(`  ${title} | ${institution} | ${url} | found ${foundOn}`);
+  }
+  console.log();
 }
 
 const all = found.filter((lead) => !trades[lead.trade]?.onHold);
