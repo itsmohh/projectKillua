@@ -1,0 +1,140 @@
+{
+  "slug": "pctvs-high-school",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Passaic County Technical-Vocational Schools",
+  "providerSlug": "passaic-county-technical-vocational-schools",
+  "category": "vocational_high_school",
+  "trades": [
+    "automotive",
+    "cosmetology",
+    "culinary"
+  ],
+  "summary": "A public high school in Wayne where you pick a career program and take your regular classes too. The apply page doesn't give a deadline, so check with the school soon.",
+  "description": "You apply to one career program and stay in it, so choose with care. Art and performing arts programs hold auditions in December and January.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Wayne",
+    "county": "Passaic",
+    "zip": "07470"
+  },
+  "eligibility": {
+    "whoApplies": "Current eighth to eleventh graders who live in Passaic County",
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Live in Passaic County. The school can take some students from other counties, who pay tuition",
+      "The school looks at your grades, test scores, attendance and discipline record"
+    ]
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Students from outside Passaic County pay tuition."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.pctvs.org/page/apply",
+    "steps": [
+      "Choose the career program you want. You can't switch after you're accepted.",
+      "Apply online from the school's website."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "2027-2028",
+      "term": "2027–2028 school year",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pctvs.org/page/apply",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "howToApply.url",
+        "howToApply.steps",
+        "offerings.2027-2028.term"
+      ],
+      "excerpt": "invites students to apply for the 2027–2028 school year through its convenient online application process."
+    },
+    {
+      "url": "https://www.pctvs.org/page/apply",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.whoApplies",
+        "eligibility.residencyRequired",
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "Applicants must be a current Passaic County resident in eighth, ninth, tenth or eleventh grade as of September 2026."
+    },
+    {
+      "url": "https://www.pctvs.org/page/apply",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements",
+        "cost.costNotes"
+      ],
+      "excerpt": "may be admitted to Passaic County Technical-Vocational School upon payment of tuition"
+    },
+    {
+      "url": "https://www.pctvs.org/page/apply",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.state",
+        "location.zip",
+        "location.county",
+        "location.format"
+      ],
+      "excerpt": "Passaic County Technical-Vocational Schools | 45 Reinhardt Road, Wayne, NJ 07470"
+    },
+    {
+      "url": "https://www.pctvs.org/page/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "students cannot change majors after acceptance"
+    },
+    {
+      "url": "https://www.pctvs.org/page/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "evaluation of school transcripts from the previous two school years, final grades, standardized test scores, attendance, discipline"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "The apply page doesn't give a deadline. It links to an admissions guide our reader isn't allowed to open (its host's robots.txt blocks crawlers), and that guide may have one. The page doesn't say whether it's free for county residents.",
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-12"
+  }
+}

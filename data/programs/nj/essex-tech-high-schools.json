@@ -1,0 +1,136 @@
+{
+  "slug": "essex-tech-high-schools",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Essex County Schools of Technology: Full-Time High Schools",
+  "providerSlug": "essex-county-schools-of-technology",
+  "category": "vocational_high_school",
+  "trades": [
+    "automotive",
+    "carpentry",
+    "cosmetology",
+    "culinary",
+    "electrical",
+    "hvac",
+    "plumbing",
+    "welding"
+  ],
+  "summary": "Public high schools in Newark and West Caldwell where you learn a career along with your regular classes. The admissions page doesn't give a deadline, so check with the school.",
+  "description": "There are three schools: Newark Tech, Donald M. Payne Tech and West Caldwell Tech. Careers include welding, electrical, plumbing, automotive, cosmetology and culinary. Admission is for the fall, or during the school year if there's space.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": null,
+    "county": "Essex",
+    "zip": null
+  },
+  "eligibility": {
+    "whoApplies": "Eighth and ninth graders who live in Essex County",
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      8,
+      9
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.essextech.org/page/admissions",
+    "steps": [
+      "Read the step-by-step guide on the admissions page.",
+      "Apply online from the admissions page.",
+      "Look for the confirmation email. You'll need your state test scores (NJSLA) for the interview."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "fall",
+      "term": "Fall",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.essextech.org/page/annual-public-notice",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.county",
+        "location.state",
+        "location.format"
+      ],
+      "excerpt": "offers career and technical education programs at Essex County-Newark Tech, Essex County-Payne Tech, and Essex County-West Caldwell Tech"
+    },
+    {
+      "url": "https://www.essextech.org/page/career-technical-education",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Plumbing Heating, Ventilation, Air Conditioning Mechanical Drafting & Design Electrical Allied Health: Dental Assistant"
+    },
+    {
+      "url": "https://www.essextech.org/page/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "howToApply.url",
+        "eligibility.whoApplies",
+        "eligibility.residencyRequired"
+      ],
+      "excerpt": "Any eighth or ninth grade student who is a resident of Essex County"
+    },
+    {
+      "url": "https://www.essextech.org/page/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "Any eighth or ninth grade student"
+    },
+    {
+      "url": "https://www.essextech.org/page/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.fall.term"
+      ],
+      "excerpt": "eligible to apply for fall admission or admission during the school year subject to the availability of openings"
+    },
+    {
+      "url": "https://www.essextech.org/page/admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "they will be needed for the interview. Make sure you submit your application and receive the confirmation email."
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "The admissions page doesn't give a deadline. It links to a guide our reader isn't allowed to open (its host's robots.txt blocks crawlers), and that guide may have one. The page doesn't say whether it's free.",
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-12"
+  }
+}

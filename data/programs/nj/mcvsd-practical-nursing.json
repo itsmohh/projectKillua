@@ -1,0 +1,205 @@
+{
+  "slug": "mcvsd-practical-nursing",
+  "status": "published",
+  "sponsored": false,
+  "title": "Licensed Practical Nursing",
+  "providerSlug": "monmouth-county-vocational-school-district",
+  "category": "trade_school",
+  "trades": [
+    "practical-nursing"
+  ],
+  "summary": "A practical nursing (LPN) program in Neptune City for ages 18 and up. The next class starts September 7, 2027, and registration is open.",
+  "description": "You take classes and train with patients at hospitals and nursing homes. It gets you ready for the practical nursing license in New Jersey.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Neptune City",
+    "county": "Monmouth",
+    "zip": null
+  },
+  "eligibility": {
+    "whoApplies": null,
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Get a qualifying score on the TEAS entrance test"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 12500,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Financial aid and grants, if you qualify"
+    ],
+    "costNotes": "You can pay tuition in six parts. Fees are about $1,000 more. If you apply for financial aid, you still pay $2,000 first to hold your seat."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+    "steps": [
+      "Take the TEAS entrance test.",
+      "Email your scores to the school.",
+      "Send your high school transcript or GED."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "fall-2027",
+      "term": "September 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-09-07",
+      "endDate": "2028-06-21",
+      "duration": null,
+      "schedule": "Monday to Friday, 7:30 AM to 2:00 PM",
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Practical Nursing (LPN) Program"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.url",
+        "offerings.fall-2027.status",
+        "offerings.fall-2027.term"
+      ],
+      "excerpt": "Next Class Begins September 2027 – Registration Is Open!"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.fall-2027.startDate",
+        "offerings.fall-2027.endDate"
+      ],
+      "excerpt": "Dates: September 7, 2027 – June 21, 2028"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.fall-2027.schedule"
+      ],
+      "excerpt": "Schedule: Monday–Friday, 7:30 a.m.–2:00 p.m."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.state"
+      ],
+      "excerpt": "105 Neptune Boulevard, Neptune City, NJ"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Location: MCVSD Neptune Annex; clinical locations vary"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.county"
+      ],
+      "excerpt": "Monmouth County Vocational School District"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Tuition: $12,500, payable in six installments"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Additional Fees: Approximately $1,000"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "must submit an initial $2,000 registration payment to secure their seat"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Financial aid and grants are available for qualifying students."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Be at least 18 years old upon entering the program"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.diplomaOrGedRequired",
+        "howToApply.steps"
+      ],
+      "excerpt": "Have a high school diploma, GED, or equivalent"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/licensed-practical-nursing",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Achieve qualifying scores on the ATI TEAS entrance exam"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-12"
+  }
+}

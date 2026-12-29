@@ -275,7 +275,7 @@ function describeStatus(program: Program) {
     status === "upcoming" && applicationOpens
       ? `Applications open ${formatDate(applicationOpens)}`
       : formatStatus(status),
-    deadline ? `Apply by ${deadline}` : rollingAdmission ? "No set deadline" : formatNoDeadline(program),
+    deadline ? `Apply by ${deadline}` : rollingAdmission ? "No set deadline" : status === "open" && formatNoDeadline(program),
   ]
     .filter(Boolean)
     .join(" · ");

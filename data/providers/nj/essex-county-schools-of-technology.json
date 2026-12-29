@@ -1,0 +1,34 @@
+{
+  "slug": "essex-county-schools-of-technology",
+  "name": "Essex County Schools of Technology",
+  "type": "vocational_school",
+  "website": "https://www.essextech.org/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Newark",
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://www.essextech.org/page/home",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "name",
+        "website",
+        "county"
+      ],
+      "excerpt": "The Essex County Schools of Technology (ECST) District offers a full service program"
+    },
+    {
+      "url": "https://www.essextech.org/page/home",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "city",
+        "state"
+      ],
+      "excerpt": "60 Nelson Place 1 North, Newark, NJ 07102"
+    }
+  ],
+  "lastVerified": "2026-12-28"
+}

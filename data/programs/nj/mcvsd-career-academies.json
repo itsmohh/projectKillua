@@ -1,0 +1,178 @@
+{
+  "slug": "mcvsd-career-academies",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Monmouth County Career Academies",
+  "providerSlug": "monmouth-county-vocational-school-district",
+  "category": "vocational_high_school",
+  "trades": [],
+  "summary": "Six public high schools, each built around one field, such as health, biotechnology or law. The deadline for next fall was November 30, 2026.",
+  "description": "The fields are health, law and public safety, biotechnology, communications, high technology, and marine science. You can apply to only one.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": null,
+    "county": "Monmouth",
+    "zip": null
+  },
+  "eligibility": {
+    "whoApplies": "8th graders applying for 9th grade who live in Monmouth County",
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      8
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Go to an information session with a parent or guardian at the school you apply to",
+      "Take the admission exam. The Academy of Law and Public Safety doesn't need it",
+      "To start in 10th grade, apply in 9th grade. The application opens after March 1 and is due by May 1",
+      "The marine academy also takes a few students from other counties, but not Ocean County"
+    ]
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mcvsd.org/page/career-academy-admissions",
+    "steps": [
+      "Go to an information session at the school you want.",
+      "Apply online by the deadline. Late applications aren't accepted.",
+      "Take the admission exam in January."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "9th-grade",
+      "term": "9th grade",
+      "applicationOpens": null,
+      "applicationDeadline": "2026-11-30",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mcvsd.org/page/career-academy-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "howToApply.url",
+        "eligibility.whoApplies",
+        "offerings.9th-grade.term"
+      ],
+      "excerpt": "Apply in 8th grade to enroll for the 9th grade:"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/career-academy-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.gradeLevels",
+        "eligibility.residencyRequired",
+        "eligibility.whoApplies",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "eighth grade students must be full-time residents of Monmouth County at the time of the application deadline."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/career-academy-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.9th-grade.applicationDeadline"
+      ],
+      "excerpt": "Application Deadline: November 30, 2026"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/career-academy-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Online application is due by the established deadline. Late applications will not be accepted. Applicants may only apply to one school."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/career-academy-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Career Academy Admission Exam: January 9, 2027"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/career-academy-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "There is no exam for admission to the Academy of Law and Public Safety."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/career-academy-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "The student, accompanied by a parent/guardian, must attend an information session."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/career-academy-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "(MAST) accepts applications from out of county, except residents of Ocean County."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/career-academy-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Apply in 9th grade to enroll for 10th grade:"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/information-sessions-open-house",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "305 MAST Way, Sandy Hook, NJ 07732"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/career-academy-admissions",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Applications must be complete with all supporting materials by May 1 for the following school year. The application is available after March 1"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "The page doesn't say whether it's free.",
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-12"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "slug": "mcvsd-cosmetology",
+  "status": "published",
+  "sponsored": false,
+  "title": "Adult Cosmetology",
+  "providerSlug": "monmouth-county-vocational-school-district",
+  "category": "trade_school",
+  "trades": [
+    "cosmetology"
+  ],
+  "summary": "A 10-month, 1,000-hour cosmetology program in Neptune City for high school graduates. The next class starts September 7, 2027, and registration is open.",
+  "description": "You take classes on weekday afternoons and practice on real clients in a weekly clinic. It gets you ready for the New Jersey cosmetology license.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Neptune City",
+    "county": "Monmouth",
+    "zip": null
+  },
+  "eligibility": {
+    "whoApplies": null,
+    "minAge": 16,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 11500,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Pell Grants, if you qualify"
+    ],
+    "costNotes": "You can pay tuition in six parts. You pay $1,900 to hold your seat, even if you're waiting for financial aid. Books, your kit and license fees cost about $700 more."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mcvsd.org/page/adult-cosmetology",
+    "steps": [
+      "Register online.",
+      "Pay the first $1,900 to hold your seat."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "fall-2027",
+      "term": "Fall 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-09-07",
+      "endDate": "2028-06-21",
+      "duration": "10 months",
+      "schedule": "Monday to Friday, 2:00 PM to 7:00 PM",
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "offerings.fall-2027.duration"
+      ],
+      "excerpt": "MCVSD's 10-month Adult Cosmetology Program! This 1,000-hour program"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps",
+        "offerings.fall-2027.status",
+        "offerings.fall-2027.term"
+      ],
+      "excerpt": "Next class begins September 2027– Registration is open!"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.fall-2027.term"
+      ],
+      "excerpt": "Register for Fall 2027"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.fall-2027.startDate",
+        "offerings.fall-2027.endDate"
+      ],
+      "excerpt": "Program Dates: September 7, 2027 – June 21, 2028"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.fall-2027.schedule"
+      ],
+      "excerpt": "Schedule: Monday–Friday, 2:00–7:00 p.m."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.state",
+        "location.format"
+      ],
+      "excerpt": "MCVSD Neptune Annex, 105 Neptune Boulevard, Neptune City, NJ"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.county"
+      ],
+      "excerpt": "Monmouth County Vocational School District"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Tuition: $11,500, payable in six installments"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Approximately $700 for books, student kit, and licensing fees"
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "Students must submit the initial $1,900 registration payment to secure their seat, even if financial aid is pending."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Federal financial aid, including Pell Grants for eligible students, is available."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-cosmetology",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "High school diploma or GED. Program offered to high school graduates."
+    },
+    {
+      "url": "https://www.mcvsd.org/page/adult-education",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Open to all persons 16 years or older who have graduated or left elementary/secondary school"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-12"
+  }
+}
