@@ -27,9 +27,9 @@
     }
   ],
   "notes": [
-    "Kept by hand. The first 11 are the groups the state let renew their summer 2026 grant.",
+    "Kept by hand. The first 11 are the groups the state let renew their summer 2026 grant. Greater Raritan's board says only 10 were funded that summer, and the state hasn't published the list.",
     "There's no official list of cities with their own summer jobs programs. So we check every city on the state's list of urban towns that has 30,000 people or more. Smaller towns may have programs too.",
-    "The state opened the summer 2027 grants to every workforce board and town, and applications closed December 21, 2026. Update this list when it names the winners."
+    "The state opened the summer 2027 grants to every workforce board and town, and applications closed December 21, 2026. It expects to tell applicants by April 1, 2027. Update this list when it names the winners."
   ],
   "institutions": [
     {"id":"summer-jobs-atlantic","name":"Atlantic County Workforce Development Board","city":null,"counties":["Atlantic"],"website":null},

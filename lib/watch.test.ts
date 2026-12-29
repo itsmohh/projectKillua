@@ -82,10 +82,25 @@ describe("the watchlist", () => {
     expect(await checked("2026-12-01", "2026-12-08", both)).toBe(1);
   });
 
-  it("puts paid jobs first", async () => {
-    const list: Watchlist = { ...watchlist, city: { pages: [{ url: TRADES, kind: "jobs" }] } };
-    const { changed } = await runWatch(list, {}, "2027-01-15", web(both));
-    expect(changed.map(({ url }) => url)).toEqual([TRADES, SUMMER]);
+  it("reads the state's summer job pages weekly January to March, then daily in April and May", async () => {
+    const list: Watchlist = { board: { pages: [{ url: SUMMER, kind: "state-jobs" }] } };
+    const checked = async (last: string, today: string) =>
+      (await runWatch(list, seen(SUMMER, "Jobs", last), today, web({ [SUMMER]: "Jobs" }))).checked;
+    expect(await checked("2027-01-01", "2027-01-07")).toBe(0);
+    expect(await checked("2027-01-01", "2027-01-08")).toBe(1);
+    expect(await checked("2027-04-01", "2027-04-02")).toBe(1);
+    expect(await checked("2027-05-30", "2027-05-31")).toBe(1);
+    expect(await checked("2027-06-01", "2027-06-15")).toBe(0);
+  });
+
+  it("puts state summer jobs first, then other paid jobs", async () => {
+    const withKind = (kind: "jobs" | "state-jobs"): Watchlist => ({ ...watchlist, city: { pages: [{ url: TRADES, kind }] } });
+    for (const kind of ["jobs", "state-jobs"] as const) {
+      const { changed } = await runWatch(withKind(kind), {}, "2027-01-15", web(both));
+      expect(changed.map(({ url }) => url)).toEqual([TRADES, SUMMER]);
+    }
+    const two: Watchlist = { city: { pages: [{ url: SUMMER, kind: "jobs" }] }, board: { pages: [{ url: TRADES, kind: "state-jobs" }] } };
+    expect((await runWatch(two, {}, "2027-01-15", web(both))).changed.map(({ url }) => url)).toEqual([TRADES, SUMMER]);
   });
 
   it("tries a page that was down again, without forgetting what we saw", async () => {
