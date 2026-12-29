@@ -8,6 +8,7 @@ import {
   DUAL_ENROLLMENT,
   FORMAT_LABELS,
   comparablePrice,
+  formatApplications,
   formatKeyFact,
   formatLocation,
   formatPrice,
@@ -58,7 +59,7 @@ export type ProgramSummary = Pick<
   leftSchoolOnly: boolean;
   /** For sorting. See comparablePrice. */
   priceUsd: number | null;
-  /** Taking applications now, or all year. */
+  /** Confirmed to be taking applications now. */
   isOpen: boolean;
   /** Deadlines of offerings that aren't closed, as YYYY-MM-DD. */
   deadlines: string[];
@@ -67,7 +68,9 @@ export type ProgramSummary = Pick<
   price: string | null;
   /** What to add when the price is missing. */
   priceNote: string | null;
-  /** The next deadline, or "Open now". */
+  /** "Open now", "Opens Jan 4, 2027" or "Closed right now". Null if we don't know. */
+  applications: string | null;
+  /** The next deadline, or why there isn't one. */
   keyFact: string | null;
   /** Who can apply, or null if the program doesn't say. */
   who: string | null;
@@ -106,13 +109,11 @@ export function summarize(
     needsDiploma: eligibility.diplomaOrGedRequired,
     leftSchoolOnly: (eligibility.otherRequirements ?? []).some((rule) => LEFT_SCHOOL.test(rule)),
     priceUsd: comparablePrice(program.cost),
-    isOpen: program.offerings.some(
-      ({ status, rollingAdmission }) =>
-        status === "open" || (rollingAdmission === true && status !== "closed"),
-    ),
+    isOpen: program.status !== "closed" && program.offerings.some(({ status }) => status === "open"),
     deadlines,
     price: formatPrice(program.cost),
     priceNote: formatPriceNote(program.cost),
+    applications: formatApplications(program),
     keyFact: formatKeyFact(program, nextDeadline(deadlines, today)),
     who: formatWho(eligibility),
     starts: formatNextStart(program, today),
@@ -288,7 +289,7 @@ export function similarPrograms(programs: ProgramSummary[], slug: string) {
   const closeness = (p: ProgramSummary) =>
     (program.cost === "paid" && (p.cost === "free" || p.cost === "paid_to_learn") ? 4 : 0) +
     (isSameType(p) ? 2 : 0) + (p.county !== null && p.county === program.county ? 1 : 0);
-  const others = programs.filter((p) => p.slug !== slug && p.keyFact !== CLOSED_NOW);
+  const others = programs.filter((p) => p.slug !== slug && p.applications !== CLOSED_NOW);
   const sameTrade = others.filter((p) => p.trades.some(({ key }) => trades.includes(key)));
   const groups = program.trades.map(({ group }) => group);
   const sameGroup = () => others.filter((p) => p.trades.some(({ group }) => groups.includes(group)));
@@ -327,12 +328,12 @@ export function sortPrograms(programs: ProgramSummary[], sort: Sort, today: stri
 const priceRank = ({ priceUsd }: ProgramSummary) => priceUsd ?? Infinity;
 
 /** By date, then open now or rolling, then a rough date like "Mid-January", then the rest. */
-function deadlineRank({ deadlines, isOpen, keyFact }: ProgramSummary, today: string) {
+function deadlineRank({ deadlines, isOpen, applications, keyFact }: ProgramSummary, today: string) {
   const deadline = nextDeadline(deadlines, today);
   if (deadline) return Date.parse(deadline);
-  if (keyFact === CLOSED_NOW) return Infinity;
+  if (applications === CLOSED_NOW) return Infinity;
   if (isOpen) return Number.MAX_SAFE_INTEGER - 1;
-  return keyFact ? Number.MAX_SAFE_INTEGER : Infinity;
+  return keyFact || applications ? Number.MAX_SAFE_INTEGER : Infinity;
 }
 
 export function readPage(value: string | null) {

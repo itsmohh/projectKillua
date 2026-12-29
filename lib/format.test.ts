@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { programSchema } from "./data/schema";
 import {
   formatAges,
+  formatApplications,
   formatDate,
   formatKeyFact,
   formatLocation,
@@ -77,16 +78,29 @@ describe("formatting", () => {
 
   const offering = (fields: object) => ({ offerings: [{ id: "a", term: "A", ...fields }] });
   it.each([
-    ["closed", { status: "closed" }, null, "Closed right now"],
+    ["closed", { status: "closed" }, null, "Not accepting applications"],
     ["nothing known", {}, null, null],
     ["unknown status", offering({ status: "unknown" }), null, null],
     ["a deadline", offering({ status: "open" }), "2027-05-15", "Apply by May 15, 2027"],
-    ["open", offering({ status: "open" }), null, "Open now"],
-    ["upcoming", offering({ status: "upcoming", applicationOpens: "2027-02-01" }), null, "Opens Feb 1, 2027"],
+    ["open with no deadline we know of", offering({ status: "open" }), null, null],
+    ["applications all year", offering({ status: "unknown", rollingAdmission: true }), null, "No set deadline"],
+    ["upcoming", offering({ status: "upcoming", applicationOpens: "2027-02-01" }), null, null],
     ["details not posted yet", offering({ status: "unknown", detailsNotPostedFor: 2027 }), null, "2027 details not posted yet"],
     ["a rough deadline", offering({ status: "unknown", applicationDeadlineApprox: "mid-January (exact date not posted)" }), null, "Apply by mid-January (exact date not posted)"],
   ])("key fact: %s", (_name, changes, deadline, expected) => {
     expect(formatKeyFact(program(changes), deadline)).toBe(expected);
+  });
+
+  it.each([
+    ["closed", { status: "closed" }, "Closed right now"],
+    ["open", offering({ status: "open", applicationDeadline: "2027-05-15" }), "Open now"],
+    ["a date it opens", offering({ status: "upcoming", applicationOpens: "2027-02-01", applicationDeadline: "2027-05-15" }), "Opens Feb 1, 2027"],
+    ["not open, with no date", offering({ status: "upcoming" }), "Not open yet"],
+    ["a deadline alone", offering({ status: "unknown", applicationDeadline: "2027-05-15" }), null],
+    ["rolling, but not confirmed open", offering({ status: "unknown", rollingAdmission: true }), null],
+    ["nothing known", {}, null],
+  ])("applications: %s", (_name, changes, expected) => {
+    expect(formatApplications(program(changes))).toBe(expected);
   });
 });
 

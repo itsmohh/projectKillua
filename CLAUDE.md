@@ -85,7 +85,9 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 ## Writing and design rules
 
 - Write site copy in a plain, professional tone at about an 8th-grade reading level: short sentences and no jargon, but not chatty or childish. Explain terms like "apprenticeship" the first time they appear.
-- **Cards** answer the same questions in the same order: what it is, cost, who can apply, where, and by when. If we don't know, the card says so. **Rows on Explore** are four short lines at most: provider, name, cost and date, place. The rest is in the open program.
+- **Cards** answer the same questions in the same order: what it is, cost, who can apply, where, and by when. If we don't know, the card says so. **Rows on Explore** are four short lines at most: provider and application status, name, cost and date, place and ages. The rest is in the open program. Status ("Open now", "Opens Jan 4, 2027") sits in the same corner of every card and row.
+- **One control per filter.** Don't show the same choice twice on a screen.
+- **Career training is for comparing careers. Explore is for finding programs.** Links and text should keep the two apart.
 - **Never show visitors how many programs we list** (owner's decision): not in total, by path or field, or for a filter or search.
 - **Search words:** when students use a word our listings don't, like "mechanic", add it to `lib/search-words.ts`. Only add it if every program in that field is a fair answer.
 - **Eligibility:** never hide a program because its age or school rules are unknown. List the ones that confirm a fit first, and say that others don't.

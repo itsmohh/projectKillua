@@ -44,7 +44,8 @@ const base: ProgramSummary = {
   deadlines: ["2027-05-15"],
   price: "Free",
   priceNote: null,
-  keyFact: "Open now",
+  applications: "Open now",
+  keyFact: null,
   who: "Ages 16 to 19",
   starts: null,
   location: "Newark, NJ · In person",
@@ -196,7 +197,7 @@ describe("similarPrograms", () => {
       program("this"),
       program("other-type", { category: "apprenticeship" }),
       program("other-trade", { trades: [{ key: "hvac", name: "HVAC", group: "skilled-trades" }] }),
-      program("closed", { keyFact: "Closed right now" }),
+      program("closed", { applications: "Closed right now" }),
       program("other-county", { county: "Bergen" }),
       program("closest"),
     ];
@@ -223,7 +224,7 @@ describe("similarPrograms", () => {
 });
 
 describe("sortPrograms", () => {
-  const none: Partial<ProgramSummary> = { deadlines: [], isOpen: false, keyFact: null };
+  const none: Partial<ProgramSummary> = { deadlines: [], isOpen: false, applications: null, keyFact: null };
   const programs: ProgramSummary[] = [
     { ...base, ...none, slug: "a", title: "Welding", priceUsd: null },
     { ...base, ...none, slug: "b", title: "Plumbing", isOpen: true, priceUsd: 900 },

@@ -216,21 +216,28 @@ export function formatNoDeadline({ category }: Program) {
   return category === "vocational_high_school" ? "Deadline not posted" : null;
 }
 
+/** Whether people can apply, in a few words for cards. Null if we don't know. */
+export function formatApplications(program: Program) {
+  if (program.status === "closed") return CLOSED_NOW;
+  const offering = currentOffering(program);
+  if (offering?.status === "open") return formatStatus("open");
+  if (offering?.status !== "upcoming") return null;
+  return offering.applicationOpens
+    ? `Opens ${formatShortDate(offering.applicationOpens)}`
+    : formatStatus("upcoming");
+}
+
 /**
- * The one date fact a card shows: the next deadline, or else whether it's open.
- * Null if we don't know. `deadline` is the next exact one, as YYYY-MM-DD.
+ * The one date fact a card shows: the next deadline, or why there isn't one.
+ * formatApplications says whether it's open. Null if we don't know. `deadline` is the next exact one, as YYYY-MM-DD.
  */
 export function formatKeyFact(program: Program, deadline: string | null) {
-  if (program.status === "closed") return CLOSED_NOW;
+  if (program.status === "closed") return "Not accepting applications";
   if (deadline) return `Apply by ${formatShortDate(deadline)}`;
 
   const offering = currentOffering(program);
   if (offering?.applicationDeadlineApprox) return `Apply by ${offering.applicationDeadlineApprox}`;
   if (offering?.detailsNotPostedFor) return formatNotPosted(offering);
-  if (offering?.status === "open") {
-    return [formatStatus("open"), formatNoDeadline(program)].filter(Boolean).join(" · ");
-  }
-  return offering?.status === "upcoming" && offering.applicationOpens
-    ? `Opens ${formatShortDate(offering.applicationOpens)}`
-    : null;
+  if (offering?.rollingAdmission) return "No set deadline";
+  return offering?.status === "open" ? formatNoDeadline(program) : null;
 }

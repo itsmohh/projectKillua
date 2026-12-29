@@ -2,6 +2,7 @@ import { CalendarDays, MapPin, UserRound, type LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { CLOSED_NOW, formatKind } from "@/lib/format";
 import type { ProgramSummary } from "@/lib/search";
+import { ApplicationStatus } from "./application-status";
 import { Card, cardLinkClass } from "./ui/card";
 import { VerifiedBadge } from "./verified-badge";
 
@@ -16,11 +17,14 @@ export function ProgramCard({
   program: ProgramSummary;
   heading?: "h2" | "h3";
 }) {
-  const { price, priceNote, keyFact, starts, who, verified, location, provider, summary } = program;
+  const { price, priceNote, applications, keyFact, starts, who, verified, location, provider, summary } = program;
   const kind = formatKind(program);
   return (
     <Card as="article" tappable className="flex h-full flex-col sm:p-6">
-      {kind && <p className="text-sm font-medium text-primary">{kind}</p>}
+      <div className="flex justify-between gap-3">
+        <p className="text-sm text-muted">{kind}</p>
+        <ApplicationStatus program={program} />
+      </div>
       <Heading className="mt-1 text-xl leading-snug font-semibold">
         {/* The link covers the whole card, so it's easy to tap. */}
         <Link href={`/programs/${program.slug}`} className={cardLinkClass}>
@@ -40,7 +44,7 @@ export function ProgramCard({
             label="Dates"
             text={keyFact ?? starts}
             unknown="Deadline not confirmed"
-            strong={keyFact !== null && keyFact !== CLOSED_NOW}
+            strong={keyFact !== null && applications !== CLOSED_NOW}
           />
         </ul>
         {verified && (

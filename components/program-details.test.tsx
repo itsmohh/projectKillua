@@ -100,4 +100,23 @@ describe("ProgramDetails", () => {
     expect(html).toContain("<li>When does it start?</li>");
     expect(html).not.toMatch(/<dd[^>]*><\/dd>/);
   });
+
+  it("has the same sections and lines when little is known", async () => {
+    const program = (await whileOpen.getProgram(OPEN))!;
+    const html = await render(OPEN, whileOpen, [], {
+      offerings: [],
+      cost: { ...program.cost, type: null, tuitionUsd: null, stipendOrWage: null, costNotes: null, financialAid: null },
+      eligibility: {
+        ...program.eligibility,
+        whoApplies: null, minAge: null, maxAge: null, gradeLevels: null,
+        diplomaOrGedRequired: null, residencyRequired: null, otherRequirements: null,
+      },
+    });
+    for (const title of ["At a glance", "About", "Who can apply", "Cost and aid", "How to apply"]) {
+      expect(html).toContain(`>${title}</h2>`);
+    }
+    for (const line of ["Cost", "Age and school rules", "Dates"]) {
+      expect(html).toContain(`${line} not confirmed`);
+    }
+  });
 });
