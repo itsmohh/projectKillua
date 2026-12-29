@@ -18,7 +18,9 @@ What we found when we checked official sources for the people we most want to he
 | Job Corps | **Usable, already listed** | 4 programs at the Edison center. |
 | State grant award lists (NJDOL) | **Leads only** | Spreadsheets with names and jobs, but no ages, dates or websites. |
 | State construction trades directory (NJDOL) | **Leads only** | A PDF with every building trades union and its website. |
-| apprenticeship.gov | **Leads only** | The sponsor search needs JavaScript, and we found no New Jersey download. |
+| apprenticeship.gov | **Leads only** | The partner finder page has a download of every sponsor, 1,807 of them in New Jersey. It gives names and places, but no ages or dates, and doesn't say who is hiring. The list is in `data/universe/apprenticeship-sponsors.json`. |
+
+For how much of New Jersey we cover, run `npm run coverage`.
 
 ## Best candidates
 

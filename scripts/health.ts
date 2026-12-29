@@ -4,6 +4,7 @@ import { todayInNewJersey } from "../lib/data/dates";
 import { readDataFiles } from "../lib/data/files";
 import { readAid, readGuide, readLicenses, staleReference } from "../lib/data/reference";
 import { programSchema, providerSchema } from "../lib/data/schema";
+import { readUniverse } from "../lib/data/universe";
 import { validateData } from "../lib/data/validate";
 import { healthReport, recheckedListings } from "../lib/health";
 import { readState } from "../lib/schedule/state";
@@ -41,6 +42,7 @@ if (basics.errors.length > 0) {
     validation,
     candidates: readCandidates(),
     decisions: readDecisions(),
+    universe: readUniverse(),
     today,
   });
   console.log(text);

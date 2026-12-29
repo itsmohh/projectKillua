@@ -1,0 +1,31 @@
+{
+  "sources": [
+    {
+      "name": "Local Workforce Development Boards, New Jersey State Employment and Training Commission",
+      "url": "https://www.nj.gov/njsetc/localwdb/find/",
+      "retrievedAt": "2026-12-28"
+    }
+  ],
+  "notes": [
+    "Kept by hand. All 17 boards. The state's links for Burlington and Hudson go to old addresses, so these are the new ones."
+  ],
+  "institutions": [
+    {"id":"board-atlantic","name":"Atlantic County Workforce Development Board","city":null,"counties":["Atlantic"],"website":"https://www.atlanticcountynj.gov/residents/workforce-development"},
+    {"id":"board-bergen","name":"Bergen County Workforce Development Board","city":null,"counties":["Bergen"],"website":"https://bergenjobcenter.com/"},
+    {"id":"board-burlington","name":"Burlington County Workforce Development Board","city":null,"counties":["Burlington"],"website":"https://www.burlingtoncountynj.gov/327/Workforce-Development-Board"},
+    {"id":"board-camden","name":"Camden County Workforce Development Board","city":null,"counties":["Camden"],"website":"http://www.ccwib.com/"},
+    {"id":"board-cumberland-salem-cape-may","name":"Cumberland-Salem-Cape May Workforce Development Board","city":null,"counties":["Cumberland","Salem","Cape May"],"website":"https://www.cumberlandcountynj.gov/workforcedevelopment"},
+    {"id":"board-essex","name":"Essex County Workforce Development Board","city":null,"counties":["Essex"],"website":"http://essexcountynj.org/economic-dev-training-employment/"},
+    {"id":"board-gloucester","name":"Gloucester County Workforce Development Board","city":null,"counties":["Gloucester"],"website":"https://www.gloucestercountynj.gov/337/Workforce-Development-Board"},
+    {"id":"board-greater-raritan","name":"Greater Raritan Workforce Development Board","city":null,"counties":["Hunterdon","Somerset"],"website":"https://www.thegrwdb.org/"},
+    {"id":"board-hudson","name":"Hudson County-Jersey City Workforce Development Board","city":null,"counties":["Hudson"],"website":"https://hcwdb.org/"},
+    {"id":"board-mercer","name":"Mercer County Workforce Development Board","city":null,"counties":["Mercer"],"website":"http://www.mercercounty.org/boards-commissions/workforce-development-board-296"},
+    {"id":"board-middlesex","name":"Middlesex County Workforce Development Board","city":null,"counties":["Middlesex"],"website":"https://www.middlesexcountynj.gov/government/departments/department-of-economic-development/workforce-and-career-development/workforce-development-board-and-committees"},
+    {"id":"board-monmouth","name":"Monmouth County Workforce Development Board","city":null,"counties":["Monmouth"],"website":"http://workinmonmouth.com/"},
+    {"id":"board-morris-sussex-warren","name":"Morris-Sussex-Warren Workforce Development Board","city":null,"counties":["Morris","Sussex","Warren"],"website":"https://wdbnnj.org/"},
+    {"id":"board-newark","name":"Newark City Workforce Development Board","city":null,"counties":["Essex"],"website":"http://www.nlwdb.org/"},
+    {"id":"board-ocean","name":"Ocean County Workforce Development Board","city":null,"counties":["Ocean"],"website":"https://oceancountycareers.com/"},
+    {"id":"board-passaic","name":"Passaic County Workforce Development Board","city":null,"counties":["Passaic"],"website":"http://wdbpc.org/"},
+    {"id":"board-union","name":"Union County Workforce Development Board","city":null,"counties":["Union"],"website":"http://ucnj.org/wdb/"}
+  ]
+}

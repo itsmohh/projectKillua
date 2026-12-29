@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "name": "Summer Youth Work Experience Program, 2026 grant notice, New Jersey Department of Labor (page 3 names everyone who could renew)",
+      "url": "https://www.nj.gov/labor/assets/PDFs/Grants/FY26/FY26_02_SYWEP_NGO.pdf",
+      "retrievedAt": "2026-12-28"
+    },
+    {
+      "name": "Local Workforce Development Boards, New Jersey State Employment and Training Commission (counties)",
+      "url": "https://www.nj.gov/njsetc/localwdb/find/",
+      "retrievedAt": "2026-12-28"
+    }
+  ],
+  "notes": [
+    "Kept by hand. These are the 11 groups the state let renew their summer 2026 grant. Newark is the only city.",
+    "We found no official list of cities that run their own summer jobs programs, so cities like Jersey City, Paterson and Trenton aren't here. Coverage is lower than this list shows.",
+    "The state opened the summer 2027 grants to every workforce board and town. Update this list when it names the winners."
+  ],
+  "institutions": [
+    {"id":"summer-jobs-atlantic","name":"Atlantic County Workforce Development Board","city":null,"counties":["Atlantic"],"website":null},
+    {"id":"summer-jobs-camden","name":"Camden County Workforce Development Board","city":null,"counties":["Camden"],"website":null},
+    {"id":"summer-jobs-cumberland","name":"Cumberland County Workforce Development Board","city":null,"counties":["Cumberland","Salem","Cape May"],"website":null},
+    {"id":"summer-jobs-essex","name":"Essex County Workforce Development Board","city":null,"counties":["Essex"],"website":null},
+    {"id":"summer-jobs-hudson","name":"Hudson County Schools of Technology","city":null,"counties":["Hudson"],"website":null},
+    {"id":"summer-jobs-mercer","name":"Mercer County Workforce Development Board","city":null,"counties":["Mercer"],"website":null},
+    {"id":"summer-jobs-middlesex","name":"Middlesex County Workforce Development Board","city":null,"counties":["Middlesex"],"website":null},
+    {"id":"summer-jobs-monmouth","name":"Monmouth County Workforce Development Board","city":null,"counties":["Monmouth"],"website":null},
+    {"id":"summer-jobs-newark","name":"Newark Workforce Development Board","city":"Newark","counties":["Essex"],"website":null},
+    {"id":"summer-jobs-somerset","name":"Somerset County Workforce Development Board","city":null,"counties":["Hunterdon","Somerset"],"website":null},
+    {"id":"summer-jobs-union","name":"Union County Workforce Development","city":null,"counties":["Union"],"website":null}
+  ]
+}

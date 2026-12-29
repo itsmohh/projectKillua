@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "name": "Community colleges, New Jersey Office of the Secretary of Higher Education",
+      "url": "https://www.nj.gov/highereducation/colleges/schools_sector.shtml",
+      "retrievedAt": "2026-12-28"
+    },
+    {
+      "name": "College Scorecard, US Department of Education (school IDs and cities)",
+      "url": "https://api.data.gov/ed/collegescorecard/v1/schools",
+      "retrievedAt": "2026-12-28"
+    },
+    {
+      "name": "IPEDS 2024 school directory, US Department of Education (counties)",
+      "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+      "retrievedAt": "2026-12-28"
+    },
+    {
+      "name": "Atlantic Cape's website (says it serves Atlantic and Cape May counties)",
+      "url": "https://atlanticcape.edu/",
+      "retrievedAt": "2026-12-28"
+    }
+  ],
+  "notes": [
+    "Kept by hand. Counties are where each college has a campus in the federal directory, plus Cape May, which Atlantic Cape's website names.",
+    "Raritan Valley counts only in Somerset, so Hunterdon has no county college here. We didn't find a page we could read that says which counties it serves."
+  ],
+  "institutions": [
+    {"id":"ipeds-183655","name":"Atlantic Cape Community College","city":"Mays Landing","counties":["Atlantic","Cape May"],"website":"https://atlanticcape.edu/"},
+    {"id":"ipeds-183743","name":"Bergen Community College","city":"Paramus","counties":["Bergen"],"website":"https://bergen.edu/"},
+    {"id":"ipeds-183859","name":"Brookdale Community College","city":"Lincroft","counties":["Monmouth"],"website":"https://www.brookdalecc.edu/"},
+    {"id":"ipeds-183938","name":"Camden County College","city":"Blackwood","counties":["Camden"],"website":"https://www.camdencc.edu/"},
+    {"id":"ipeds-184180","name":"County College of Morris","city":"Randolph","counties":["Morris"],"website":"https://www.ccm.edu/"},
+    {"id":"ipeds-184481","name":"Essex County College","city":"Newark","counties":["Essex"],"website":"https://www.essex.edu/"},
+    {"id":"ipeds-184995","name":"Hudson County Community College","city":"Jersey City","counties":["Hudson"],"website":"https://www.hccc.edu/"},
+    {"id":"ipeds-185509","name":"Mercer County Community College","city":"West Windsor","counties":["Mercer"],"website":"https://www.mccc.edu/"},
+    {"id":"ipeds-185536","name":"Middlesex College","city":"Edison","counties":["Middlesex"],"website":"https://middlesexcollege.edu/"},
+    {"id":"ipeds-185873","name":"Ocean County College","city":"Toms River","counties":["Ocean"],"website":"https://www.ocean.edu/"},
+    {"id":"ipeds-186034","name":"Passaic County Community College","city":"Paterson","counties":["Passaic"],"website":"https://www.pccc.edu/"},
+    {"id":"ipeds-186645","name":"Raritan Valley Community College","city":"Branchburg","counties":["Somerset"],"website":"https://www.raritanval.edu/"},
+    {"id":"ipeds-183877","name":"Rowan College at Burlington County","city":"Mount Laurel","counties":["Burlington"],"website":"https://rcbc.edu/"},
+    {"id":"ipeds-184791","name":"Rowan College of South Jersey","city":"Sewell","counties":["Gloucester","Cumberland"],"website":"https://www.rcsj.edu/"},
+    {"id":"ipeds-186469","name":"Salem Community College","city":"Carneys Point","counties":["Salem"],"website":"https://www.salemcc.edu/"},
+    {"id":"ipeds-247603","name":"Sussex County Community College","city":"Newton","counties":["Sussex"],"website":"https://www.sussex.edu/"},
+    {"id":"ipeds-187198","name":"UCNJ Union College of Union County","city":"Cranford","counties":["Union"],"website":"https://www.ucc.edu/"},
+    {"id":"ipeds-245625","name":"Warren County Community College","city":"Washington","counties":["Warren"],"website":"https://www.warren.edu/"}
+  ]
+}

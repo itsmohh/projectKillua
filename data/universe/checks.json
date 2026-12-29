@@ -1,0 +1,316 @@
+{
+  "links": {
+    "nces-3411980": {
+      "providers": [
+        "ocean-county-vocational-technical-school"
+      ]
+    },
+    "ipeds-183655": {
+      "providers": [
+        "atlantic-cape-community-college"
+      ]
+    },
+    "ipeds-185536": {
+      "providers": [
+        "middlesex-college"
+      ]
+    },
+    "ipeds-185873": {
+      "providers": [
+        "ocean-county-college"
+      ]
+    },
+    "ipeds-186645": {
+      "providers": [
+        "raritan-valley-community-college"
+      ]
+    },
+    "ipeds-184791": {
+      "providers": [
+        "rowan-college-south-jersey"
+      ]
+    },
+    "ipeds-186469": {
+      "providers": [
+        "salem-community-college"
+      ]
+    },
+    "ipeds-247603": {
+      "providers": [
+        "sussex-county-community-college"
+      ]
+    },
+    "ipeds-187198": {
+      "providers": [
+        "ucnj-union-college"
+      ]
+    },
+    "ipeds-245625": {
+      "providers": [
+        "warren-county-community-college"
+      ]
+    },
+    "board-newark": {
+      "programs": [
+        "newark-youth-one-stop-programs"
+      ]
+    },
+    "board-union": {
+      "programs": [
+        "union-county-youth-one-stop"
+      ]
+    },
+    "summer-jobs-newark": {
+      "programs": [
+        "newark-summer-youth-employment"
+      ]
+    },
+    "sponsor-international-brotherhood-of-electrical-workers-ibew-local-union-164-jatc-07652": {
+      "providers": [
+        "ibew-local-164"
+      ]
+    },
+    "sponsor-international-union-of-operating-engineers-iuoe-local-825-08810": {
+      "providers": [
+        "iuoe-local-825"
+      ]
+    },
+    "sponsor-sheet-metal-workers-local-27-jatc-07727": {
+      "providers": [
+        "smart-local-27"
+      ]
+    },
+    "sponsor-united-association-ua-sprinkler-fitters-local-696-jac-07041": {
+      "providers": [
+        "sprinkler-fitters-local-696"
+      ]
+    },
+    "sponsor-united-association-ua-plumbers-local-24-jatc-07006": {
+      "providers": [
+        "plumbers-local-24"
+      ]
+    },
+    "sponsor-united-association-ua-steamfitters-local-475-07059": {
+      "providers": [
+        "steamfitters-local-475"
+      ]
+    },
+    "sponsor-united-association-ua-plumbers-and-pipefitters-local-9-jatc-07726": {
+      "providers": [
+        "ua-local-9"
+      ]
+    },
+    "sponsor-the-bricklayers-and-allied-craftworkers-union-of-new-jersey-local-5-jatc-08505": {
+      "providers": [
+        "bac-nj"
+      ]
+    },
+    "sponsor-nj-construction-craft-laborers-apprenticeship-program-08831": {
+      "providers": [
+        "nj-laborers"
+      ]
+    },
+    "sponsor-eastern-atlantic-states-carpenters-technical-centers-07033": {
+      "programs": [
+        "eas-carpenters-apprenticeship"
+      ]
+    },
+    "sponsor-hudson-county-community-college-07306": {
+      "providers": [
+        "hudson-county-community-college"
+      ]
+    },
+    "sponsor-county-college-of-morris-07869": {
+      "providers": [
+        "county-college-of-morris"
+      ]
+    },
+    "sponsor-bricklayers-and-allied-crafts-local-4-07004": {
+      "providers": [
+        "bac-nj"
+      ]
+    }
+  },
+  "checks": {
+    "nces-3401470": {
+      "status": "blocked",
+      "note": "The site's robots.txt doesn't allow our reader. An outreach email is drafted.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3418040": {
+      "status": "blocked",
+      "note": "Its website refuses our reader. An outreach email is drafted.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3410720": {
+      "status": "blocked",
+      "note": "Its website refuses our reader. An outreach email is drafted.",
+      "checkedOn": "2026-12-28"
+    },
+    "ipeds-186034": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "ipeds-187134": {
+      "status": "blocked",
+      "note": "Its main site and both pre-college program sites refuse our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "ipeds-186131": {
+      "status": "blocked",
+      "note": "Its main site and the summer journalism and science outreach sites refuse our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "board-atlantic": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "summer-jobs-atlantic": {
+      "status": "blocked",
+      "note": "The county's website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "ipeds-183743": {
+      "status": "not_checked",
+      "note": "Partly checked: we didn't find a dual enrollment page.",
+      "checkedOn": "2026-12-27"
+    },
+    "ipeds-183877": {
+      "status": "not_checked",
+      "note": "Partly checked: the dual enrollment page gives no full price.",
+      "checkedOn": "2026-12-27"
+    },
+    "ipeds-185129": {
+      "status": "not_checked",
+      "note": "Its website now sends visitors to Kean University, which is merging with it.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-international-brotherhood-of-electrical-workers-ibew-local-400-07719": {
+      "status": "not_checked",
+      "note": "Partly checked: the home page has no application details.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-iron-workers-local-399-jac-08093": {
+      "status": "not_checked",
+      "note": "Partly checked: the home page has no application details.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-international-brotherhood-of-electrical-workers-ibew-local-269-08648": {
+      "status": "not_checked",
+      "note": "Our own network settings block ibew269.com.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-sheet-metal-workers-local-25-jatc-07072": {
+      "status": "not_checked",
+      "note": "Our own network settings block smw25.net.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-international-brotherhood-of-electrical-workers-ibew-local-102-jatc-07054": {
+      "status": "blocked",
+      "note": "Its website drops our connection.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-international-brotherhood-of-electrical-workers-ibew-local-351-jatc-08037": {
+      "status": "blocked",
+      "note": "Its website dropped our connection. On December 27 the home page opened, but had no application details.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-international-brotherhood-of-electrical-workers-ibew-local-union-456-jatc-08902": {
+      "status": "blocked",
+      "note": "Its website dropped our connection. On December 27 the home page opened, but had no application details.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-plumbers-and-pipefitters-ua-local-322-jatc-08037": {
+      "status": "blocked",
+      "note": "Its website dropped our connection. On December 27 the home page opened, but had no application details.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-united-association-ua-pipefitters-local-274-07054": {
+      "status": "blocked",
+      "note": "Its website dropped our connection. On December 27 the home page opened, but had no application details.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-ironworkers-local-11-07081": {
+      "status": "blocked",
+      "note": "Its website dropped our connection. On December 27 the home page opened, but had no application details.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-insulation-and-asbestos-workers-local-89-jatc-08610": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-insulators-local-32-jatc-08904": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "sponsor-opcmia-local-29-jatc-07306": {
+      "status": "blocked",
+      "note": "Its website's security certificate is wrong, so we can't open it safely.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3402670": {
+      "status": "blocked",
+      "note": "The site's robots.txt doesn't allow our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3403610": {
+      "status": "blocked",
+      "note": "The site's robots.txt doesn't allow our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3406040": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3409950": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3410080": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3415060": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "board-mercer": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "board-middlesex": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "ipeds-183910": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "board-greater-raritan": {
+      "status": "blocked",
+      "note": "Its website's security certificate is wrong, so we can't open it safely.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3400050": {
+      "status": "blocked",
+      "note": "Its new site, polytech.hcvsd.org, has a robots.txt that doesn't allow our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "board-cumberland-salem-cape-may": {
+      "status": "not_checked",
+      "note": "The page the state links to is gone. Find the new one.",
+      "checkedOn": "2026-12-28"
+    }
+  }
+}
