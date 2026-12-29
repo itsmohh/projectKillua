@@ -37,18 +37,17 @@ export function WorkingGuide({
     <article data-wide>
       <PageTitle>Working under 18 in New Jersey</PageTitle>
       <p className="mt-3 max-w-3xl text-lg">
-        What you need before you start, when you can work, and what your employer owes you. These
-        are the state&apos;s rules, in plain English. This isn&apos;t legal advice.
+        A summary of New Jersey&apos;s rules for workers under 18. This is not legal advice.
       </p>
 
-      <Section title="Get your working papers">
+      <Section title="Working papers">
         <div className="max-w-3xl space-y-3">
-          <p>{text("working-papers")}</p>
-          <p>{text("papers-how")}</p>
           <p>
-            {text("papers-each-job")} {text("papers-free")}
+            {text("working-papers")} {text("papers-how")}
           </p>
-          <p>{text("papers-help")}</p>
+          <p>
+            {text("papers-free")} {text("papers-each-job")} {text("papers-help")}
+          </p>
           <p className="pt-2">
             <a href={`${STATE}/youngworkers/find-a-job/working-papers/index.shtml`} className={buttonClass()}>
               Apply on the state&apos;s website
@@ -57,7 +56,7 @@ export function WorkingGuide({
         </div>
       </Section>
 
-      <Section title="When you can work">
+      <Section title="Hours">
         <ul className="grid gap-4 md:grid-cols-2">
           <Hours ages="Ages 14 and 15" school={list("hours-15-school")} summer={list("hours-15-summer")} />
           <Hours ages="Ages 16 and 17" school={list("hours-17-school")} summer={list("hours-17-summer")} />
@@ -69,47 +68,46 @@ export function WorkingGuide({
 
       <div className="grid gap-x-16 lg:grid-cols-2">
         <Section title="Pay">
-          <p>{text("minimum-wage")}</p>
-          <p>{text("pay-exception")}</p>
-          <p>These jobs do have to pay you at least the minimum wage:</p>
-          <Bullets items={list("pay-jobs")} />
+          <p>
+            {text("minimum-wage")} {text("pay-exception")}
+          </p>
+          <p>{text("pay-jobs")}</p>
           <p>{text("pay-rights")}</p>
         </Section>
 
-        <Section title="Breaks and sick time">
+        <Section title="Breaks and sick leave">
           <p>{text("breaks")}</p>
           <p>{text("sick-leave")}</p>
         </Section>
 
-        <Section title="Jobs you can do">
+        <Section title="Permitted jobs">
           <h3 className="font-semibold">From age 14</h3>
           <Bullets items={list("jobs-14")} />
           <h3 className="pt-2 font-semibold">From age 16</h3>
           <Bullets items={list("jobs-16")} />
         </Section>
 
-        <Section title="Jobs you can't do">
-          <h3 className="font-semibold">Under 16, you can&apos;t</h3>
+        <Section title="Prohibited jobs">
+          <h3 className="font-semibold">Under 16</h3>
           <Bullets items={list("jobs-not-15")} />
-          <h3 className="pt-2 font-semibold">Not allowed until 18</h3>
+          <h3 className="pt-2 font-semibold">Under 18</h3>
           <Bullets items={list("jobs-not-17")} />
         </Section>
       </div>
       <p className="mt-6 max-w-3xl">{text("jobs-more")}</p>
 
-      <Section title="If something's wrong at work">
+      <Section title="Report a problem">
         <div className="max-w-3xl space-y-3">
           <p>{text("report-how")}</p>
           <p>
-            {text("report-safe")} {text("report-status")}
+            {text("report-safe")} {text("report-status")} {text("report-anonymous")}
           </p>
-          <p>{text("report-anonymous")}</p>
           <p className="pt-2">
             <a
               href={`${STATE}/wageandhour/claims-appeals-investigations/file/index.shtml`}
               className={buttonClass("secondary")}
             >
-              File a complaint with the state
+              File a complaint
             </a>
           </p>
         </div>
