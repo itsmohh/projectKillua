@@ -4,6 +4,7 @@ import { checkCandidates } from "../lib/data/candidates";
 import { readDataFiles } from "../lib/data/files";
 import { checkUniverse, readUniverse } from "../lib/data/universe";
 import { validateData } from "../lib/data/validate";
+import { readReviews } from "../lib/publish/review";
 import { checkWatchlist, readWatchLeads, readWatchState, readWatchlist } from "../lib/watch";
 
 // The examples are frozen, so check them against the day they were written.
@@ -41,6 +42,7 @@ const slugs = (folder: "programs" | "providers") =>
   readDataFiles(dataDir, folder).map((file) => ({ slug: path.basename(file.path, ".json") }));
 const universe = readUniverse();
 readWatchState();
+readReviews(dataDir);
 const universeErrors = [
   ...checkUniverse(universe, slugs("providers"), slugs("programs")),
   ...checkWatchlist(universe, readWatchlist(), readWatchLeads()),

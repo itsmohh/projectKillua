@@ -54,6 +54,8 @@ npm run dev
 | `npm run verify` | Check every listing against its sources. Add slugs to check only those, and `--write` to blank what fails. `-- --reference` checks the license rules on the trade pages and the aid on `/paying-for-it` |
 | `npm run schedule` | Check the listings that are due. Unchanged ones get today's date, and the rest are listed to read again. Add `-- --dry-run` to save nothing |
 | `npm run health` | The data health report for updater runs. Out-of-date listings are errors here |
+| `npm run review` | For the reviewer: shows each new listing's facts without where they came from. `-- --check` and `-- --commit` finish the job |
+| `npm run publishable` | Whether a commit holds only new listings that may go live without the owner. GitHub runs it |
 | `npm run digest` | Preview the Monday digest. GitHub posts the real one |
 | `npm run changes` | Sort your changes into routine ones and ones that need review. Add `-- --commit` to save each as its own branch |
 
@@ -89,7 +91,7 @@ Treat the URL like a password: anyone who has it can trigger a deployment. GitHu
 
 ### Listing updates
 
-A Claude scheduled task re-checks the listings every day. Its routine pull request merges by itself once the checks pass. Everything else waits for one review pull request a week. Every Monday, `.github/workflows/digest.yml` posts an issue with what went live and five listings to spot-check. Setup and instructions are in [docs/UPDATER.md](docs/UPDATER.md).
+A Claude scheduled task re-checks the listings every day. Its routine pull request merges by itself once the checks pass. New listings go live by themselves only if every source is official, every fact is verified again, and a second scheduled task that reviews them agrees. Everything else waits for one review pull request a week. Every Monday, `.github/workflows/digest.yml` posts an issue with what went live and five listings to spot-check. Setup and instructions are in [docs/UPDATER.md](docs/UPDATER.md).
 
 ### Weekly data refresh
 
@@ -132,6 +134,7 @@ To rename the site, change `SITE_NAME` in `lib/site.ts`. To replace the logo, ed
 - `data/`: listings as JSON files (`data/_examples/` holds fake ones for testing. Local dev and Vercel previews show them, with a warning banner, until the first real program is added. The live site never does.)
 - `data/candidates/`: programs the ingest scripts found that might be worth listing. Never shown on the site. `decisions.json` holds what a person ruled out
 - `data/reference/`: the trades we cover, with official job and school program codes (`onHold` means we only collect leads for it), and New Jersey wages from BLS
+- `data/reviews/`: the second reading of each new listing that went live without the owner, with its own sources. Never shown on the site
 - `data/universe/`: the coverage map. Every place on official New Jersey lists that could have a program for us, and what we found when we checked (`checks.json`). `watchlist.json` has the pages we read again to find new programs. Never shown on the site
 - `docs/BUILD_PLAN.md`: product and technical plan
 - `docs/ENRICH.md`: how to turn a lead into a listing

@@ -95,4 +95,4 @@ The script proves the words are on the page. It can't tell whether they were und
 
 ## 5. Propose
 
-Set `"status": "published"` only if everything passed and nothing required is missing. Run the usual checks and open a `needs-review` PR. List anything that failed, and any sources that disagree, under **Needs your decision**.
+Set `"status": "published"` only if everything passed and nothing required is missing. Run the usual checks. In an updater run, `npm run changes -- --commit` then decides if it goes to the reviewer or waits for the owner (CLAUDE.md, rule 11). Anywhere else, open a `needs-review` PR. List anything that failed, and any sources that disagree, under **Needs your decision**. Never review a listing you wrote.

@@ -1,0 +1,97 @@
+name: Auto-publish
+
+# Merges new listings that passed every rule for going live without the owner:
+# official sources, every fact verified again here, and a separate review that
+# agrees (CLAUDE.md, rule 11). Changes to listings we already have never merge here.
+#
+# workflow_run runs this file, the rules and the data they use from main, not
+# from the pull request, so a listing can't change what it's judged by. Never
+# check out or run the pull request's own code in this workflow.
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+
+permissions: {}
+
+concurrency:
+  # One at a time, so two can't both fit under the day's limit.
+  group: auto-publish
+
+jobs:
+  publishable:
+    name: Only listings that passed
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_branch == 'claude/updater-publish' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      # To see if the owner has checked the weekly digests.
+      issues: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      # Reads the pull request's files with git, without checking them out.
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          CHROMIUM_PATH: /usr/bin/google-chrome
+        run: |
+          git fetch --quiet origin "$HEAD_SHA"
+          npm run publishable -- --base origin/main --head "$HEAD_SHA"
+
+  merge:
+    name: Merge when checks pass
+    needs: publishable
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+      checks: read
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          # Without this rule, GitHub would let a pull request with failing checks in.
+          required=$(gh api "repos/$REPO/rules/branches/main" \
+            --jq '[.[] | select(.type == "required_status_checks") | .parameters.required_status_checks[].context] | index("checks") != null')
+          if [ "$required" != true ]; then
+            echo "::error::Not merged. GitHub has to require the \"checks\" check on main first. See Part 1 of docs/UPDATER.md."
+            exit 1
+          fi
+
+          # A run that's still going, like the one the label starts, finishes with
+          # its own auto-publish run.
+          results=$(gh api "repos/$REPO/commits/$HEAD_SHA/check-runs?check_name=checks" \
+            --jq '[.check_runs[] | .conclusion // "pending"] | unique | join(" ")')
+          if [ "$results" != success ]; then
+            echo "Not merged. The checks haven't all passed: $results"
+            exit 0
+          fi
+
+          # The owner can stop a merge by taking the label off.
+          number=$(gh api "repos/$REPO/pulls?state=open&base=main&head=$OWNER:claude/updater-publish" \
+            --jq '.[] | select(.head.sha == env.HEAD_SHA and (.draft | not)) | select([.labels[].name] | index("auto-publish") != null and index("needs-review") == null) | .number')
+          if [ -z "$number" ]; then
+            echo "Not merged. No open pull request at this commit has only the auto-publish label."
+            exit 0
+          fi
+
+          # "sha" makes GitHub refuse if anything was pushed since the check above.
+          gh api --method PUT "repos/$REPO/pulls/$number/merge" \
+            -f sha="$HEAD_SHA" -f merge_method=merge --jq .message

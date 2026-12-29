@@ -41,7 +41,8 @@ type Good = Extract<Checked, { state: "ok" }>;
  * its page, and each number, date and link has to be in what the source says.
  *
  * This proves the words are really there. It can't prove they were understood
- * correctly, so a person still reviews new listings.
+ * correctly, so every new listing also gets a second reading: by an independent
+ * review, or by the owner (CLAUDE.md, rule 11).
  */
 export async function verifyRecord(
   record: Program | Provider,

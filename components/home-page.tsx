@@ -261,6 +261,7 @@ function Trust() {
           </li>
         ))}
       </ul>
+      <p className="mt-6 text-muted">A person reviews samples and every flagged change.</p>
     </Section>
   );
 }
