@@ -11,6 +11,834 @@
         "supports": [
           "text"
         ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/support/faqs/wageandhourworkerfaqs.shtml",
+        "excerpt": "is required for all minors under the age of 18",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "papers-how",
+    "text": "Once you have a job offer, you, your employer and your parent or caregiver each complete part of the state's online application.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/support/faqs/wageandhourworkerfaqs.shtml",
+        "excerpt": "After receiving a promise of employment from an employer, the minor should go online to submit a working papers application.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/find-a-job/working-papers/index.shtml",
+        "excerpt": "employers, minors, and caregivers must complete our streamlined online application, not a paper form",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "papers-each-job",
+    "text": "Each new job requires a new application.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/support/faqs/wageandhourworkerfaqs.shtml",
+        "excerpt": "Yes, for a new job, the minor must submit a new working papers application.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "papers-free",
+    "text": "There is no fee.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "No fees or expenses incurred in obtaining any certificates under this act shall be charged to or paid by any child, parent, guardian",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "papers-help",
+    "text": "For help, call the state at 609-659-9047.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/find-a-job/working-papers/index.shtml",
+        "excerpt": "609-659-9047",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "hours-15-school",
+    "text": [
+      "Outside school hours only",
+      "Up to 3 hours on a school day and 8 on other days",
+      "Up to 18 hours in a school week",
+      "Between 7 a.m. and 7 p.m."
+    ],
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "may work during non-school hours, for no more than three hours on a school day and no more than",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "18 hours in a school week, and up to eight hours on a non-school day during a school week",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "nor shall any minor under 16 years of age be so employed, permitted, or",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "suffered to work before 7 a.m. or after 7 p.m. of any day",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "hours-15-summer",
+    "text": [
+      "Up to 8 hours a day and 40 hours a week",
+      "Until 9 p.m. in most jobs. Ask your employer if written permission from a parent is required"
+    ],
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "up to 40 hours in a week during the period beginning on the last day of a",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "minor’s school year and ending on Labor Day of each year until 9 p.m. of any day",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "with a special written permit from the minor’s parents or legal guardian stating the hours that the minor is permitted to work",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Workers under 16 may not work more than 40 hours a week and 8 hours a day",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "hours-17-school",
+    "text": [
+      "Up to 8 hours a day and 40 hours a week",
+      "Between 6 a.m. and 11 p.m.",
+      "Later than 11 p.m. only during school vacations or before a day with no school"
+    ],
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "or more than 40 hours in any one week, or more than eight hours in any one day",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "nor shall any minor between 16 and 18 years of age be so employed, permitted,",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "or suffered to work before 6 a.m. or after 11 p.m. of any day",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "may be employed after 11 p.m. during any regular vacation season, and on days which do not precede a regularly scheduled school day",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "hours-17-summer",
+    "text": [
+      "Up to 10 hours a day and 50 hours a week"
+    ],
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "a minor between 16 and 18 years of age may work up to 50 hours in one week and up to 10",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "hours in one day during the period beginning on the last day of the minor’s school year and ending on Labor Day",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "hours-days",
+    "text": "No one under 18 can work more than 6 days in a row in a week.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Minors may not work more than 6 consecutive days in a week.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "no minor under 18 years of age shall be employed, permitted, or suffered to work",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "hours-exceptions",
+    "text": "Different rules apply to farm work, babysitting, overnight camps, theater and newspaper delivery.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "except for domestic service or messengers employed by communications companies",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "minors engaged in agricultural pursuits may be employed no more than 10 hours per day",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "by a summer resident camp, conference or retreat operated by a nonprofit or religious corporation or association",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "minors may be employed in a concert or a theatrical performance up to 11:30 p.m.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "Except as hereinafter provided as to newspaper carriers",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "breaks",
+    "text": "Employers must provide a meal break of at least 30 minutes if you work more than 6 hours in a row.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "No minor under eighteen years of age shall be employed or permitted to work for more",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "than six hours continuously without an interval of at least thirty minutes for a lunch period",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "All minors must be given a 30-minute meal break after 6 continuous hours of work.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "sick-leave",
+    "text": "You earn 1 hour of paid sick leave for every 30 hours worked, up to 40 hours a year.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "allows employees to collect 1 hour of earned sick leave for every 30 hours worked, up to 40 hours each year",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "minimum-wage",
+    "text": "From January 1, 2027, New Jersey's minimum wage is $16.48 an hour for most workers.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/support/faqs/wageandhourworkerfaqs.shtml",
+        "excerpt": "Effective January 1, 2027, New Jersey's minimum wage is $16.48/hour for most workers.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "pay-exception",
+    "text": "Some employers may pay workers under 18 less. Confirm the pay before you accept a job.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Certain types of employers are not required to pay minors minimum wage.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/support/faqs/wageandhourworkerfaqs.shtml",
+        "excerpt": "There are exceptions, such as automobile salespersons, outside salespersons, and minors under the age of 18, except for minors working in retail, food service",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "pay-jobs",
+    "text": "These jobs must pay you at least the minimum wage: retail, food service, hotels and motels, beauty services, laundry and cleaning, light clothing manufacturing, and the first processing of farm products.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/support/faqs/wageandhourworkerfaqs.shtml",
+        "excerpt": "except for minors working in retail, food service, the first processing of farm products, beauty culture",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/support/faqs/wageandhourworkerfaqs.shtml",
+        "excerpt": "occupations, laundry, cleaning and dyeing occupations, light manufacturing and apparel occupations, and hotel and motel",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "pay-rights",
+    "text": "Employers must pay you on time and give you a pay stub that lists any deductions.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/worker-protections/index.shtml",
+        "excerpt": "You must be paid at least minimum wage (in certain jobs) and always on time.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/worker-protections/index.shtml",
+        "excerpt": "Plus, you’re entitled to a pay stub showing any deductions taken from your paycheck.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "jobs-14",
+    "text": [
+      "Retail and supermarkets",
+      "Office work",
+      "Camp counselor or lifeguard",
+      "Hospitals and health agencies",
+      "Babysitting and housekeeping"
+    ],
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "At 14 years old, a minor may engage in the following work:",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Supermarket and food store jobs",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Clerical and office jobs in industrial wholesale, retail, service, and professional establishments",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Counselors at camps, beach attendants, lifeguards, caddies, pinsetters",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Hospital and health agency jobs",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Domestic helpers, maids, cooks, cleaners, baby-sitters, janitors",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "jobs-16",
+    "text": [
+      "Most other jobs, including some with power tools"
+    ],
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "At 16 years old, a minor may engage in the following work:",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "All jobs listed for 12- and 14-year-olds, and most other jobs",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Power tool operators *",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "jobs-not-15",
+    "text": [
+      "Factory work",
+      "Power tools and power lawn mowers",
+      "Powered meat slicers and grinders"
+    ],
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "but not in or for a factory or in any occupation otherwise prohibited by law",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "may not use other power-driven machinery such as power tools, power lawn mowers, power woodworking",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "and metal worker tools and power-driven meat slicing and meat grinding machines or conveyors",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "jobs-not-17",
+    "text": [
+      "Construction and demolition",
+      "Circular saws, band saws and most powered woodworking machines",
+      "Explosives, poisons and radioactive materials",
+      "Most meat packing work",
+      "Making, selling or serving alcohol"
+    ],
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Construction work",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Demolition of buildings, ships, or heavy machinery",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Circular saws, band saws, guillotine shears",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Power-driven woodworking machinery (supervised bona-fide apprentices may do this work)",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Explosives (manufacture, transportation or use only)",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Dangerous or poisonous acids and dyes",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Radioactive substances and ionizing radiation",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "Most occupations in slaughtering, meat packing, processing, or rendering",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+        "excerpt": "no minor shall engage in the preparation, sale or serving of alcoholic beverages",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "jobs-more",
+    "text": "These lists are not complete, and exceptions apply. For questions about a specific job, call the state's Division of Wage and Hour Compliance at 609-292-2305.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "This list is not comprehensive.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "If you have a question about a specific occupation, call the Division of Wage and Hour Compliance at (609) 292-2305.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "report-how",
+    "text": "If an employer breaks these rules or does not pay you, you can file a complaint with the state online, by mail or by fax.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/claims-appeals-investigations/file/index.shtml",
+        "excerpt": "If you believe your employer is violating NJ Wage and Hour Law, you can file a complaint with us.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/claims-appeals-investigations/file/index.shtml",
+        "excerpt": "Filing online is recommended",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/claims-appeals-investigations/file/index.shtml",
+        "excerpt": "See below for information about filing by mail or fax.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "report-anonymous",
+    "text": "You may file anonymously, but the state may not be able to investigate or update you.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/claims-appeals-investigations/file/index.shtml",
+        "excerpt": "If we cannot contact you, we may not be able to start an investigation or follow up",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/claims-appeals-investigations/file/index.shtml",
+        "excerpt": "on critical evidence. You will also not be able to check on the status of your complaint.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      },
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/claims-appeals-investigations/file/index.shtml",
+        "excerpt": "You can file an anonymous complaint online, over email, mail or fax.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "report-safe",
+    "text": "It is illegal for an employer to punish you for filing a complaint.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/claims-appeals-investigations/file/index.shtml",
+        "excerpt": "It is against the law for employers to retaliate against you for filing a complaint or participating in an investigation.",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "report-status",
+    "text": "The state does not ask about immigration or citizenship status.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/wageandhour/claims-appeals-investigations/file/index.shtml",
+        "excerpt": "NJDOL serves all workers regardless of their immigration or citizenship status. We don’t ask workers about their immigration or citizenship status",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
       }
     ],
     "lastVerified": "2026-12-29"

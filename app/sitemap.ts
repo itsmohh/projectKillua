@@ -7,6 +7,7 @@ const PAGES = [
   "/explore",
   "/career-training",
   "/apprenticeships",
+  "/working-under-18",
   "/paying-for-it",
   "/report",
   "/privacy",
