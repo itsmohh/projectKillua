@@ -34,7 +34,7 @@ const BAR_LABELS: Partial<Record<keyof Filters, string>> = {
   trade: "Career field",
   cost: "Cost",
   county: "County",
-  deadline: "Applications",
+  deadline: "Deadline",
 };
 
 function filterRows(options: FilterOptions): Row[] {
