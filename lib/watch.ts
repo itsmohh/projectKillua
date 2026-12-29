@@ -2,7 +2,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { daysBetween } from "./data/dates";
-import { isBusySeason, isJobsSeason } from "./data/limits";
+import { isBusySeason, isJobsSeason, isStateJobsSeason } from "./data/limits";
 import { CATEGORY_KEYS, UNIVERSE_DIR, type Universe } from "./data/universe";
 import { fingerprint } from "./schedule/state";
 import type { GetPage } from "./verify/crawler";
@@ -12,6 +12,7 @@ import type { Page } from "./verify/page";
  * The watchlist: the pages where each institution lists its programs. We read
  * them again on a schedule to find programs we don't have yet.
  */
+export const DAILY_DAYS = 1;
 export const WEEKLY_DAYS = 7;
 export const MONTHLY_DAYS = 30;
 /** The most changed pages to look into in one run. The rest wait. */
@@ -20,9 +21,11 @@ export const pagesPerRun = (today: string) => (isBusySeason(today) || isJobsSeas
 /**
  * "summer" is summer, pre-college and youth programs, read weekly December to
  * March. "jobs" is summer jobs and paid internships, read weekly January to
- * April. A page can be both. "other" is always monthly.
+ * April. "state-jobs" is the state's summer youth jobs grant: weekly January to
+ * March, then daily in April and May. A page can be more than one. "other" is
+ * always monthly.
  */
-const WATCH_KINDS = ["summer", "jobs", "other"] as const;
+const WATCH_KINDS = ["summer", "jobs", "state-jobs", "other"] as const;
 export type WatchKind = (typeof WATCH_KINDS)[number];
 
 const text = z.string().trim().min(1);
@@ -168,9 +171,10 @@ export async function runWatch(
     const last = state[url];
     if (isUnseen(page)) return false;
     if (!last || last.changedOn !== null || last.problem !== null) return true;
-    const isWeekly =
-      (kinds.includes("summer") && isBusySeason(today)) || (kinds.includes("jobs") && isJobsSeason(today));
-    const wait = isWeekly ? WEEKLY_DAYS : MONTHLY_DAYS;
+    const isJobs = kinds.includes("jobs") || kinds.includes("state-jobs");
+    const isWeekly = (kinds.includes("summer") && isBusySeason(today)) || (isJobs && isJobsSeason(today));
+    const isDaily = kinds.includes("state-jobs") && isStateJobsSeason(today);
+    const wait = isDaily ? DAILY_DAYS : isWeekly ? WEEKLY_DAYS : MONTHLY_DAYS;
     return daysBetween(last.checkedOn, today) >= wait;
   });
 
@@ -203,8 +207,9 @@ export async function runWatch(
     }),
   );
 
-  // Paid jobs first, then summer programs, because their deadlines come first. Then the longest wait.
-  const order = (kinds: WatchKind[]) => (kinds.includes("jobs") ? 0 : kinds.includes("summer") ? 1 : 2);
+  // State summer jobs, other paid jobs, then summer programs, because their deadlines come first. Then the longest wait.
+  const ORDER: WatchKind[] = ["state-jobs", "jobs", "summer", "other"];
+  const order = (kinds: WatchKind[]) => ORDER.findIndex((kind) => kinds.includes(kind));
   const rank = ({ kinds, since, url }: ChangedPage) => `${order(kinds)} ${since} ${url}`;
   changed.sort((a, b) => (rank(a) < rank(b) ? -1 : 1));
   unreachable.sort((a, b) => (a.url < b.url ? -1 : 1));

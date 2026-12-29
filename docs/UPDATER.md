@@ -222,11 +222,15 @@ The list then leaves it alone for 90 days, or 30 for the deadline of a paid or s
 NODE_USE_ENV_PROXY=1 npm run watch
 ```
 
-It reads the pages that are due and prints what's new on each, in the order to look at them: paid summer jobs first, then summer and pre-college programs. Job pages (`"kind": "jobs"`) are read weekly January–April, and summer programs (`"summer"`) weekly December–March. For each page it prints:
+It reads the pages that are due and prints what's new on each, in the order to look at them: paid summer jobs first, then summer and pre-college programs. The state's summer youth jobs grant (`"state-jobs"`) comes before both: weekly January–March, then daily in April and May. Job pages (`"kind": "jobs"`) are read weekly January–April, and summer programs (`"summer"`) weekly December–March. For each page it prints:
 
 - Open links that look like programs, and decide if each program is worth listing (step 1 of `docs/ENRICH.md`).
 - Add each one that is, and that we don't list yet, to `data/candidates/watchlist.json`: `institution` (its ID in the watchlist), `title`, `url`, `foundOn` (today), `program: null`, `skipped: null`. Check that it isn't there already, or listed under another name.
 - **On an employer's or a city's job page,** add only named youth or student programs, and seasonal jobs that take people under 18, high school students or recent graduates. Skip one-off job ads and anything that needs college credits. If the page is from last year, still add the lead, and list it as closed until the new dates are posted.
+- **The state's summer youth jobs grant (`"state-jobs"`):**
+  - When a page posts summer 2027 applications, list that program in the same run, before any other new program. If we already list it, update its dates, ages, pay and status in the same run. Some only take applications for two days.
+  - Use only what that page says. Don't copy ages, pay or dates from the state's notice or from last summer.
+  - When the state names the 2027 winners, add any new ones to `data/universe/summer-jobs.json` and their official pages to the watchlist. Take out the note that says the list is still from 2026.
 - If someone could mistake it for a program for us, but it isn't, add it with the reason in `skipped`. Ignore everything else that's new, like news and events.
 - Once you've handled everything new on a page, run `npm run watch -- --done <address>`. Pages you don't get to come back in the next run.
 - If a page on the watchlist is gone or lists nothing useful, replace it with the right one from the same official site. If you find a new institution's page, add it.

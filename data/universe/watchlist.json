@@ -523,7 +523,7 @@
   },
   "board-greater-raritan": {
     "pages": [],
-    "note": "Its website's security certificate is wrong, so we can't open it safely."
+    "note": "Watched under summer-jobs-somerset."
   },
   "board-hudson": {
     "pages": [
@@ -582,54 +582,113 @@
     ]
   },
   "summer-jobs-camden": {
-    "pages": [],
-    "note": "Watched under board-camden."
+    "pages": [
+      {
+        "url": "https://www.ccwib.com/summeryouthworkexp.html",
+        "kind": "state-jobs"
+      }
+    ]
   },
   "summer-jobs-essex": {
-    "pages": [],
-    "note": "Watched under board-essex."
+    "pages": [
+      {
+        "url": "https://wecare.essexcountynj.org/support/solutions",
+        "kind": "state-jobs"
+      },
+      {
+        "url": "https://essexcountynj.org/division-of-training-employment/",
+        "kind": "state-jobs"
+      }
+    ],
+    "note": "Sign-up for summer 2026 was only open May 4 and 5."
   },
   "summer-jobs-monmouth": {
-    "pages": [],
-    "note": "Its board's website shows no text without JavaScript, so we can't read it yet."
+    "pages": [
+      {
+        "url": "https://www.visitmonmouth.com/page.aspx?ID=4866",
+        "kind": "state-jobs"
+      }
+    ]
   },
   "summer-jobs-atlantic": {
-    "pages": [],
-    "note": "The county's website refuses our reader."
+    "pages": [
+      {
+        "url": "https://www.nj.gov/labor/research-info/grants.shtml",
+        "kind": "state-jobs"
+      }
+    ],
+    "note": "Its own website refuses our reader, so we only watch the state's grants page for the winners."
   },
   "summer-jobs-cumberland": {
-    "pages": [],
-    "note": "We haven't found its page. Salem's is watched under nces-3414580."
+    "pages": [
+      {
+        "url": "https://scvts.org/scwd-summer-youth-internship/",
+        "kind": "state-jobs"
+      },
+      {
+        "url": "https://www.nj.gov/labor/research-info/grants.shtml",
+        "kind": "state-jobs"
+      }
+    ],
+    "note": "Its board covers Cumberland, Salem and Cape May. We've only found Salem's page."
   },
   "summer-jobs-hudson": {
-    "pages": [],
-    "note": "Watched under nces-3407570."
+    "pages": [
+      {
+        "url": "https://hcstonline.org/",
+        "kind": "state-jobs"
+      },
+      {
+        "url": "https://hcwdb.org/",
+        "kind": "state-jobs"
+      }
+    ],
+    "note": "We haven't found a page for its summer jobs, so we watch both home pages."
   },
   "summer-jobs-mercer": {
-    "pages": [],
-    "note": "The county's website refuses our reader."
+    "pages": [
+      {
+        "url": "https://www.nj.gov/labor/research-info/grants.shtml",
+        "kind": "state-jobs"
+      }
+    ],
+    "note": "Its own website refuses our reader, so we only watch the state's grants page for the winners."
   },
   "summer-jobs-middlesex": {
-    "pages": [],
-    "note": "The county's website refuses our reader."
+    "pages": [
+      {
+        "url": "https://www.nj.gov/labor/research-info/grants.shtml",
+        "kind": "state-jobs"
+      }
+    ],
+    "note": "Its own website refuses our reader, so we only watch the state's grants page for the winners."
   },
   "summer-jobs-newark": {
     "pages": [
       {
         "url": "https://www.newarkyouthonestop.org/syep",
-        "kind": "jobs"
+        "kind": "state-jobs"
       }
     ]
   },
   "summer-jobs-somerset": {
-    "pages": [],
-    "note": "Its board's website has a wrong security certificate, so we can't open it safely."
+    "pages": [
+      {
+        "url": "https://thegrwdb.org/",
+        "kind": "state-jobs"
+      },
+      {
+        "url": "https://thegrwdb.org/applications-available-for-2026-summer-youth-work-experience-program-in-hunterdon-and-somerset-counties/",
+        "kind": "state-jobs"
+      }
+    ],
+    "note": "Its board covers Somerset and Hunterdon. It says summer 2027 applications will be posted on its home page."
   },
   "summer-jobs-union": {
     "pages": [
       {
         "url": "https://www.uwguc.org/comprehensive-career-one-stop-youth-programs",
-        "kind": "jobs"
+        "kind": "state-jobs"
       }
     ]
   },
