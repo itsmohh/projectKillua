@@ -32,6 +32,8 @@ jobs:
       contents: read
       # To see if the owner has checked the weekly digests.
       issues: read
+    outputs:
+      merged: ${{ steps.check.outputs.merged }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -43,17 +45,26 @@ jobs:
           node-version-file: .nvmrc
       - run: npm ci
       # Reads the pull request's files with git, without checking them out.
-      - env:
+      - id: check
+        env:
           GH_TOKEN: ${{ github.token }}
           HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           CHROMIUM_PATH: /usr/bin/google-chrome
         run: |
           git fetch --quiet origin "$HEAD_SHA"
+          # CI runs twice: when the pull request opens, and when it gets its label.
+          # The first may have merged it already.
+          if git merge-base --is-ancestor "$HEAD_SHA" origin/main; then
+            echo "Already merged. There's nothing left to do."
+            echo "merged=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           npm run publishable -- --base origin/main --head "$HEAD_SHA"
 
   merge:
     name: Merge when checks pass
     needs: publishable
+    if: needs.publishable.outputs.merged != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
