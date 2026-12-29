@@ -43,6 +43,9 @@ describe("the digest", () => {
     const picks = pickSpotChecks(live, isNew);
     expect(new Set(picks.map(({ slug }) => slug)).size).toBe(5);
     expect(picks.filter(isNew)).toHaveLength(3);
+    // Anything that went live by itself this week is always among them.
+    const automatic = (program: { slug: string }) => program.slug === live[4].slug;
+    expect(pickSpotChecks(live, isNew, Math.random, automatic).filter(automatic)).toHaveLength(1);
     expect(pickSpotChecks(live, () => true)).toHaveLength(5);
     expect(pickSpotChecks(live, () => false)).toHaveLength(5);
   });
@@ -53,6 +56,7 @@ describe("the digest", () => {
       live,
       providers: new Map(),
       liveBefore: new Set(live.slice(8).map(({ slug }) => slug)),
+      published: new Set([live[0].slug]),
       waiting: [{ title: "Listing updates", url: "https://github.com/x" }],
       unreadable: [],
       paused: true,
@@ -60,6 +64,7 @@ describe("the digest", () => {
     expect(body).toContain("20 listings are live, 8 of them new since December 28, 2026.");
     expect(body.match(/^- \[ \] \[.+\]\(https:\/\/projectskillua\.vercel\.app\/programs\//gm)).toHaveLength(5);
     expect(body.match(/\[Official page\]\(https?:/g)).toHaveLength(5);
+    expect(body).toContain(`automatically this week\n\n- [${live[0].title}]`);
     expect(body).toContain("is paused");
     expect(body).not.toContain("couldn't read");
   });

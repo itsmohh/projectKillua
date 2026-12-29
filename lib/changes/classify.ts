@@ -53,7 +53,7 @@ const factWords = (text: string) =>
   (text.normalize("NFKC").toLowerCase().replace(/[‘’]/g, "'").match(FACT_WORDS) ?? []).join(" ");
 
 /** Anyone can put a page on these, so the same address doesn't mean the same owner. */
-const SHARED_SITES =
+export const SHARED_SITES =
   /(^|\.)(google\.com|forms\.gle|goo\.gl|bit\.ly|tinyurl\.com|jotform\.com|typeform\.com|surveymonkey\.com|eventbrite\.com|airtable\.com|office\.com|office365\.com|sharepoint\.com|microsoft\.com|dropbox\.com|facebook\.com|instagram\.com|linktr\.ee|github\.io|wixsite\.com|weebly\.com|wordpress\.com|squarespace\.com|vercel\.app|netlify\.app)$/;
 
 /** A deadline this close can't wait for the weekly review. */

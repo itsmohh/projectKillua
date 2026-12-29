@@ -11,6 +11,8 @@
     "validate:data": "tsx scripts/validate-data.ts",
     "schedule": "tsx scripts/schedule.ts",
     "health": "tsx scripts/health.ts",
+    "review": "tsx scripts/review.ts",
+    "publishable": "tsx scripts/publishable.ts",
     "digest": "tsx scripts/digest.ts",
     "changes": "tsx scripts/changes.ts",
     "ingest:bls": "tsx scripts/ingest/bls-oews.ts",

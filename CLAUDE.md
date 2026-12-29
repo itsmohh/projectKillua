@@ -19,7 +19,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 - Write every PR description in plain English. Start with a 2–3 line summary of what changed and what the owner should check, then the details.
 - Put anything that needs the owner's decision at the top of the PR, under **Needs your decision**.
 - Keep PRs small and focused: one phase step per PR.
-- Never merge your own PRs. The owner merges. The one exception is the daily updater's routine PR, which GitHub merges by itself (rule 10).
+- Never merge your own PRs. The owner merges. The only exceptions are the daily updater's routine PR and its new listings that pass every check, which GitHub merges by itself (rules 10 and 11).
 
 ## Stack and commands
 
@@ -56,9 +56,19 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 7. **Removals:** never delete a program or provider file. Set `status: "archived"` with a reason.
 8. **Sponsored or paid placements** must have `sponsored: true` and are always labeled on the site. Sponsorship never changes the facts shown.
 9. **Yearly cycles:** add a new `offering` for a new term instead of overwriting the old dates.
-10. **PR risk labels:** a change to cost, deadlines, eligibility, status, or a new or archived program always goes in a `needs-review` PR. Only date refreshes, same-domain link fixes, wording changes and reference-data refreshes may go in an `auto-merge-ok` PR. A wording change counts as one only if no number, price, date, age, rule or application word changes. `lib/changes/classify.ts` decides, never your own judgment.
+10. **PR risk labels:** a change to cost, deadlines, eligibility or status, or an archived program, always goes in a `needs-review` PR. So does a new program, unless it passes rule 11. Only date refreshes, same-domain link fixes, wording changes and reference-data refreshes may go in an `auto-merge-ok` PR. A wording change counts as one only if no number, price, date, age, rule or application word changes. `lib/changes/classify.ts` decides, never your own judgment.
     - **The daily updater's `auto-merge-ok` PR merges by itself** once every required check passes (`.github/workflows/auto-merge.yml`). That's only for the branch `claude/updater-routine`. Never merge a PR yourself, turn on auto-merge for any other PR, put that label on a PR to get it merged, or loosen the check without the owner's approval in the PR.
     - **`needs-review` changes wait for one weekly PR**, which the owner merges. It opens early if a deadline less than 14 days away changes, or a program opens, closes or ends. The owner also merges every other PR.
+11. **New listings may go live without the owner** only if all of this is true. `lib/publish/rules.ts` decides, never your own judgment, and GitHub runs it from `main` (`.github/workflows/auto-publish.yml`).
+    - **Every source is official:** a government site, a site on our lists in `data/universe/`, or the site of a provider that's already live. Shared sites like Google Docs don't count.
+    - **Every fact passes `verify.ts`** again on GitHub. "Couldn't check" counts as a fail.
+    - **An independent review agrees:** a separate scheduled task that hasn't seen the first reading's sources or notes finds every fact again, with its own quotes, and those pass `verify.ts` too.
+    - Anything else waits for the weekly `needs-review` PR. That always includes a missing cost, a possible duplicate, a written answer, sources that disagree, and a provider that's new to us and not on an official list.
+    - **This is only for new listings,** on the branch `claude/updater-publish` with the label `auto-publish`. A change to a listing we already have follows rule 10.
+    - **Limits:** 15 new listings a day December–March, 5 the rest of the year.
+    - **The owner spot-checks five random listings** in a digest every Monday. If two digests in a row go a week without being checked, publishing pauses until the owner checks one. Never tick, edit or close a digest.
+    - **Never act as both readers.** The session that wrote a listing can't review it. Don't loosen any of this without the owner's approval in the PR.
+    - The site promises: "A person reviews samples and every flagged change." Keep that true.
 
 ## Safety and privacy rules
 

@@ -7,7 +7,7 @@ This is the product and technical plan. Build it phase by phase, one PR per numb
 2. **Only re-check what changed.** Cheap checks (hashes, HTTP headers, API diffs) decide what needs a deep AI re-check. Nothing gets re-read without a reason.
 3. **Prove every fact mechanically.** Every extracted fact carries an excerpt, and a script confirms the excerpt really appears on the fetched page. The AI can't "verify" its own work.
 4. **Built to grow.** Shared codes (CIP, SOC, provider IDs), separate providers, programs and yearly cycles, multi-state ready, and one data-access layer, so storage can move from files to Postgres without rewriting pages.
-5. **Owner time scales sublinearly.** Low-risk changes come in one routine PR the owner can merge at a glance once checks pass. Only risky changes (cost, deadline, eligibility, status, new listings) need a careful review.
+5. **Owner time scales sublinearly.** Low-risk changes come in one routine PR the owner can merge at a glance once checks pass. Only risky changes (cost, deadline, eligibility, status, and new listings that don't pass every check for publishing) need a careful review. The owner spot-checks the rest.
 
 ---
 
@@ -53,6 +53,7 @@ data/
   candidates/<source>/<id>.json             # raw normalized records from ingest, not published
   candidates/decisions.json                 # leads a person ruled out, or checked for duplicates
   universe/<category>.json                  # every place on official NJ lists that could have a program for us
+  reviews/<slug>.json                       # the second reading of each new listing that published itself
   universe/watchlist.json                   # the pages where each of those lists its programs, read again on a schedule
   universe/checks.json                      # what we found at each. "Listed" and "draft" come from our listings
   reference/occupations.json                # SOC codes, titles, NJ wages (from BLS)
@@ -163,6 +164,7 @@ Four steps. Steps A and C are plain scripts. Step B is the only part that uses A
 **D. Propose (PRs)**
 - **Routine PR** (`label: auto-merge-ok`): only refreshed `retrievedAt` and `lastVerified` dates, fixed redirects to the same domain, wording changes in summary or description, and new reference data. The daily updater's routine PR merges by itself once every required check passes (`.github/workflows/auto-merge.yml`). The check that decides runs from `main`, so a PR can't change its own rules. The owner merges any other.
 - **Review PR** (`label: needs-review`, once a week on Monday, or right away for a deadline under 14 days off or a program that opened, closed or ended): any change to cost, deadlines, eligibility or status, new or archived programs, source conflicts, and verifier failures. Each item shows before → after values and the source link.
+- **New listings that can publish themselves** (`label: auto-publish`): a second scheduled task, the reviewer, finds every fact again without seeing how the first reading got it. If it agrees, every source is official, and GitHub verifies every fact again, the listing goes live (`.github/workflows/auto-publish.yml`, rules in `lib/publish/rules.ts`). Otherwise it goes in the Review PR.
 - `npm run changes` sorts the files and writes the before → after tables. A file with any change that needs review goes in the Review PR as a whole. Anything the script doesn't recognize goes to review.
 - CI fails a PR labeled `auto-merge-ok` if it contains anything that isn't routine.
 - If nothing changed, no PR is opened.
@@ -195,6 +197,7 @@ Each run (`npm run schedule`):
 ## 7. Automation setup
 
 - **GitHub Actions: CI on every PR.** Runs `validate:data`, `test` (Vitest), `lint` and `build`. Required to pass before merging. Passed deadlines and stale `lastVerified` dates only warn.
+- **Claude scheduled task: the reviewer, every day,** about two hours after the updater. Reviews new listings (Part 3 of `docs/UPDATER.md`).
 - **GitHub Actions: Monday digest** (`.github/workflows/digest.yml`). Posts an issue with what went live that week, what's waiting, and five random listings for the owner to spot-check. The owner's comments on it lead to fixes on the next updater run.
 - **GitHub Actions: daily rebuild** (`.github/workflows/daily-rebuild.yml`, just after midnight New Jersey time). Calls a Vercel deploy hook so open/closed status stays current. The hook URL is stored as the GitHub Actions secret `VERCEL_DEPLOY_HOOK_URL`.
 - **GitHub Actions: weekly ingest** (`.github/workflows/ingest.yml`, Mondays). Runs step A with no AI and opens (or updates) one "Dataset refresh" PR if candidates or reference data changed, after running all the checks. If a source fails, its old data is kept and the run is marked as failed. API keys are stored as GitHub Actions secrets.
@@ -279,4 +282,5 @@ Each run (`npm run schedule`):
 5. Enrich the best new candidates, up to 15 a day December–March and 5 otherwise, as drafts, or as published if every required field is verified.
 6. Run `validate:data`, `test`, `lint`, `build`, `health` and `changes`.
 7. Open the Routine PR (`auto-merge-ok`), which merges by itself. Save anything for review on the branch `claude/updater-waiting`, and on Monday open it as one Review PR (`needs-review`). `npm run changes` says if something is urgent, and then it opens that day. Each has the health summary. `npm run changes -- --commit` makes their branches.
-8. Never merge. Never change code outside `data/` during an updater run.
+8. Push new listings that might publish themselves to `claude/updater-new`. The reviewer looks at them later that morning, and opens a PR with the ones it agrees with (`auto-publish`), which merges by itself once GitHub has checked them again.
+9. Never merge. Never change code outside `data/` during an updater run.

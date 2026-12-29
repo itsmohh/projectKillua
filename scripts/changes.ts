@@ -1,14 +1,16 @@
-import { execFileSync } from "node:child_process";
-import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
 import path from "node:path";
-import { todayInNewJersey } from "../lib/data/dates";
 import { canAutoMerge, classifyFile, reviewList, urgentChanges } from "../lib/changes/classify";
+import { changedFiles, commitFiles, latestMain } from "../lib/changes/git";
+import { todayInNewJersey } from "../lib/data/dates";
+import { publishingPaused } from "./digest-issues";
+import { newListings } from "../lib/publish/new-listings";
+import { listingProblems } from "../lib/publish/rules";
 
 // npm run changes [-- --base <branch>] [--head <commit>]
 //                    [--routine-only | --auto-merge | --commit [--trailer <line>]]
 // Sorts everything changed since <branch> (the latest main, if left out) into
-// the routine pull request and what waits for the weekly review one.
+// the routine pull request, new listings for the reviewer, and what waits for
+// the weekly review one.
 //   --head          looks at this commit instead of your files. It's only read,
 //                   never checked out, so it's safe for commits we don't trust
 //   --routine-only  fails if anything needs a person, for CI
@@ -16,49 +18,12 @@ import { canAutoMerge, classifyFile, reviewList, urgentChanges } from "../lib/ch
 //   --commit        saves each kind as one commit on its own branch, without
 //                   touching your files. Nothing is pushed
 const args = process.argv.slice(2);
-const git = (...command: string[]) => gitWith({}, ...command);
-function gitWith(env: Record<string, string>, ...command: string[]) {
-  return execFileSync("git", command, {
-    encoding: "utf8",
-    env: { ...process.env, ...env },
-    maxBuffer: 100_000_000,
-    stdio: ["ignore", "pipe", "inherit"],
-  });
-}
-
-const latestMain = () => {
-  git("fetch", "--quiet", "origin", "main");
-  return "FETCH_HEAD";
-};
 const base = args.includes("--base") ? args[args.indexOf("--base") + 1] : latestMain();
 const head = args.includes("--head") ? args[args.indexOf("--head") + 1] : null;
-const start = git("merge-base", base, head ?? "HEAD").trim();
-const names = (output: string) => output.split("\0").filter(Boolean);
-const existed = new Set(names(git("ls-tree", "-r", "-z", "--name-only", start)));
-const changed = new Set([
-  ...names(git("diff", "--name-only", "--no-renames", "-z", start, ...(head ? [head] : []))),
-  ...(head ? [] : names(git("ls-files", "--others", "--exclude-standard", "-z"))),
-]);
+const today = todayInNewJersey();
 
-/** The file as it is now, or null if it's gone. */
-function read(file: string) {
-  if (!head) return existsSync(file) ? readFileSync(file, "utf8") : null;
-  const entry = git("ls-tree", "-z", head, "--", file);
-  if (entry === "") return null;
-  // Not a link, a program or a folder from another repo.
-  if (!entry.startsWith("100644 blob ")) throw new Error(`${file} isn't an ordinary file`);
-  return git("show", `${head}:${file}`);
-}
-
-const files = [...changed]
-  .sort()
-  .map((file) =>
-    classifyFile(
-      file,
-      existed.has(file) ? git("show", `${start}:${file}`) : null,
-      read(file),
-    ),
-  );
+const { start, files: changed } = changedFiles(base, head);
+const files = changed.map(({ path: file, before, after }) => classifyFile(file, before, after));
 const of = (kind: string) => files.filter((file) => file.kind === kind);
 const print = (title: string, list: typeof files) => {
   if (list.length > 0) console.log(`${title}\n${list.map(({ path }) => `  ${path}`).join("\n")}\n`);
@@ -66,7 +31,7 @@ const print = (title: string, list: typeof files) => {
 
 /** What can't wait for Monday, one per line. */
 const urgent = files.flatMap((file) =>
-  urgentChanges(file, todayInNewJersey()).map(
+  urgentChanges(file, today).map(
     ({ what, before, after }) => `  ${file.path}: ${what}: ${before} → ${after}`,
   ),
 );
@@ -76,25 +41,31 @@ const printUrgent = () => {
   }
 };
 
-/** One commit on top of main with only these files. */
-function commit(branch: string, message: string, list: typeof files) {
-  const folder = mkdtempSync(path.join(tmpdir(), "changes-"));
-  const index = { GIT_INDEX_FILE: path.join(folder, "index") };
-  try {
-    gitWith(index, "read-tree", start);
-    for (const { path: file } of list) {
-      if (existsSync(file)) gitWith(index, "update-index", "--add", "--", file);
-      else gitWith(index, "update-index", "--force-remove", "--", file);
-    }
-    const tree = gitWith(index, "write-tree").trim();
-    const trailers = args.flatMap((arg, i) => (args[i - 1] === "--trailer" ? [arg] : []));
-    const text = [message, trailers.join("\n")].filter(Boolean).join("\n\n");
-    const id = git("commit-tree", tree, "-p", start, "-m", text).trim();
-    git("branch", "--force", branch, id);
-    console.log(`${branch}: ${list.length} files`);
-  } finally {
-    rmSync(folder, { recursive: true });
+const trailers = args.flatMap((arg, i) => (args[i - 1] === "--trailer" ? [arg] : []));
+const commit = (branch: string, message: string, paths: string[]) =>
+  commitFiles(branch, message, paths, start, trailers);
+
+/**
+ * New listings that could go live without the owner, once the reviewer agrees.
+ * The rest wait for the weekly review.
+ */
+function splitNewListings() {
+  const { listings, site } = newListings(changed, path.join(process.cwd(), "data"), true);
+  const paused = listings.length > 0 && publishingPaused(today);
+  if (paused) console.log("Automatic publishing is paused, so new listings wait for the owner.\n");
+  const all = listings.map(({ program }) => program);
+  const ready: string[] = [];
+  const waiting: string[] = [];
+  for (const listing of listings) {
+    const problems = [
+      ...(paused ? ["publishing is paused"] : []),
+      ...(listing.review?.agrees === false ? listing.review.problems : []),
+      ...listingProblems(listing, site, all),
+    ];
+    (problems.length > 0 ? waiting : ready).push(...listing.paths);
+    console.log(`${listing.program.slug}: ${problems.length > 0 ? `for the owner: ${problems.join("; ")}` : "for the reviewer"}`);
   }
+  return { ready: [...new Set(ready)], waiting: new Set(waiting) };
 }
 
 if (args.includes("--commit") && head) {
@@ -104,10 +75,15 @@ if (args.includes("--commit") && head) {
     print("Stopped. Only data/ may change, so undo these first:", of("code"));
     process.exitCode = 1;
   } else {
+    const paths = (kind: string) => of(kind).map(({ path: file }) => file);
+    const { ready, waiting } = splitNewListings();
+    // A new provider can have listings in both.
+    const review = paths("review").filter((file) => !ready.includes(file) || waiting.has(file));
     if (of("routine").length > 0) {
-      commit("claude/updater-routine", "Refresh listing dates and data", of("routine"));
+      commit("claude/updater-routine", "Refresh listing dates and data", paths("routine"));
     }
-    if (of("review").length > 0) commit("claude/updater-waiting", "Update listings", of("review"));
+    if (review.length > 0) commit("claude/updater-waiting", "Update listings", review);
+    if (ready.length > 0) commit("claude/updater-new", "Add new listings to review", ready);
     if (files.length === 0) console.log("Nothing changed, so there's no pull request to open.");
     printUrgent();
   }
@@ -120,10 +96,14 @@ if (args.includes("--commit") && head) {
   if (blocked.length > 0) process.exitCode = 1;
   else console.log("Only routine changes.");
 } else {
+  const ready = head ? [] : splitNewListings().ready;
+  const review = of("review").filter((file) => !ready.includes(file.path));
+  console.log();
   print("Routine pull request (auto-merge-ok):", of("routine"));
-  print("Review pull request (needs-review):", of("review"));
+  print("New listings for the reviewer:", of("review").filter((file) => ready.includes(file.path)));
+  print("Review pull request (needs-review):", review);
   print("Not for an updater pull request:", of("code"));
   printUrgent();
   if (files.length === 0) console.log("Nothing changed, so there's no pull request to open.");
-  if (of("review").length > 0) console.log(`Paste into the review pull request:\n\n${reviewList(files)}`);
+  if (review.length > 0) console.log(`Paste into the review pull request:\n\n${reviewList(review)}`);
 }

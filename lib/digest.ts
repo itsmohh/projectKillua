@@ -42,9 +42,14 @@ function shuffle<T>(items: T[], random: () => number): T[] {
     .map(({ item }) => item);
 }
 
-/** Five random listings, up to three of them new this week. */
-export function pickSpotChecks(live: Program[], isNew: (program: Program) => boolean, random = Math.random) {
-  const fresh = shuffle(live.filter(isNew), random);
+/** Five random listings, up to three of them new this week, starting with any that went live without the owner. */
+export function pickSpotChecks(
+  live: Program[],
+  isNew: (program: Program) => boolean,
+  random = Math.random,
+  isAutomatic: (program: Program) => boolean = () => false,
+) {
+  const fresh = shuffle(live.filter(isNew), random).sort((a, b) => Number(isAutomatic(b)) - Number(isAutomatic(a)));
   const older = shuffle(live.filter((program) => !isNew(program)), random);
   const first = fresh.slice(0, NEW_SPOT_CHECKS);
   return [...first, ...older, ...fresh.slice(NEW_SPOT_CHECKS)].slice(0, SPOT_CHECKS);
@@ -63,6 +68,8 @@ export type DigestInput = {
   providers: Map<string, Provider>;
   /** The slugs that were live a week ago. */
   liveBefore: Set<string>;
+  /** The slugs that went live without the owner. */
+  published: Set<string>;
   waiting: { title: string; url: string }[];
   /** Official sites that have failed several checks in a row. */
   unreadable: string[];
@@ -73,13 +80,21 @@ export type DigestInput = {
 export const digestTitle = (today: string) => `Weekly digest: ${formatDate(today)}`;
 
 export function digestBody(input: DigestInput) {
-  const { today, live, providers, liveBefore, waiting, unreadable, paused, random } = input;
+  const { today, live, providers, liveBefore, published, waiting, unreadable, paused, random } = input;
   const isNew = ({ slug }: Program) => !liveBefore.has(slug);
   const name = ({ title, slug, providerSlug }: Program) =>
     `[${title}](${SITE_URL}/programs/${slug}) at ${providers.get(providerSlug)?.name ?? providerSlug}`;
+  const isAutomatic = ({ slug }: Program) => published.has(slug);
   const fresh = live.filter(isNew);
+  const list = (programs: Program[]) =>
+    programs.length === 0
+      ? "None."
+      : [
+          ...programs.slice(0, MAX_NEW_SHOWN).map((program) => `- ${name(program)}`),
+          ...(programs.length > MAX_NEW_SHOWN ? [`- and ${programs.length - MAX_NEW_SHOWN} more`] : []),
+        ].join("\n");
 
-  const checks = pickSpotChecks(live, isNew, random).map((program) => {
+  const checks = pickSpotChecks(live, isNew, random, isAutomatic).map((program) => {
     const offering = currentOffering(program);
     const status = program.status === "closed" ? "closed" : (offering?.status ?? "unknown");
     const facts = [
@@ -98,13 +113,10 @@ export function digestBody(input: DigestInput) {
       : []),
     `## Spot-check these ${checks.length}\n\nOpen both links and compare the facts. Tick the box if they match. If something is wrong, comment here with the program's name and what's wrong, then tick the box. The updater fixes it on its next run, and re-checks our other listings from the same site.`,
     checks.join("\n"),
-    "## New this week",
-    fresh.length > 0
-      ? [
-          ...fresh.slice(0, MAX_NEW_SHOWN).map((program) => `- ${name(program)}`),
-          ...(fresh.length > MAX_NEW_SHOWN ? [`- and ${fresh.length - MAX_NEW_SHOWN} more`] : []),
-        ].join("\n")
-      : "Nothing new.",
+    "## Published automatically this week",
+    list(fresh.filter(isAutomatic)),
+    "## Published after you approved them",
+    list(fresh.filter((program) => !isAutomatic(program))),
     "## Waiting for you",
     waiting.length > 0 ? waiting.map(({ title, url }) => `- [${title}](${url})`).join("\n") : "Nothing.",
     ...(unreadable.length > 0
