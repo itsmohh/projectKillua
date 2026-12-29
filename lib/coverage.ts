@@ -1,6 +1,7 @@
 import {
   CATEGORIES,
   CATEGORY_KEYS,
+  EMPLOYERS,
   NJ_COUNTIES,
   type CategoryKey,
   type County,
@@ -99,6 +100,12 @@ function groups(rows: Covered[]): [name: string, rows: Covered[]][] {
         ["Apprenticeship sponsors: unions", all.filter(({ kind }) => kind === "union")],
         ["Apprenticeship sponsors: everyone else", all.filter(({ kind }) => kind !== "union")],
       ];
+    }
+    if (key === "youth-employers") {
+      return Object.entries(EMPLOYERS).map(([employer, plural]) => [
+        `Employers: ${plural}`,
+        all.filter(({ kind }) => kind === employer),
+      ]);
     }
     return [[name, all]];
   });

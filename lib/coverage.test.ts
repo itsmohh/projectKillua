@@ -105,7 +105,26 @@ describe("coverageReport", () => {
       "apprenticeship-sponsors": [place("ipeds-1", { kind: "union" }), place("company")],
       colleges: [place("seminary", { kind: "seminary" })],
     });
-    expect(lines).toContain("| Essex | 100% | – | – | – | – | – | 1/1 | 0/1 |");
+    expect(lines).toContain("| Essex | 100% | – | – | – | – | – | – | 1/1 | 0/1 |");
+  });
+});
+
+describe("employers", () => {
+  it("have a line for each kind, and one county column", () => {
+    const lines = coverageReport(
+      universe({ "youth-employers": [place("hospital-a", { kind: "hospital" }), place("ymca-b", { kind: "ymca" })] }),
+      [],
+      [],
+    );
+    expect(lines).toContain("| Employers: Hospitals | 1 | 0% | 0 | 0 | 0 | 0 | 0 | 1 |");
+    expect(lines).toContain("| Employers: YMCAs | 1 | 0% | 0 | 0 | 0 | 0 | 0 | 1 |");
+    expect(lines.find((line) => line.startsWith("| Essex |"))).toContain("| 0/2 |");
+  });
+
+  it("all need a kind", () => {
+    expect(checkUniverse(universe({ "youth-employers": [place("a"), place("b", { kind: "museum" })] }), [], [])).toEqual([
+      "universe/youth-employers.json: a needs a kind of employer",
+    ]);
   });
 });
 

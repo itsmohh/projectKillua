@@ -38,9 +38,14 @@ export const CATEGORIES = {
     counts: ({ category }) => category === "youth_program" || category === "summer_job",
   },
   "summer-jobs": {
-    name: "State-funded summer youth jobs",
+    name: "City and state summer youth jobs",
     short: "Summer jobs",
     counts: ({ category }) => category === "summer_job",
+  },
+  "youth-employers": {
+    name: "Employers that may take teens",
+    short: "Employers",
+    counts: ({ category }) => category === "summer_job" || category === "youth_program",
   },
   colleges: {
     name: "Colleges and universities (pre-college)",
@@ -56,6 +61,24 @@ export const CATEGORIES = {
 export type CategoryKey = keyof typeof CATEGORIES;
 export const CATEGORY_KEYS = Object.keys(CATEGORIES) as CategoryKey[];
 
+/** The kinds of employer in youth-employers.json. The county and city lists are elsewhere. */
+export const EMPLOYERS = {
+  hospital: "Hospitals",
+  utility: "Utilities",
+  museum: "Museums",
+  county_park: "County parks",
+  ymca: "YMCAs",
+} as const;
+export type EmployerKind = keyof typeof EMPLOYERS;
+const EMPLOYER_KINDS = Object.keys(EMPLOYERS) as [EmployerKind, ...EmployerKind[]];
+
+/**
+ * The owner looks at a private employer's first listing, so being on our list
+ * isn't enough to publish by itself. County parks are government.
+ */
+export const isPrivateEmployer = ({ kind }: Pick<Institution, "kind">) =>
+  kind !== "county_park" && EMPLOYER_KINDS.some((employer) => employer === kind);
+
 const text = z.string().trim().min(1);
 // The federal files have people's names, emails and phone numbers. None belong here.
 const withoutEmail = text.refine((value) => !/\S@\S/.test(value), { message: "Leave out email addresses" });
@@ -68,9 +91,9 @@ const institutionSchema = z.strictObject({
   name: withoutEmail,
   /**
    * Counted apart from the rest. "union" is a union's apprenticeship program.
-   * "seminary" is a seminary or rabbinical college.
+   * "seminary" is a seminary or rabbinical college. Every employer has a kind.
    */
-  kind: z.enum(["union", "seminary"]).optional(),
+  kind: z.enum(["union", "seminary", ...EMPLOYER_KINDS]).optional(),
   city: text.nullable(),
   /** More than one if it serves more than one. Empty if the list doesn't say. */
   counties: z.array(z.enum(NJ_COUNTIES)),
@@ -132,6 +155,9 @@ export function checkUniverse(
       if (ids.has(id)) errors.push(`universe/${key}.json: ${id} is there twice`);
       ids.add(id);
     }
+  }
+  for (const { id, kind } of lists["youth-employers"].institutions) {
+    if (!kind || !(kind in EMPLOYERS)) errors.push(`universe/youth-employers.json: ${id} needs a kind of employer`);
   }
   const known = {
     providers: new Set(providers.map(({ slug }) => slug)),

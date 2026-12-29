@@ -2,7 +2,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { daysBetween } from "./data/dates";
-import { isBusySeason } from "./data/limits";
+import { isBusySeason, isJobsSeason } from "./data/limits";
 import { CATEGORY_KEYS, UNIVERSE_DIR, type Universe } from "./data/universe";
 import { fingerprint } from "./schedule/state";
 import type { GetPage } from "./verify/crawler";
@@ -15,7 +15,15 @@ import type { Page } from "./verify/page";
 export const WEEKLY_DAYS = 7;
 export const MONTHLY_DAYS = 30;
 /** The most changed pages to look into in one run. The rest wait. */
-export const pagesPerRun = (today: string) => (isBusySeason(today) ? 20 : 10);
+export const pagesPerRun = (today: string) => (isBusySeason(today) || isJobsSeason(today) ? 20 : 10);
+
+/**
+ * "summer" is summer, pre-college and youth programs, read weekly December to
+ * March. "jobs" is summer jobs and paid internships, read weekly January to
+ * April. A page can be both. "other" is always monthly.
+ */
+const WATCH_KINDS = ["summer", "jobs", "other"] as const;
+export type WatchKind = (typeof WATCH_KINDS)[number];
 
 const text = z.string().trim().min(1);
 const url = z.url({ protocol: /^https?$/ });
@@ -32,8 +40,7 @@ const watchlistSchema = z.record(
       pages: z.array(
         z.strictObject({
           url,
-          /** "summer" is summer, pre-college and youth programs, read weekly December to March. */
-          kind: z.enum(["summer", "other"]),
+          kind: z.enum(WATCH_KINDS),
         }),
       ),
       /** Why there are no pages, or what to know about them. */
@@ -127,7 +134,8 @@ export const codesFor = (page: Page) => [...new Set(itemsOn(page).map(code))].so
 export type ChangedPage = {
   url: string;
   institutions: string[];
-  kind: "summer" | "other";
+  /** More than one if it's on the watchlist for more than one place. */
+  kinds: WatchKind[];
   since: string;
   /** Lines and links nobody has looked at yet, or null if the whole page is new to us. */
   added: string[] | null;
@@ -145,8 +153,8 @@ export async function runWatch(
   const pages = new Map<string, Omit<ChangedPage, "since" | "added">>();
   for (const [institution, { pages: list }] of Object.entries(watchlist)) {
     for (const { url, kind } of list) {
-      const page = pages.get(url) ?? { url, kind, institutions: [] };
-      if (kind === "summer") page.kind = kind;
+      const page = pages.get(url) ?? { url, kinds: [], institutions: [] };
+      if (!page.kinds.includes(kind)) page.kinds.push(kind);
       page.institutions.push(institution);
       pages.set(url, page);
     }
@@ -156,11 +164,13 @@ export async function runWatch(
   const isUnseen = ({ url }: { url: string }) =>
     Boolean(state[url]?.changedOn && state[url].seen === null && !state[url].problem);
   const due = [...pages.values()].filter((page) => {
-    const { url, kind } = page;
+    const { url, kinds } = page;
     const last = state[url];
     if (isUnseen(page)) return false;
     if (!last || last.changedOn !== null || last.problem !== null) return true;
-    const wait = kind === "summer" && isBusySeason(today) ? WEEKLY_DAYS : MONTHLY_DAYS;
+    const isWeekly =
+      (kinds.includes("summer") && isBusySeason(today)) || (kinds.includes("jobs") && isJobsSeason(today));
+    const wait = isWeekly ? WEEKLY_DAYS : MONTHLY_DAYS;
     return daysBetween(last.checkedOn, today) >= wait;
   });
 
@@ -193,8 +203,9 @@ export async function runWatch(
     }),
   );
 
-  // Summer pages first, because their deadlines come first. Then the longest wait.
-  const rank = ({ kind, since, url }: ChangedPage) => `${kind === "summer" ? 0 : 1} ${since} ${url}`;
+  // Paid jobs first, then summer programs, because their deadlines come first. Then the longest wait.
+  const order = (kinds: WatchKind[]) => (kinds.includes("jobs") ? 0 : kinds.includes("summer") ? 1 : 2);
+  const rank = ({ kinds, since, url }: ChangedPage) => `${order(kinds)} ${since} ${url}`;
   changed.sort((a, b) => (rank(a) < rank(b) ? -1 : 1));
   unreachable.sort((a, b) => (a.url < b.url ? -1 : 1));
   return { state: next, changed, unreachable, checked: due.length, total: pages.size };

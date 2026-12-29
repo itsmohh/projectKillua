@@ -50,6 +50,16 @@ describe("official sites", () => {
     expect(isOfficial("https://notrutgers.edu/", sites)).toBe(false);
     expect(isOfficial("https://docs.google.com/document/d/1", sites)).toBe(false);
   });
+  it("include cities and county parks, but private employers only once we list them", () => {
+    expect(isOfficial("https://www.camdencounty.com/parks", sites)).toBe(true);
+    expect(isOfficial("https://www.hackensack.org/jobs", sites)).toBe(true);
+    expect(isOfficial("https://www.virtua.org/teens", sites)).toBe(false);
+    expect(isOfficial("https://metroymcas.org/jobs", sites)).toBe(false);
+    const { site } = listing();
+    const live = { ...site.providers[0], slug: "metro-y", website: "https://metroymcas.org/" };
+    const after = officialSites({ ...site, providers: [...site.providers, live] });
+    expect(isOfficial("https://metroymcas.org/jobs", after)).toBe(true);
+  });
   it("don't mix up towns that share an address ending", () => {
     expect(organization("https://pace.paterson.k12.nj.us/x")).toBe("pace.paterson.k12.nj.us");
     expect(organization("https://www.mccc.edu/x")).toBe("mccc.edu");

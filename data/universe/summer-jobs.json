@@ -9,12 +9,27 @@
       "name": "Local Workforce Development Boards, New Jersey State Employment and Training Commission (counties)",
       "url": "https://www.nj.gov/njsetc/localwdb/find/",
       "retrievedAt": "2026-12-28"
+    },
+    {
+      "name": "Targeted Urban Municipalities 2025, New Jersey Housing and Mortgage Finance Agency (we use the ones with 30,000 people or more)",
+      "url": "https://www.nj.gov/dca/hmfa/developers/docs/lihtc/tax/tum_methodology.pdf",
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "name": "Local government websites, State of New Jersey",
+      "url": "https://www.nj.gov/nj/gov/county/localgov.shtml",
+      "retrievedAt": "2026-12-29"
+    },
+    {
+      "name": "Summer Youth Work Experience Program, summer 2027 announcement, New Jersey Department of Labor",
+      "url": "https://www.nj.gov/labor/lwdhome/press/2026/20261105_SYWEP.shtml",
+      "retrievedAt": "2026-12-29"
     }
   ],
   "notes": [
-    "Kept by hand. These are the 11 groups the state let renew their summer 2026 grant. Newark is the only city.",
-    "We found no official list of cities that run their own summer jobs programs, so cities like Jersey City, Paterson and Trenton aren't here. Coverage is lower than this list shows.",
-    "The state opened the summer 2027 grants to every workforce board and town. Update this list when it names the winners."
+    "Kept by hand. The first 11 are the groups the state let renew their summer 2026 grant.",
+    "There's no official list of cities with their own summer jobs programs. So we check every city on the state's list of urban towns that has 30,000 people or more. Smaller towns may have programs too.",
+    "The state opened the summer 2027 grants to every workforce board and town, and applications closed December 21, 2026. Update this list when it names the winners."
   ],
   "institutions": [
     {"id":"summer-jobs-atlantic","name":"Atlantic County Workforce Development Board","city":null,"counties":["Atlantic"],"website":null},
@@ -27,6 +42,33 @@
     {"id":"summer-jobs-monmouth","name":"Monmouth County Workforce Development Board","city":null,"counties":["Monmouth"],"website":null},
     {"id":"summer-jobs-newark","name":"Newark Workforce Development Board","city":"Newark","counties":["Essex"],"website":null},
     {"id":"summer-jobs-somerset","name":"Somerset County Workforce Development Board","city":null,"counties":["Hunterdon","Somerset"],"website":null},
-    {"id":"summer-jobs-union","name":"Union County Workforce Development","city":null,"counties":["Union"],"website":null}
+    {"id":"summer-jobs-union","name":"Union County Workforce Development","city":null,"counties":["Union"],"website":null},
+    {"id":"city-atlantic-city","name":"Atlantic City","city":"Atlantic City","counties":["Atlantic"],"website":"https://www.acnj.gov/"},
+    {"id":"city-bayonne","name":"Bayonne","city":"Bayonne","counties":["Hudson"],"website":"https://www.bayonnenj.org/"},
+    {"id":"city-belleville","name":"Belleville","city":"Belleville","counties":["Essex"],"website":"https://www.bellevillenj.org/"},
+    {"id":"city-camden","name":"Camden","city":"Camden","counties":["Camden"],"website":"https://www.camdennj.gov/"},
+    {"id":"city-east-orange","name":"East Orange","city":"East Orange","counties":["Essex"],"website":"https://eastorange-nj.gov/"},
+    {"id":"city-elizabeth","name":"Elizabeth","city":"Elizabeth","counties":["Union"],"website":"https://www.elizabethnj.org/"},
+    {"id":"city-garfield","name":"Garfield","city":"Garfield","counties":["Bergen"],"website":"https://www.garfieldnj.org/"},
+    {"id":"city-hackensack","name":"Hackensack","city":"Hackensack","counties":["Bergen"],"website":"https://www.hackensack.org/"},
+    {"id":"city-irvington","name":"Irvington","city":"Irvington","counties":["Essex"],"website":"https://irvingtonnj.gov/"},
+    {"id":"city-jersey-city","name":"Jersey City","city":"Jersey City","counties":["Hudson"],"website":"https://www.jerseycitynj.gov/"},
+    {"id":"city-kearny","name":"Kearny","city":"Kearny","counties":["Hudson"],"website":"https://www.kearnynj.org/"},
+    {"id":"city-lakewood","name":"Lakewood","city":"Lakewood","counties":["Ocean"],"website":"https://www.lakewoodnj.gov/"},
+    {"id":"city-linden","name":"Linden","city":"Linden","counties":["Union"],"website":"https://linden-nj.gov/"},
+    {"id":"city-long-branch","name":"Long Branch","city":"Long Branch","counties":["Monmouth"],"website":"https://www.longbranch.org/"},
+    {"id":"city-new-brunswick","name":"New Brunswick","city":"New Brunswick","counties":["Middlesex"],"website":"http://www.cityofnewbrunswick.org/"},
+    {"id":"city-north-bergen","name":"North Bergen","city":"North Bergen","counties":["Hudson"],"website":"https://www.northbergen.org/"},
+    {"id":"city-orange","name":"Orange","city":"Orange","counties":["Essex"],"website":"https://orangenj.gov/"},
+    {"id":"city-passaic","name":"Passaic","city":"Passaic","counties":["Passaic"],"website":"https://www.cityofpassaic.com/"},
+    {"id":"city-paterson","name":"Paterson","city":"Paterson","counties":["Passaic"],"website":"https://www.patersonnj.gov/"},
+    {"id":"city-pennsauken","name":"Pennsauken","city":"Pennsauken","counties":["Camden"],"website":"https://www.twp.pennsauken.nj.us/"},
+    {"id":"city-perth-amboy","name":"Perth Amboy","city":"Perth Amboy","counties":["Middlesex"],"website":"https://www.perthamboynj.org/"},
+    {"id":"city-plainfield","name":"Plainfield","city":"Plainfield","counties":["Union"],"website":"https://plainfieldnj.gov/"},
+    {"id":"city-trenton","name":"Trenton","city":"Trenton","counties":["Mercer"],"website":"https://www.trentonnj.org/"},
+    {"id":"city-union-city","name":"Union City","city":"Union City","counties":["Hudson"],"website":"https://www.ucnj.com/"},
+    {"id":"city-vineland","name":"Vineland","city":"Vineland","counties":["Cumberland"],"website":"https://www.vinelandcity.org/"},
+    {"id":"city-west-new-york","name":"West New York","city":"West New York","counties":["Hudson"],"website":"https://www.westnewyorknj.org/"},
+    {"id":"city-willingboro","name":"Willingboro","city":"Willingboro","counties":["Burlington"],"website":"https://www.willingboronj.gov/"}
   ]
 }

@@ -12,7 +12,7 @@ What we found when we checked official sources for the people we most want to he
 | Free summer programs at universities and science centers | **Usable, some** | 2 ready now. Others are blocked or missing details. |
 | Dual enrollment at county colleges | **Usable** | 10 colleges have readable pages. 3 give an exact price. |
 | NJ Youth Corps | **Usable, some** | The state page and 4 local sites are readable. 3 sites refuse us. |
-| Summer youth jobs | **Usable, some** | Newark and Sussex County have pages. Most areas haven't posted 2027. |
+| Summer youth jobs | **Usable, some** | Newark and Sussex County have pages. Most areas haven't posted 2027. Cities and employers are in `data/universe/summer-jobs.json` and `youth-employers.json`. |
 | County workforce board youth programs | **Usable, some** | Newark and Union County have good pages. No statewide list, so each county has to be found. |
 | YouthBuild | **Usable, one** | Isles in Trenton. The newest federal award list has no New Jersey program. |
 | Job Corps | **Usable, already listed** | 4 programs at the Edison center. |

@@ -52,7 +52,7 @@ data/
   programs/<state>/<program-slug>.json      # includes its offerings (cycles)
   candidates/<source>/<id>.json             # raw normalized records from ingest, not published
   candidates/decisions.json                 # leads a person ruled out, or checked for duplicates
-  universe/<category>.json                  # every place on official NJ lists that could have a program for us
+  universe/<category>.json                  # every place on official NJ lists that could have a program for us, including employers and cities
   reviews/<slug>.json                       # the second reading of each new listing that published itself
   universe/watchlist.json                   # the pages where each of those lists its programs, read again on a schedule
   universe/checks.json                      # what we found at each. "Listed" and "draft" come from our listings
@@ -189,7 +189,7 @@ Each run (`npm run schedule`):
 1. **Cheap pass (no AI), every listing due:** ask each source page whether it changed (a conditional HTTP request and a fingerprint of its words), check that every excerpt is still there, and check the apply link. If nothing changed, `lastVerified` moves to today. Providers are checked every 14 days.
 2. **Deep pass (AI), only listings with a reason:** a page changed, an excerpt or page is gone, the apply link broke, a deadline passed, someone asked for a re-check, or a site failed 3 checks in a row. Run steps B and C. When a shared page changes, every program that uses it is flagged.
 3. **Per-run cap:** at most 25 deep checks per run, closest date first (a deadline or a `checkBy` day), then oldest `lastVerified`. Leftovers carry over to the next run. Clicks aren't used for the order yet, because reading them needs privileged database access (section 9).
-4. **Watchlist** (`npm run watch`): read the pages where each place in `data/universe/` lists its programs. Summer, pre-college and youth pages weekly December–March, everything else monthly. It prints only the lines and links that are new. New programs become leads in `data/candidates/watchlist.json`, and then listings.
+4. **Watchlist** (`npm run watch`): read the pages where each place in `data/universe/` lists its programs. Summer, pre-college and youth pages weekly December–March, summer job pages weekly January–April, everything else monthly. It prints only the lines and links that are new. New programs become leads in `data/candidates/watchlist.json`, and then listings.
 5. Bulk ingest (step A) runs **weekly**, not every run. BLS data updates **yearly**.
 
 **What it remembers** is in `data/state/`: `pages.json` (each page's fingerprint and last answer), `schedule.json` (the deep-check queue, and when each program's facts last changed), and `watch.json` (short codes for what we've already looked at on each watchlist page, never its words). A listing leaves the queue only when its own `lastVerified` changes on `main`. So if a correction is still waiting in a review PR, the old facts are never marked as checked.
