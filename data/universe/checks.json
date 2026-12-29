@@ -154,12 +154,12 @@
     },
     "ipeds-187134": {
       "status": "blocked",
-      "note": "Both pre-college program sites refuse our reader.",
+      "note": "Its main site and both pre-college program sites refuse our reader.",
       "checkedOn": "2026-12-28"
     },
     "ipeds-186131": {
       "status": "blocked",
-      "note": "The summer journalism and science outreach sites refuse our reader. The main site hasn't been tried.",
+      "note": "Its main site and the summer journalism and science outreach sites refuse our reader.",
       "checkedOn": "2026-12-28"
     },
     "board-atlantic": {
@@ -250,6 +250,66 @@
     "sponsor-opcmia-local-29-jatc-07306": {
       "status": "blocked",
       "note": "Its website's security certificate is wrong, so we can't open it safely.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3402670": {
+      "status": "blocked",
+      "note": "The site's robots.txt doesn't allow our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3403610": {
+      "status": "blocked",
+      "note": "The site's robots.txt doesn't allow our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3406040": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3409950": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3410080": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3415060": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "board-mercer": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "board-middlesex": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "ipeds-183910": {
+      "status": "blocked",
+      "note": "Its website refuses our reader.",
+      "checkedOn": "2026-12-28"
+    },
+    "board-greater-raritan": {
+      "status": "blocked",
+      "note": "Its website's security certificate is wrong, so we can't open it safely.",
+      "checkedOn": "2026-12-28"
+    },
+    "nces-3400050": {
+      "status": "not_checked",
+      "note": "Its website now sends visitors to polytech.hcvsd.org, which our own network settings block.",
+      "checkedOn": "2026-12-28"
+    },
+    "board-cumberland-salem-cape-may": {
+      "status": "not_checked",
+      "note": "The page the state links to is gone. Find the new one.",
       "checkedOn": "2026-12-28"
     }
   }
