@@ -154,6 +154,11 @@
       "providers": [
         "atlantic-county-institute-of-technology"
       ]
+    },
+    "nces-3407570": {
+      "providers": [
+        "hudson-county-schools-of-technology"
+      ]
     }
   },
   "checks": {

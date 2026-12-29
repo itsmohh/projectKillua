@@ -1,0 +1,186 @@
+{
+  "slug": "hudson-tech-welding",
+  "status": "published",
+  "sponsored": false,
+  "title": "Welding for Beginners",
+  "providerSlug": "hudson-county-schools-of-technology",
+  "category": "trade_school",
+  "trades": [
+    "welding"
+  ],
+  "summary": "An evening welding course for beginners in Bayonne, ages 18 and up. The next class starts on February 16.",
+  "description": "You learn safety and practice electric arc welding in different positions. You get a certificate for each stage you finish, then you can go on to the next one. An OSHA safety exam is included.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Bayonne",
+    "county": "Hudson",
+    "zip": "07002"
+  },
+  "eligibility": {
+    "minAge": 18,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": true,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 1020,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "This is the price for Hudson County residents. Everyone else pays 20% more. You pay in full when you register. You need your own gloves, helmet and work shoes. The textbook is extra.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
+    "steps": [
+      "Fill out the registration form on the school's website. You need a photo ID and your diploma or GED.",
+      "Sign up for the course online.",
+      "Pay online to hold your place."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "spring-2027",
+      "term": "Spring 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-02-16",
+      "endDate": "2027-06-03",
+      "duration": null,
+      "schedule": "Tuesday and Thursday, 6:00 PM to 9:00 PM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "designed to give the beginner and novice welding student hours of instruction through lecture"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip",
+        "location.format"
+      ],
+      "excerpt": "Bayonne Campus / Bayonne HS 669 Avenue A Between 29th & 30th St (Door #18) Bayonne, NJ 07002"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/information/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Must be 18 years of age or older (>18) Have a High School Diploma/Transcript or Equivalent"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "Course Tuition $1,020.00"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/information/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes",
+        "cost.hasHigherPrices"
+      ],
+      "excerpt": "Out of County Residency a 20% increase will be added to your tuition fee."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/information/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "Tuition must be paid online and in full at the time of registration via credit card or debit card."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/registration/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "you will need an image of your photo identification and High School Diploma or Equivalent to complete the registration."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/registration/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "payment is required to secure your spot in the course."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.spring-2027.term",
+        "offerings.spring-2027.startDate",
+        "offerings.spring-2027.endDate"
+      ],
+      "excerpt": "Welding Stage 1 – Spring Course #118134_I.421 Start Date 2/16/27-6/3/27"
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.spring-2027.schedule"
+      ],
+      "excerpt": "Tuesday & Thursday Time 6:00 p.m. – 9:00 p.m."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Students are required to provide their own welding gloves and welding helmet."
+    },
+    {
+      "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Textbook not included speak with instructor first day of class"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}
