@@ -374,10 +374,12 @@ function fitsSchool(
   return "yes";
 }
 
-/** Whether the program posts rules that say this person fits. */
+/**
+ * Whether the program posts rules that say this person fits. For age that means a
+ * youngest age. Only ever used on programs whose rules don't leave them out.
+ */
 export function isConfirmedFit(program: ProgramSummary, { age, school }: Filters) {
-  const knowsAge = program.minAge !== null || program.maxAge !== null;
-  return (age === "" || knowsAge) && fitsSchool(program, school) === "yes";
+  return (age === "" || program.minAge !== null) && fitsSchool(program, school) === "yes";
 }
 
 /** Programs that confirm this person fits go first. Otherwise keeps the order. */

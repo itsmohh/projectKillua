@@ -42,8 +42,23 @@ export function ExploreResults({
 }) {
   const { items, page, pageCount } = paginate(results, requestedPage);
   const count = results.length;
-  const aboutYou = filters.age !== "" || filters.school !== "";
   const confirmed = results.filter((p) => isConfirmedFit(p, filters)).length;
+  // With an age, the ones that say they take you and the ones that don't say are separate lists.
+  const lists =
+    filters.age === ""
+      ? [{ title: null, note: null, programs: items }]
+      : [
+          {
+            title: `Open to age ${filters.age}`,
+            note: "Check each one's other rules, like your grade or town.",
+            programs: items.filter((p) => isConfirmedFit(p, filters)),
+          },
+          {
+            title: filters.school === "" ? "Age not confirmed" : "Age or school rules not confirmed",
+            note: "Ask before you apply.",
+            programs: items.filter((p) => !isConfirmedFit(p, filters)),
+          },
+        ].filter(({ programs }) => programs.length > 0);
   const hasUnknownPrices = results.some((p) => p.priceUsd === null);
   const q = corrected ?? filters.q;
   const exactFields = searchFields(fields, q);
@@ -64,10 +79,10 @@ export function ExploreResults({
           Nothing matches “{filters.q}”. Showing “{corrected}” instead.
         </p>
       )}
-      {aboutYou && count > confirmed && (
+      {filters.age === "" && filters.school !== "" && count > confirmed && (
         <p className="mt-1 text-sm lg:px-7">
           {confirmed === 0
-            ? "None of these post all their age and school rules."
+            ? "None of these post all their school rules."
             : "Programs that confirm you fit come first."}{" "}
           Ask {confirmed === 0 ? "" : "the others "}before you apply.
         </p>
@@ -93,17 +108,32 @@ export function ExploreResults({
       )}
       {count === 0 && <NothingFound filters={filters} />}
 
-      <ul className={count === 0 ? "hidden" : "mt-4 border-t border-line lg:mt-3"}>
-        {items.map((program) => (
-          <li key={program.slug}>
-            <ProgramRow
-              program={program}
-              chosen={program.slug === chosen}
-              onChoose={onChoose && ((event) => onChoose(program.slug, event))}
-            />
-          </li>
+      {filters.age !== "" && count > 0 && confirmed === 0 && (
+        <p className="mt-1 text-sm lg:px-7">None of these say they take age {filters.age}.</p>
+      )}
+      {count > 0 &&
+        lists.map(({ title, note, programs }) => (
+          <section key={title}>
+            {title && (
+              <div className="mt-8 first-of-type:mt-4 lg:px-7">
+                <h2 className="text-xl font-semibold">{title}</h2>
+                <p className="text-sm text-muted">{note}</p>
+              </div>
+            )}
+            <ul className="mt-4 border-t border-line lg:mt-3">
+              {programs.map((program) => (
+                <li key={program.slug}>
+                  <ProgramRow
+                    program={program}
+                    chosen={program.slug === chosen}
+                    onChoose={onChoose && ((event) => onChoose(program.slug, event))}
+                    heading={title ? "h3" : "h2"}
+                  />
+                </li>
+              ))}
+            </ul>
+          </section>
         ))}
-      </ul>
 
       {pageCount > 1 && (
         <nav aria-label="Pages" className="mt-6 grid grid-cols-[1fr_auto_1fr] items-center gap-3 lg:px-6">

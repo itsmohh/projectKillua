@@ -2,7 +2,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { repository } from "@/lib/data/repository";
 import { buildSearchIndex } from "@/lib/data/search-index";
-import { HomePage, nextDeadlines, topFields } from "./home-page";
+import { HomePage, nextDeadlines, paidPicks, topFields } from "./home-page";
 
 const TODAY = "2027-01-01";
 const [example] = await buildSearchIndex(repository);
@@ -22,10 +22,32 @@ describe("nextDeadlines", () => {
 });
 
 describe("topFields", () => {
-  it("puts the fields with the most programs first", () => {
-    const [a, b] = [{ key: "a", name: "A", group: "x" }, { key: "b", name: "B", group: "x" }];
-    const programs = [[a, b], [b], []].map((trades) => ({ ...example, trades }));
-    expect(topFields(programs)).toMatchObject([{ key: "b", count: 2 }, { key: "a", count: 1 }]);
+  it("puts the group's fields with the most programs first", () => {
+    const [a, b, c] = ["x", "x", "y"].map((group, i) => ({ key: "abc"[i], name: "ABC"[i], group }));
+    const programs = [[a, b], [b], [c]].map((trades) => ({ ...example, trades }));
+    expect(topFields(programs, "x")).toMatchObject([{ key: "b", count: 2 }, { key: "a", count: 1 }]);
+  });
+});
+
+describe("paidPicks", () => {
+  it("puts open summer jobs first, then the soonest deadline, one from each place", () => {
+    const paid = (slug: string, changes = {}) => ({
+      ...program(slug, "2027-02-01"),
+      cost: "paid_to_learn" as const,
+      provider: slug,
+      applications: "Open now",
+      ...changes,
+    });
+    const programs = [
+      paid("later", { deadlines: ["2027-03-01"] }),
+      paid("sooner"),
+      paid("same-place", { provider: "sooner", deadlines: ["2027-02-02"] }),
+      paid("closed", { applications: "Closed right now" }),
+      paid("free", { cost: "free" }),
+      paid("job", { category: "summer_job", deadlines: [] }),
+      paid("quiet-job", { category: "summer_job", deadlines: [], applications: null, keyFact: null }),
+    ];
+    expect(paidPicks(programs, TODAY).map(({ slug }) => slug)).toEqual(["job", "sooner", "later"]);
   });
 });
 
@@ -35,6 +57,9 @@ describe("HomePage", () => {
     expect(html).not.toContain("Next deadlines");
     expect(html).not.toContain("Free to attend");
     expect(html).not.toContain("median pay");
+    expect(html).not.toContain("Get paid<");
+    expect(html).not.toContain("Healthcare and tech");
+    expect(html).toContain('href="/explore?age=14"');
     expect(html).toContain('href="/paying-for-it"');
     expect(html).toContain('href="/apprenticeships"');
   });
