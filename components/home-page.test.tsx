@@ -33,9 +33,9 @@ describe("HomePage", () => {
   it("leaves out sections with nothing to show", () => {
     const html = renderToStaticMarkup(<HomePage programs={[]} pay={null} today={TODAY} />);
     expect(html).not.toContain("Next deadlines");
-    expect(html).not.toContain("free program");
+    expect(html).not.toContain("Free to attend");
     expect(html).not.toContain("median pay");
-    expect(html).toContain("Paying for it");
+    expect(html).toContain('href="/paying-for-it"');
     expect(html).toContain('href="/apprenticeships"');
   });
 
@@ -50,7 +50,8 @@ describe("HomePage", () => {
     expect(html).toContain("$52K");
     expect(html).toContain("May 2030");
     expect(html).toContain("ask for a bachelor&#x27;s degree");
-    expect(html).toContain("free program<");
+    expect(html).toContain("1 program listed");
+    expect(html).toMatch(/Free to attend<\/a>.*?>1<\/span>program</);
     expect(html).toContain("Next deadlines");
     expect(html).toContain('href="/programs/a"');
   });

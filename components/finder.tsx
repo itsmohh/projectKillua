@@ -26,11 +26,8 @@ export function Finder({
 
   return (
     <details className="group mt-4 rounded-card border border-line bg-surface">
-      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 rounded-card px-5 py-4 hover:bg-sunken sm:px-6 [&::-webkit-details-marker]:hidden">
-        <span>
-          <span className="block text-xl font-medium">Not sure where to start?</span>
-          <span className="mt-1 block text-muted">Answer three quick questions to get a short list.</span>
-        </span>
+      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 rounded-card px-5 py-3 hover:bg-sunken sm:px-6 [&::-webkit-details-marker]:hidden">
+        <span className="font-medium">Not sure where to start? Answer three questions.</span>
         <ChevronDown
           aria-hidden="true"
           className="size-5 shrink-0 text-primary transition-transform group-open:rotate-180"
