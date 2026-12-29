@@ -1,14 +1,19 @@
 import { setTimeout as sleep } from "node:timers/promises";
 import { CRAWLER_NAME, CRAWLER_PAGE } from "../site";
+import { BROWSER_SITES, renderPage, type Asset, type Render } from "./browser";
 import { readPage, readPdf, type Page } from "./page";
 import { isAllowed, parseRobots, type Robots } from "./robots";
 
 export const CRAWLER_USER_AGENT = `${CRAWLER_NAME}/1.0 (+${CRAWLER_PAGE})`;
 
 const MIN_DELAY_MS = 1000;
-const MAX_CRAWL_DELAY_S = 30;
+const MAX_CRAWL_DELAY_S = 60;
 const MAX_REDIRECTS = 5;
+/** Each one is a whole browser, so more would slow the computer down. */
+const MAX_BROWSERS = 3;
 const MAX_BYTES = 5_000_000;
+/** One script can hold a whole site's code. */
+const MAX_ASSET_BYTES = 25_000_000;
 
 /** What a site gives us to ask later whether a page has changed. */
 export type Validators = { etag: string | null; lastModified: string | null };
@@ -33,6 +38,8 @@ type Options = {
   now?: () => number;
   /** What we saved last time, to ask a site only for pages that changed. */
   known?: (address: string) => Validators | undefined;
+  /** Runs a page's JavaScript, for the sites that need it. */
+  render?: Render;
 };
 
 class CrawlError extends Error {
@@ -54,11 +61,16 @@ export function createCrawler({
   wait = sleep,
   now = Date.now,
   known = () => undefined,
+  render = renderPage,
 }: Options = {}) {
   const robots = new Map<string, Promise<Robots>>();
   const pages = new Map<string, Promise<PageResult>>();
+  /** Scripts are the same on every page of a site, so we ask for each one once. */
+  const assets = new Map<string, Promise<Asset>>();
   /** When each site may next be asked for something. */
   const nextTurn = new Map<string, number>();
+  let browsers = 0;
+  const waiting: (() => void)[] = [];
   let introduced: Promise<void> | null = null;
 
   async function request(url: URL, delay = MIN_DELAY_MS, saved?: Validators) {
@@ -112,7 +124,8 @@ export function createCrawler({
     throw new CrawlError("couldn't read the site's robots.txt", false);
   }
 
-  async function load(address: string): Promise<PageResult> {
+  /** Asks for an address if robots.txt allows it, and follows redirects by the same rule. */
+  async function visit(address: string, saved?: Validators) {
     let url = new URL(address);
     for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
       const { origin } = url;
@@ -123,7 +136,7 @@ export function createCrawler({
       }
 
       const delay = Math.min(rules.crawlDelay, MAX_CRAWL_DELAY_S) * 1000;
-      const response = await request(url, Math.max(MIN_DELAY_MS, delay), known(address));
+      const response = await request(url, Math.max(MIN_DELAY_MS, delay), saved);
       const next = redirectTarget(response, url);
       if (next) {
         url = next;
@@ -133,23 +146,58 @@ export function createCrawler({
         const gone = response.status === 404 || response.status === 410;
         throw new CrawlError(`the page answered HTTP ${response.status}`, gone, response.status);
       }
-      const type = response.headers.get("content-type") ?? "";
-      const isPdf = /^application\/pdf\b/i.test(type);
-      if (!isPdf && !/^(text\/html|application\/xhtml\+xml|text\/plain)\b/i.test(type)) {
-        throw new CrawlError(`it isn't a web page (${type || "unknown type"})`, true);
-      }
-      const bytes = new Uint8Array(await response.arrayBuffer());
-      if (bytes.length > MAX_BYTES) throw new CrawlError("the page is too big", true);
-      return {
-        ok: true,
-        page: isPdf ? await openPdf(bytes, url.href) : readPage(decodeBytes(bytes, type), url.href),
-        validators: {
-          etag: response.headers.get("etag"),
-          lastModified: response.headers.get("last-modified"),
-        },
-      };
+      return { url, response, type: response.headers.get("content-type") ?? "" };
     }
     throw new CrawlError("too many redirects", true);
+  }
+
+  /** Runs a page's JavaScript once one of the browsers is free. */
+  async function open(html: string, url: string) {
+    if (browsers >= MAX_BROWSERS) await new Promise<void>((resolve) => waiting.push(resolve));
+    else browsers++;
+    try {
+      return await render(html, url, getAsset);
+    } catch (error) {
+      const [reason] = (error as Error).message.split("\n");
+      throw new CrawlError(`the browser couldn't open it: ${reason}`, false);
+    } finally {
+      const next = waiting.shift();
+      if (next) next();
+      else browsers--;
+    }
+  }
+
+  function getAsset(address: string) {
+    let asset = assets.get(address);
+    if (!asset) {
+      asset = visit(address).then(async ({ response, type }) => ({ type, body: await readBytes(response, MAX_ASSET_BYTES) }));
+      assets.set(address, asset);
+    }
+    return asset;
+  }
+
+  async function load(address: string): Promise<PageResult> {
+    // A page that JavaScript fills in can change while its HTML stays the same.
+    const needsBrowser = (url: URL) => BROWSER_SITES.has(url.host);
+    const saved = needsBrowser(new URL(address)) ? undefined : known(address);
+    const { url, response, type } = await visit(address, saved);
+    const isPdf = /^application\/pdf\b/i.test(type);
+    if (!isPdf && !/^(text\/html|application\/xhtml\+xml|text\/plain)\b/i.test(type)) {
+      throw new CrawlError(`it isn't a web page (${type || "unknown type"})`, true);
+    }
+    const bytes = await readBytes(response);
+    if (isPdf) {
+      return { ok: true, page: await openPdf(bytes, url.href), validators: validatorsOf(response) };
+    }
+    const html = decodeBytes(bytes, type);
+    if (!needsBrowser(url)) {
+      return { ok: true, page: readPage(html, url.href), validators: validatorsOf(response) };
+    }
+    return {
+      ok: true,
+      page: readPage(await open(html, url.href), url.href),
+      validators: { etag: null, lastModified: null },
+    };
   }
 
   return async function getPage(address: string): Promise<PageResult> {
@@ -171,6 +219,17 @@ export function createCrawler({
 }
 
 export type GetPage = ReturnType<typeof createCrawler>;
+
+const validatorsOf = ({ headers }: Response): Validators => ({
+  etag: headers.get("etag"),
+  lastModified: headers.get("last-modified"),
+});
+
+async function readBytes(response: Response, limit = MAX_BYTES) {
+  const bytes = new Uint8Array(await response.arrayBuffer());
+  if (bytes.length > limit) throw new CrawlError("the page is too big", true);
+  return bytes;
+}
 
 async function openPdf(bytes: Uint8Array, url: string) {
   const page = await readPdf(bytes, url).catch(() => null);

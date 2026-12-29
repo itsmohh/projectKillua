@@ -33,7 +33,7 @@ The owner is a solo, non-technical-leaning founder with limited time. They revie
 1. **Structured sources first, using plain scripts:** TrainingProviderResults.gov bulk download, College Scorecard API, BLS OEWS, NJ Training Explorer/ETPL, apprenticeship.gov. Use AI reading of web pages only for fields those sources lack.
 2. **Only re-check what changed.** Use the freshness scheduler (`scripts/schedule.ts`) and its cheap pass (conditional requests, hashes, link checks) before any deep re-read. Respect the per-run caps in `docs/BUILD_PLAN.md`.
 3. **Mechanical verification.** Every webpage fact needs a verbatim excerpt, and `scripts/verify.ts` must confirm the excerpt is on the page. Don't treat your own reading as verification.
-4. **Polite fetching:** a clear User-Agent, respect `robots.txt`, about 1 request per second per domain, and caching within a run.
+4. **Polite fetching:** a clear User-Agent, respect `robots.txt`, about 1 request per second per domain, and caching within a run. The headless browser for JavaScript pages (`lib/verify/browser.ts`) follows the same rules for every request, never sends anything, and asks only the hosts listed for that site.
 5. Use shared codes (CIP, SOC) and `externalIds` to match and dedupe records. Don't create a duplicate provider or program.
 
 ## Listing accuracy rules (most important)
