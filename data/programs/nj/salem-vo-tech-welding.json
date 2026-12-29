@@ -1,0 +1,191 @@
+{
+  "slug": "salem-vo-tech-welding",
+  "status": "published",
+  "sponsored": false,
+  "title": "Welding",
+  "providerSlug": "salem-county-vocational-technical-schools",
+  "category": "trade_school",
+  "trades": [
+    "welding"
+  ],
+  "summary": "Evening welding classes in Woodstown, from beginner up.",
+  "description": "You start with basic welding on steel, stainless and aluminum, and can go on to two more levels. The evening classes meet twice a week. The school says Basic and Level 1 together match an apprenticeship's class work.",
+  "location": {
+    "format": "in_person",
+    "state": "NJ",
+    "city": "Woodstown",
+    "county": "Salem",
+    "zip": "08098"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 1000,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$1,000 is for one course. Basic and Level 1 together cost $1,600. The price includes lab fees, books and supplies. You need your own boots, gloves, glasses and helmet.",
+    "hasHigherPrices": true
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://scvts.org/program-schedule/",
+    "steps": [
+      "Fill out the registration form on the school's website.",
+      "Meet with the career counselor in person or on Zoom.",
+      "Pay $50 to hold your place. You don't get it back."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "february-2027",
+      "term": "February 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-02-09",
+      "endDate": "2027-04-01",
+      "duration": null,
+      "schedule": "Tuesday and Thursday, 4:30 PM to 9:30 PM",
+      "status": "unknown"
+    },
+    {
+      "id": "april-2027",
+      "term": "April 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-04-06",
+      "endDate": "2027-05-27",
+      "duration": null,
+      "schedule": "Tuesday and Thursday, 4:30 PM to 9:30 PM",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "This basic welding course will allow students to gain entry level knowledge of welding techniques and skills."
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "SCVTS 880 Route 45 Woodstown, NJ 08098"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "The focus of this course will include welding theory and practical training in booths"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes",
+        "cost.hasHigherPrices"
+      ],
+      "excerpt": "$1,000 per session (Basic, Level 1 or Level 2 )$1600 - Basic & Level 1 combined"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Safety Equipment Needed Boots Safety Glasses Stick (leather) gloves Helmet (auto darkening preferred)"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.february-2027.term",
+        "offerings.april-2027.term",
+        "offerings.february-2027.startDate",
+        "offerings.april-2027.startDate"
+      ],
+      "excerpt": "Fall, Spring & Summer - 2027 5/5/2026 6/30/2026 9/15/2026 12/01/2026 2/09/2027 4/06/2027"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "offerings.february-2027.endDate",
+        "offerings.april-2027.endDate",
+        "offerings.february-2027.schedule",
+        "offerings.april-2027.schedule"
+      ],
+      "excerpt": "4/01/2027 5/27/2027 4:30pm to 9:30pm 9:30 am to 2:30 pm Summer T, TH"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Total Cost includes Tuition, Lab, Books, and Supplies. Uniforms, medical exams, and criminal background not included."
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "You must complete the online registration form under the Adult Education tab."
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "You must schedule a Zoom or in-person meeting with the career counselor"
+    },
+    {
+      "url": "https://scvts.org/program-schedule/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "A non-refundable $50.00 payment will be required to confirm enrollment"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-28).",
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "atlantic-county-institute-of-technology",
+  "name": "Atlantic County Institute of Technology",
+  "type": "vocational_school",
+  "website": "https://www.acitech.org/",
+  "state": "NJ",
+  "county": "Atlantic",
+  "city": "Mays Landing",
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460656",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "name",
+        "website",
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Atlantic County Institute of Technology 5080 Atlantic Ave, Mays Landing, NJ 08330"
+    }
+  ],
+  "lastVerified": "2026-12-28"
+}

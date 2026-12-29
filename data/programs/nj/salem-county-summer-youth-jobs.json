@@ -1,0 +1,106 @@
+{
+  "slug": "salem-county-summer-youth-jobs",
+  "status": "draft",
+  "sponsored": false,
+  "title": "Salem County Summer Youth Work Experience",
+  "providerSlug": "salem-county-workforce-development",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Paid summer jobs for Salem County residents ages 16 to 24. Details for next summer aren't posted yet.",
+  "description": "You get training on how to work, then a summer job. In 2026, it ran from June through August.",
+  "location": {
+    "format": null,
+    "state": "NJ",
+    "city": null,
+    "county": "Salem",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Live in Salem County"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "$17 an hour in 2026, for up to 200 hours",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://scvts.org/scwd-summer-youth-internship/",
+    "steps": null
+  },
+  "offerings": [
+    {
+      "id": "summer-2026",
+      "term": "Summer 2026",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://scvts.org/scwd-summer-youth-internship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "title",
+        "offerings.summer-2026.term",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Summer Youth Work Experience Program Dates: June 2026 through August 2026"
+    },
+    {
+      "url": "https://scvts.org/scwd-summer-youth-internship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Eligible Participants: Salem County Residents aged 16-24 years old"
+    },
+    {
+      "url": "https://scvts.org/scwd-summer-youth-internship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Participants will be paid a stipend of $17.00 per hour for a maximum of 200 hours"
+    },
+    {
+      "url": "https://scvts.org/scwd-summer-youth-internship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "follow the link Salem County Summer Youth Internship to submit your application."
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "warm",
+    "nextCheckDue": "2027-01-11"
+  }
+}

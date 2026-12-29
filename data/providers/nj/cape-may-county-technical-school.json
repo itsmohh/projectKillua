@@ -1,0 +1,26 @@
+{
+  "slug": "cape-may-county-technical-school",
+  "name": "Cape May County Technical School District",
+  "type": "vocational_school",
+  "website": "https://capemaytech.com/",
+  "state": "NJ",
+  "county": "Cape May",
+  "city": "Cape May Court House",
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://capemaytech.com/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "name",
+        "website",
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Cape May County Technical School District 188 Crest Haven Road Cape May Court House, NJ 08210"
+    }
+  ],
+  "lastVerified": "2026-12-28"
+}

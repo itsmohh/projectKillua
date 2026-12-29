@@ -1,0 +1,24 @@
+{
+  "slug": "salem-county-workforce-development",
+  "name": "Salem County Workforce Development",
+  "type": "government",
+  "website": null,
+  "state": "NJ",
+  "county": "Salem",
+  "city": null,
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://scvts.org/scwd-summer-youth-internship/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-28",
+      "supports": [
+        "name",
+        "state",
+        "county"
+      ],
+      "excerpt": "Salem County Workforce Development"
+    }
+  ],
+  "lastVerified": "2026-12-28"
+}
