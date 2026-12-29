@@ -128,6 +128,7 @@ Or a written answer from the program: `{ sourceType: "provider_confirmation", co
 | `/programs/[slug]` | Cost, status and an apply button first, then who can apply, dates, how to apply, questions to ask about anything unconfirmed, the deadline as a calendar file, a "Last verified" badge, links to the program's website for anything unconfirmed, and a report link. Sources stay in the data and are not shown |
 | `/apprenticeships` | What an apprenticeship is, how it compares with career training and college, what you need, and what to do at each age. Its facts are in `reference/apprenticeships.json` |
 | `/career-training`, `/career-training/[field]` | Career field explainers, grouped by `group` in `reference/trades.json`, with NJ wages from `reference/occupations.json` (BLS), the path to licensure, and related programs |
+| `/working-under-18` | New Jersey's rules for working under 18, only from the state Department of Labor |
 | `/paying-for-it` | A guide to free, paid-to-learn and aid options, with links to official pages |
 | `/report`, `/privacy` | Feedback and policy pages |
 | `/crawler` | For website owners who see our crawler. It must stay live, or the crawler stops |

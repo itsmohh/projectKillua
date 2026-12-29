@@ -137,6 +137,9 @@ function Paths({ programs }: { programs: ProgramSummary[] }) {
         <Link href="/paying-for-it" className={`${linkClass} inline-block py-2`}>
           Ways to pay
         </Link>
+        <Link href="/working-under-18" className={`${linkClass} inline-block py-2`}>
+          Working under 18
+        </Link>
       </p>
     </>
   );

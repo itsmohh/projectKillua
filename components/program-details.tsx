@@ -127,7 +127,10 @@ export function ProgramDetails({
               {papers && (
                 <p>
                   <strong>Working papers:</strong> {papers}
-                  {job.workingPapers && " This program asks to see them."}
+                  {job.workingPapers && " This program asks to see them."}{" "}
+                  <Link href="/working-under-18" className={linkClass}>
+                    Rules for working under 18
+                  </Link>
                 </p>
               )}
               {cost.costNotes !== null && <p>{cost.costNotes}</p>}
