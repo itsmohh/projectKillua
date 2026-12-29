@@ -206,7 +206,7 @@
         "sourceType": "webpage",
         "url": "https://www.hesaa.org/Pages/financialaidhub.aspx",
         "excerpt": "This one, free application is the way for U.S. citizens or eligible non-citizens to apply for both federal and state aid.",
-        "retrievedAt": "2026-12-27",
+        "retrievedAt": "2026-12-29",
         "supports": [
           "what",
           "who"
@@ -216,7 +216,7 @@
         "sourceType": "webpage",
         "url": "https://www.hesaa.org/Pages/financialaidhub.aspx",
         "excerpt": "For most college-bound students, the first step for financial aid is to complete the Free Application for Federal Student Aid",
-        "retrievedAt": "2026-12-27",
+        "retrievedAt": "2026-12-29",
         "supports": [
           "what"
         ]
@@ -225,7 +225,7 @@
         "sourceType": "webpage",
         "url": "https://www.hesaa.org/Pages/FAFSA.aspx",
         "excerpt": "is an online form that must be submitted annually by current and prospective college students",
-        "retrievedAt": "2026-12-27",
+        "retrievedAt": "2026-12-29",
         "supports": [
           "how"
         ]
@@ -234,7 +234,7 @@
         "sourceType": "webpage",
         "url": "https://www.hesaa.org/Pages/FAFSA.aspx",
         "excerpt": "which is where you will be able to view your eligibility for any State aid",
-        "retrievedAt": "2026-12-27",
+        "retrievedAt": "2026-12-29",
         "supports": [
           "how"
         ]
@@ -243,7 +243,7 @@
         "sourceType": "webpage",
         "url": "https://www.hesaa.org/Pages/CCOGFAQ.aspx",
         "excerpt": "The FAFSA can be completed at https://studentaid.gov/h/apply-for-aid/fafsa",
-        "retrievedAt": "2026-12-27",
+        "retrievedAt": "2026-12-29",
         "supports": [
           "url"
         ]
@@ -252,7 +252,7 @@
         "sourceType": "webpage",
         "url": "https://www.hesaa.org/Pages/FAFSA.aspx",
         "excerpt": "Starting college in Spring 2027? Make sure to complete your 2026-2027 FAFSA by February 15, 2027 to be considered for State financial aid.",
-        "retrievedAt": "2026-12-27",
+        "retrievedAt": "2026-12-29",
         "supports": [
           "deadlines"
         ]
@@ -261,7 +261,7 @@
         "sourceType": "webpage",
         "url": "https://www.hesaa.org/Pages/FAFSA.aspx",
         "excerpt": "Going to college in Fall 2027? Complete your 2027-2028 FAFSA by April 15, 2027 if you are a TAG renewal student",
-        "retrievedAt": "2026-12-27",
+        "retrievedAt": "2026-12-29",
         "supports": [
           "deadlines"
         ]
@@ -270,7 +270,7 @@
         "sourceType": "webpage",
         "url": "https://www.hesaa.org/Pages/FAFSA.aspx",
         "excerpt": "September 15, 2027 if you are any other student",
-        "retrievedAt": "2026-12-27",
+        "retrievedAt": "2026-12-29",
         "supports": [
           "deadlines"
         ]
@@ -279,7 +279,7 @@
         "sourceType": "webpage",
         "url": "https://www.hesaa.org/Pages/LoginOptions.aspx",
         "excerpt": "NJFAMS is temporarily unavailable.",
-        "retrievedAt": "2026-12-27",
+        "retrievedAt": "2026-12-29",
         "supports": [
           "deadlinesUnderReview"
         ]
@@ -288,13 +288,13 @@
         "sourceType": "webpage",
         "url": "https://www.hesaa.org/Pages/LoginOptions.aspx",
         "excerpt": "HESAA will review financial aid deadlines affected by the outage",
-        "retrievedAt": "2026-12-27",
+        "retrievedAt": "2026-12-29",
         "supports": [
           "deadlinesUnderReview"
         ]
       }
     ],
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "nj-alternative-application",

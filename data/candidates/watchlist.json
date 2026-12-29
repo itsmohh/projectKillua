@@ -1,1 +1,210 @@
-[]
+[
+  {
+    "institution": "ipeds-183789",
+    "title": "Summer Youth Career Immersion Program",
+    "url": "https://berkeleycollege.edu/events/recurring/summer-youth-career-immersion-program-2027.html",
+    "foundOn": "2026-12-29",
+    "program": "berkeley-summer-career-immersion",
+    "skipped": null
+  },
+  {
+    "institution": "board-bergen",
+    "title": "WIOA Youth Program (ages 16-24)",
+    "url": "https://bergenjobcenter.com/specialized-support/",
+    "foundOn": "2026-12-29",
+    "program": "bergen-youth-career-services",
+    "skipped": null
+  },
+  {
+    "institution": "board-gloucester",
+    "title": "Academy of Youth Literacy Education",
+    "url": "https://www.gloucestercountynj.gov/1471/For-Youth",
+    "foundOn": "2026-12-29",
+    "program": "rcsj-youth-literacy-education",
+    "skipped": null
+  },
+  {
+    "institution": "board-camden",
+    "title": "Summer Youth Work Experience Program",
+    "url": "https://www.ccwib.com/summeryouthworkexp.html",
+    "foundOn": "2026-12-29",
+    "program": "camden-county-summer-youth-jobs",
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-183789",
+    "title": "Dual Enrollment for high school juniors and seniors",
+    "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186399",
+    "title": "Dual Enrollment Program",
+    "url": "https://centerforprecollege.newark.rutgers.edu/dual-enrollment-program/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186399",
+    "title": "College and Career Institute",
+    "url": "https://centerforprecollege.newark.rutgers.edu/college-and-career-institute/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186399",
+    "title": "TRIO Upward Bound",
+    "url": "https://centerforprecollege.newark.rutgers.edu/upward-bound/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186399",
+    "title": "TRIO Talent Search",
+    "url": "https://centerforprecollege.newark.rutgers.edu/trio-talent-search-program/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186399",
+    "title": "Rutgers Future Scholars – Newark",
+    "url": "https://centerforprecollege.newark.rutgers.edu/rutgers-future-scholars-newark/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": "Students are chosen in middle school, so our readers can't apply"
+  },
+  {
+    "institution": "ipeds-186380",
+    "title": "Upward Bound Math-Science Pre-College Program",
+    "url": "https://nbdiversity.rutgers.edu/educational-equity/pre-college-outreach",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186380",
+    "title": "BOLD cancer biology summer program",
+    "url": "https://www.cinj.org/patient-care/bold-bioconect-oncology-leadership-development-initiative",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186380",
+    "title": "Hispanic Center of Excellence Summer Youth Scholars Program",
+    "url": "https://njms.rutgers.edu/education/hcoe/sysp.php",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186380",
+    "title": "Summer Session for graduating seniors",
+    "url": "https://precollegesummer.rutgers.edu/summer-session",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-185536",
+    "title": "Opportunity Youth Program",
+    "url": "https://middlesexcollege.edu/youth-programs/opportunity-youth-program/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-185536",
+    "title": "Dual Enrollment at participating high schools",
+    "url": "https://middlesexcollege.edu/youth-programs/k-12-programs/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-183877",
+    "title": "College Acceleration Program (CAP)",
+    "url": "https://rcbc.edu/cap",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-183877",
+    "title": "College courses for high school students",
+    "url": "https://rcbc.edu/high-school-students",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "board-ocean",
+    "title": "Youth Work Experience and Career Opportunity Program",
+    "url": "https://oceancountycareers.com/young-adults/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "board-hudson",
+    "title": "HCBT NJ Build",
+    "url": "https://hcwdb.org/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "board-morris-sussex-warren",
+    "title": "Youth 16 to 24",
+    "url": "https://wdbnnj.org/youth-16-to-24/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "sponsor-sheet-metal-workers-local-22-jatc-07033",
+    "title": "Sheet metal apprenticeship",
+    "url": "https://www.smwialu22.org/join-local-22/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-183938",
+    "title": "Gateway to College",
+    "url": "https://www.camdencc.edu/about-1/for-school-districts/gateway-to-college/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "nces-3402730",
+    "title": "Summertime Adventures",
+    "url": "https://capemaytech.com/community/summertime-adventures/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": "Enrichment camps for ages 9 to 14, mostly younger than our readers"
+  },
+  {
+    "institution": "ipeds-184348",
+    "title": "AdvantageArts",
+    "url": "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": "A partnership with two Newark schools, not a program students apply to"
+  },
+  {
+    "institution": "ipeds-183655",
+    "title": "Jumpstart",
+    "url": "https://atlanticcape.edu/one-stop/student-types/high-school/jumpstart.php",
+    "foundOn": "2026-12-29",
+    "program": null,
+    "skipped": "Help enrolling for graduating seniors who will attend the college, not a separate program"
+  }
+]

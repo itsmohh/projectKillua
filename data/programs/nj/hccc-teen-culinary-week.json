@@ -68,7 +68,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/continuing-education/programs/events/summer-camp-youth.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "title",
         "eligibility.minAge",
@@ -79,7 +79,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/continuing-education/programs/events/summer-camp-youth.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -93,7 +93,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/continuing-education/programs/events/summer-camp-youth.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "location.format",
         "offerings.summer-2026.duration"
@@ -103,7 +103,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/continuing-education/programs/events/summer-camp-youth.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "location.city",
         "location.county",
@@ -114,7 +114,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/continuing-education/programs/events/summer-camp-youth.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-29",
       "supports": [
         "howToApply.url",
         "offerings.next-summer.term"
@@ -122,6 +122,10 @@
       "excerpt": "Welcome to the HCCC Summer Youth and Teens Program!"
     }
   ],
-  "lastVerified": "2026-12-28",
-  "verificationNotes": "The dates and price are from summer 2026. The page says all summer youth programs take place on the main campus at Journal Square."
+  "lastVerified": "2026-12-29",
+  "verificationNotes": "The dates and price are from summer 2026. The page says all summer youth programs take place on the main campus at Journal Square.",
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2027-01-01"
+  }
 }
