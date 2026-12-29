@@ -45,7 +45,7 @@ export default async function TradesPage() {
               .filter(([, field]) => field.group === group)
               .map(([key, field]) => {
                 const jobs = wagesFor(field, wages);
-                const count = programs.filter((p) => p.trades.some((t) => t.key === key)).length;
+                const hasPrograms = programs.some((p) => p.trades.some((t) => t.key === key));
                 return (
                   <Card as="li" tappable key={key} className="sm:p-6">
                     <h3 className="text-xl font-medium">
@@ -54,9 +54,7 @@ export default async function TradesPage() {
                       </Link>
                     </h3>
                     <p className="mt-1 text-muted">{field.work}</p>
-                    <p className="mt-2 text-sm font-medium text-primary">
-                      {count === 0 ? "No programs listed yet" : `${count} ${count === 1 ? "program" : "programs"}`}
-                    </p>
+                    {!hasPrograms && <p className="mt-2 text-sm font-medium">No programs listed yet</p>}
                     <JobPay jobs={jobs} />
                   </Card>
                 );

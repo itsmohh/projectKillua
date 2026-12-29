@@ -44,7 +44,7 @@ export function ExploreResults({
   const count = results.length;
   const aboutYou = filters.age !== "" || filters.school !== "";
   const confirmed = results.filter((p) => isConfirmedFit(p, filters)).length;
-  const unknownPrices = results.filter((p) => p.priceUsd === null).length;
+  const hasUnknownPrices = results.some((p) => p.priceUsd === null);
   const q = corrected ?? filters.q;
   const exactFields = searchFields(fields, q);
   const nearFields = exactFields.length > 0 || count > 0 ? exactFields : searchFields(fields, q, true);
@@ -54,8 +54,10 @@ export function ExploreResults({
       <p role="status" className="mt-4 text-muted lg:mt-0 lg:flex lg:min-h-11 lg:items-center lg:pr-52 lg:pl-7">
         {count === 0
           ? "No programs match."
-          : `${count} ${count === 1 ? "program" : "programs"}`}
-        {pageCount > 1 && <span className="sr-only">, page {page} of {pageCount}</span>}
+          : countFilters(filters) > 0
+            ? "Programs that match"
+            : "All programs"}
+        {pageCount > 1 && <span className="sr-only">, page {page}</span>}
       </p>
       {corrected !== null && (
         <p className="mt-1 lg:px-7">
@@ -66,13 +68,13 @@ export function ExploreResults({
         <p className="mt-1 text-sm lg:px-7">
           {confirmed === 0
             ? "None of these post all their age and school rules."
-            : `${confirmed} confirm that you fit, and come first.`}{" "}
+            : "Programs that confirm you fit come first."}{" "}
           Ask {confirmed === 0 ? "" : "the others "}before you apply.
         </p>
       )}
-      {sort === "price" && unknownPrices > 0 && (
+      {sort === "price" && hasUnknownPrices && (
         <p className="mt-1 text-sm lg:px-7">
-          Programs without a confirmed price ({unknownPrices}) are listed last.
+          Programs without a confirmed price are listed last.
         </p>
       )}
       {nearFields.length > 0 && nearFields.length <= SHOWN_FIELDS && (
@@ -116,7 +118,7 @@ export function ExploreResults({
             <span />
           )}
           <span className="text-sm text-muted">
-            Page {page} of {pageCount}
+            Page {page}
           </span>
           {page < pageCount && (
             <Link
