@@ -899,6 +899,24 @@
     "failures": 0,
     "broken": false
   },
+  "https://www.hccc.edu/programs-courses/continuing-education/programs/events/summer-camp-youth.html": {
+    "checkedOn": "2026-12-29",
+    "fingerprint": "8d00eb070f34c350",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.hccc.edu/programs-courses/workforce-development/shipyard-training-program/index.html": {
+    "checkedOn": "2026-12-29",
+    "fingerprint": "3f50874a7b8be911",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://www.htinj.edu/admissions/": {
     "checkedOn": "2026-12-28",
     "fingerprint": "8b0e9d3e72fde560",
