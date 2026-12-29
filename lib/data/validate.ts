@@ -211,6 +211,19 @@ function checkPublicProgram(
     }
   }
 
+  if (program.category === "summer_job") {
+    if (program.cost.type !== "paid_to_learn") {
+      fail("a summer_job has to be paid, so cost.type must be paid_to_learn");
+    }
+    // We list youth programs, not jobs that happen to be in the summer.
+    if (program.eligibility.minAge !== null && program.eligibility.minAge > 18) {
+      fail("a summer_job has to take people under 18, high school students or recent graduates");
+    }
+  }
+  if (program.job && program.cost.stipendOrWage !== null) {
+    fail("a summer_job's pay goes in job, so leave out cost.stipendOrWage");
+  }
+
   if (
     program.status === "published" &&
     program.offerings.length > 0 &&

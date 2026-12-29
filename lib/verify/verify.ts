@@ -12,6 +12,7 @@ import {
   missingNumbers,
   normalize,
   sameMonths,
+  saysPayType,
   saysOpen,
 } from "./match";
 import type { Page } from "./page";
@@ -166,6 +167,12 @@ export function checkValue(fact: string, value: unknown, good: Good[]): string |
       return hasNumber(evidence, value as number) ? null : no(`the number ${value}`);
     case "gradeLevels":
       return hasGrades(evidence, value as number[]) ? null : no(`grades ${value}`);
+    case "payType":
+      return saysPayType(evidence, value as string) ? null : no(`${value} pay`);
+    case "payYear":
+      return hasNumber(evidence, value as number) ? null : no(`the year ${value}`);
+    case "payUsd":
+    case "payMaxUsd":
     case "tuitionUsd":
     case "perCreditUsd":
       return hasAmount(evidence, value as number) ? null : no(`the amount $${value}`);
@@ -238,6 +245,8 @@ function valueAt(record: Program | Provider, fact: string) {
   return parent[key];
 }
 
+const PAY_FACTS = ["job.payType", "job.payUsd", "job.payMaxUsd", "job.payYear"];
+
 /** A listing can't exist without these, so a person has to fix them. */
 const CANT_BE_BLANK = /^(title|name|state|offerings\.[^.]+\.term)$/;
 const NEEDED_TO_PUBLISH = [
@@ -257,7 +266,13 @@ export function applyVerification(json: Json, result: Verification, today: strin
   const blanked = new Set<string>();
   let needsPerson = false;
 
-  for (const { fact } of result.failed) {
+  // One part of the pay means nothing without the rest.
+  const lost = result.failed.map(({ fact }) => fact);
+  const pay = lost.some((fact) => PAY_FACTS.includes(fact))
+    ? PAY_FACTS.filter((fact) => !lost.includes(fact) && valueAt(json as Program, fact) != null)
+    : [];
+
+  for (const fact of [...lost, ...pay]) {
     if (CANT_BE_BLANK.test(fact)) {
       needsPerson = true;
       continue;

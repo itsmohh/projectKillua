@@ -198,7 +198,7 @@ For each one, in the order given, follow "Refreshing a listing the scheduler fla
 
 **Aid in `force-check.json`:** an entry with `aid` instead of `program` means something on `/paying-for-it` may change soon. Every run, read the official pages its reason names, then run `npm run verify -- --reference <aid> --write`. If a quote fails, that may be the change we're waiting for. The scheduler never removes these entries. Remove one yourself when its reason is settled, in the review pull request.
 
-**License rules, ways to pay and the Apprenticeships page:** if a `lastVerified` in `data/reference/licenses.json`, `aid.json` or `apprenticeships.json` is over 30 days old, run `npm run verify -- --reference --write`. If a quote fails, read the official page or law again, and look for anything newer that changes it. Leave out any rule you can't confirm is in effect now. If only the dates change, `npm run changes` puts them in the routine pull request. Anything else goes to review.
+**License rules, ways to pay and the guide pages:** if a `lastVerified` in `data/reference/licenses.json`, `aid.json`, `apprenticeships.json` or `working-under-18.json` is over 30 days old, run `npm run verify -- --reference --write`. If a quote fails, read the official page or law again, and look for anything newer that changes it. Leave out any rule you can't confirm is in effect now. If only the dates change, `npm run changes` puts them in the routine pull request. Anything else goes to review.
 
 ## 5. Fill in missing ages, then look into new programs
 

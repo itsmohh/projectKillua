@@ -8,7 +8,7 @@ import { similarPrograms, type ProgramSummary } from "@/lib/search";
 import { ProgramDetails } from "./program-details";
 
 /** What /programs/<slug>/details.json holds. */
-export type ProgramFile = { program: Program; provider: Provider | null };
+export type ProgramFile = { program: Program; provider: Provider | null; workingPapersRule: string | null };
 
 type Loaded = { slug: string; file: ProgramFile | null };
 
@@ -65,6 +65,7 @@ export function ProgramPanel({
           program={file.program}
           provider={file.provider}
           similar={similarPrograms(programs, slug)}
+          workingPapersRule={file.workingPapersRule}
           today={today}
         />
       ) : file === undefined ? (

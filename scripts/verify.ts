@@ -5,13 +5,13 @@ import { todayInNewJersey } from "../lib/data/dates";
 import { readDataFiles } from "../lib/data/files";
 import { programSchema, providerSchema } from "../lib/data/schema";
 import { run } from "../lib/ingest/run";
-import { REFERENCE_DIR, aidFacts, licenseFacts, readAid, readGuide, readLicenses } from "../lib/data/reference";
+import { REFERENCE_DIR, aidFacts, licenseFacts, readAid, readGuides, readLicenses } from "../lib/data/reference";
 import { createCrawler } from "../lib/verify/crawler";
 import { verifyReference } from "../lib/verify/reference";
 import { applyVerification, verifyRecord } from "../lib/verify/verify";
 
 // npm run verify -- [slug ...] [--write]
-// npm run verify -- --reference [aid-id ...] [--write]   license rules, ways to pay and the apprenticeship page
+// npm run verify -- --reference [aid-id ...] [--write]   license rules, ways to pay and the guide pages
 const args = process.argv.slice(2);
 const write = args.includes("--write");
 const slugs = args.filter((arg) => !arg.startsWith("--"));
@@ -71,7 +71,7 @@ async function verifyReferenceData(today: string) {
 
   const licenses = readLicenses();
   const aid = readAid();
-  const guide = readGuide();
+  const guides = readGuides();
   const missing = slugs.filter((slug) => !aid.some(({ id }) => id === slug));
   if (missing.length > 0) throw new Error(`No aid called ${missing.join(", ")}`);
 
@@ -87,15 +87,17 @@ async function verifyReferenceData(today: string) {
     report(item.id, problems);
     aid[i] = record;
   }
-  for (const [i, item] of guide.entries()) {
-    if (slugs.length > 0) break;
-    const { problems, record } = await verifyReference(item, { text: item.text }, getPage, today);
-    report(`apprenticeships: ${item.id}`, problems);
-    guide[i] = record;
+  for (const [name, guide] of Object.entries(guides)) {
+    for (const [i, item] of guide.entries()) {
+      if (slugs.length > 0) break;
+      const { problems, record } = await verifyReference(item, { text: item.text }, getPage, today);
+      report(`${name}: ${item.id}`, problems);
+      guide[i] = record;
+    }
   }
 
   if (!write) return;
-  const files = { "licenses.json": licenses, "aid.json": aid, "apprenticeships.json": guide };
+  const files = { "licenses.json": licenses, "aid.json": aid, ...Object.fromEntries(Object.entries(guides).map(([name, guide]) => [`${name}.json`, guide])) };
   for (const [name, data] of Object.entries(files)) {
     writeFileSync(path.join(REFERENCE_DIR, name), `${JSON.stringify(data, null, 2)}\n`);
   }

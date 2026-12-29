@@ -347,6 +347,21 @@ describe("verifyRecord", () => {
     );
   });
 
+  it("checks a job's pay, and blanks all of it if one part fails", async () => {
+    const jobJson = structuredClone(json);
+    Object.assign(jobJson, { category: "summer_job", job: { payType: "hourly", payUsd: 15, payMaxUsd: 18 } });
+    jobJson.cost.stipendOrWage = null;
+    for (const source of jobJson.sources) {
+      const at = source.supports.indexOf("cost.stipendOrWage");
+      if (at !== -1) source.supports.splice(at, 1, "job.payType", "job.payUsd", "job.payMaxUsd");
+    }
+    const result = await verifyRecord(programSchema.parse(jobJson), reader(), [], TODAY);
+    expect(facts(result.failed)).toEqual(["job.payMaxUsd"]);
+    const next = programSchema.parse(applyVerification(jobJson, result, TODAY));
+    expect(next.job).toMatchObject({ payType: null, payUsd: null, payMaxUsd: null });
+    expect(next.sources.flatMap(({ supports }) => supports).join()).not.toContain("job.");
+  });
+
   it("blanks failures and moves the program back to draft if it needed them", async () => {
     const changed = { "https://example.com/electrical/apply": "<p>Applications are closed" };
     const result = await verifyRecord(edit(() => {}), reader(changed), [], TODAY);

@@ -1,5 +1,5 @@
 import { TYPICAL_COURSE_CREDITS } from "./data/limits";
-import type { Offering, Program } from "./data/schema";
+import type { Job, Offering, Program } from "./data/schema";
 
 type Category = NonNullable<Program["category"]>;
 type CostType = NonNullable<Program["cost"]["type"]>;
@@ -37,6 +37,10 @@ export const CATEGORIES: Record<Category, { label: string; meaning: string }> = 
   youth_program: {
     label: "Youth program",
     meaning: "Support with school, job skills or finding work.",
+  },
+  summer_job: {
+    label: "Summer job or paid internship",
+    meaning: "Paid work for young people, usually for a few weeks in the summer.",
   },
 };
 
@@ -82,12 +86,20 @@ export function formatPriceNote({ type, tuitionUsd, perCreditUsd }: Program["cos
 }
 
 /** The shortest true answer to "how much?", for cards. Null if we don't know. */
-export function formatPrice(cost: Program["cost"]) {
+export function formatPrice(cost: Program["cost"], job: Job | null = null) {
   if (!cost.type) return null;
+  if (job) return formatPay(job);
   if (cost.type === "free" || cost.type === "paid_to_learn") return COST_LABELS[cost.type];
   const price = formatTuition(cost)?.replace(" per credit", "/credit");
   if (!price) return COST_LABELS[cost.type];
   return cost.tuitionUsd !== null && !cost.hasHigherPrices ? `${price} tuition` : price;
+}
+
+/** "Pays $17 an hour (2026)", or that it's paid if the amount isn't posted. */
+export function formatPay({ payType, payUsd, payMaxUsd, payYear }: Job) {
+  if (payUsd === null) return "Paid, amount not posted";
+  const amount = [payUsd, payMaxUsd].filter((usd) => usd !== null).map(formatUsd).join(" to ");
+  return `Pays ${amount}${payType === "hourly" ? " an hour" : " in total"}${payYear === null ? "" : ` (${payYear})`}`;
 }
 
 /** One number to compare prices by. A price per credit counts as one typical course. */

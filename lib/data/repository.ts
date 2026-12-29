@@ -47,6 +47,8 @@ export type Repository = {
   getAid(): Promise<Aid[]>;
   /** What the "Apprenticeships explained" page says. */
   getApprenticeshipFacts(): Promise<GuideFact[]>;
+  /** What New Jersey says about working under 18. */
+  getWorkingFacts(): Promise<GuideFact[]>;
 };
 
 export function createRepository(dataDir: string, today: string): Repository {
@@ -84,7 +86,10 @@ export function createRepository(dataDir: string, today: string): Repository {
       return readAid();
     },
     async getApprenticeshipFacts() {
-      return readGuide();
+      return readGuide("apprenticeships");
+    },
+    async getWorkingFacts() {
+      return readGuide("working-under-18");
     },
   };
 }

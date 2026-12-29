@@ -119,4 +119,27 @@ describe("ProgramDetails", () => {
       expect(html).toContain(`${line} not confirmed`);
     }
   });
+
+  it("shows a summer job's pay, hours and the state's rule on working papers", async () => {
+    const program = (await whileOpen.getProgram(OPEN))!;
+    const job = { payType: null, payUsd: null, payMaxUsd: null, payYear: null, hours: "25 hours a week", workingPapers: true };
+    const show = (minAge: number) =>
+      renderToStaticMarkup(
+        <ProgramDetails
+          program={{ ...program, category: "summer_job", job, eligibility: { ...program.eligibility, minAge } }}
+          provider={null}
+          similar={[]}
+          workingPapersRule="You need papers."
+          today={whileOpen.today}
+        />,
+      );
+    const html = show(16);
+    expect(html).toContain("Pay and hours");
+    expect(html).toContain("Paid, amount not posted");
+    expect(html).toContain("25 hours a week");
+    expect(html).toContain("You need papers. This program asks to see them.");
+    expect(html).toContain("How much does it pay?");
+    expect(html).not.toContain("Cost and aid");
+    expect(show(18)).not.toContain("You need papers.");
+  });
 });

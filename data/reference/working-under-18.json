@@ -1,0 +1,18 @@
+[
+  {
+    "id": "working-papers",
+    "text": "If you're under 18, you need working papers (or a special permit) for every job in New Jersey.",
+    "sources": [
+      {
+        "sourceType": "webpage",
+        "url": "https://www.nj.gov/labor/youngworkers/employer-info/index.shtml",
+        "excerpt": "All minors working in NJ must have an employment certificate, also known as \"working papers,\" or a special permit (see below) for each",
+        "retrievedAt": "2026-12-29",
+        "supports": [
+          "text"
+        ]
+      }
+    ],
+    "lastVerified": "2026-12-29"
+  }
+]

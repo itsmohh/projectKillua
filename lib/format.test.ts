@@ -42,6 +42,16 @@ describe("formatting", () => {
     expect(formatPrice(program({ cost }).cost)).toBe(expected);
   });
 
+  it.each([
+    [{ payType: "hourly", payUsd: 17, payYear: 2026 }, "Pays $17 an hour (2026)"],
+    [{ payType: "hourly", payUsd: 16.5, payMaxUsd: 18 }, "Pays $16.50 to $18 an hour"],
+    [{ payType: "stipend", payUsd: 1200 }, "Pays $1,200 in total"],
+    [{}, "Paid, amount not posted"],
+  ])("pay %o", (job, expected) => {
+    const listing = program({ category: "summer_job", cost: { type: "paid_to_learn" }, job });
+    expect(formatPrice(listing.cost, listing.job)).toBe(expected);
+  });
+
   it("says when a program charges but doesn't post its price", () => {
     const note = (cost: object) => formatPriceNote(program({ cost }).cost);
     expect(note({ type: "paid" })).toBe("Price not posted, ask the school");

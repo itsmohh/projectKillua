@@ -61,6 +61,7 @@ data/
   reference/licenses.json                   # NJ license rules for each trade, with sources
   reference/aid.json                        # ways to pay for training or college, with sources
   reference/apprenticeships.json            # what the Apprenticeships explained page says, with sources
+  reference/working-under-18.json           # what New Jersey says about working under 18, with sources
   state/source-state.json                   # per-URL hash, etag, last-modified, last-checked
 ```
 
@@ -73,7 +74,7 @@ data/
   slug, status: "published" | "draft" | "closed" | "archived", archivedReason?,
   sponsored: false,
   title, providerSlug,
-  category: "pre_college" | "trade_school" | "vocational_high_school" | "pre_apprenticeship" | "apprenticeship" | "summer_trade_camp" | "youth_program",
+  category: "pre_college" | "trade_school" | "vocational_high_school" | "pre_apprenticeship" | "apprenticeship" | "summer_trade_camp" | "youth_program" | "summer_job",
   dualEnrollment: boolean,          // college classes during the school year, while in high school. Only for pre_college
   trades: string[],                 // keys from reference/trades.json
   codes: { cip?: string[], soc?: string[], rapidsOccupation?: string[] },
@@ -82,6 +83,7 @@ data/
   location: { format, city, county, state, zip? },
   eligibility: { whoApplies, minAge, maxAge, gradeLevels, diplomaOrGedRequired, residencyRequired, otherRequirements[] },
   cost: { type: "paid_to_learn" | "free" | "low_cost" | "paid", tuitionUsd (whole program), perCreditUsd, hasHigherPrices, stipendOrWage, financialAid[], costNotes },
+  job: { payType: "hourly" | "stipend", payUsd, payMaxUsd, payYear, hours, workingPapers },   // only for summer_job
   credentialEarned, outcomes,       // outcomes only from official data
   howToApply: { url, steps[] },
   offerings: Offering[],            // yearly or seasonal cycles

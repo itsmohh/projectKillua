@@ -111,7 +111,7 @@ export function summarize(
     priceUsd: comparablePrice(program.cost),
     isOpen: program.status !== "closed" && program.offerings.some(({ status }) => status === "open"),
     deadlines,
-    price: formatPrice(program.cost),
+    price: formatPrice(program.cost, program.job),
     priceNote: formatPriceNote(program.cost),
     applications: formatApplications(program),
     keyFact: formatKeyFact(program, nextDeadline(deadlines, today)),
@@ -183,7 +183,7 @@ export function filterOptions(programs: ProgramSummary[]): FilterOptions {
         ? [{ value: ALL_TRADES, label: "Career training and apprenticeships" }]
         : []),
       ...labeled(
-        mapValues(CATEGORIES, ({ label }) => label),
+        { ...mapValues(CATEGORIES, ({ label }) => label), summer_job: "Summer jobs & paid internships" },
         programs.map((p) => p.category),
       ).flatMap((option) =>
         // It's one kind of pre-college program, so it goes right below that.
@@ -478,6 +478,7 @@ function programWords(program: ProgramSummary) {
       program.summary?.replace(/\bit\b/gi, ""),
       // What many people still call career training.
       category === "trade_school" ? "trade vocational" : category && CATEGORIES[category].label,
+      category === "summer_job" && "summer jobs youth employment work internships",
       category === "vocational_high_school" && "trade vo-tech shared-time",
       // Other names colleges use for it.
       program.dualEnrollment && `${DUAL_ENROLLMENT} concurrent enrollment dual credit`,

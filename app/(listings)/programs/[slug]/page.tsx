@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProgramDetails } from "@/components/program-details";
 import { repository } from "@/lib/data/repository";
+import { workingPapersRule } from "@/lib/data/working-papers";
 import { buildSearchIndex } from "@/lib/data/search-index";
 import { similarPrograms } from "@/lib/search";
 
@@ -40,6 +41,7 @@ export default async function ProgramPage({
       program={program}
       provider={provider}
       similar={similarPrograms(await buildSearchIndex(repository), program.slug)}
+      workingPapersRule={await workingPapersRule(repository)}
       today={repository.today}
     />
   );

@@ -66,6 +66,12 @@ describe("validateData", () => {
     ["open with nothing that says so", PUBLISHED, (p) => Object.assign(p.offerings[0], { status: "open", applicationOpens: null }), "offerings.summer-2027.status has no source"],
     ["a date when details aren't posted", PUBLISHED, (p) => (p.offerings[0].detailsNotPostedFor = 2027), "Leave out every date"],
     ["both an exact and a rough deadline", PUBLISHED, (p) => (p.offerings[0].applicationDeadlineApprox = "mid-May"), "not both"],
+    ["a summer job with no pay details", PUBLISHED, (p) => (p.category = "summer_job"), "Every summer_job needs a job"],
+    ["job details on another type", PUBLISHED, (p) => (p.job = {}), "nothing else can have one"],
+    ["pay that isn't hourly or a stipend", PUBLISHED, (p) => Object.assign(p, { category: "summer_job", job: { payUsd: 15 } }), "hourly or a stipend"],
+    ["an unsourced pay rate", PUBLISHED, (p) => Object.assign(p, { category: "summer_job", job: { payType: "hourly", payUsd: 15 } }), "job.payUsd has no source"],
+    ["a summer job that isn't paid", PUBLISHED, (p) => Object.assign(p, { category: "summer_job", job: {}, cost: { ...p.cost, type: "free" } }), "has to be paid"],
+    ["a summer job only for adults", PUBLISHED, (p) => Object.assign(p, { category: "summer_job", job: {}, eligibility: { ...p.eligibility, minAge: 19 } }), "under 18"],
     ["a schema error", PUBLISHED, (p) => (p.cost.type = "cheap"), "cost.type"],
   ])("rejects %s", (_name, file, change, message) => {
     edit(file, change);
@@ -106,6 +112,7 @@ describe("validateData", () => {
       "reference/occupations.json: file is missing",
       "reference/aid.json: file is missing",
       "reference/apprenticeships.json: file is missing",
+      "reference/working-under-18.json: file is missing",
       "reference/licenses.json: file is missing",
     ]);
   });

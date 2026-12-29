@@ -19,7 +19,7 @@ function edit(name: string, change: (json: any) => void) {
 }
 
 const stale = (records: Partial<Parameters<typeof staleReference>[0]>, today: string) =>
-  staleReference({ licenses: {}, aid: [], guide: [], ...records }, today);
+  staleReference({ licenses: {}, aid: [], guides: {}, ...records }, today);
 
 describe("reference data", () => {
   it("is valid and covers the trades and the newer career fields", () => {
@@ -93,9 +93,9 @@ describe("reference data", () => {
   it("notices an apprenticeship fact with no source, and warns about an old one", () => {
     edit("apprenticeships.json", (json) => (json[0].sources[0].supports = ["other"]));
     expect(checkReference(dir).join()).toContain("what: text has no source");
-    const old = { ...readGuide()[0], lastVerified: "2027-01-01" };
-    expect(stale({ guide: [old] }, "2027-01-31")).toEqual([]);
-    expect(stale({ guide: [old] }, "2027-02-01")).toHaveLength(1);
+    const old = { ...readGuide("apprenticeships")[0], lastVerified: "2027-01-01" };
+    expect(stale({ guides: { apprenticeships: [old] } }, "2027-01-31")).toEqual([]);
+    expect(stale({ guides: { apprenticeships: [old] } }, "2027-02-01")).toHaveLength(1);
   });
 
   it("rejects a badly formed code", () => {
