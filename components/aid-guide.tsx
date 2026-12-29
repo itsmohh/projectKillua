@@ -190,15 +190,14 @@ function ProgramsLink({
   type: "free" | "paid_to_learn";
   programs: ProgramSummary[];
 }) {
-  const count = programs.filter(({ cost }) => cost === type).length;
-  if (count === 0) return null;
+  if (!programs.some(({ cost }) => cost === type)) return null;
   return (
     <p className="mt-4">
       <Link
         href={exploreUrl({ ...NO_FILTERS, cost: type })}
         className={`${linkClass} inline-block py-2`}
       >
-        See {count} &ldquo;{COST_LABELS[type]}&rdquo; {count === 1 ? "program" : "programs"}
+        See &ldquo;{COST_LABELS[type]}&rdquo; programs
       </Link>
     </p>
   );

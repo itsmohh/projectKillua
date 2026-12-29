@@ -15,14 +15,13 @@ import { exploreUrl } from "@/lib/search";
 export function Finder({
   counts,
 }: {
-  /** How many programs each Explore address shows. */
+  /** How many programs each Explore address shows, to turn off choices that lead to none. */
   counts: Record<string, number>;
 }) {
   const [picks, setPicks] = useState(START);
   const countOf = (next: Picks) => counts[exploreUrl(toFilters(next))] ?? 0;
   const pick = (question: number, choice: number) =>
     picks.map((old, i) => (i === question ? choice : old));
-  const count = countOf(picks);
 
   return (
     <details className="group mt-4 rounded-card border border-line bg-surface">
@@ -57,7 +56,7 @@ export function Finder({
       </div>
       <p className="px-5 pt-7 pb-6 sm:px-6">
         <Link href={exploreUrl(toFilters(picks))} className={`${buttonClass()} w-full sm:w-auto`}>
-          Show {count} {count === 1 ? "program" : "programs"}
+          Show programs
         </Link>
       </p>
     </details>

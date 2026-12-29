@@ -38,7 +38,7 @@ export function FieldPrograms({
         <h2 id="programs" className="text-muted">
           {count === 0
             ? "No programs are listed for this field yet."
-            : `${count} ${count === 1 ? "program" : "programs"}`}
+            : "Programs"}
         </h2>
         <ul className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {programs.map((program) => (

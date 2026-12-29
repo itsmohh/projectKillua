@@ -39,7 +39,7 @@ describe("HomePage", () => {
     expect(html).toContain('href="/apprenticeships"');
   });
 
-  it("shows the pay, counts and deadlines it's given", () => {
+  it("shows the pay, paths and deadlines it's given", () => {
     const html = renderToStaticMarkup(
       <HomePage
         programs={[{ ...program("a", "2027-01-07"), cost: "free", price: "Free" }]}
@@ -50,8 +50,9 @@ describe("HomePage", () => {
     expect(html).toContain("$52K");
     expect(html).toContain("May 2030");
     expect(html).toContain("ask for a bachelor&#x27;s degree");
-    expect(html).toContain("1 program listed");
-    expect(html).toMatch(/Free to attend<\/a>.*?>1<\/span>program</);
+    expect(html).toContain("Free to attend");
+    // The owner doesn't want visitors to see how many programs we list.
+    expect(html).not.toMatch(/\d+ (\w+ )?programs?\b/);
     expect(html).toContain("Next deadlines");
     expect(html).toContain('href="/programs/a"');
   });

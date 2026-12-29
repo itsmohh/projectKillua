@@ -1,4 +1,4 @@
-import { BadgeCheck, CircleHelp, Search, ShieldCheck, type LucideIcon } from "lucide-react";
+import { ArrowRight, BadgeCheck, CircleHelp, Search, ShieldCheck, type LucideIcon } from "lucide-react";
 import Form from "next/form";
 import Link from "next/link";
 import { Card, cardLinkClass } from "@/components/ui/card";
@@ -13,7 +13,6 @@ import { formatThousands } from "@/lib/format";
 import {
   NO_FILTERS,
   exploreUrl,
-  isTraining,
   nextDeadline,
   searchPrograms,
   type Filters,
@@ -100,45 +99,32 @@ function Hero() {
   );
 }
 
-/** Each path and how many programs its page lists. A program can be in more than one. */
+/** Paths with something in them. We don't show how many (see CLAUDE.md). */
 function Paths({ programs }: { programs: ProgramSummary[] }) {
   const see = (filters: Partial<Filters>) => exploreUrl({ ...NO_FILTERS, ...filters });
-  const count = (matches: (program: ProgramSummary) => boolean) => programs.filter(matches).length;
-  const paths: [title: string, total: number, href: string][] = [
-    // Counts the same programs as the "Career training" filter on Explore.
-    ["Career training", count(isTraining), "/career-training"],
-    ["Apprenticeships", count(({ category }) => category === "apprenticeship"), see({ path: "apprenticeship" })],
-    ["Pre-college", count(({ category }) => category === "pre_college"), see({ path: "pre_college" })],
-    ["Free to attend", count(({ cost }) => cost === "free"), see({ cost: "free" })],
+  const has = (matches: (program: ProgramSummary) => boolean) => programs.some(matches);
+  const paths: [title: string, href: string, shown: boolean][] = [
+    ["Career training", "/career-training", true],
+    ["Apprenticeships", see({ path: "apprenticeship" }), has(({ category }) => category === "apprenticeship")],
+    ["Pre-college", see({ path: "pre_college" }), has(({ category }) => category === "pre_college")],
+    ["Free to attend", see({ cost: "free" }), has(({ cost }) => cost === "free")],
   ];
-  const shown = paths.filter(([, total]) => total > 0);
   return (
     <>
-      {programs.length > 0 && (
-        <p className="-mt-2 text-muted">
-          {countPrograms(programs.length)} listed in New Jersey.{" "}
-          <Link href="/explore" className={`${linkClass} inline-block py-1`}>
-            See all
-          </Link>
-        </p>
-      )}
-      {shown.length > 0 && (
-        <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-          {shown.map(([title, total, href]) => (
-            <Card as="li" tappable key={title} className="sm:p-6">
+      <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+        {paths
+          .filter(([, , shown]) => shown)
+          .map(([title, href]) => (
+            <Card as="li" tappable key={title} className="flex flex-col justify-between gap-4 sm:gap-8 sm:p-6">
               <h3 className="leading-snug font-medium sm:text-xl">
                 <Link href={href} className={cardLinkClass}>
                   {title}
                 </Link>
               </h3>
-              <p className="mt-3 text-primary sm:mt-6">
-                <span className="block text-3xl leading-tight font-medium sm:text-4xl">{total}</span>
-                {total === 1 ? "program" : "programs"}
-              </p>
+              <ArrowRight aria-hidden="true" className="size-5 text-primary" />
             </Card>
           ))}
-        </ul>
-      )}
+      </ul>
       <p className="flex flex-wrap gap-x-6">
         <Link href="/apprenticeships" className={`${linkClass} inline-block py-2`}>
           How apprenticeships work
@@ -150,8 +136,6 @@ function Paths({ programs }: { programs: ProgramSummary[] }) {
     </>
   );
 }
-
-const countPrograms = (total: number) => `${total} ${total === 1 ? "program" : "programs"}`;
 
 function Pay({ pay }: { pay: TradePay }) {
   return (
@@ -208,14 +192,11 @@ function Fields({ programs }: { programs: ProgramSummary[] }) {
   return (
     <Section title="Popular career fields">
       <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-        {fields.map(({ key, name, count }) => (
+        {fields.map(({ key, name }) => (
           <Card as="li" tappable key={key}>
             <Link href={`/career-training/${key}`} className={`${cardLinkClass} leading-snug font-medium`}>
               {name}
             </Link>
-            <p className="mt-1 text-sm text-muted">
-              {countPrograms(count)}
-            </p>
           </Card>
         ))}
       </ul>

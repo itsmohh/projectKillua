@@ -210,7 +210,7 @@ export function FilterForm({
         className={`mt-4 lg:border-t lg:border-line ${count === 0 ? "" : "lg:grid lg:grid-cols-[27rem_minmax(0,1fr)]"}`}
       >
         <div className={`relative lg:pt-4 ${count === 0 ? "max-w-2xl" : "lg:border-r lg:border-line"}`}>
-          {/* On the same line as the count. */}
+          {/* On the same line as the list's heading. */}
           <div className={`absolute top-4 right-6 hidden w-48 ${count === 0 ? "" : "lg:block"}`}>
             {sortBox}
           </div>
@@ -247,9 +247,7 @@ export function FilterForm({
             onClick={() => sheet.current?.close()}
             className={`${buttonClass()} ml-auto`}
           >
-            {count === undefined
-              ? "Show programs"
-              : `Show ${count} ${count === 1 ? "program" : "programs"}`}
+            Show programs
           </button>
         </div>
       </dialog>
@@ -281,7 +279,6 @@ function Field({
         disabled={count === 0 && choice.value !== value}
       >
         {choice.label}
-        {count !== undefined && ` (${count})`}
       </option>
     );
   };
