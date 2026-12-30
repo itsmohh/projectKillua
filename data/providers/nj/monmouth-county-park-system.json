@@ -1,0 +1,25 @@
+{
+  "slug": "monmouth-county-park-system",
+  "name": "Monmouth County Park System",
+  "type": "government",
+  "website": "https://www.monmouthcountyparks.com/",
+  "state": "NJ",
+  "county": "Monmouth",
+  "city": null,
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://www.monmouthcountyparks.com/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "name",
+        "website",
+        "state",
+        "county"
+      ],
+      "excerpt": "Monmouth County Park System"
+    }
+  ],
+  "lastVerified": "2026-12-30"
+}

@@ -1,0 +1,105 @@
+{
+  "listing": "monmouth-parks-seasonal-grounds",
+  "reviewed": "f4725979a76467cc289c97cc9f96399e19c1a1016c22c25ee6166985d320cedd",
+  "reviewedOn": "2026-12-30",
+  "agrees": true,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": true,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Seasonal Maintenance Worker Grounds",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Location: Various parks",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.county",
+        "provider.name",
+        "provider.website",
+        "provider.county"
+      ],
+      "excerpt": "Monmouth County Park System",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=4943",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.state",
+        "provider.state"
+      ],
+      "excerpt": "Lincroft, NJ 07738-1695",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Must be at least age 17; with a valid driver's license",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.type",
+        "job.payType",
+        "job.payUsd"
+      ],
+      "excerpt": "Pay: $16.10 per hour",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "job.hours"
+      ],
+      "excerpt": "Hours: 40 hours per week",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Download an application.",
+      "apiRecordId": null
+    }
+  ],
+  "problems": []
+}

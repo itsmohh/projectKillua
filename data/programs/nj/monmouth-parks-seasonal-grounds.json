@@ -1,0 +1,115 @@
+{
+  "slug": "monmouth-parks-seasonal-grounds",
+  "status": "published",
+  "sponsored": false,
+  "title": "Seasonal Maintenance Worker, Grounds",
+  "providerSlug": "monmouth-county-park-system",
+  "category": "summer_job",
+  "trades": [],
+  "summary": "A seasonal outdoor job in Monmouth County's parks for people 17 and older. It pays $16.10 an hour.",
+  "description": "You help park rangers take care of the parks. The work includes mowing, trimming, planting, cleaning buildings and helping visitors. You have to work evenings, weekends and holidays.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 17,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "A valid driver's license"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "job": {
+    "payType": "hourly",
+    "payUsd": 16.1,
+    "payMaxUsd": null,
+    "payYear": null,
+    "hours": "40 hours a week",
+    "workingPapers": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+    "steps": [
+      "Download the application on the job's page."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "Seasonal Maintenance Worker Grounds Assist rangers in the maintenance of the parks."
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.type",
+        "job.payType",
+        "job.payUsd"
+      ],
+      "excerpt": "Pay: $16.10 per hour"
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "job.hours"
+      ],
+      "excerpt": "Hours: 40 hours per week - evenings, weekends and holidays required."
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Requirements: Must be at least age 17; with a valid driver's license"
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Monmouth County Park System"
+    },
+    {
+      "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Download an application."
+    }
+  ],
+  "lastVerified": "2026-12-30",
+  "verificationNotes": "The page doesn't say when the season starts or ends, which parks are hiring, or if applications are open now."
+}
