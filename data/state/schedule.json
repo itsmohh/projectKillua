@@ -1,658 +1,869 @@
 {
-  "lastRun": "2026-12-29",
-  "queue": [],
+  "lastRun": "2026-12-30",
+  "queue": [
+    {
+      "listing": "camden-practical-nursing",
+      "reasons": [
+        "Page changed: https://www.camdencc.edu/program/practical-nursing/",
+        "Page changed: https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/",
+        "Page changed: https://www.camdencc.edu/nursing-programs/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "aci-dental-assistant",
+      "reasons": [
+        "Page changed: https://aci.edu/primary-programs/dental-assistant-training-program/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "camden-film-television",
+      "reasons": [
+        "Page changed: https://www.camdencc.edu/program/film-television-production/",
+        "Page changed: https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
+        "Page changed: https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "camden-medical-coding",
+      "reasons": [
+        "Page changed: https://www.camdencc.edu/program/medical-coding/",
+        "Page changed: https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
+        "Page changed: https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "ccm-autocad",
+      "reasons": [
+        "Page changed: https://www.ccm.edu/programs/computer-aided-design-cad/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "ccm-cad-technology",
+      "reasons": [
+        "Page changed: https://www.ccm.edu/programs/computer-aided-drafting/",
+        "Page changed: https://www.ccm.edu/admissions/bursar/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "ccm-data-analytics",
+      "reasons": [
+        "Page changed: https://www.ccm.edu/programs/data-analytics-and-visualization/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "ccm-data-science-apprenticeship",
+      "reasons": [
+        "Page changed: https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "ccm-hvacr-training",
+      "reasons": [
+        "Page changed: https://www.ccm.edu/programs/hvacr-training-program/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "ccm-python-programming",
+      "reasons": [
+        "Page changed: https://www.ccm.edu/programs/coding/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "ccm-web-development",
+      "reasons": [
+        "Page changed: https://www.ccm.edu/programs/web-development/",
+        "Page changed: https://www.ccm.edu/admissions/bursar/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "eastwick-licensed-practical-nursing",
+      "reasons": [
+        "Page changed: https://eastwick.edu/program/licensed-practical-nursing/",
+        "Page changed: https://eastwick.edu/admissions/",
+        "Page changed: https://eastwick.edu/admissions/financial-aid/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "eastwick-surgical-technology",
+      "reasons": [
+        "Page changed: https://eastwick.edu/program/surgical-technology/",
+        "Page changed: https://eastwick.edu/admissions/",
+        "Page changed: https://eastwick.edu/admissions/financial-aid/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "hohokus-electrician",
+      "reasons": [
+        "Page changed: https://eastwick.edu/program/electrician-apprenticeship/",
+        "Page changed: https://eastwick.edu/admissions/",
+        "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
+        "Page changed: https://eastwick.edu/apply/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "hohokus-facilities-management",
+      "reasons": [
+        "Page changed: https://eastwick.edu/program/construction-technology/",
+        "Page changed: https://eastwick.edu/admissions/",
+        "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
+        "Page changed: https://eastwick.edu/apply/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "hohokus-plumber",
+      "reasons": [
+        "Page changed: https://eastwick.edu/program/plumber-apprenticeship/",
+        "Page changed: https://eastwick.edu/admissions/",
+        "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
+        "Page changed: https://eastwick.edu/apply/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "hohokus-welding",
+      "reasons": [
+        "Page changed: https://eastwick.edu/program/welding/",
+        "Page changed: https://eastwick.edu/admissions/",
+        "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
+        "Page changed: https://eastwick.edu/apply/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "rizzieri-barbering",
+      "reasons": [
+        "Page changed: https://rizzierischools.com/programs/barbering/",
+        "Page changed: https://rizzierischools.com/apply-now/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "rizzieri-cosmetology",
+      "reasons": [
+        "Page changed: https://rizzierischools.com/apply-now/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "camden-automotive-technician",
+      "reasons": [
+        "Page changed: https://www.camdencc.edu/program/automotive-general-technician-2/",
+        "Page changed: https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
+        "Page changed: https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "listing": "camden-cadd",
+      "reasons": [
+        "Page changed: https://www.camdencc.edu/program/cadd-computer-aided-drafting-design/",
+        "Page changed: https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
+        "Page changed: https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "listing": "ccm-challenger-program",
+      "reasons": [
+        "Page changed: https://www.ccm.edu/admissions/bursar/",
+        "Page changed: https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/"
+      ],
+      "since": "2026-12-30",
+      "lastVerified": "2026-12-28"
+    }
+  ],
   "facts": {
     "aci-dental-assistant": {
-      "fingerprint": "e772b079d87e4def",
-      "changedOn": "2026-12-29"
+      "fingerprint": "de83802408023204",
+      "changedOn": "2026-12-30"
     },
     "acit-evening-trade-classes": {
-      "fingerprint": "cfb5f465bdecfc2a",
-      "changedOn": "2026-12-29"
+      "fingerprint": "aba6915fffcddd3e",
+      "changedOn": "2026-12-30"
     },
     "aims-ekg-phlebotomy": {
-      "fingerprint": "c0e8c6c759ae9e34",
-      "changedOn": "2026-12-29"
+      "fingerprint": "0c6c797927533fa9",
+      "changedOn": "2026-12-30"
     },
     "aims-medical-billing": {
-      "fingerprint": "8362aba2e9c5cdcb",
-      "changedOn": "2026-12-29"
+      "fingerprint": "548baa1f2dc1a573",
+      "changedOn": "2026-12-30"
     },
     "aims-sterile-processing": {
-      "fingerprint": "51925cc55a76e78e",
-      "changedOn": "2026-12-29"
+      "fingerprint": "a67ab3cb5438758f",
+      "changedOn": "2026-12-30"
     },
     "aims-surgical-technologist": {
-      "fingerprint": "6c4101161f43d3b8",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c2e4a970eec4f9e8",
+      "changedOn": "2026-12-30"
     },
     "american-institute-clifton-electrical": {
-      "fingerprint": "dbd70d8004c05f8c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "f957c9c55e533278",
+      "changedOn": "2026-12-30"
     },
     "american-institute-somerset-electrical": {
-      "fingerprint": "c8a5c2552bb61d33",
-      "changedOn": "2026-12-29"
+      "fingerprint": "17e27805329d72c6",
+      "changedOn": "2026-12-30"
     },
     "atlantic-cape-concurrent-credit": {
-      "fingerprint": "459f426c0db8be14",
-      "changedOn": "2026-12-29"
+      "fingerprint": "9ccafc5f7c6718f9",
+      "changedOn": "2026-12-30"
     },
     "atlantic-cape-dual-credit": {
-      "fingerprint": "9f4a236efe36c9e2",
-      "changedOn": "2026-12-29"
+      "fingerprint": "cc292201c9f721e2",
+      "changedOn": "2026-12-30"
     },
     "bac-nj-apprenticeship": {
-      "fingerprint": "3b391c69527eb936",
-      "changedOn": "2026-12-29"
+      "fingerprint": "092fd165347a7bbe",
+      "changedOn": "2026-12-30"
+    },
+    "bergen-youth-career-services": {
+      "fingerprint": "d3b04b1b28880673",
+      "changedOn": "2026-12-30"
     },
     "best-care-practical-nursing": {
-      "fingerprint": "a89f4b3a9ef5559c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "8f69aaa744b426b5",
+      "changedOn": "2026-12-30"
     },
     "brookdale-dental-assistant": {
-      "fingerprint": "d75756d3bd4a6c44",
-      "changedOn": "2026-12-29"
+      "fingerprint": "2c4c113e5b64fa75",
+      "changedOn": "2026-12-30"
     },
     "brookdale-film-academy": {
-      "fingerprint": "fb74a207410fa7a9",
-      "changedOn": "2026-12-29"
+      "fingerprint": "d1cbcb81f212d498",
+      "changedOn": "2026-12-30"
     },
     "brookdale-full-stack-developer": {
-      "fingerprint": "b05cae3a8152e5a0",
-      "changedOn": "2026-12-29"
+      "fingerprint": "f198db4642e3cac5",
+      "changedOn": "2026-12-30"
     },
     "brookdale-home-health-aide": {
-      "fingerprint": "ca7e88a1ed805eb6",
-      "changedOn": "2026-12-29"
+      "fingerprint": "264aeec6bbf4f7f3",
+      "changedOn": "2026-12-30"
     },
     "brookdale-it-help-desk": {
-      "fingerprint": "a8054cd07cea19fc",
-      "changedOn": "2026-12-29"
+      "fingerprint": "aec6cea5b240fb05",
+      "changedOn": "2026-12-30"
     },
     "brookdale-java-python": {
-      "fingerprint": "44e1b2608dd0cd7d",
-      "changedOn": "2026-12-29"
+      "fingerprint": "2dc5d52133ac2c2a",
+      "changedOn": "2026-12-30"
     },
     "brookdale-massage-therapy": {
-      "fingerprint": "5d38642552703101",
-      "changedOn": "2026-12-29"
+      "fingerprint": "d8868bac74630d84",
+      "changedOn": "2026-12-30"
     },
     "brookdale-medical-coding": {
-      "fingerprint": "c608c2552c976a64",
-      "changedOn": "2026-12-29"
+      "fingerprint": "cd3b9e26303ed740",
+      "changedOn": "2026-12-30"
     },
     "brookdale-pharmacy-technician": {
-      "fingerprint": "d491e303a7787267",
-      "changedOn": "2026-12-29"
+      "fingerprint": "a910f22219d7e0ee",
+      "changedOn": "2026-12-30"
     },
     "camden-automotive-technician": {
-      "fingerprint": "0097f9346716574c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "9223cdebbeea7af3",
+      "changedOn": "2026-12-30"
     },
     "camden-cadd": {
-      "fingerprint": "2372788ac8323425",
-      "changedOn": "2026-12-29"
+      "fingerprint": "6e6e911f4c240309",
+      "changedOn": "2026-12-30"
     },
     "camden-film-television": {
-      "fingerprint": "5226310685eab560",
-      "changedOn": "2026-12-29"
+      "fingerprint": "b21e638d1fefc998",
+      "changedOn": "2026-12-30"
     },
     "camden-high-school-plus": {
-      "fingerprint": "b976107e1a32109b",
-      "changedOn": "2026-12-29"
+      "fingerprint": "e0ab0d16717f7f00",
+      "changedOn": "2026-12-30"
     },
     "camden-medical-coding": {
-      "fingerprint": "9434558bd3509028",
-      "changedOn": "2026-12-29"
+      "fingerprint": "f4248c8712295132",
+      "changedOn": "2026-12-30"
     },
     "camden-practical-nursing": {
-      "fingerprint": "faae0e276ea5819f",
-      "changedOn": "2026-12-29"
+      "fingerprint": "1a1b34d44079e605",
+      "changedOn": "2026-12-30"
     },
     "cape-may-tech-carpentry": {
-      "fingerprint": "3529da0c5519b108",
-      "changedOn": "2026-12-29"
+      "fingerprint": "43cf1510be5afc74",
+      "changedOn": "2026-12-30"
     },
     "cape-may-tech-cosmetology": {
-      "fingerprint": "ffffe918a0aef189",
-      "changedOn": "2026-12-29"
+      "fingerprint": "90293d2678eb4601",
+      "changedOn": "2026-12-30"
     },
     "cape-may-tech-dental-assisting": {
-      "fingerprint": "e24c31b35f5a9a19",
-      "changedOn": "2026-12-29"
+      "fingerprint": "9921e9fd54fedd98",
+      "changedOn": "2026-12-30"
     },
     "cape-may-tech-electrical-apprenticeship-classes": {
-      "fingerprint": "98596146c61f31fe",
-      "changedOn": "2026-12-29"
+      "fingerprint": "3e2abaadea41f3d7",
+      "changedOn": "2026-12-30"
     },
     "cape-may-tech-high-school": {
-      "fingerprint": "b43eff3bf7ead37f",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c6bd8221a773473e",
+      "changedOn": "2026-12-30"
     },
     "cape-may-tech-hvac-apprenticeship-classes": {
-      "fingerprint": "30180eb7de9ee638",
-      "changedOn": "2026-12-29"
+      "fingerprint": "e3dd621bf6477d2d",
+      "changedOn": "2026-12-30"
     },
     "cape-may-tech-plumbing-apprenticeship-classes": {
-      "fingerprint": "8d5d6cf246e2664f",
-      "changedOn": "2026-12-29"
+      "fingerprint": "343511c066bd0be7",
+      "changedOn": "2026-12-30"
     },
     "cape-may-tech-practical-nursing": {
-      "fingerprint": "a0786c73199c36a6",
-      "changedOn": "2026-12-29"
+      "fingerprint": "8bc339458c913bc9",
+      "changedOn": "2026-12-30"
     },
     "cape-may-tech-welding": {
-      "fingerprint": "7747eea64cc39bad",
-      "changedOn": "2026-12-29"
+      "fingerprint": "5db5d0da6c088da0",
+      "changedOn": "2026-12-30"
     },
     "ccm-autocad": {
-      "fingerprint": "8c302706a4eb67b9",
-      "changedOn": "2026-12-29"
+      "fingerprint": "50ddd3911280272e",
+      "changedOn": "2026-12-30"
     },
     "ccm-cad-technology": {
-      "fingerprint": "6ab3ab365505bff6",
-      "changedOn": "2026-12-29"
+      "fingerprint": "6a8d6a5f78e0ac0c",
+      "changedOn": "2026-12-30"
     },
     "ccm-challenger-program": {
-      "fingerprint": "13829fbb3dba9e11",
-      "changedOn": "2026-12-29"
+      "fingerprint": "e03167d3fbba4e3f",
+      "changedOn": "2026-12-30"
     },
     "ccm-data-analytics": {
-      "fingerprint": "8191c6f84078e1c1",
-      "changedOn": "2026-12-29"
+      "fingerprint": "3dfc35b9b343b7ee",
+      "changedOn": "2026-12-30"
     },
     "ccm-data-science-apprenticeship": {
-      "fingerprint": "611e358da77f3264",
-      "changedOn": "2026-12-29"
+      "fingerprint": "56949bc1cc869580",
+      "changedOn": "2026-12-30"
     },
     "ccm-hvacr-training": {
-      "fingerprint": "4e022613570b6315",
-      "changedOn": "2026-12-29"
+      "fingerprint": "d925f937bf6209a8",
+      "changedOn": "2026-12-30"
     },
     "ccm-python-programming": {
-      "fingerprint": "291fa384b44289f4",
-      "changedOn": "2026-12-29"
+      "fingerprint": "bb956a487bbb8794",
+      "changedOn": "2026-12-30"
     },
     "ccm-web-development": {
-      "fingerprint": "ae7767012e6beb26",
-      "changedOn": "2026-12-29"
+      "fingerprint": "2e583ed85dba6ea0",
+      "changedOn": "2026-12-30"
     },
     "eas-carpenters-apprenticeship": {
-      "fingerprint": "85dcdc657d799140",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c4f03be0f1a931b0",
+      "changedOn": "2026-12-30"
     },
     "eastwick-licensed-practical-nursing": {
-      "fingerprint": "534107ca81c4df05",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c1d339ea6fae5b90",
+      "changedOn": "2026-12-30"
     },
     "eastwick-surgical-technology": {
-      "fingerprint": "e84d6be0ca234263",
-      "changedOn": "2026-12-29"
+      "fingerprint": "3cbae22997a74416",
+      "changedOn": "2026-12-30"
     },
     "essex-college-courses-in-high-school": {
-      "fingerprint": "ecc35273c78bf758",
-      "changedOn": "2026-12-29"
+      "fingerprint": "a5f17a0c694d7d1d",
+      "changedOn": "2026-12-30"
     },
     "essex-early-college-summer": {
-      "fingerprint": "a9b2fff433df1938",
-      "changedOn": "2026-12-29"
+      "fingerprint": "be8cd7efe3b84665",
+      "changedOn": "2026-12-30"
     },
     "essex-tech-high-schools": {
-      "fingerprint": "4504caa5d61ca4ed",
-      "changedOn": "2026-12-29"
+      "fingerprint": "fb5a3de848fc9b9c",
+      "changedOn": "2026-12-30"
     },
     "essex-tech-shared-time": {
-      "fingerprint": "b3a895c70c4d1ade",
-      "changedOn": "2026-12-29"
+      "fingerprint": "3b810f9317abf3ca",
+      "changedOn": "2026-12-30"
     },
     "fortis-wayne-electrical-systems": {
-      "fingerprint": "a893cf4e98f555e2",
-      "changedOn": "2026-12-29"
+      "fingerprint": "28d787e68cae98a8",
+      "changedOn": "2026-12-30"
     },
     "fortis-wayne-hvacr": {
-      "fingerprint": "c633f07058bf1783",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c33edb779ff3d723",
+      "changedOn": "2026-12-30"
     },
     "governors-school-engineering": {
-      "fingerprint": "1ac9eb44a8caacb8",
-      "changedOn": "2026-12-29"
+      "fingerprint": "70fec8740b4e7ffc",
+      "changedOn": "2026-12-30"
     },
     "governors-school-sciences": {
-      "fingerprint": "047617e0c8da7d7a",
-      "changedOn": "2026-12-29"
+      "fingerprint": "6bb34d72f2548ad8",
+      "changedOn": "2026-12-30"
     },
     "hccc-shipyard-training": {
-      "fingerprint": "d7fe948db3961d2b",
-      "changedOn": "2026-12-29"
+      "fingerprint": "fa54ee3b66a5cd71",
+      "changedOn": "2026-12-30"
     },
     "hccc-teen-culinary-week": {
-      "fingerprint": "e0c1016c89af8f4c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "aa0240f5bd542a56",
+      "changedOn": "2026-12-30"
     },
     "hohokus-electrician": {
-      "fingerprint": "93891d383bd64936",
-      "changedOn": "2026-12-29"
+      "fingerprint": "377784f00739f3e8",
+      "changedOn": "2026-12-30"
     },
     "hohokus-facilities-management": {
-      "fingerprint": "43a6e9e5c72e6993",
-      "changedOn": "2026-12-29"
+      "fingerprint": "b95a80ff2cea71ec",
+      "changedOn": "2026-12-30"
     },
     "hohokus-plumber": {
-      "fingerprint": "a332aba247fa297c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "cbcf6ef6bbcccb6b",
+      "changedOn": "2026-12-30"
     },
     "hohokus-welding": {
-      "fingerprint": "229db975e79c0e9a",
-      "changedOn": "2026-12-29"
+      "fingerprint": "664316c33f72251e",
+      "changedOn": "2026-12-30"
     },
     "hti-medical-assistant": {
-      "fingerprint": "a8e9f50405ced7a8",
-      "changedOn": "2026-12-29"
+      "fingerprint": "3c5de04d60d633ad",
+      "changedOn": "2026-12-30"
     },
     "hudson-tech-carpentry": {
-      "fingerprint": "2f28923e3d3c69b2",
-      "changedOn": "2026-12-29"
+      "fingerprint": "e16c2ee8c3c713d9",
+      "changedOn": "2026-12-30"
     },
     "hudson-tech-cosmetology": {
-      "fingerprint": "2012cfb1523d868d",
-      "changedOn": "2026-12-29"
+      "fingerprint": "5bdb1b563b9ad58a",
+      "changedOn": "2026-12-30"
     },
     "hudson-tech-electrical": {
-      "fingerprint": "90de776892a8b656",
-      "changedOn": "2026-12-29"
+      "fingerprint": "364aaca3cdbbc861",
+      "changedOn": "2026-12-30"
     },
     "hudson-tech-medical-assistant": {
-      "fingerprint": "a62680adf2797d33",
-      "changedOn": "2026-12-29"
+      "fingerprint": "f4934d03783da3aa",
+      "changedOn": "2026-12-30"
     },
     "hudson-tech-plumbing": {
-      "fingerprint": "b6a6133702eb9e6d",
-      "changedOn": "2026-12-29"
+      "fingerprint": "93bbc0b42d49e89a",
+      "changedOn": "2026-12-30"
     },
     "hudson-tech-welding": {
-      "fingerprint": "daa4660545b0ef1d",
-      "changedOn": "2026-12-29"
+      "fingerprint": "5521715a07563b1e",
+      "changedOn": "2026-12-30"
     },
     "ibew-164-electrical-apprenticeship": {
-      "fingerprint": "8bd5ec58c4909935",
-      "changedOn": "2026-12-29"
+      "fingerprint": "4536469bc3eae5f1",
+      "changedOn": "2026-12-30"
     },
     "ibew-164-telecommunications-apprenticeship": {
-      "fingerprint": "d735a4afa8b39eac",
-      "changedOn": "2026-12-29"
+      "fingerprint": "577307c492bcff89",
+      "changedOn": "2026-12-30"
     },
     "job-corps-edison-building-construction": {
-      "fingerprint": "aa59d76d50aa1aae",
-      "changedOn": "2026-12-29"
+      "fingerprint": "dc196b1ce05280c4",
+      "changedOn": "2026-12-30"
     },
     "job-corps-edison-carpentry": {
-      "fingerprint": "72c3c432483a291b",
-      "changedOn": "2026-12-29"
+      "fingerprint": "3302ae88007107bd",
+      "changedOn": "2026-12-30"
     },
     "job-corps-edison-electrical": {
-      "fingerprint": "dfdbeaf2df94215a",
-      "changedOn": "2026-12-29"
+      "fingerprint": "4e6b4ccb1d60ab1c",
+      "changedOn": "2026-12-30"
     },
     "job-corps-edison-hvac": {
-      "fingerprint": "26e05447970b33fd",
-      "changedOn": "2026-12-29"
+      "fingerprint": "2a1aee4455c4e6b8",
+      "changedOn": "2026-12-30"
     },
     "kean-upward-bound": {
-      "fingerprint": "f170b9e113f92ed8",
-      "changedOn": "2026-12-29"
+      "fingerprint": "ee2fe9bbd1d857a0",
+      "changedOn": "2026-12-30"
     },
     "lincoln-tech-mahwah-electrical": {
-      "fingerprint": "ada462eeba9c6e5d",
-      "changedOn": "2026-12-29"
+      "fingerprint": "1a5aff5ecee74c62",
+      "changedOn": "2026-12-30"
     },
     "lincoln-tech-mahwah-hvac": {
-      "fingerprint": "aeeba20c38617c78",
-      "changedOn": "2026-12-29"
+      "fingerprint": "59d94b25b675d122",
+      "changedOn": "2026-12-30"
     },
     "lincoln-tech-mahwah-welding": {
-      "fingerprint": "7d64c94c7c3b9f4e",
-      "changedOn": "2026-12-29"
+      "fingerprint": "edc76877b90299f9",
+      "changedOn": "2026-12-30"
     },
     "lincoln-tech-south-plainfield-welding": {
-      "fingerprint": "41ecbbdc2b8f3793",
-      "changedOn": "2026-12-29"
+      "fingerprint": "22d50cc76708ec2e",
+      "changedOn": "2026-12-30"
     },
     "lincoln-tech-union-electrical": {
-      "fingerprint": "f56aadcb6ba51dd8",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c87334519b49e3a9",
+      "changedOn": "2026-12-30"
     },
     "lincoln-tech-union-hvac": {
-      "fingerprint": "446238ca87ada249",
-      "changedOn": "2026-12-29"
+      "fingerprint": "6d2044891cfedd4b",
+      "changedOn": "2026-12-30"
     },
     "lsc-partners-in-science": {
-      "fingerprint": "2b0c1d040a865ab5",
-      "changedOn": "2026-12-29"
+      "fingerprint": "69a7ba3f3111820c",
+      "changedOn": "2026-12-30"
     },
     "mci-sterile-processing": {
-      "fingerprint": "036d10de62b18285",
-      "changedOn": "2026-12-29"
+      "fingerprint": "2b6fb8b0d3cc3b5e",
+      "changedOn": "2026-12-30"
     },
     "mci-surgical-technology": {
-      "fingerprint": "97f406d28be52573",
-      "changedOn": "2026-12-29"
+      "fingerprint": "f0418468890ac90c",
+      "changedOn": "2026-12-30"
     },
     "mcvsd-career-academies": {
-      "fingerprint": "e19d5ca351dfb1c0",
-      "changedOn": "2026-12-29"
+      "fingerprint": "67a2cdbf7ae90ba0",
+      "changedOn": "2026-12-30"
     },
     "mcvsd-cosmetology": {
-      "fingerprint": "e6f87df8265ca47f",
-      "changedOn": "2026-12-29"
+      "fingerprint": "95ee9519e48d1698",
+      "changedOn": "2026-12-30"
     },
     "mcvsd-practical-nursing": {
-      "fingerprint": "11c42e18bb5bad51",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c9c16245269ce09f",
+      "changedOn": "2026-12-30"
     },
     "mcvsd-shared-time": {
-      "fingerprint": "b36c074cff5a5aec",
-      "changedOn": "2026-12-29"
+      "fingerprint": "9be669ca58a22d38",
+      "changedOn": "2026-12-30"
     },
     "mercer-3d-cad": {
-      "fingerprint": "dfae204fe443d537",
-      "changedOn": "2026-12-29"
+      "fingerprint": "343c549e13c66730",
+      "changedOn": "2026-12-30"
     },
     "mercer-certified-nurse-aide": {
-      "fingerprint": "2c32c280456e1dfb",
-      "changedOn": "2026-12-29"
+      "fingerprint": "589ace13ae569d45",
+      "changedOn": "2026-12-30"
     },
     "mercer-dental-assisting": {
-      "fingerprint": "645a3408ad1df314",
-      "changedOn": "2026-12-29"
+      "fingerprint": "b7bc1fcc49f8d1d3",
+      "changedOn": "2026-12-30"
     },
     "mercer-emt": {
-      "fingerprint": "37dc1113e83ad43c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "69609cce4cf07727",
+      "changedOn": "2026-12-30"
     },
     "mercer-film-academy": {
-      "fingerprint": "517094d33ec6ba33",
-      "changedOn": "2026-12-29"
+      "fingerprint": "688aded082ac050e",
+      "changedOn": "2026-12-30"
     },
     "mercer-graphic-design": {
-      "fingerprint": "c73a6539d96a7239",
-      "changedOn": "2026-12-29"
+      "fingerprint": "056e94909060a7b9",
+      "changedOn": "2026-12-30"
     },
     "mercer-medical-billing": {
-      "fingerprint": "b9a2fd5deefd2039",
-      "changedOn": "2026-12-29"
+      "fingerprint": "e86f5827120fda7d",
+      "changedOn": "2026-12-30"
     },
     "mercer-pharmacy-technician": {
-      "fingerprint": "5b83d4099833319c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c454e2b233eff242",
+      "changedOn": "2026-12-30"
     },
     "mercer-phlebotomy": {
-      "fingerprint": "41c6d84870906d81",
-      "changedOn": "2026-12-29"
+      "fingerprint": "a764735dd479bed3",
+      "changedOn": "2026-12-30"
     },
     "mercer-sterile-processing": {
-      "fingerprint": "b44e0d08b2753612",
-      "changedOn": "2026-12-29"
+      "fingerprint": "900f9498991395d5",
+      "changedOn": "2026-12-30"
     },
     "mercer-web-design": {
-      "fingerprint": "1538df01013a4cb6",
-      "changedOn": "2026-12-29"
+      "fingerprint": "5d7e8f948e93d68d",
+      "changedOn": "2026-12-30"
     },
     "middlesex-high-school-scholars": {
-      "fingerprint": "3df421c2c3607b7c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "dec27ea905363dbe",
+      "changedOn": "2026-12-30"
     },
     "montclair-pre-college-summer": {
-      "fingerprint": "01e1cd00580d1029",
-      "changedOn": "2026-12-29"
+      "fingerprint": "5ac5a73e27637ef4",
+      "changedOn": "2026-12-30"
     },
     "nci-electrical-hvac": {
-      "fingerprint": "e421ff1e921090da",
-      "changedOn": "2026-12-29"
+      "fingerprint": "f632c8cea806e7f1",
+      "changedOn": "2026-12-30"
     },
     "nci-general-construction": {
-      "fingerprint": "3054ebc84cc95aa5",
-      "changedOn": "2026-12-29"
+      "fingerprint": "7500416cd0ab8e6b",
+      "changedOn": "2026-12-30"
     },
     "nci-hvac": {
-      "fingerprint": "1a6d09438b80f18c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "d46a22ac5cc079d9",
+      "changedOn": "2026-12-30"
     },
     "nci-medical-assistant": {
-      "fingerprint": "772a20fcad06f270",
-      "changedOn": "2026-12-29"
+      "fingerprint": "bd1be201ba6b930b",
+      "changedOn": "2026-12-30"
     },
     "nci-medical-billing": {
-      "fingerprint": "d2e5db4d74ee4869",
-      "changedOn": "2026-12-29"
+      "fingerprint": "fa5708b804cdf1a2",
+      "changedOn": "2026-12-30"
     },
     "newark-summer-youth-employment": {
-      "fingerprint": "7a30407bd0c6e007",
-      "changedOn": "2026-12-29"
+      "fingerprint": "36e04cca23a1ba84",
+      "changedOn": "2026-12-30"
     },
     "nj-laborers-apprenticeship": {
-      "fingerprint": "07ac43e4d9ae67e6",
-      "changedOn": "2026-12-29"
+      "fingerprint": "89c321a583037074",
+      "changedOn": "2026-12-30"
     },
     "nj-youth-corps-mercer": {
-      "fingerprint": "6393b8030879d6e3",
-      "changedOn": "2026-12-29"
+      "fingerprint": "dae6fc61fba4db85",
+      "changedOn": "2026-12-30"
     },
     "nj-youth-corps-phillipsburg": {
-      "fingerprint": "89d3de00e110e924",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c6c54d98c06001e5",
+      "changedOn": "2026-12-30"
     },
     "nj-youth-corps-sussex-warren": {
-      "fingerprint": "68301256dac34314",
-      "changedOn": "2026-12-29"
+      "fingerprint": "92f109fd5cdc7530",
+      "changedOn": "2026-12-30"
     },
     "nj-youth-corps-union-county": {
-      "fingerprint": "3f58e5319c3329a3",
-      "changedOn": "2026-12-29"
+      "fingerprint": "25d58a7750d1f729",
+      "changedOn": "2026-12-30"
     },
     "njit-academy-college-courses": {
-      "fingerprint": "abd28c2878e2c4c1",
-      "changedOn": "2026-12-29"
+      "fingerprint": "24885b605838f129",
+      "changedOn": "2026-12-30"
     },
     "njit-summer-stemx": {
-      "fingerprint": "854fbf5a252d9e47",
-      "changedOn": "2026-12-29"
+      "fingerprint": "7c5de72cfebddff2",
+      "changedOn": "2026-12-30"
     },
     "njit-upward-bound-english-learners": {
-      "fingerprint": "54ed68384989de39",
-      "changedOn": "2026-12-29"
+      "fingerprint": "dad2a42eca5933ec",
+      "changedOn": "2026-12-30"
     },
     "ocean-early-college": {
-      "fingerprint": "f1cf1e8fc97999a3",
-      "changedOn": "2026-12-29"
+      "fingerprint": "04130c398bb9cd3d",
+      "changedOn": "2026-12-30"
     },
     "ocvts-apprentice-programs": {
-      "fingerprint": "279dff9b47f848f8",
-      "changedOn": "2026-12-29"
+      "fingerprint": "d6f0b3ebc80cd64e",
+      "changedOn": "2026-12-30"
     },
     "ocvts-automotive-technology": {
-      "fingerprint": "38ab48c13aa58880",
-      "changedOn": "2026-12-29"
+      "fingerprint": "18a9bbe6a66d3474",
+      "changedOn": "2026-12-30"
     },
     "ocvts-cosmetology": {
-      "fingerprint": "8ee3559c7c103315",
-      "changedOn": "2026-12-29"
+      "fingerprint": "601150d3f182fb5b",
+      "changedOn": "2026-12-30"
     },
     "ocvts-culinary-arts": {
-      "fingerprint": "70c336e84163cc58",
-      "changedOn": "2026-12-29"
+      "fingerprint": "20d83e163febf250",
+      "changedOn": "2026-12-30"
     },
     "ocvts-electrical-trades": {
-      "fingerprint": "febac9f00764ee90",
-      "changedOn": "2026-12-29"
+      "fingerprint": "95d8e11f329e1fd7",
+      "changedOn": "2026-12-30"
     },
     "ocvts-medical-assistant": {
-      "fingerprint": "66275363f5504d4b",
-      "changedOn": "2026-12-29"
+      "fingerprint": "5dcb90f42ff6c4ea",
+      "changedOn": "2026-12-30"
     },
     "ocvts-new-home-construction": {
-      "fingerprint": "aaf8535e0c52caba",
-      "changedOn": "2026-12-29"
+      "fingerprint": "e9b898e67c8cb021",
+      "changedOn": "2026-12-30"
     },
     "ocvts-welding": {
-      "fingerprint": "6a386f1d8c310627",
-      "changedOn": "2026-12-29"
+      "fingerprint": "f6ff34b5d65676c1",
+      "changedOn": "2026-12-30"
     },
     "pc-age-it-training": {
-      "fingerprint": "f99663c11979484c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "435d2a08652f7e2e",
+      "changedOn": "2026-12-30"
     },
     "pctvs-high-school": {
-      "fingerprint": "e034d958744f1762",
-      "changedOn": "2026-12-29"
+      "fingerprint": "948c5d679d58fc83",
+      "changedOn": "2026-12-30"
     },
     "pctvs-practical-nursing": {
-      "fingerprint": "4ff9e24f2a07bd8e",
-      "changedOn": "2026-12-29"
+      "fingerprint": "238be49723000805",
+      "changedOn": "2026-12-30"
     },
     "project-self-sufficiency-summer-jobs": {
-      "fingerprint": "99ec4d33a0b11dec",
-      "changedOn": "2026-12-29"
+      "fingerprint": "5ed163210db57011",
+      "changedOn": "2026-12-30"
     },
     "ramapo-upward-bound-math-science": {
-      "fingerprint": "db992caacc69f893",
-      "changedOn": "2026-12-29"
+      "fingerprint": "9c6408896b2e8d8c",
+      "changedOn": "2026-12-30"
     },
     "raritan-valley-concurrent-enrollment": {
-      "fingerprint": "d913f5a2bae2e891",
-      "changedOn": "2026-12-29"
+      "fingerprint": "e7f3b76160ca795a",
+      "changedOn": "2026-12-30"
     },
     "raritan-valley-early-college-credit": {
-      "fingerprint": "e7e771a8ee014fa6",
-      "changedOn": "2026-12-29"
+      "fingerprint": "88e596c1d484c7e6",
+      "changedOn": "2026-12-30"
     },
     "rcsj-high-school-option": {
-      "fingerprint": "343a2d2d7150652c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "088cd21d1017e550",
+      "changedOn": "2026-12-30"
     },
     "rizzieri-barbering": {
-      "fingerprint": "c7d6c9ffc3c3418c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "71777ed6e4168c8c",
+      "changedOn": "2026-12-30"
     },
     "rizzieri-cosmetology": {
-      "fingerprint": "56bdbee347e911ad",
-      "changedOn": "2026-12-29"
+      "fingerprint": "8e933eca6c017f0f",
+      "changedOn": "2026-12-30"
     },
     "rowan-steam-academy-navigators": {
-      "fingerprint": "88f368038b1c49fd",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c460f51fdea79f66",
+      "changedOn": "2026-12-30"
     },
     "rutgers-newark-precollege-academy": {
-      "fingerprint": "498883631e073d44",
-      "changedOn": "2026-12-29"
+      "fingerprint": "dfb131ded6fa05d3",
+      "changedOn": "2026-12-30"
     },
     "rutgers-ritms-summer-research": {
-      "fingerprint": "7c1f4bb149c1027c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "605104010f8289b0",
+      "changedOn": "2026-12-30"
     },
     "rutgers-summer-academies": {
-      "fingerprint": "832950ca8e8ecba8",
-      "changedOn": "2026-12-29"
+      "fingerprint": "c0a449021a43a09d",
+      "changedOn": "2026-12-30"
     },
     "rutgers-summer-scholars": {
-      "fingerprint": "757235285f60f06c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "75d165eba37b1816",
+      "changedOn": "2026-12-30"
     },
     "salem-county-summer-youth-jobs": {
-      "fingerprint": "8baa185266497ca1",
-      "changedOn": "2026-12-29"
+      "fingerprint": "2430afcdef4337d8",
+      "changedOn": "2026-12-30"
     },
     "salem-tech-full-time": {
-      "fingerprint": "125fec0af3b88c3f",
-      "changedOn": "2026-12-29"
+      "fingerprint": "64cb998a2cfd70af",
+      "changedOn": "2026-12-30"
     },
     "salem-tech-shared-time": {
-      "fingerprint": "7146227c7c5e55d8",
-      "changedOn": "2026-12-29"
+      "fingerprint": "07e5c2e333858fbe",
+      "changedOn": "2026-12-30"
     },
     "salem-vo-tech-automotive": {
-      "fingerprint": "1e85df6d085960ab",
-      "changedOn": "2026-12-29"
+      "fingerprint": "02a33150e71b3add",
+      "changedOn": "2026-12-30"
     },
     "salem-vo-tech-construction": {
-      "fingerprint": "878e607119385a2e",
-      "changedOn": "2026-12-29"
+      "fingerprint": "4805f51af2f651b8",
+      "changedOn": "2026-12-30"
     },
     "salem-vo-tech-electrical": {
-      "fingerprint": "8893837a5826d44a",
-      "changedOn": "2026-12-29"
+      "fingerprint": "0884554cccee419a",
+      "changedOn": "2026-12-30"
     },
     "salem-vo-tech-hvac": {
-      "fingerprint": "9e0de0a512a4c88b",
-      "changedOn": "2026-12-29"
+      "fingerprint": "cf081077d74758fb",
+      "changedOn": "2026-12-30"
     },
     "salem-vo-tech-medical-assistant": {
-      "fingerprint": "9428156e41eb38af",
-      "changedOn": "2026-12-29"
+      "fingerprint": "e2c93f26666ebad5",
+      "changedOn": "2026-12-30"
     },
     "salem-vo-tech-nurse-aide": {
-      "fingerprint": "6bfed984a1648027",
-      "changedOn": "2026-12-29"
+      "fingerprint": "ac1cbe52f750a4cd",
+      "changedOn": "2026-12-30"
     },
     "salem-vo-tech-pharmacy-technician": {
-      "fingerprint": "772beb5390b6cae6",
-      "changedOn": "2026-12-29"
+      "fingerprint": "cee7d469a4f9803e",
+      "changedOn": "2026-12-30"
     },
     "salem-vo-tech-phlebotomy": {
-      "fingerprint": "db96429dfdee495b",
-      "changedOn": "2026-12-29"
+      "fingerprint": "3f8fe4f79de3e9c1",
+      "changedOn": "2026-12-30"
     },
     "salem-vo-tech-welding": {
-      "fingerprint": "b9656bd9f843bda9",
-      "changedOn": "2026-12-29"
+      "fingerprint": "49155762c94b15ae",
+      "changedOn": "2026-12-30"
     },
     "sheet-metal-local-27-apprenticeship": {
-      "fingerprint": "2814df8f945e174e",
-      "changedOn": "2026-12-29"
+      "fingerprint": "05116bc655479d0a",
+      "changedOn": "2026-12-30"
     },
     "sprinkler-fitters-local-696-apprenticeship": {
-      "fingerprint": "37e9658008039dc0",
-      "changedOn": "2026-12-29"
+      "fingerprint": "b646923597830de1",
+      "changedOn": "2026-12-30"
     },
     "stevens-pre-college-summer": {
-      "fingerprint": "429e40e9ab9045fb",
-      "changedOn": "2026-12-29"
+      "fingerprint": "4793ed2a60f7a516",
+      "changedOn": "2026-12-30"
     },
     "sussex-jump-start": {
-      "fingerprint": "8a4bc9a3e9d290cc",
-      "changedOn": "2026-12-29"
+      "fingerprint": "5f00390b25c758af",
+      "changedOn": "2026-12-30"
     },
     "sussex-tech-welding": {
-      "fingerprint": "f15274aca6d2bbc7",
-      "changedOn": "2026-12-29"
+      "fingerprint": "1e65ac3fe52d03cd",
+      "changedOn": "2026-12-30"
     },
     "ua-local-9-apprenticeship": {
-      "fingerprint": "8e254b7564639762",
-      "changedOn": "2026-12-29"
+      "fingerprint": "3801dd6333df429a",
+      "changedOn": "2026-12-30"
     },
     "uti-bloomfield-automotive": {
-      "fingerprint": "875cb60517dd3869",
-      "changedOn": "2026-12-29"
+      "fingerprint": "3504ab77fe12f8a9",
+      "changedOn": "2026-12-30"
     },
     "uti-bloomfield-diesel": {
-      "fingerprint": "7b03d255eab93c32",
-      "changedOn": "2026-12-29"
+      "fingerprint": "95086201825b97e0",
+      "changedOn": "2026-12-30"
     },
     "uti-bloomfield-hvacr": {
-      "fingerprint": "92518467d909b511",
-      "changedOn": "2026-12-29"
+      "fingerprint": "94022ecc111987b7",
+      "changedOn": "2026-12-30"
     },
     "uti-bloomfield-welding": {
-      "fingerprint": "abdca6199d8e2c2a",
-      "changedOn": "2026-12-29"
+      "fingerprint": "032182d99013bdd2",
+      "changedOn": "2026-12-30"
     },
     "warren-dual-enrollment": {
-      "fingerprint": "da9602c1a13b086c",
-      "changedOn": "2026-12-29"
+      "fingerprint": "2d26a7314fdb892c",
+      "changedOn": "2026-12-30"
     },
     "warren-tech-practical-nursing": {
-      "fingerprint": "9f773c21020df52b",
-      "changedOn": "2026-12-29"
+      "fingerprint": "217d44973e0e4bbe",
+      "changedOn": "2026-12-30"
     }
   }
 }

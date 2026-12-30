@@ -45,7 +45,7 @@
     {
       "url": "https://www.mccc.edu/workforce/information.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -57,7 +57,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.steps"
       ],
@@ -66,7 +66,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -75,7 +75,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -86,7 +86,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.hasHigherPrices",
         "cost.costNotes"
@@ -96,17 +96,17 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-film.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "NJ Film Academy"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

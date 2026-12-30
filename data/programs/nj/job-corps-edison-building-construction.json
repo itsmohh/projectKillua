@@ -49,7 +49,7 @@
     {
       "url": "https://edison.jobcorps.gov/jobs/building-construction-technology-pre-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -58,7 +58,7 @@
     {
       "url": "https://edison.jobcorps.gov/jobs/building-construction-technology-pre-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "credentialEarned"
       ],
@@ -67,7 +67,7 @@
     {
       "url": "https://edison.jobcorps.gov/train",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -79,7 +79,7 @@
     {
       "url": "https://edison.jobcorps.gov/train",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.format"
       ],
@@ -88,7 +88,7 @@
     {
       "url": "https://edison.jobcorps.gov/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.minAge",
         "eligibility.maxAge",
@@ -99,7 +99,7 @@
     {
       "url": "https://edison.jobcorps.gov/jobs/building-construction-technology-pre-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -108,7 +108,7 @@
     {
       "url": "https://edison.jobcorps.gov/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.tuitionUsd"
@@ -118,7 +118,7 @@
     {
       "url": "https://edison.jobcorps.gov/faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.stipendOrWage"
       ],
@@ -127,17 +127,17 @@
     {
       "url": "https://edison.jobcorps.gov/train",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "APPLY NOW"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

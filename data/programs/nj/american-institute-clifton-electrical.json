@@ -50,7 +50,7 @@
     {
       "url": "https://www.americaninstitute.edu/locations/clifton/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -59,7 +59,7 @@
     {
       "url": "https://www.americaninstitute.edu/electrical-trades-technology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.format"
       ],
@@ -68,7 +68,7 @@
     {
       "url": "https://www.americaninstitute.edu/locations/clifton/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -80,7 +80,7 @@
     {
       "url": "https://www.americaninstitute.edu/admissions/admission-process/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.diplomaOrGedRequired",
         "howToApply.steps",
@@ -91,7 +91,7 @@
     {
       "url": "https://www.americaninstitute.edu/admissions/admission-process/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps"
@@ -101,7 +101,7 @@
     {
       "url": "https://www.americaninstitute.edu/admissions/faq/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -111,7 +111,7 @@
     {
       "url": "https://www.americaninstitute.edu/financial-aid/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.financialAid"
       ],
@@ -120,17 +120,17 @@
     {
       "url": "https://www.americaninstitute.edu/financial-aid/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.financialAid"
       ],
       "excerpt": "A Federal Pell Grant is an award to assist needy undergraduates in paying for their education."
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

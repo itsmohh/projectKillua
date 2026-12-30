@@ -49,7 +49,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title",
         "howToApply.url"
@@ -59,7 +59,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -71,7 +71,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.format",
         "cost.type",
@@ -83,7 +83,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.costNotes"
       ],
@@ -92,7 +92,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.minAge",
         "eligibility.otherRequirements"
@@ -102,7 +102,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps"
@@ -112,17 +112,17 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "Submit completed applications accompanied by the latest HS transcript to the Pre-College Readiness Office"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

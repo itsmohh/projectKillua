@@ -50,7 +50,7 @@
     {
       "url": "https://eastwick.edu/program/licensed-practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -59,7 +59,7 @@
     {
       "url": "https://eastwick.edu/program/licensed-practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title",
         "location.format"
@@ -69,7 +69,7 @@
     {
       "url": "https://eastwick.edu/program/licensed-practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -81,7 +81,7 @@
     {
       "url": "https://eastwick.edu/program/licensed-practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -90,7 +90,7 @@
     {
       "url": "https://eastwick.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.diplomaOrGedRequired",
         "eligibility.otherRequirements",
@@ -101,7 +101,7 @@
     {
       "url": "https://eastwick.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -111,7 +111,7 @@
     {
       "url": "https://eastwick.edu/admissions/financial-aid/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.costNotes",
@@ -122,14 +122,14 @@
     {
       "url": "https://eastwick.edu/program/licensed-practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.financialAid"
       ],
       "excerpt": "Students may qualify for Pell Grants, federal loans, or healthcare-specific scholarships"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
     "tier": "warm",

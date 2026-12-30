@@ -50,7 +50,7 @@
     {
       "url": "https://www.uti.edu/locations/new-jersey/bloomfield/diesel",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title",
         "location.format"
@@ -60,7 +60,7 @@
     {
       "url": "https://www.uti.edu/locations/new-jersey/bloomfield",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -71,7 +71,7 @@
     {
       "url": "https://www.uti.edu/admissions/admissions-requirements",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.minAge",
         "eligibility.otherRequirements",
@@ -82,7 +82,7 @@
     {
       "url": "https://www.uti.edu/admissions/tuition",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -92,7 +92,7 @@
     {
       "url": "https://www.uti.edu/locations/new-jersey/bloomfield",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.financialAid"
       ],
@@ -101,7 +101,7 @@
     {
       "url": "https://www.uti.edu/locations/new-jersey/bloomfield",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.financialAid"
       ],
@@ -110,7 +110,7 @@
     {
       "url": "https://www.uti.edu/admissions/admissions-requirements",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -118,10 +118,10 @@
       "excerpt": "It just takes a few minutes to fill out our online form and we can begin processing your application."
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }
