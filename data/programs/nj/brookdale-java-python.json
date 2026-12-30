@@ -42,7 +42,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -51,7 +51,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -63,7 +63,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -72,7 +72,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.format"
       ],
@@ -81,7 +81,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.tuitionUsd"
@@ -91,17 +91,17 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "Java Programmer + Python Developer"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-30",
   "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-28).",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

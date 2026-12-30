@@ -46,7 +46,7 @@
     {
       "url": "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology/certificate",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title",
         "credentialEarned"
@@ -56,7 +56,7 @@
     {
       "url": "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology/certificate",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title",
         "credentialEarned"
@@ -66,7 +66,7 @@
     {
       "url": "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology/certificate",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.format"
       ],
@@ -75,7 +75,7 @@
     {
       "url": "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -87,7 +87,7 @@
     {
       "url": "https://www.lincolntech.edu/financial-assistance/info",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -97,7 +97,7 @@
     {
       "url": "https://www.lincolntech.edu/financial-assistance/info",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.financialAid"
       ],
@@ -106,7 +106,7 @@
     {
       "url": "https://www.lincolntech.edu/admissions/process",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -114,10 +114,10 @@
       "excerpt": "they’ll walk you step-by-step through the admissions process"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

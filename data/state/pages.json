@@ -1,6 +1,6 @@
 {
   "https://aci.edu/admissions/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "288b4c6b2bfcc495",
     "etag": null,
     "lastModified": null,
@@ -9,8 +9,8 @@
     "broken": false
   },
   "https://aci.edu/primary-programs/dental-assistant-training-program/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "80fee3e064fb7044",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "d39f03e6ce31196d",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -18,7 +18,7 @@
     "broken": false
   },
   "https://aimseducation.edu/ekg-phlebotomy-technician": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "29647aacce73e78d",
     "etag": null,
     "lastModified": null,
@@ -27,7 +27,7 @@
     "broken": false
   },
   "https://aimseducation.edu/medical-billing-and-coding": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "ab0227eabf9ad8ed",
     "etag": null,
     "lastModified": null,
@@ -36,7 +36,7 @@
     "broken": false
   },
   "https://aimseducation.edu/sterile-processing-technician": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "d9561a969d7e2479",
     "etag": null,
     "lastModified": null,
@@ -45,7 +45,7 @@
     "broken": false
   },
   "https://aimseducation.edu/surgical-technologist": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "eca6e3904b6595ad",
     "etag": null,
     "lastModified": null,
@@ -54,7 +54,7 @@
     "broken": false
   },
   "https://aimseducation.edu/tuition-refund-policy": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "ad679118f487017f",
     "etag": null,
     "lastModified": null,
@@ -63,7 +63,7 @@
     "broken": false
   },
   "https://apply.montclair.edu/register/precollege27": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": null,
     "etag": null,
     "lastModified": null,
@@ -89,8 +89,26 @@
     "failures": 0,
     "broken": false
   },
+  "https://bergenjobcenter.com/contact/": {
+    "checkedOn": "2026-12-30",
+    "fingerprint": "d2a49c8b405ad996",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://bergenjobcenter.com/specialized-support/": {
+    "checkedOn": "2026-12-30",
+    "fingerprint": "1a9f4355612fdb9b",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://centerforprecollege.newark.rutgers.edu/precollege-academy/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "e729580a80c3ded1",
     "etag": null,
     "lastModified": null,
@@ -108,7 +126,7 @@
     "broken": false
   },
   "https://docs.google.com/document/d/1R9OlWYOgOvxFFU-2uga1rgJSEvQ4DEgrtHAFIGH5IH0/mobilebasic": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "2d9277d8b793e617",
     "etag": null,
     "lastModified": null,
@@ -117,34 +135,34 @@
     "broken": false
   },
   "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "bfe2e49e210313d6",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:00 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:14 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/about-us/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "ba92ef925c25409d",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:02 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:16 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://drew.edu/academic/continuing-education-non-degree-programs/summer-programs/governors-school/apply/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "0bc1a05030592003",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:01 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:15 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eascarpenters.org/become-a-member/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "9dac72b2c11e29e2",
     "etag": null,
     "lastModified": null,
@@ -153,7 +171,7 @@
     "broken": false
   },
   "https://eascarpenters.org/training-centers/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "c212781a9e0725e2",
     "etag": null,
     "lastModified": null,
@@ -162,7 +180,7 @@
     "broken": false
   },
   "https://eascarpenters.org/why-join-the-carpenters-union/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "e45130aed0ad9b01",
     "etag": null,
     "lastModified": null,
@@ -171,97 +189,97 @@
     "broken": false
   },
   "https://eastwick.edu/admissions/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "5b6f370d596f8ae4",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "01d1d4111b8b133e",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 10:54:30 GMT",
+    "lastModified": "Wed, 30 Dec 2026 04:58:43 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/admissions/financial-aid/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "37cdb65e4a8334cd",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "7d6639abdae5cc09",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 10:18:34 GMT",
+    "lastModified": "Wed, 30 Dec 2026 04:23:29 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/apply/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "98dcb783e81e37bd",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "b9a58d399234bd88",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 10:41:24 GMT",
+    "lastModified": "Wed, 30 Dec 2026 04:49:14 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "4c481ebb38b1dfd9",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "199f53f17b97cf84",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 10:05:28 GMT",
+    "lastModified": "Wed, 30 Dec 2026 03:54:42 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/construction-technology/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "96e888eb57a75b3c",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "46a083503272c39e",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 09:48:54 GMT",
+    "lastModified": "Wed, 30 Dec 2026 03:55:30 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/electrician-apprenticeship/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "f8462777c027c067",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "727d2bc4059b6043",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 09:48:53 GMT",
+    "lastModified": "Wed, 30 Dec 2026 03:40:36 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/licensed-practical-nursing/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "b79d189c97cd19d0",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "e47fb90581df075f",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 10:40:51 GMT",
+    "lastModified": "Wed, 30 Dec 2026 04:47:36 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/plumber-apprenticeship/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "3878dcdf6dba8c37",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "e56340745cfa006a",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 09:48:57 GMT",
+    "lastModified": "Wed, 30 Dec 2026 04:23:22 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/surgical-technology/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "585c917f94109b11",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "3b7964354588c43c",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 10:18:38 GMT",
+    "lastModified": "Wed, 30 Dec 2026 03:55:05 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/welding/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "8c757923c1fb5e86",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "0245493281b06c60",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 09:49:38 GMT",
+    "lastModified": "Wed, 30 Dec 2026 04:09:20 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://edison.jobcorps.gov/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "fb48b340296bd314",
     "etag": null,
     "lastModified": null,
@@ -270,7 +288,7 @@
     "broken": false
   },
   "https://edison.jobcorps.gov/faqs": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "060c610dc8dac6e0",
     "etag": null,
     "lastModified": null,
@@ -279,7 +297,7 @@
     "broken": false
   },
   "https://edison.jobcorps.gov/jobs/building-construction-technology-pre-apprentice": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "e2858e2f916943ce",
     "etag": null,
     "lastModified": null,
@@ -288,7 +306,7 @@
     "broken": false
   },
   "https://edison.jobcorps.gov/jobs/carpentry-pre-apprentice": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "8cdb72fc2eab185c",
     "etag": null,
     "lastModified": null,
@@ -297,7 +315,7 @@
     "broken": false
   },
   "https://edison.jobcorps.gov/jobs/electrical-pre-apprentice": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "4fe56afdd16d80ec",
     "etag": null,
     "lastModified": null,
@@ -306,7 +324,7 @@
     "broken": false
   },
   "https://edison.jobcorps.gov/jobs/heating-ventilation-and-air-conditioning-hvac": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "86b57992b5061e09",
     "etag": null,
     "lastModified": null,
@@ -315,7 +333,7 @@
     "broken": false
   },
   "https://edison.jobcorps.gov/train": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "52576be2b0f12e75",
     "etag": null,
     "lastModified": null,
@@ -324,7 +342,7 @@
     "broken": false
   },
   "https://enroll.jobcorps.gov/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": null,
     "etag": "\"rfzfokdip68t4\"",
     "lastModified": null,
@@ -396,7 +414,7 @@
     "broken": false
   },
   "https://precollegesummer.rutgers.edu/academies": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "11d4b1c80e2076a7",
     "etag": null,
     "lastModified": null,
@@ -405,7 +423,7 @@
     "broken": false
   },
   "https://precollegesummer.rutgers.edu/academies/application": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "b0da74bf994fee51",
     "etag": null,
     "lastModified": null,
@@ -414,7 +432,7 @@
     "broken": false
   },
   "https://precollegesummer.rutgers.edu/academies/costs": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "96f814968b3d3899",
     "etag": null,
     "lastModified": null,
@@ -423,7 +441,7 @@
     "broken": false
   },
   "https://precollegesummer.rutgers.edu/academies/dates": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "112f41491abf559c",
     "etag": null,
     "lastModified": null,
@@ -432,7 +450,7 @@
     "broken": false
   },
   "https://precollegesummer.rutgers.edu/scholars": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "0e59a7ef2c00ce03",
     "etag": null,
     "lastModified": null,
@@ -441,7 +459,7 @@
     "broken": false
   },
   "https://precollegesummer.rutgers.edu/scholars/application": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "f874882d366d7248",
     "etag": null,
     "lastModified": null,
@@ -450,7 +468,7 @@
     "broken": false
   },
   "https://precollegesummer.rutgers.edu/scholars/dates": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "071268f134e3800b",
     "etag": null,
     "lastModified": null,
@@ -459,7 +477,7 @@
     "broken": false
   },
   "https://precollegesummer.rutgers.edu/scholars/tuition": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "650f971a2edff2bd",
     "etag": null,
     "lastModified": null,
@@ -477,8 +495,8 @@
     "broken": false
   },
   "https://rizzierischools.com/apply-now/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "2ecbf04d9531db58",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "202b61773ce7afc6",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -486,8 +504,8 @@
     "broken": false
   },
   "https://rizzierischools.com/programs/barbering/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "45c5ee6d58a74271",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "01b1abc0dba31b29",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -495,7 +513,7 @@
     "broken": false
   },
   "https://rizzierischools.com/programs/cosmetology/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "8287ac72ec75b3ca",
     "etag": null,
     "lastModified": null,
@@ -504,7 +522,7 @@
     "broken": false
   },
   "https://sites.rowan.edu/steam/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "21a18012c67e6181",
     "etag": "\"a395-6619ed0b1d623\"",
     "lastModified": "Wed, 02 Dec 2026 04:09:54 GMT",
@@ -513,7 +531,7 @@
     "broken": false
   },
   "https://sites.rowan.edu/steam/programs/navigators.html": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "b40f65a72ecb678c",
     "etag": "\"9c07-6619eceba60ee\"",
     "lastModified": "Wed, 02 Dec 2026 04:09:21 GMT",
@@ -522,7 +540,7 @@
     "broken": false
   },
   "https://soe.rutgers.edu/gset": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "35d49fca65235b22",
     "etag": "W/\"1797597230\"",
     "lastModified": "Fri, 18 Dec 2026 12:33:50 GMT",
@@ -531,64 +549,64 @@
     "broken": false
   },
   "https://www.americaninstitute.edu/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "05f05366f74bf728",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:06 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:20 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.americaninstitute.edu/admissions/admission-process/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "5faf97a6b1526b8e",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:02 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:16 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.americaninstitute.edu/admissions/faq/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "c90f2ab979a7581e",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:03 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:17 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.americaninstitute.edu/electrical-trades-technology/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "3d1d83620ca0ca80",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:01 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:15 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.americaninstitute.edu/financial-aid/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "75683e053986144f",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:05 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:18 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.americaninstitute.edu/locations/clifton/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "09a63d48642f2864",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:00 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:14 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.americaninstitute.edu/locations/somerset/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "816dc5492c156c18",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:05 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:19 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -603,7 +621,7 @@
     "broken": false
   },
   "https://www.bestcarecollege.edu/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "73dd4e8418b38d30",
     "etag": null,
     "lastModified": null,
@@ -612,7 +630,7 @@
     "broken": false
   },
   "https://www.bestcarecollege.edu/licensed-practical-nursing-program": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "51be9ece0f0e241a",
     "etag": null,
     "lastModified": null,
@@ -621,73 +639,73 @@
     "broken": false
   },
   "https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "cc6f4e863ff26053",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:22 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:35 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.brookdalecc.edu/continuinged/careerdevelopment/nj-film-academy-programs/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "d0a76a52280d5cb7",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:12 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:24 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.brookdalecc.edu/continuinged/healthcare/cna/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "18029e5cc742b772",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:32 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:44 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.brookdalecc.edu/continuinged/healthcare/dental/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "1daa59ee105d4846",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:00 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:14 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.brookdalecc.edu/continuinged/healthcare/massage-therapy/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "1c7078fdb4491bd6",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:52 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:03:04 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.brookdalecc.edu/continuinged/healthcare/med-billing/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "bf2fde191f5667a3",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:03:01 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:03:16 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.brookdalecc.edu/continuinged/healthcare/pharmacy-technician/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "ece5e39479d04d53",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:03:12 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:00:52 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.brookdalecc.edu/continuinged/information-technology/it-cloud-cybersecurity/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "c6186d39f2e44afc",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:42 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:55 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -702,8 +720,8 @@
     "broken": false
   },
   "https://www.camdencc.edu/admissions-financial-aid/how-to-apply/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "9b94a60800b82789",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "13dae98e06d72f3d",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -711,8 +729,8 @@
     "broken": false
   },
   "https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "1a4202e30b35a54d",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "9ac4d35e5e8a8e3d",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -720,8 +738,8 @@
     "broken": false
   },
   "https://www.camdencc.edu/nursing-programs/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "75b19abb4f68baf7",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "d63522b32d2550bf",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -729,8 +747,8 @@
     "broken": false
   },
   "https://www.camdencc.edu/program/automotive-general-technician-2/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "f5c7854a55023296",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "0b8f7651d96d8b66",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -738,8 +756,8 @@
     "broken": false
   },
   "https://www.camdencc.edu/program/cadd-computer-aided-drafting-design/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "e7fdbfad6fd9b504",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "74d67b4987020db2",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -747,8 +765,8 @@
     "broken": false
   },
   "https://www.camdencc.edu/program/film-television-production/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "160790f0a27e44f3",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "068c584845fbcb62",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -756,8 +774,8 @@
     "broken": false
   },
   "https://www.camdencc.edu/program/medical-coding/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "b0a23ed0aa74ea09",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "bf15c186d2c91157",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -765,8 +783,8 @@
     "broken": false
   },
   "https://www.camdencc.edu/program/practical-nursing/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "70b73c1f009c7ef3",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "f1a6a82e0df1f28d",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -774,10 +792,10 @@
     "broken": false
   },
   "https://www.ccm.edu/admissions/bursar/": {
-    "checkedOn": "2026-12-28",
-    "fingerprint": "3349dee49aa7b36a",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "88720852c9242fd6",
     "etag": null,
-    "lastModified": "Mon, 28 Dec 2026 13:01:18 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:16 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -792,70 +810,70 @@
     "broken": false
   },
   "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/": {
-    "checkedOn": "2026-12-28",
-    "fingerprint": "2ce11cf5d5620f9d",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "bf2347903db8f104",
     "etag": null,
-    "lastModified": "Mon, 28 Dec 2026 13:01:56 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:18 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ccm.edu/programs/coding/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "020c9c6135751f37",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "7adb524e25814640",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:07 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:20 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ccm.edu/programs/computer-aided-design-cad/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "1df527fc98433484",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "a782fa659e4053c5",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:01 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:14 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ccm.edu/programs/computer-aided-drafting/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "ac8536fc268eac5b",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "dada809eecc9404f",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:03 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:15 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ccm.edu/programs/data-analytics-and-visualization/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "6f0bda3e8e8ea37b",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "d66d239c3b2e9811",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:04 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:17 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ccm.edu/programs/hvacr-training-program/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "9a3be4d3f5eb0f13",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "c5580dc94ec7884f",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:06 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:19 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ccm.edu/programs/web-development/": {
-    "checkedOn": "2026-12-27",
-    "fingerprint": "693d7e7487ab3591",
+    "checkedOn": "2026-12-30",
+    "fingerprint": "64fd5ac06bdb9dba",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 13:02:08 GMT",
+    "lastModified": "Wed, 30 Dec 2026 13:02:21 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.essex.edu/pre-college-readiness/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "9910143911e5cf42",
     "etag": null,
     "lastModified": null,
@@ -864,7 +882,7 @@
     "broken": false
   },
   "https://www.fortis.edu/apply-online.html?campus=wayne": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": null,
     "etag": null,
     "lastModified": null,
@@ -873,28 +891,28 @@
     "broken": false
   },
   "https://www.fortis.edu/campuses/new-jersey/wayne.html": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "9744f19b8427b6bb",
-    "etag": "\"29e6f-663993263b1b4-gzip\"",
-    "lastModified": "Sun, 27 Dec 2026 08:18:06 GMT",
+    "etag": "\"29e6d-663d5fce35863-gzip\"",
+    "lastModified": "Wed, 30 Dec 2026 08:49:42 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.fortis.edu/programs/skilled-trades/electrical-systems-technician.html": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "e010d955abde12b3",
-    "etag": "\"3bb2f-66398c36b4eec-gzip\"",
-    "lastModified": "Sun, 27 Dec 2026 07:47:05 GMT",
+    "etag": "\"3bb2f-663d55cc644bd-gzip\"",
+    "lastModified": "Wed, 30 Dec 2026 08:04:55 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.fortis.edu/programs/skilled-trades/heating--ventilation--air-conditioning-and-refrigeration-trades.html": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "6f6ef8ac25843aa9",
-    "etag": "\"3d79f-6639881e71aea-gzip\"",
-    "lastModified": "Sun, 27 Dec 2026 07:28:45 GMT",
+    "etag": "\"3d790-663d6b357fe52-gzip\"",
+    "lastModified": "Wed, 30 Dec 2026 09:40:43 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -954,16 +972,16 @@
     "broken": false
   },
   "https://www.kean.edu/upwardbound": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "952acd200a77d29d",
-    "etag": "W/\"1798376520\"",
-    "lastModified": "Sun, 27 Dec 2026 13:02:00 GMT",
+    "etag": "W/\"1798619704\"",
+    "lastModified": "Wed, 30 Dec 2026 08:35:04 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.lincolntech.edu/admissions/process": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "3391cbe18b720a15",
     "etag": "\"1798064741-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 22:25:41 GMT",
@@ -972,16 +990,16 @@
     "broken": false
   },
   "https://www.lincolntech.edu/campus/mahwah-nj": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "baa122687e13d397",
-    "etag": "\"1798127391-gzip\"",
-    "lastModified": "Thu, 24 Dec 2026 15:49:51 GMT",
+    "etag": "\"1798495319-gzip\"",
+    "lastModified": "Mon, 28 Dec 2026 22:01:59 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.lincolntech.edu/campus/mahwah-nj/programs/electrical-electronics/electrical-certificate": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "d08eefb0204f3976",
     "etag": "\"1798064951-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 22:29:11 GMT",
@@ -990,7 +1008,7 @@
     "broken": false
   },
   "https://www.lincolntech.edu/campus/mahwah-nj/programs/hvac/hvac-technician-certificate": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "18bd30aedb45bc1d",
     "etag": "\"1798067415-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 23:10:15 GMT",
@@ -999,7 +1017,7 @@
     "broken": false
   },
   "https://www.lincolntech.edu/campus/mahwah-nj/programs/welding-technology/certificate": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "672d323dc3333618",
     "etag": "\"1798066593-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 22:56:33 GMT",
@@ -1008,16 +1026,16 @@
     "broken": false
   },
   "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "33c637abd555ea99",
-    "etag": "\"1798127524-gzip\"",
-    "lastModified": "Thu, 24 Dec 2026 15:52:04 GMT",
+    "etag": "\"1798499986-gzip\"",
+    "lastModified": "Mon, 28 Dec 2026 23:19:46 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology/certificate": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "39d297ea04a07314",
     "etag": "\"1798067514-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 23:11:54 GMT",
@@ -1026,16 +1044,16 @@
     "broken": false
   },
   "https://www.lincolntech.edu/campus/union-nj": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "54f8a9d7fbba3758",
-    "etag": "\"1798127418-gzip\"",
-    "lastModified": "Thu, 24 Dec 2026 15:50:18 GMT",
+    "etag": "\"1798494443-gzip\"",
+    "lastModified": "Mon, 28 Dec 2026 21:47:23 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.lincolntech.edu/campus/union-nj/programs/electrical-electronics/electrical-certificate": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "7f3c0831a98c43d7",
     "etag": "\"1798064959-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 22:29:19 GMT",
@@ -1044,7 +1062,7 @@
     "broken": false
   },
   "https://www.lincolntech.edu/campus/union-nj/programs/hvac/hvac-technician-certificate": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "5b82028253b33671",
     "etag": "\"1798065366-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 22:36:06 GMT",
@@ -1053,7 +1071,7 @@
     "broken": false
   },
   "https://www.lincolntech.edu/financial-assistance/info": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "3578749e63e37ced",
     "etag": "\"1798065141-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 22:32:21 GMT",
@@ -1071,7 +1089,7 @@
     "broken": false
   },
   "https://www.mccc.edu/workforce/information.shtml": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "b4581306a5d70126",
     "etag": null,
     "lastModified": null,
@@ -1080,7 +1098,7 @@
     "broken": false
   },
   "https://www.mccc.edu/workforce/we-cs-film.shtml": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "7049ef3ca74a00d9",
     "etag": null,
     "lastModified": null,
@@ -1089,7 +1107,7 @@
     "broken": false
   },
   "https://www.mccc.edu/workforce/we-cs-health-professions.shtml": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "a587813eaab522a0",
     "etag": null,
     "lastModified": null,
@@ -1098,7 +1116,7 @@
     "broken": false
   },
   "https://www.mcinj.edu/admissions": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "41501df74b05d3bb",
     "etag": "W/\"5c95ac9db6969b0f342742b57e1d1fe7\"",
     "lastModified": null,
@@ -1107,7 +1125,7 @@
     "broken": false
   },
   "https://www.mcinj.edu/sterile-processing-technology": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "8da126556af42b17",
     "etag": "W/\"bd0d7e25c76cb62238d86b3c6b6ed660\"",
     "lastModified": null,
@@ -1116,28 +1134,28 @@
     "broken": false
   },
   "https://www.mcinj.edu/surgical-technology": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "d4a1b3e2aca4af78",
-    "etag": "W/\"38bc0d396b34becfdaf81f773a0f9370\"",
+    "etag": "W/\"6b84e1143bc80a43a9178611cde20f95\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.montclair.edu/academics/opportunities-high-school-students/pre-college-summer-programs": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "2b73f411dd4a0750",
-    "etag": "W/\"1798280445\"",
-    "lastModified": "Sat, 26 Dec 2026 10:20:45 GMT",
+    "etag": "W/\"1798556628\"",
+    "lastModified": "Tue, 29 Dec 2026 15:03:48 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.nciedu.com/admissions/": {
-    "checkedOn": "2026-12-28",
+    "checkedOn": "2026-12-30",
     "fingerprint": "f27a3f441ef60a29",
     "etag": null,
-    "lastModified": "Mon, 28 Dec 2026 11:28:44 GMT",
+    "lastModified": "Wed, 30 Dec 2026 07:35:44 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -1152,37 +1170,37 @@
     "broken": false
   },
   "https://www.nciedu.com/electrical-assistant-hvac-2/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "c920e062f578f8b0",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 03:24:07 GMT",
+    "lastModified": "Wed, 30 Dec 2026 07:31:39 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.nciedu.com/financial-aid/": {
-    "checkedOn": "2026-12-28",
+    "checkedOn": "2026-12-30",
     "fingerprint": "c0770606f4160853",
     "etag": null,
-    "lastModified": "Mon, 28 Dec 2026 12:38:58 GMT",
+    "lastModified": "Wed, 30 Dec 2026 08:47:34 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.nciedu.com/general-construction/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "3b7e84a276ad7a42",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 03:24:09 GMT",
+    "lastModified": "Wed, 30 Dec 2026 07:31:41 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.nciedu.com/hvac-i-and-ii/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "20d1c87a66e438c9",
     "etag": null,
-    "lastModified": "Sun, 27 Dec 2026 03:26:59 GMT",
+    "lastModified": "Wed, 30 Dec 2026 07:35:56 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -1224,7 +1242,7 @@
     "broken": false
   },
   "https://www.nj.gov/govschool/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "ed7d9846372531be",
     "etag": null,
     "lastModified": null,
@@ -1242,7 +1260,7 @@
     "broken": false
   },
   "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "7bd8095bd4389744",
     "etag": "\"1798060453-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 21:14:13 GMT",
@@ -1251,7 +1269,7 @@
     "broken": false
   },
   "https://www.njit.edu/precollege/summer-stemx-high-school-programs": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "1002bf8172900f97",
     "etag": "\"1798060144-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 21:09:04 GMT",
@@ -1260,7 +1278,7 @@
     "broken": false
   },
   "https://www.njit.edu/precollege/upward-bound-english-language-learners-ubells": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "de35a71dbb44d55a",
     "etag": "\"1798060531-gzip\"",
     "lastModified": "Wed, 23 Dec 2026 21:15:31 GMT",
@@ -1332,43 +1350,43 @@
     "broken": false
   },
   "https://www.ocvts.org/10month": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "ac536e41e962a2dc",
-    "etag": "W/\"e082440c679bc27a61a6b1c67ef73261\"",
+    "etag": "W/\"60e0a8ebd21dde1af8c8868e4bcfb371\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ocvts.org/admissions": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "25bed7954d9e8fe1",
-    "etag": "W/\"6d841340c6adcede6441dddaa1d73617\"",
+    "etag": "W/\"8d4dc483a206093ea12c380ec7c347e1\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ocvts.org/adultevening": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "6c92847c60b5c6be",
-    "etag": "W/\"5b30b980f556aba39bbdcc5a406b9b43\"",
+    "etag": "W/\"15346d44c32766334322461df45b57d7\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ocvts.org/locations": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "ccf78a11ee3eba6a",
-    "etag": "W/\"82916851081fab6d1b4b08150fd4c4fe\"",
+    "etag": "W/\"e115f67f4c051da42fc2a9045d1846e2\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.pcage.edu/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "2b08537e9be21074",
     "etag": "\"qvccsiulrj1muf\"",
     "lastModified": null,
@@ -1377,7 +1395,7 @@
     "broken": false
   },
   "https://www.pcage.edu/contact-us": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "7cf085f97e5511a9",
     "etag": "\"fan1m1hc6t1hp6\"",
     "lastModified": null,
@@ -1386,7 +1404,7 @@
     "broken": false
   },
   "https://www.pcage.edu/financing": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "9f082de54bd19bda",
     "etag": "\"xion2f2unv1gwx\"",
     "lastModified": null,
@@ -1395,7 +1413,7 @@
     "broken": false
   },
   "https://www.pcage.edu/live-online-faqs": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "4008d6e20a77b8a7",
     "etag": "\"9e2qawm62n1qtn\"",
     "lastModified": null,
@@ -1404,7 +1422,7 @@
     "broken": false
   },
   "https://www.pcage.edu/stipend": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "868fc0f184001bfe",
     "etag": "\"ax076zto7i1emo\"",
     "lastModified": null,
@@ -1431,7 +1449,7 @@
     "broken": false
   },
   "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "ab4c3e0c4b2194a6",
     "etag": null,
     "lastModified": null,
@@ -1503,7 +1521,7 @@
     "broken": false
   },
   "https://www.stevens.edu/admissions/pre-college-programs/how-to-apply": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "69c109aedcd0815e",
     "etag": null,
     "lastModified": null,
@@ -1512,7 +1530,7 @@
     "broken": false
   },
   "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "15dc3c7a0a0525a3",
     "etag": null,
     "lastModified": null,
@@ -1521,7 +1539,7 @@
     "broken": false
   },
   "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "55e4d4386c53a768",
     "etag": null,
     "lastModified": null,
@@ -1557,72 +1575,72 @@
     "broken": false
   },
   "https://www.uti.edu/admissions/admissions-requirements": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "724190cb5522d3a1",
-    "etag": "W/\"69tybgahqpw5i4\"",
+    "etag": "W/\"1d315cqo40w5g2\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.uti.edu/admissions/tuition": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "289a2342537c0fcd",
-    "etag": "W/\"16213ycdihcrcpc\"",
+    "etag": "W/\"12p48z12amfrcn5\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.uti.edu/locations/new-jersey/bloomfield": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "bb713446e857532c",
-    "etag": "W/\"onejuyqfh7vqul\"",
+    "etag": "W/\"9yybk85ih2vr54\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.uti.edu/locations/new-jersey/bloomfield/automotive": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "3ad8a3211d413778",
-    "etag": "W/\"rncyztj71ypxlr\"",
+    "etag": "W/\"r3p11rzrgppxkk\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.uti.edu/locations/new-jersey/bloomfield/diesel": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "506f88505ad46480",
-    "etag": "W/\"gofp0as6pkqoxk\"",
+    "etag": "W/\"srd8dksv7vqow3\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.uti.edu/locations/new-jersey/bloomfield/hvacr": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "29012cd75a2204c9",
-    "etag": "W/\"9pwtymal3wogcg\"",
+    "etag": "W/\"m07etfexloogls\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.uti.edu/locations/new-jersey/bloomfield/welding": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "9d1f628af7b4797f",
-    "etag": "W/\"3p9mptbjyvp0fq\"",
+    "etag": "W/\"i14jxaqhtvp0ej\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.uti.edu/programs/hvacr": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "fingerprint": "1b83cc6fb84d6d72",
-    "etag": "W/\"f4u088qlogruv9\"",
+    "etag": "W/\"cm9y91a2l5rv4l\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,

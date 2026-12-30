@@ -140,7 +140,7 @@
     "title": "College courses for high school students",
     "url": "https://rcbc.edu/high-school-students",
     "foundOn": "2026-12-29",
-    "program": null,
+    "program": "rcbc-high-school-students",
     "skipped": null
   },
   {
@@ -181,7 +181,7 @@
     "url": "https://www.camdencc.edu/about-1/for-school-districts/gateway-to-college/",
     "foundOn": "2026-12-29",
     "program": null,
-    "skipped": null
+    "skipped": "Students can't apply. Their school district refers them"
   },
   {
     "institution": "nces-3402730",
@@ -212,7 +212,7 @@
     "title": "Explorers Teen Program",
     "url": "https://newarkmuseumart.org/program/explorers/",
     "foundOn": "2026-12-29",
-    "program": null,
+    "program": "newark-museum-explorers",
     "skipped": null
   },
   {
@@ -220,7 +220,7 @@
     "title": "Summer Youth Internship Program",
     "url": "https://www.camdennj.gov/summer-youth-internship-program/",
     "foundOn": "2026-12-29",
-    "program": null,
+    "program": "camden-city-summer-youth-internship",
     "skipped": null
   },
   {
@@ -228,7 +228,7 @@
     "title": "Seasonal Maintenance Worker, Grounds",
     "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
     "foundOn": "2026-12-29",
-    "program": null,
+    "program": "monmouth-parks-seasonal-grounds",
     "skipped": null
   },
   {
@@ -252,7 +252,23 @@
     "title": "Greater Raritan Summer Youth Work Experience Program",
     "url": "https://thegrwdb.org/applications-available-for-2026-summer-youth-work-experience-program-in-hunterdon-and-somerset-counties/",
     "foundOn": "2026-12-29",
-    "program": null,
+    "program": "greater-raritan-summer-youth-jobs",
     "skipped": null
+  },
+  {
+    "institution": "summer-jobs-monmouth",
+    "title": "Youth Program Ages 16-24",
+    "url": "https://www.visitmonmouth.com/page.aspx?ID=4866",
+    "foundOn": "2026-12-30",
+    "program": "monmouth-county-youth-program",
+    "skipped": null
+  },
+  {
+    "institution": "utility-south-jersey-gas",
+    "title": "High school internship with the Atlantic County Institute of Technology",
+    "url": "https://jobs.sjindustries.com/early-careers",
+    "foundOn": "2026-12-30",
+    "program": null,
+    "skipped": "Only for seniors at the Atlantic County Institute of Technology, who join through their school"
   }
 ]

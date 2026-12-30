@@ -44,7 +44,7 @@
     {
       "url": "https://bergenjobcenter.com/specialized-support/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -53,7 +53,7 @@
     {
       "url": "https://bergenjobcenter.com/specialized-support/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -66,7 +66,7 @@
     {
       "url": "https://bergenjobcenter.com/specialized-support/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -76,7 +76,7 @@
     {
       "url": "https://bergenjobcenter.com/contact/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -86,6 +86,10 @@
       "excerpt": "60 STATE STREET, HACKENSACK, NJ 07601"
     }
   ],
-  "lastVerified": "2026-12-29",
-  "verificationNotes": "The page doesn't say if you have to live in Bergen County, or if meetings are in person."
+  "lastVerified": "2026-12-30",
+  "verificationNotes": "The page doesn't say if you have to live in Bergen County, or if meetings are in person.",
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
+  }
 }

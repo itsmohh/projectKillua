@@ -57,7 +57,7 @@
     {
       "url": "https://aimseducation.edu/medical-billing-and-coding",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title",
         "location.format"
@@ -67,7 +67,7 @@
     {
       "url": "https://aimseducation.edu/medical-billing-and-coding",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -79,7 +79,7 @@
     {
       "url": "https://aimseducation.edu/tuition-refund-policy",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -89,7 +89,7 @@
     {
       "url": "https://aimseducation.edu/medical-billing-and-coding",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.diplomaOrGedRequired"
       ],
@@ -98,7 +98,7 @@
     {
       "url": "https://aimseducation.edu/medical-billing-and-coding",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.url"
       ],
@@ -107,7 +107,7 @@
     {
       "url": "https://aimseducation.edu/medical-billing-and-coding",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.financialAid"
       ],
@@ -116,7 +116,7 @@
     {
       "url": "https://aimseducation.edu/medical-billing-and-coding",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.financialAid"
       ],
@@ -125,7 +125,7 @@
     {
       "url": "https://aimseducation.edu/medical-billing-and-coding",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -134,7 +134,7 @@
     {
       "url": "https://aimseducation.edu/medical-billing-and-coding",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.february-2027.term",
         "offerings.february-2027.startDate",
@@ -145,17 +145,17 @@
     {
       "url": "https://aimseducation.edu/medical-billing-and-coding",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.february-2027.schedule"
       ],
       "excerpt": "Monday - Thursday 9:00am to 2:00pm"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

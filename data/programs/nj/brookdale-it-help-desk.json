@@ -55,7 +55,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/information-technology/it-cloud-cybersecurity/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -64,7 +64,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/information-technology/it-cloud-cybersecurity/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -76,7 +76,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/information-technology/it-cloud-cybersecurity/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.format",
         "cost.type",
@@ -89,7 +89,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/information-technology/it-cloud-cybersecurity/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.costNotes"
       ],
@@ -98,7 +98,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/information-technology/it-cloud-cybersecurity/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.spring-2027.term",
         "howToApply.url"
@@ -108,7 +108,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/information-technology/it-cloud-cybersecurity/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.spring-2027.schedule",
         "offerings.spring-2027.duration"
@@ -116,10 +116,10 @@
       "excerpt": "Thursdays, 6:00 p.m. – 9:00 p.m. & Saturdays, 9:00 a.m. – 12:00 p.m. Total Hours: 60"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-30",
   "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-28).",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

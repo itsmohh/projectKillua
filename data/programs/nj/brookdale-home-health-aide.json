@@ -82,7 +82,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -94,7 +94,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -104,7 +104,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -113,7 +113,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -124,7 +124,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.costNotes"
       ],
@@ -133,7 +133,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title"
       ],
@@ -142,7 +142,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -151,7 +151,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.spring-2027.term",
         "offerings.spring-2027.startDate",
@@ -163,7 +163,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.june-2027.term",
         "offerings.june-2027.startDate",
@@ -175,7 +175,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.august-2027.term",
         "offerings.august-2027.startDate",
@@ -187,17 +187,17 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/cna/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "Certified Homemaker/Home Health Aide (CHHA)"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

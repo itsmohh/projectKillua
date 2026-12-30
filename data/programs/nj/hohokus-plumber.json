@@ -63,7 +63,7 @@
     {
       "url": "https://eastwick.edu/program/plumber-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title",
         "location.format"
@@ -73,7 +73,7 @@
     {
       "url": "https://eastwick.edu/program/plumber-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "credentialEarned",
         "offerings.rolling.duration"
@@ -83,7 +83,7 @@
     {
       "url": "https://eastwick.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -95,7 +95,7 @@
     {
       "url": "https://eastwick.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.diplomaOrGedRequired",
         "eligibility.otherRequirements",
@@ -106,7 +106,7 @@
     {
       "url": "https://eastwick.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.steps"
       ],
@@ -115,7 +115,7 @@
     {
       "url": "https://eastwick.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.rolling.term",
         "offerings.rolling.rollingAdmission",
@@ -126,7 +126,7 @@
     {
       "url": "https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -137,7 +137,7 @@
     {
       "url": "https://eastwick.edu/apply/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "howToApply.url"
       ],
@@ -146,7 +146,7 @@
     {
       "url": "https://eastwick.edu/program/plumber-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.financialAid"
       ],
@@ -155,14 +155,14 @@
     {
       "url": "https://eastwick.edu/apply/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.rolling.status"
       ],
       "excerpt": "Apply Now to Eastwick College"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",

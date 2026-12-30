@@ -44,7 +44,7 @@
     {
       "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title",
         "howToApply.url"
@@ -54,7 +54,7 @@
     {
       "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -66,7 +66,7 @@
     {
       "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.format"
       ],
@@ -75,7 +75,7 @@
     {
       "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.format"
       ],
@@ -84,7 +84,7 @@
     {
       "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -93,7 +93,7 @@
     {
       "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -102,7 +102,7 @@
     {
       "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.costNotes",
         "cost.type",
@@ -113,17 +113,17 @@
     {
       "url": "https://www.ramapo.edu/stem-center/programs-grants/upward-bound/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type"
       ],
       "excerpt": "The Ramapo College Upward Bound Math Science program is federally funded by the U.S. Department of Education"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

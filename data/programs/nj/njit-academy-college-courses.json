@@ -68,7 +68,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "title",
         "eligibility.gradeLevels",
@@ -79,7 +79,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.city",
         "location.county",
@@ -91,7 +91,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "location.format"
       ],
@@ -100,7 +100,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "credentialEarned"
       ],
@@ -109,7 +109,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -118,7 +118,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps",
@@ -129,7 +129,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -140,7 +140,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.costNotes",
         "cost.hasHigherPrices"
@@ -150,7 +150,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.costNotes"
       ],
@@ -159,7 +159,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "cost.financialAid"
       ],
@@ -168,7 +168,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.spring-2027.term",
         "offerings.spring-2027.status"
@@ -178,7 +178,7 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.spring-2027.schedule",
         "offerings.spring-2027.startDate",
@@ -189,17 +189,17 @@
     {
       "url": "https://www.njit.edu/precollege/academy-college-credit-courses-high-school-students",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2026-12-30",
       "supports": [
         "offerings.spring-2027.applicationDeadline"
       ],
       "excerpt": "Application Deadline 2nd Wave: January 8, 2027"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-30",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-30"
+    "nextCheckDue": "2027-01-02"
   }
 }
