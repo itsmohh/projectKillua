@@ -1,0 +1,146 @@
+{
+  "slug": "fdu-early-college-dual-enrollment",
+  "status": "published",
+  "sponsored": false,
+  "title": "Early College Dual Enrollment",
+  "providerSlug": "fairleigh-dickinson-university",
+  "category": "pre_college",
+  "dualEnrollment": true,
+  "trades": [],
+  "summary": "Earn Fairleigh Dickinson University credits in a class at your own high school, for $106 a credit.",
+  "description": "One of your high school teachers teaches the course during the regular school day. It counts toward your diploma and for college credit. Only some high schools offer these courses, so ask your school counselor.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": null,
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      10,
+      11,
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Enrolled in an FDU-approved course at your high school"
+    ]
+  },
+  "cost": {
+    "type": "low_cost",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "A 3-credit course costs $318. This is the price for the 2026-2027 school year.",
+    "perCreditUsd": 106
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/",
+    "steps": [
+      "Find your high school's page on FDU's registration site.",
+      "Add the courses you are taking to your cart and finish registering."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "spring-2027",
+      "term": "Spring 2027",
+      "applicationOpens": "2026-12-15",
+      "applicationDeadline": "2027-02-19",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "title",
+        "location.format",
+        "howToApply.url"
+      ],
+      "excerpt": "allows high school students to take credit-bearing FDU courses right at their high school"
+    },
+    {
+      "url": "https://www.fdu.edu/campuses/metropolitan-campus/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "Metropolitan Campus Teaneck, N.J."
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.gradeLevels",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Students in grades 10-12 and rising first-year students entering 10th grade, are eligible"
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "if they enroll in a Fairleigh Dickinson University Early College-approved course at their high school"
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "For academic year 2026-2027, the cost is $106.00 per credit. For example, the fee for a three-credit course is $318.00."
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "credentialEarned"
+      ],
+      "excerpt": "receive credit toward their high school diploma and credit on an FDU transcript"
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "First locate your school’s webpage, then select the correct courses to place them in the cart and continue to complete registration"
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "offerings.spring-2027.term",
+        "offerings.spring-2027.applicationOpens",
+        "offerings.spring-2027.applicationDeadline"
+      ],
+      "excerpt": "for the Spring 2027 semester, registration opens on Tuesday, December 15, 2026 (9:00am EST) and closes on Friday, February 19, 2027"
+    }
+  ],
+  "lastVerified": "2026-12-31",
+  "verificationNotes": null
+}
