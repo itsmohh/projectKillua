@@ -72,7 +72,7 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -81,7 +81,7 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -93,7 +93,7 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format"
       ],
@@ -102,7 +102,7 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -114,7 +114,7 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
@@ -123,7 +123,7 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.february-2027.term",
         "offerings.april-2027.term",
@@ -135,7 +135,7 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.february-2027.endDate",
         "offerings.april-2027.endDate",
@@ -147,7 +147,7 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
@@ -156,7 +156,7 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -166,7 +166,7 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -175,17 +175,17 @@
     {
       "url": "https://scvts.org/program-schedule/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "A non-refundable $50.00 payment will be required to confirm enrollment"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-28).",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }

@@ -60,7 +60,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "howToApply.url"
@@ -70,7 +70,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -83,7 +83,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/information/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -93,7 +93,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.tuitionUsd"
@@ -103,7 +103,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/information/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes",
         "cost.hasHigherPrices"
@@ -113,7 +113,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/information/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes",
         "howToApply.steps"
@@ -123,7 +123,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/registration/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -132,7 +132,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/registration/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -141,7 +141,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.spring-2027.term",
         "offerings.spring-2027.startDate",
@@ -152,7 +152,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.spring-2027.schedule"
       ],
@@ -161,7 +161,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
@@ -170,17 +170,17 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/welding-stage-1-spring-course-118134_i-421-start-date-2-16-27-6-3-27/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
       "excerpt": "Textbook not included speak with instructor first day of class"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }

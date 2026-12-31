@@ -61,7 +61,7 @@
     {
       "url": "https://lsc.org/education/educators/partners-in-science",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -70,7 +70,7 @@
     {
       "url": "https://lsc.org/education/educators/partners-in-science",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -82,7 +82,7 @@
     {
       "url": "https://lsc.org/education/educators/partners-in-science",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -91,7 +91,7 @@
     {
       "url": "https://lsc.org/education/educators/partners-in-science",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge",
         "eligibility.otherRequirements"
@@ -101,7 +101,7 @@
     {
       "url": "https://lsc.org/education/educators/partners-in-science",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements",
         "offerings.summer-2027.startDate",
@@ -112,7 +112,7 @@
     {
       "url": "https://lsc.org/education/educators/partners-in-science",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.summer-2027.term",
         "offerings.summer-2027.status",
@@ -123,7 +123,7 @@
     {
       "url": "https://lsc.org/education/educators/partners-in-science",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.summer-2027.applicationDeadline",
         "howToApply.steps"
@@ -133,7 +133,7 @@
     {
       "url": "https://lsc.org/education/educators/partners-in-science",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -142,7 +142,7 @@
     {
       "url": "https://lsc.org/education/educators/partners-in-science",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.summer-2027.duration"
       ],
@@ -151,7 +151,7 @@
     {
       "url": "https://docs.google.com/document/d/1AmjQKvRsCKJBtDS8oQsIiX11fjsCJ1J8QtiWJvKrC3E/mobilebasic",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.stipendOrWage"
@@ -161,7 +161,7 @@
     {
       "url": "https://docs.google.com/document/d/1AmjQKvRsCKJBtDS8oQsIiX11fjsCJ1J8QtiWJvKrC3E/mobilebasic",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
@@ -170,7 +170,7 @@
     {
       "url": "https://docs.google.com/document/d/1AmjQKvRsCKJBtDS8oQsIiX11fjsCJ1J8QtiWJvKrC3E/mobilebasic",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format"
       ],
@@ -179,7 +179,7 @@
     {
       "url": "https://docs.google.com/document/d/1AmjQKvRsCKJBtDS8oQsIiX11fjsCJ1J8QtiWJvKrC3E/mobilebasic",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.residencyRequired"
       ],
@@ -188,7 +188,7 @@
     {
       "url": "https://docs.google.com/document/d/1AmjQKvRsCKJBtDS8oQsIiX11fjsCJ1J8QtiWJvKrC3E/mobilebasic",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.summer-2027.schedule"
       ],
@@ -197,17 +197,17 @@
     {
       "url": "https://docs.google.com/document/d/1AmjQKvRsCKJBtDS8oQsIiX11fjsCJ1J8QtiWJvKrC3E/mobilebasic",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "a single document along with your resume and brief question responses"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": "The stipend amount comes from the 2027 FAQ, a Google Doc the program's page links to. The page says eight weeks. The FAQ says both seven and eight.",
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-31"
+    "nextCheckDue": "2027-01-03"
   }
 }

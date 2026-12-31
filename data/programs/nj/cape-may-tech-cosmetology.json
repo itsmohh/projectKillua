@@ -59,7 +59,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "howToApply.url",
@@ -70,7 +70,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -82,7 +82,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge"
       ],
@@ -91,7 +91,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.diplomaOrGedRequired",
         "eligibility.otherRequirements"
@@ -101,7 +101,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -111,7 +111,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.financialAid"
       ],
@@ -120,7 +120,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.next-class.duration"
       ],
@@ -129,7 +129,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.next-class.schedule"
       ],
@@ -138,17 +138,17 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.next-class.term"
       ],
       "excerpt": "The Cosmetology program is scheduled to begin in September and conclude June."
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }

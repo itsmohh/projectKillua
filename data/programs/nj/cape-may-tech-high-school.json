@@ -70,7 +70,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/high-school/career-technical-education-programs/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -79,7 +79,7 @@
     {
       "url": "https://capemaytech.com/admissions/high-school/how-to-apply-to-cape-tech/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -91,7 +91,7 @@
     {
       "url": "https://capemaytech.com/admissions/high-school/how-to-apply-to-cape-tech/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.url",
         "eligibility.whoApplies",
@@ -103,7 +103,7 @@
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdTwjHy2aK88yCRE3gQ7EYDeUzidEAkJQlnxje9ttGdrbWB4Q/viewform",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.whoApplies"
       ],
@@ -112,7 +112,7 @@
     {
       "url": "https://capemaytech.com/admissions/high-school/frequently-asked-questions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.whoApplies",
         "location.format"
@@ -122,7 +122,7 @@
     {
       "url": "https://capemaytech.com/admissions/high-school/frequently-asked-questions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -131,7 +131,7 @@
     {
       "url": "https://capemaytech.com/admissions/high-school/how-to-apply-to-cape-tech/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps"
@@ -141,7 +141,7 @@
     {
       "url": "https://capemaytech.com/admissions/high-school/frequently-asked-questions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -152,7 +152,7 @@
     {
       "url": "https://capemaytech.com/admissions/high-school/frequently-asked-questions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "offerings.2027-2028.schedule"
@@ -162,7 +162,7 @@
     {
       "url": "https://capemaytech.com/admissions/high-school/frequently-asked-questions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -171,7 +171,7 @@
     {
       "url": "https://capemaytech.com/admissions/high-school/how-to-apply-to-cape-tech/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.2027-2028.term",
         "offerings.2027-2028.status",
@@ -182,17 +182,17 @@
     {
       "url": "https://capemaytech.com/admissions/high-school/how-to-apply-to-cape-tech/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "an email with the decision is sent to the parent/guardian of the applicant."
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": "The school's admissions pages and application form don't give a deadline (looked on 2026-12-28). 2026-12-28: couldn't confirm offerings.2027-2028.term.",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }

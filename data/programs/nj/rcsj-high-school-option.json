@@ -46,7 +46,7 @@
     {
       "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "credentialEarned",
@@ -57,7 +57,7 @@
     {
       "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge",
         "eligibility.maxAge"
@@ -67,7 +67,7 @@
     {
       "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.residencyRequired"
       ],
@@ -76,7 +76,7 @@
     {
       "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format"
       ],
@@ -85,7 +85,7 @@
     {
       "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -97,7 +97,7 @@
     {
       "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
@@ -106,7 +106,7 @@
     {
       "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -115,7 +115,7 @@
     {
       "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -124,7 +124,7 @@
     {
       "url": "https://www.rcsj.edu/admissions-aid/collegiate-high-school/high-school-option-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -133,7 +133,7 @@
     {
       "url": "https://www.rcsj.edu/admissions-aid/paying-for-college/tuition-fees/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.perCreditUsd",
@@ -142,11 +142,11 @@
       "excerpt": "High School Option (HSOP) (no course fees for an unlimited # of courses) $85.00"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "dualEnrollment": true,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-31"
+    "nextCheckDue": "2027-01-03"
   }
 }

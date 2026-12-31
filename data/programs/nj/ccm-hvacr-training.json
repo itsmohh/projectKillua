@@ -73,7 +73,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -82,7 +82,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -91,7 +91,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format"
       ],
@@ -100,7 +100,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -112,7 +112,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -121,7 +121,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -130,7 +130,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -142,7 +142,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.january-2027.term",
         "offerings.january-2027.startDate",
@@ -154,7 +154,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.april-2027.term",
         "offerings.april-2027.startDate",
@@ -166,7 +166,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -176,7 +176,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -185,7 +185,7 @@
     {
       "url": "https://www.ccm.edu/programs/hvacr-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.january-2027.status",
         "offerings.april-2027.status"
@@ -193,10 +193,10 @@
       "excerpt": "Location: AME-129 REGISTER NOW"
     }
   ],
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-30"
+    "nextCheckDue": "2027-01-03"
   }
 }

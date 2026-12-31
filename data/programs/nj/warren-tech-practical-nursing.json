@@ -62,7 +62,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "location.city",
@@ -75,7 +75,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -84,7 +84,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format",
         "offerings.august-2027.schedule"
@@ -94,7 +94,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -104,7 +104,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps",
@@ -115,7 +115,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -124,7 +124,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -133,7 +133,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -142,7 +142,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -153,7 +153,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
@@ -162,7 +162,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
@@ -171,7 +171,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
@@ -180,7 +180,7 @@
     {
       "url": "https://wctech.org/adult-ed/adult-lpn-program/lpn-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.august-2027.term",
         "offerings.august-2027.startDate",
@@ -189,10 +189,10 @@
       "excerpt": "Program Duration: 11 Months (August to June) Class of 2028: August 2, 2027 – June 2028"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }

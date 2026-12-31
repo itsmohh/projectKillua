@@ -49,7 +49,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "howToApply.steps",
@@ -61,7 +61,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format"
       ],
@@ -70,7 +70,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -79,7 +79,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -88,7 +88,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.financialAid"
       ],
@@ -97,7 +97,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -109,7 +109,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/who-you-are/high-school-students/early-college-credit/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -118,7 +118,7 @@
     {
       "url": "https://www.raritanval.edu/paying-for-college/tuition-fees/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.perCreditUsd",
@@ -129,7 +129,7 @@
     {
       "url": "https://www.raritanval.edu/paying-for-college/tuition-fees/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.hasHigherPrices",
         "cost.costNotes"
@@ -139,18 +139,18 @@
     {
       "url": "https://www.raritanval.edu/paying-for-college/tuition-fees/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
       "excerpt": "A General Services Fee of $65 per credit hour is charged each semester"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "dualEnrollment": true,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-31"
+    "nextCheckDue": "2027-01-03"
   }
 }

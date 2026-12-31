@@ -52,7 +52,7 @@
     {
       "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "howToApply.url"
@@ -62,7 +62,7 @@
     {
       "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "credentialEarned",
         "eligibility.otherRequirements"
@@ -72,7 +72,7 @@
     {
       "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format"
       ],
@@ -81,7 +81,7 @@
     {
       "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps"
@@ -91,7 +91,7 @@
     {
       "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.financialAid"
       ],
@@ -100,7 +100,7 @@
     {
       "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.financialAid"
       ],
@@ -109,7 +109,7 @@
     {
       "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -118,7 +118,7 @@
     {
       "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -127,7 +127,7 @@
     {
       "url": "https://www.ocean.edu/admissions/how-to-apply-oapp/early-college-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -139,7 +139,7 @@
     {
       "url": "https://www.ocean.edu/how-to-pay/tuition-and-fees/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.perCreditUsd",
@@ -150,18 +150,18 @@
     {
       "url": "https://www.ocean.edu/how-to-pay/tuition-and-fees/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
       "excerpt": "Courses taught at the high school do not include additional course fees."
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "dualEnrollment": true,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-31"
+    "nextCheckDue": "2027-01-03"
   }
 }

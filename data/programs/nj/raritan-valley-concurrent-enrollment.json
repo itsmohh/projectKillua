@@ -51,7 +51,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "location.format",
@@ -63,7 +63,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.gradeLevels"
       ],
@@ -72,7 +72,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -81,7 +81,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -90,7 +90,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -101,7 +101,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -110,7 +110,7 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -119,18 +119,18 @@
     {
       "url": "https://www.raritanval.edu/education-for-everyone/what-you-need/take-college-courses-at-your-high-school/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.state"
       ],
       "excerpt": "Raritan Valley Community College in NJ"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": "11th and 12th are the usual grades. Some high schools allow others.",
   "dualEnrollment": true,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-31"
+    "nextCheckDue": "2027-01-03"
   }
 }
