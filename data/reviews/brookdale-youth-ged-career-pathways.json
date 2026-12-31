@@ -1,0 +1,103 @@
+{
+  "listing": "brookdale-youth-ged-career-pathways",
+  "reviewed": "d657dfd7dbf26a8e1431db91852d9bbf222313da4d3b798fdf2844612643a7ed",
+  "reviewedOn": "2026-12-31",
+  "agrees": true,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": true,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/youth-ged-career-pathways-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Youth GED & Career Pathways Program",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/youth-ged-career-pathways-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.format",
+        "location.city"
+      ],
+      "excerpt": "Attend Brookdale Community College classes at Freehold, Wall, or online via Zoom.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/regional-locations/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.city",
+        "location.state"
+      ],
+      "excerpt": "Freehold, NJ 07728",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/regional-locations/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.county"
+      ],
+      "excerpt": "With locations throughout Monmouth County, Brookdale Community College brings educational opportunities closer to you.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/youth-ged-career-pathways-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge"
+      ],
+      "excerpt": "Would you like to earn your High School Diploma and are between the ages of 16 and 24 years old?",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/youth-ged-career-pathways-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "This program is free and includes exam fees, textbook, and calculator.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/youth-ged-career-pathways-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Contact us today at",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/continuinged/youth-ged-career-pathways-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Take a placement test and attend an orientation with our funders, the Monmouth County Workforce Development Board",
+      "apiRecordId": null
+    }
+  ],
+  "problems": []
+}

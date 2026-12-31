@@ -1,0 +1,36 @@
+{
+  "slug": "fairleigh-dickinson-university",
+  "name": "Fairleigh Dickinson University",
+  "type": "university",
+  "website": "https://www.fdu.edu/",
+  "state": "NJ",
+  "county": "Bergen",
+  "city": "Teaneck",
+  "externalIds": {
+    "ipedsUnitId": "184603"
+  },
+  "sources": [
+    {
+      "url": "https://www.fdu.edu/campuses/metropolitan-campus/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Metropolitan Campus | Fairleigh Dickinson University"
+    },
+    {
+      "url": "https://www.fdu.edu/campuses/metropolitan-campus/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "Metropolitan Campus Teaneck, N.J."
+    }
+  ],
+  "lastVerified": "2026-12-31"
+}

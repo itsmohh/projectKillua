@@ -1,0 +1,113 @@
+{
+  "listing": "fdu-early-college-dual-enrollment",
+  "reviewed": "f8531ba6941a288336e01027edce80971354b5108e0c5d0361d9b61f4ddde31e",
+  "reviewedOn": "2026-12-31",
+  "agrees": true,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": true,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "title",
+        "credentialEarned",
+        "location.format",
+        "howToApply.url"
+      ],
+      "excerpt": "The Early College Dual Enrollment program at FDU allows high school students to take credit-bearing FDU courses right at their high school.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-partners/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "FDU partners with more than 100 high schools in New Jersey, New York, and beyond",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "Students in grades 10-12 and rising first-year students entering 10th grade, are eligible to participate",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "if they enroll in a Fairleigh Dickinson University Early College-approved course at their high school.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "For academic year 2026-2027, the cost is $106.00 per credit. For example, the fee for a three-credit course is $318.00.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "For example, the fee for a three-credit course is $318.00.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "First locate your school’s webpage, then select the correct courses to place them in the cart and continue to complete registration.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "offerings.spring-2027.term",
+        "offerings.spring-2027.applicationOpens"
+      ],
+      "excerpt": "Early College Dual Enrollment Courses for the Spring 2027 semester, registration opens on Tuesday, December 15, 2026",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "offerings.spring-2027.applicationDeadline"
+      ],
+      "excerpt": "closes on Friday, February 19, 2027",
+      "apiRecordId": null
+    }
+  ],
+  "problems": []
+}
