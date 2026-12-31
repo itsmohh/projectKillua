@@ -60,7 +60,7 @@
     {
       "url": "https://atlanticcape.edu/one-stop/student-types/high-school/concurrent-enrollment.php",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "credentialEarned",
@@ -71,7 +71,7 @@
     {
       "url": "https://atlanticcape.edu/one-stop/student-types/high-school/concurrent-enrollment.php",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.perCreditUsd",
@@ -82,7 +82,7 @@
     {
       "url": "https://atlanticcape.edu/one-stop/student-types/high-school/concurrent-enrollment.php",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.hasHigherPrices",
         "cost.costNotes",
@@ -93,7 +93,7 @@
     {
       "url": "https://atlanticcape.edu/one-stop/student-types/high-school/concurrent-enrollment.php",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -102,7 +102,7 @@
     {
       "url": "https://atlanticcape.edu/one-stop/student-types/high-school/concurrent-enrollment.php",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -111,7 +111,7 @@
     {
       "url": "https://atlanticcape.edu/one-stop/student-types/high-school/concurrent-enrollment.php",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -123,7 +123,7 @@
     {
       "url": "https://atlanticcape.edu/one-stop/student-types/high-school/concurrent-enrollment.php",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.spring-2027.term",
         "offerings.spring-2027.startDate",
@@ -134,7 +134,7 @@
     {
       "url": "https://atlanticcape.edu/one-stop/student-types/high-school/concurrent-enrollment.php",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.spring-2027.startDate",
         "offerings.spring-2027.endDate"
@@ -142,11 +142,11 @@
       "excerpt": "1/19-5/15 ONLINE"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "dualEnrollment": true,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-31"
+    "nextCheckDue": "2027-01-03"
   }
 }

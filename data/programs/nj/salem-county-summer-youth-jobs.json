@@ -63,7 +63,7 @@
     {
       "url": "https://scvts.org/scwd-summer-youth-internship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "offerings.summer-2026.term",
@@ -74,7 +74,7 @@
     {
       "url": "https://scvts.org/scwd-summer-youth-internship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge",
         "eligibility.maxAge",
@@ -88,7 +88,7 @@
     {
       "url": "https://scvts.org/scwd-summer-youth-internship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "job.payType",
@@ -100,17 +100,17 @@
     {
       "url": "https://scvts.org/scwd-summer-youth-internship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "follow the link Salem County Summer Youth Internship to submit your application."
     }
   ],
-  "lastVerified": "2026-12-29",
+  "lastVerified": "2026-12-31",
   "verificationNotes": "The page doesn't say where the jobs are or if they're in person. The 2026 program is over and 2027 isn't posted yet.",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }

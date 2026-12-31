@@ -60,7 +60,7 @@
     {
       "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638240",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "howToApply.url"
@@ -70,7 +70,7 @@
     {
       "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638240",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -82,7 +82,7 @@
     {
       "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638240",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format",
         "howToApply.steps"
@@ -92,7 +92,7 @@
     {
       "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638240",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -101,7 +101,7 @@
     {
       "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638240",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -110,7 +110,7 @@
     {
       "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638251",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.diplomaOrGedRequired",
         "howToApply.steps"
@@ -120,7 +120,7 @@
     {
       "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638251",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -131,7 +131,7 @@
     {
       "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638251",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.next-class.term",
         "offerings.next-class.duration",
@@ -143,7 +143,7 @@
     {
       "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638251",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
@@ -152,17 +152,17 @@
     {
       "url": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4409065&type=d&pREC_ID=2638251",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
       "excerpt": "($50.00 application fee payable to AWS is required"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": "The welding page still shows 2025 start dates. The registration page shows September and October 2026 sign-up dates. No age on the provider's site (looked on 2026-12-28).",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }

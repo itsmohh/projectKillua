@@ -52,7 +52,7 @@
     {
       "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "eligibility.gradeLevels",
@@ -64,7 +64,7 @@
     {
       "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "cost.type",
@@ -75,7 +75,7 @@
     {
       "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -84,7 +84,7 @@
     {
       "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge",
         "eligibility.maxAge",
@@ -95,7 +95,7 @@
     {
       "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -104,7 +104,7 @@
     {
       "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -113,7 +113,7 @@
     {
       "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format"
       ],
@@ -122,7 +122,7 @@
     {
       "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -134,7 +134,7 @@
     {
       "url": "https://www.sussex.edu/admissions/what-type-of-student-are-you/high-school-student-taking-college-credit/jump-start/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -143,18 +143,18 @@
     {
       "url": "https://www.sussex.edu/admissions/paying-for-college/tuition-and-fees/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
       "excerpt": "Total Per Credit Fee $237 $312 $387"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "dualEnrollment": true,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-31"
+    "nextCheckDue": "2027-01-03"
   }
 }

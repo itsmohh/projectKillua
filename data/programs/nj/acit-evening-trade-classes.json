@@ -65,7 +65,7 @@
     {
       "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460657",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -74,7 +74,7 @@
     {
       "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460656",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -86,7 +86,7 @@
     {
       "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460657",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.spring-2027.term"
       ],
@@ -95,7 +95,7 @@
     {
       "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460657",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.spring-2027.startDate"
       ],
@@ -104,7 +104,7 @@
     {
       "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460657",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.spring-2027.schedule"
       ],
@@ -113,7 +113,7 @@
     {
       "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460656",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -123,7 +123,7 @@
     {
       "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460656",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.costNotes",
@@ -134,17 +134,17 @@
     {
       "url": "https://www.acitech.org/apps/pages/index.jsp?uREC_ID=3800786&type=d&pREC_ID=2460656",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "You will be provided course details upon receipt of complete registration and payment."
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": "The page doesn't say if classes are online or in person, so the listing tells people to ask. Prices, course lengths and class times are only in a brochure on Google Drive, which our reader can't check. No age on the provider's site (looked on 2026-12-28).",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }

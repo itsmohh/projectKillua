@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-30",
+  "lastRun": "2026-12-31",
   "queue": [
     {
       "listing": "camden-practical-nursing",
@@ -7,14 +7,6 @@
         "Page changed: https://www.camdencc.edu/program/practical-nursing/",
         "Page changed: https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/",
         "Page changed: https://www.camdencc.edu/nursing-programs/"
-      ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
-    },
-    {
-      "listing": "aci-dental-assistant",
-      "reasons": [
-        "Page changed: https://aci.edu/primary-programs/dental-assistant-training-program/"
       ],
       "since": "2026-12-30",
       "lastVerified": "2026-12-27"
@@ -65,57 +57,53 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "listing": "ccm-data-science-apprenticeship",
+      "listing": "aci-dental-assistant",
       "reasons": [
-        "Page changed: https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/"
+        "Page changed: https://aci.edu/primary-programs/dental-assistant-training-program/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
-      "listing": "ccm-hvacr-training",
+      "listing": "camden-automotive-technician",
       "reasons": [
-        "Page changed: https://www.ccm.edu/programs/hvacr-training-program/"
+        "Page changed: https://www.camdencc.edu/program/automotive-general-technician-2/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
-      "listing": "ccm-python-programming",
+      "listing": "camden-cadd",
       "reasons": [
-        "Page changed: https://www.ccm.edu/programs/coding/"
+        "Page changed: https://www.camdencc.edu/program/cadd-computer-aided-drafting-design/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
-      "listing": "ccm-web-development",
+      "listing": "ccm-challenger-program",
       "reasons": [
-        "Page changed: https://www.ccm.edu/programs/web-development/",
-        "Page changed: https://www.ccm.edu/admissions/bursar/"
+        "Page changed: https://www.ccm.edu/admissions/high-school-dual-enrollment/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
       "listing": "eastwick-licensed-practical-nursing",
       "reasons": [
-        "Page changed: https://eastwick.edu/program/licensed-practical-nursing/",
-        "Page changed: https://eastwick.edu/admissions/",
-        "Page changed: https://eastwick.edu/admissions/financial-aid/"
+        "Page changed: https://eastwick.edu/admissions/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
       "listing": "eastwick-surgical-technology",
       "reasons": [
         "Page changed: https://eastwick.edu/program/surgical-technology/",
-        "Page changed: https://eastwick.edu/admissions/",
-        "Page changed: https://eastwick.edu/admissions/financial-aid/"
+        "Page changed: https://eastwick.edu/admissions/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
       "listing": "hohokus-electrician",
@@ -125,8 +113,8 @@
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
       "listing": "hohokus-facilities-management",
@@ -136,8 +124,8 @@
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
       "listing": "hohokus-plumber",
@@ -147,8 +135,8 @@
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
       "listing": "hohokus-welding",
@@ -158,8 +146,8 @@
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
       "listing": "rizzieri-barbering",
@@ -167,45 +155,17 @@
         "Page changed: https://rizzierischools.com/programs/barbering/",
         "Page changed: https://rizzierischools.com/apply-now/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     },
     {
       "listing": "rizzieri-cosmetology",
       "reasons": [
+        "Page changed: https://rizzierischools.com/programs/cosmetology/",
         "Page changed: https://rizzierischools.com/apply-now/"
       ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-27"
-    },
-    {
-      "listing": "camden-automotive-technician",
-      "reasons": [
-        "Page changed: https://www.camdencc.edu/program/automotive-general-technician-2/",
-        "Page changed: https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
-        "Page changed: https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/"
-      ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-28"
-    },
-    {
-      "listing": "camden-cadd",
-      "reasons": [
-        "Page changed: https://www.camdencc.edu/program/cadd-computer-aided-drafting-design/",
-        "Page changed: https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
-        "Page changed: https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/"
-      ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-28"
-    },
-    {
-      "listing": "ccm-challenger-program",
-      "reasons": [
-        "Page changed: https://www.ccm.edu/admissions/bursar/",
-        "Page changed: https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/"
-      ],
-      "since": "2026-12-30",
-      "lastVerified": "2026-12-28"
+      "since": "2026-12-31",
+      "lastVerified": "2026-12-30"
     }
   ],
   "facts": {
@@ -612,6 +572,10 @@
     "middlesex-high-school-scholars": {
       "fingerprint": "dec27ea905363dbe",
       "changedOn": "2026-12-30"
+    },
+    "monmouth-parks-seasonal-grounds": {
+      "fingerprint": "062c9e12f4dcdd70",
+      "changedOn": "2026-12-31"
     },
     "montclair-pre-college-summer": {
       "fingerprint": "5ac5a73e27637ef4",

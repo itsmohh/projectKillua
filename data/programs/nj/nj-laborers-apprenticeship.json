@@ -48,7 +48,7 @@
     {
       "url": "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "location.format"
@@ -58,7 +58,7 @@
     {
       "url": "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format"
       ],
@@ -67,7 +67,7 @@
     {
       "url": "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -79,7 +79,7 @@
     {
       "url": "https://www.njlaborers.org/tri-funds/union-apprenticeships-nj",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -89,7 +89,7 @@
     {
       "url": "https://www.njlaborers.org/resources/become-a-laborer",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.stipendOrWage"
       ],
@@ -98,7 +98,7 @@
     {
       "url": "https://www.njlaborers.org/resources/become-a-laborer",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -107,7 +107,7 @@
     {
       "url": "https://www.njlaborers.org/resources/become-a-laborer",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -116,7 +116,7 @@
     {
       "url": "https://www.njlaborers.org/resources/become-a-laborer",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -125,7 +125,7 @@
     {
       "url": "https://www.njlaborers.org/resources/become-a-laborer",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -133,10 +133,10 @@
       "excerpt": "you can join the list below to receive future updates and announcements about apprenticeship applications."
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": "Closed: the union's page says it isn't accepting applications at this time.",
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-31"
+    "nextCheckDue": "2027-01-03"
   }
 }

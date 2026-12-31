@@ -60,7 +60,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/certified-clinical-medical-assistant-ccma-spring-course-115115-2/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "howToApply.url"
@@ -70,7 +70,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/certified-clinical-medical-assistant-ccma-spring-course-115115-2/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format"
       ],
@@ -79,7 +79,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/directions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -91,7 +91,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/information/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -101,7 +101,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/certified-clinical-medical-assistant-ccma-spring-course-115115-2/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.tuitionUsd"
@@ -111,7 +111,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/information/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes",
         "cost.hasHigherPrices"
@@ -121,7 +121,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/information/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes",
         "howToApply.steps"
@@ -131,7 +131,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/registration/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -140,7 +140,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/registration/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -149,7 +149,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/certified-clinical-medical-assistant-ccma-spring-course-115115-2/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.spring-2027.term",
         "offerings.spring-2027.startDate",
@@ -160,7 +160,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/certified-clinical-medical-assistant-ccma-spring-course-115115-2/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.spring-2027.schedule"
       ],
@@ -169,7 +169,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/certified-clinical-medical-assistant-ccma-spring-course-115115-2/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
@@ -178,17 +178,17 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/certified-clinical-medical-assistant-ccma-spring-course-115115-2/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
       "excerpt": "Students must purchase their own stethoscope and blood pressure cuff. *Uniform – Students will be provided with 1 pair of black medical scrubs."
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }

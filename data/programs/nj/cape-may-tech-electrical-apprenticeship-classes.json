@@ -58,7 +58,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/electrical-rti-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "howToApply.url"
@@ -68,7 +68,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/electrical-rti-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -80,7 +80,7 @@
     {
       "url": "https://capemaytech.com/admissions/adult-community-education/how-to-apply-to-post-secondary/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge"
       ],
@@ -89,7 +89,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/electrical-rti-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.diplomaOrGedRequired"
       ],
@@ -98,7 +98,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/electrical-rti-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -107,7 +107,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/electrical-rti-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -116,7 +116,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -125,7 +125,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/electrical-rti-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -136,7 +136,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/electrical-rti-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format",
         "cost.costNotes",
@@ -147,7 +147,7 @@
     {
       "url": "https://capemaytech.com/programs-departments/adult-community-education/post-secondary-programs/electrical-rti-apprenticeship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.next-class.term",
         "offerings.next-class.schedule"
@@ -155,10 +155,10 @@
       "excerpt": "MONDAY & WEDNESDAY - 5:00pm to 9:00pm"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }

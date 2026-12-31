@@ -47,7 +47,7 @@
     {
       "url": "https://www.camdencc.edu/program/cadd-computer-aided-drafting-design/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "location.format"
@@ -57,7 +57,7 @@
     {
       "url": "https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -68,7 +68,7 @@
     {
       "url": "https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -78,7 +78,7 @@
     {
       "url": "https://www.camdencc.edu/admissions-financial-aid/how-to-apply/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -86,7 +86,7 @@
       "excerpt": "First-time applicants should complete the FREE online application"
     }
   ],
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2026-12-31",
   "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-28).",
   "freshness": {
     "tier": "warm",

@@ -63,7 +63,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -72,7 +72,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "howToApply.url"
@@ -82,7 +82,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -94,7 +94,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format",
         "howToApply.steps"
@@ -104,7 +104,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge"
       ],
@@ -113,7 +113,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.diplomaOrGedRequired",
         "howToApply.steps"
@@ -123,7 +123,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps"
@@ -133,7 +133,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.residencyRequired",
         "eligibility.otherRequirements"
@@ -143,7 +143,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -152,7 +152,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.stipendOrWage"
@@ -162,7 +162,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.stipendOrWage"
       ],
@@ -171,7 +171,7 @@
     {
       "url": "https://www.smwlu27.org/recruitment-resources/apprenticeship-recruitment",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.spring-2026.applicationOpens",
         "offerings.spring-2026.applicationDeadline",
@@ -180,10 +180,10 @@
       "excerpt": "March 23 thru April 2, 2026 9:00 am-12:00 pm"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-31"
+    "nextCheckDue": "2027-01-03"
   }
 }

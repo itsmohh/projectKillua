@@ -51,7 +51,7 @@
     {
       "url": "https://www.nciedu.com/allied-health-programs/clinical-medical-assistant-with-externship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title"
       ],
@@ -60,7 +60,7 @@
     {
       "url": "https://www.nciedu.com/allied-health-programs/clinical-medical-assistant-with-externship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "location.format"
@@ -70,7 +70,7 @@
     {
       "url": "https://www.nciedu.com/allied-health-programs/clinical-medical-assistant-with-externship/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -80,7 +80,7 @@
     {
       "url": "https://www.nciedu.com/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -92,7 +92,7 @@
     {
       "url": "https://www.nciedu.com/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -101,7 +101,7 @@
     {
       "url": "https://www.nciedu.com/financial-aid/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.costNotes",
@@ -112,7 +112,7 @@
     {
       "url": "https://www.nciedu.com/financial-aid/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.financialAid"
       ],
@@ -121,7 +121,7 @@
     {
       "url": "https://www.nciedu.com/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -131,17 +131,17 @@
     {
       "url": "https://www.nciedu.com/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "Your application should be submitted alongside a government photo ID, a copy of your high school diploma or GED certificate"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2026-12-31"
+    "nextCheckDue": "2027-01-03"
   }
 }

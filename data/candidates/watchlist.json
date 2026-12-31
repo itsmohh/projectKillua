@@ -36,7 +36,7 @@
     "title": "Dual Enrollment for high school juniors and seniors",
     "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
     "foundOn": "2026-12-29",
-    "program": null,
+    "program": "berkeley-dual-enrollment",
     "skipped": null
   },
   {
@@ -270,5 +270,93 @@
     "foundOn": "2026-12-30",
     "program": null,
     "skipped": "Only for seniors at the Atlantic County Institute of Technology, who join through their school"
+  },
+  {
+    "institution": "ipeds-184603",
+    "title": "Early College Summer",
+    "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/summer/",
+    "foundOn": "2026-12-31",
+    "program": "fdu-early-college-summer",
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-184603",
+    "title": "Early College Dual Enrollment",
+    "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/",
+    "foundOn": "2026-12-31",
+    "program": "fdu-early-college-dual-enrollment",
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-183859",
+    "title": "Youth GED & Career Pathways Program",
+    "url": "https://www.brookdalecc.edu/continuinged/youth-ged-career-pathways-program/",
+    "foundOn": "2026-12-31",
+    "program": "brookdale-youth-ged-career-pathways",
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-183859",
+    "title": "Dual Enrollment Release Program",
+    "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-release-program/",
+    "foundOn": "2026-12-31",
+    "program": "brookdale-dual-enrollment-release",
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-183859",
+    "title": "Dual Enrollment On-Site Program",
+    "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-on-site-program/",
+    "foundOn": "2026-12-31",
+    "program": "brookdale-dual-enrollment-on-site",
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-183859",
+    "title": "Fast Start",
+    "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/",
+    "foundOn": "2026-12-31",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-183859",
+    "title": "Early College High School",
+    "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/",
+    "foundOn": "2026-12-31",
+    "program": null,
+    "skipped": "Students can't apply. Their high school chooses them"
+  },
+  {
+    "institution": "ipeds-183859",
+    "title": "Camps for Kids",
+    "url": "https://www.brookdalecc.edu/summer-camps-for-kids/",
+    "foundOn": "2026-12-31",
+    "program": null,
+    "skipped": "Summer enrichment camps for ages 6 to 16, mostly younger than our readers"
+  },
+  {
+    "institution": "ipeds-183938",
+    "title": "College Now",
+    "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+    "foundOn": "2026-12-31",
+    "program": "camden-college-now",
+    "skipped": null
+  },
+  {
+    "institution": "ymca-ridgewood",
+    "title": "Camp Woods Counselor",
+    "url": "https://www.ridgewoodymca.org/summer-camp-counselor/",
+    "foundOn": "2026-12-31",
+    "program": null,
+    "skipped": "The page doesn't say if people under 18, high school students or recent graduates can apply"
+  },
+  {
+    "institution": "ymca-hamilton",
+    "title": "Site Assistant, before and after school",
+    "url": "https://www.hamiltonymca.org/about-us/we-are-hiring",
+    "foundOn": "2026-12-31",
+    "program": null,
+    "skipped": "A school-year job, and the page gives two different minimum ages, 16 and 18"
   }
 ]

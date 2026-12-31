@@ -60,7 +60,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/cosmetology-and-hairstyling-10-month-course-117100-201/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "title",
         "howToApply.url"
@@ -70,7 +70,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/cosmetology-and-hairstyling-10-month-course-117100-201/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.format"
       ],
@@ -79,7 +79,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/directions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "location.city",
         "location.county",
@@ -91,7 +91,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/information/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -101,7 +101,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/cosmetology-and-hairstyling-10-month-course-117100-201/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.type",
         "cost.tuitionUsd"
@@ -111,7 +111,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/information/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes",
         "cost.hasHigherPrices"
@@ -121,7 +121,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/information/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes",
         "howToApply.steps"
@@ -131,7 +131,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/registration/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -140,7 +140,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/registration/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "howToApply.steps"
       ],
@@ -149,7 +149,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/cosmetology-and-hairstyling-10-month-course-117100-201/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.fall-2026.term",
         "offerings.fall-2026.startDate",
@@ -161,7 +161,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/cosmetology-and-hairstyling-10-month-course-117100-201/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.fall-2026.term"
       ],
@@ -170,7 +170,7 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/cosmetology-and-hairstyling-10-month-course-117100-201/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "offerings.fall-2026.schedule"
       ],
@@ -179,17 +179,17 @@
     {
       "url": "https://hudson-technical.hcstonline.us/product/cosmetology-and-hairstyling-10-month-course-117100-201/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2026-12-31",
       "supports": [
         "cost.costNotes"
       ],
       "excerpt": "Students must pay the exam fee upfront and HT will reimburse 1 time test fee."
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-31",
   "verificationNotes": "This year's class is full (shown as \"Out of stock\").",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-11"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
   }
 }
