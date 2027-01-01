@@ -1,0 +1,139 @@
+{
+  "listing": "montclair-early-college-scholars",
+  "reviewed": "09f215e56bb1d7a178ae9044da90f9bedbd9fd9337f819046774f48ac5b56755",
+  "reviewedOn": "2027-01-01",
+  "agrees": true,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": true,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "the Early College Scholars Program was built for you",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "credentialEarned"
+      ],
+      "excerpt": "You’re earning transferable college credits",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "You can choose in-person, hybrid, or live online classes",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Montclair, NJ 07043",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "If you’re a high school junior or senior (age 16+)",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Upload your high school transcript (with a minimum of 3.0 cumulative GPA)",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Early College Programs cost $275 per credit, additional costs for course materials (books, etc.) may apply.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Create an account on our online application portal.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Essay/Personal Statement (optional) Resume (optional) Letter of Recommendation (optional)",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "offerings.summer-2027.term",
+        "offerings.summer-2027.applicationOpens",
+        "offerings.summer-2027.applicationDeadline"
+      ],
+      "excerpt": "Summer 2027 Early College Scholars November 2, 2026 June 30, 2027",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "offerings.fall-2027.term",
+        "offerings.fall-2027.applicationOpens",
+        "offerings.fall-2027.applicationDeadline"
+      ],
+      "excerpt": "Fall 2027 Early College Scholars January 4, 2027 August 2, 2027",
+      "apiRecordId": null
+    }
+  ],
+  "problems": []
+}
