@@ -64,7 +64,7 @@
     {
       "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "location.format",
@@ -75,7 +75,7 @@
     {
       "url": "https://www.fdu.edu/campuses/metropolitan-campus/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.state"
       ],
@@ -84,7 +84,7 @@
     {
       "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.gradeLevels",
         "eligibility.otherRequirements"
@@ -94,7 +94,7 @@
     {
       "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -103,7 +103,7 @@
     {
       "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "cost.perCreditUsd",
@@ -114,7 +114,7 @@
     {
       "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "credentialEarned"
       ],
@@ -123,7 +123,7 @@
     {
       "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.steps"
       ],
@@ -132,7 +132,7 @@
     {
       "url": "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.spring-2027.term",
         "offerings.spring-2027.applicationOpens",
@@ -141,6 +141,10 @@
       "excerpt": "for the Spring 2027 semester, registration opens on Tuesday, December 15, 2026 (9:00am EST) and closes on Friday, February 19, 2027"
     }
   ],
-  "lastVerified": "2026-12-31",
-  "verificationNotes": null
+  "lastVerified": "2027-01-01",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2027-01-04"
+  }
 }

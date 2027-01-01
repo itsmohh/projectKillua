@@ -70,7 +70,7 @@
     {
       "url": "https://www.essextech.org/page/annual-public-notice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.county",
         "location.state",
@@ -81,7 +81,7 @@
     {
       "url": "https://www.essextech.org/page/career-technical-education",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title"
       ],
@@ -90,7 +90,7 @@
     {
       "url": "https://www.essextech.org/page/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "howToApply.url",
@@ -102,7 +102,7 @@
     {
       "url": "https://www.essextech.org/page/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.gradeLevels"
       ],
@@ -111,7 +111,7 @@
     {
       "url": "https://www.essextech.org/page/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.fall.term"
       ],
@@ -120,17 +120,17 @@
     {
       "url": "https://www.essextech.org/page/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "they will be needed for the interview. Make sure you submit your application and receive the confirmation email."
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2027-01-01",
   "verificationNotes": "The admissions page doesn't give a deadline. It links to a guide our reader isn't allowed to open (its host's robots.txt blocks crawlers), and that guide may have one. The page doesn't say whether it's free.",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-12"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-04"
   }
 }

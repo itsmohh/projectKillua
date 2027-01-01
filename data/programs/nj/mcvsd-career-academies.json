@@ -65,7 +65,7 @@
     {
       "url": "https://www.mcvsd.org/page/career-academy-admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "howToApply.url",
@@ -77,7 +77,7 @@
     {
       "url": "https://www.mcvsd.org/page/career-academy-admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.gradeLevels",
         "eligibility.residencyRequired",
@@ -90,7 +90,7 @@
     {
       "url": "https://www.mcvsd.org/page/career-academy-admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.9th-grade.applicationDeadline"
       ],
@@ -99,7 +99,7 @@
     {
       "url": "https://www.mcvsd.org/page/career-academy-admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.steps"
       ],
@@ -108,7 +108,7 @@
     {
       "url": "https://www.mcvsd.org/page/career-academy-admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.steps"
       ],
@@ -117,7 +117,7 @@
     {
       "url": "https://www.mcvsd.org/page/career-academy-admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -126,7 +126,7 @@
     {
       "url": "https://www.mcvsd.org/page/career-academy-admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -135,7 +135,7 @@
     {
       "url": "https://www.mcvsd.org/page/career-academy-admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -144,7 +144,7 @@
     {
       "url": "https://www.mcvsd.org/page/career-academy-admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -153,7 +153,7 @@
     {
       "url": "https://www.mcvsd.org/page/information-sessions-open-house",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.format"
       ],
@@ -162,17 +162,17 @@
     {
       "url": "https://www.mcvsd.org/page/career-academy-admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.otherRequirements"
       ],
       "excerpt": "Applications must be complete with all supporting materials by May 1 for the following school year. The application is available after March 1"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2027-01-01",
   "verificationNotes": "The page doesn't say whether it's free.",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-12"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-04"
   }
 }

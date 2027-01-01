@@ -44,7 +44,7 @@
     {
       "url": "https://www.ccm.edu/programs/web-development/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.city",
         "location.county",
@@ -56,7 +56,7 @@
     {
       "url": "https://www.ccm.edu/programs/web-development/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title"
       ],
@@ -65,7 +65,7 @@
     {
       "url": "https://www.ccm.edu/programs/web-development/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.format"
       ],
@@ -74,7 +74,7 @@
     {
       "url": "https://www.ccm.edu/admissions/bursar/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "cost.perCreditUsd",
@@ -86,14 +86,14 @@
     {
       "url": "https://www.ccm.edu/programs/web-development/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "Enroll now"
     }
   ],
-  "lastVerified": "2026-12-31",
+  "lastVerified": "2027-01-01",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",

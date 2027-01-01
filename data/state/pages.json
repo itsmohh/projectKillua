@@ -1,7 +1,7 @@
 {
   "https://aci.edu/admissions/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "288b4c6b2bfcc495",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "f67ef42a1127a52f",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -9,8 +9,8 @@
     "broken": false
   },
   "https://aci.edu/primary-programs/dental-assistant-training-program/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "220c7e676ba7e603",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "f19ad3126d861ba7",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -315,91 +315,91 @@
     "broken": false
   },
   "https://eastwick.edu/admissions/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "bcb3a2d86ebfc2fc",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "1ff230389ee9daf0",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 03:01:46 GMT",
+    "lastModified": "Fri, 01 Jan 2027 11:52:16 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/admissions/financial-aid/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "7d6639abdae5cc09",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "a43cb2a28d56dc6d",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 13:02:06 GMT",
+    "lastModified": "Fri, 01 Jan 2027 10:46:10 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/apply/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "77ecbafc13c8f8f1",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "782411f670a5e66f",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 02:49:29 GMT",
+    "lastModified": "Fri, 01 Jan 2027 10:42:51 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "4c481ebb38b1dfd9",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "7b54a0ff01070065",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 13:02:01 GMT",
+    "lastModified": "Fri, 01 Jan 2027 11:00:37 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/construction-technology/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "e2ba3902903aaa14",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "2ed4445e4c220b6f",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 12:52:09 GMT",
+    "lastModified": "Fri, 01 Jan 2027 11:01:41 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/electrician-apprenticeship/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "47f2c48546bc61f7",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "7de4ccb302521e72",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 12:53:25 GMT",
+    "lastModified": "Fri, 01 Jan 2027 11:27:38 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/licensed-practical-nursing/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "e47fb90581df075f",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "3c551dd003d78f1d",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 02:44:38 GMT",
+    "lastModified": "Fri, 01 Jan 2027 11:49:25 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/plumber-apprenticeship/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "ad2a0243407d2296",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "65f197e3d7df5182",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 13:02:04 GMT",
+    "lastModified": "Fri, 01 Jan 2027 11:12:05 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/surgical-technology/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "b9eb33d6b2624aa4",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "f1e1b30d619fcd1f",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 13:01:59 GMT",
+    "lastModified": "Fri, 01 Jan 2027 11:00:50 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://eastwick.edu/program/welding/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "daae5c52fa2ef7a9",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "120ff560ba906718",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 13:02:05 GMT",
+    "lastModified": "Fri, 01 Jan 2027 10:49:00 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -702,8 +702,8 @@
     "broken": false
   },
   "https://rizzierischools.com/apply-now/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "381a7e9be61f7afa",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "f148216a1a7eb0e0",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -711,8 +711,8 @@
     "broken": false
   },
   "https://rizzierischools.com/programs/barbering/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "45c5ee6d58a74271",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "565b0ad6ae03cbfd",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -720,8 +720,8 @@
     "broken": false
   },
   "https://rizzierischools.com/programs/cosmetology/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "289d4000919f2760",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "71c25aa25f42fdc1",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -774,7 +774,7 @@
     "broken": false
   },
   "https://sites.rowan.edu/steam/": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "21a18012c67e6181",
     "etag": "\"a395-6619ed0b1d623\"",
     "lastModified": "Wed, 02 Dec 2026 04:09:54 GMT",
@@ -783,7 +783,7 @@
     "broken": false
   },
   "https://sites.rowan.edu/steam/programs/navigators.html": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "b40f65a72ecb678c",
     "etag": "\"9c07-6619eceba60ee\"",
     "lastModified": "Wed, 02 Dec 2026 04:09:21 GMT",
@@ -891,8 +891,8 @@
     "broken": false
   },
   "https://www.bacnj.com/become-an-apprentice": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "508848aff1898a5c",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "82f2044ee6796bd2",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -989,6 +989,15 @@
     "failures": 0,
     "broken": false
   },
+  "https://www.brookdalecc.edu/continuinged/youth-ged-career-pathways-program/": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "d9e73b191971441e",
+    "etag": null,
+    "lastModified": "Fri, 01 Jan 2027 13:03:00 GMT",
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://www.camdencc.edu/about-1/for-school-districts/dual-credit/": {
     "checkedOn": "2026-12-31",
     "fingerprint": "2b6bd56cb8347192",
@@ -999,7 +1008,7 @@
     "broken": false
   },
   "https://www.camdencc.edu/admissions-financial-aid/how-to-apply/": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "13dae98e06d72f3d",
     "etag": null,
     "lastModified": null,
@@ -1008,7 +1017,7 @@
     "broken": false
   },
   "https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "9ac4d35e5e8a8e3d",
     "etag": null,
     "lastModified": null,
@@ -1026,7 +1035,7 @@
     "broken": false
   },
   "https://www.camdencc.edu/program/automotive-general-technician-2/": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "25cbd2099a2c6a72",
     "etag": null,
     "lastModified": null,
@@ -1035,7 +1044,7 @@
     "broken": false
   },
   "https://www.camdencc.edu/program/cadd-computer-aided-drafting-design/": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "6ae27250bb4e254a",
     "etag": null,
     "lastModified": null,
@@ -1071,28 +1080,28 @@
     "broken": false
   },
   "https://www.ccm.edu/admissions/bursar/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "88720852c9242fd6",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "bcfe78de4fb5ba27",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 13:01:57 GMT",
+    "lastModified": "Fri, 01 Jan 2027 13:03:01 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ccm.edu/admissions/high-school-dual-enrollment/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "b254b70f0e03bb99",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "52d6ad0f9ad2d947",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 13:01:56 GMT",
+    "lastModified": "Fri, 01 Jan 2027 13:03:00 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "bf2347903db8f104",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "9386b9bcb0fb261b",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 13:01:58 GMT",
+    "lastModified": "Fri, 01 Jan 2027 13:03:02 GMT",
     "problem": null,
     "failures": 0,
     "broken": false
@@ -1152,8 +1161,80 @@
     "broken": false
   },
   "https://www.essex.edu/pre-college-readiness/": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "9910143911e5cf42",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "b84751063f6271b1",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.essextech.org/page/admissions": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "33c02fa9e64f6e1d",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.essextech.org/page/annual-public-notice": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "8840d65821656423",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.essextech.org/page/career-technical-education": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "9843b3acdc23c894",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.essextech.org/page/shared-time-program": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "877b92992eb3d7f2",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.fdu.edu/campuses/metropolitan-campus/": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "33afee6298c2a91b",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-fact-sheet/": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "fac08ef2b1ab6e72",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/dual-enrollment/ecde-information-for-high-school-students/": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "9569344d377784fc",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.fdu.edu/lifelong-learning-at-fdu/high-school-programs/summer/": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "de73ebb0a93b512c",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -1197,7 +1278,7 @@
     "broken": false
   },
   "https://www.hccc.edu/programs-courses/continuing-education/programs/events/summer-camp-youth.html": {
-    "checkedOn": "2026-12-29",
+    "checkedOn": "2027-01-01",
     "fingerprint": "8d00eb070f34c350",
     "etag": null,
     "lastModified": null,
@@ -1206,7 +1287,7 @@
     "broken": false
   },
   "https://www.hccc.edu/programs-courses/workforce-development/shipyard-training-program/index.html": {
-    "checkedOn": "2026-12-29",
+    "checkedOn": "2027-01-01",
     "fingerprint": "3f50874a7b8be911",
     "etag": null,
     "lastModified": null,
@@ -1359,7 +1440,7 @@
     "broken": false
   },
   "https://www.mccc.edu/community_youth_jkc_corps.shtml": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "527bcff1d319ab98",
     "etag": null,
     "lastModified": null,
@@ -1421,8 +1502,62 @@
     "failures": 0,
     "broken": false
   },
+  "https://www.mcvsd.org/page/adult-cosmetology": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "423647d7a57ef992",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.mcvsd.org/page/adult-education": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "21da3077fdb8d2bc",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.mcvsd.org/page/career-academy-admissions": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "52a77ade6b922001",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.mcvsd.org/page/information-sessions-open-house": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "b0b0b5d628c5620b",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.mcvsd.org/page/licensed-practical-nursing": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "d39eb4e91a3dcff7",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.mcvsd.org/page/shared-time-admissions": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "7618cd574a9901f5",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://www.monmouthcountyparks.com/page.aspx?ID=5121": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "22d300eb3df2d221",
     "etag": null,
     "lastModified": null,
@@ -1503,30 +1638,30 @@
     "broken": false
   },
   "https://www.newarkyouthonestop.org/": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "3aca4e2ae69ddaa4",
     "etag": "W/\"9b62baf38a689d13494de82e4970a6a6--gzip\"",
     "lastModified": null,
-    "problem": "couldn't connect: fetch failed (Request was cancelled.)",
-    "failures": 1,
+    "problem": null,
+    "failures": 0,
     "broken": false
   },
   "https://www.newarkyouthonestop.org/faqs": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "4b20069052157433",
     "etag": "W/\"181dcbad5adc89134c749f69e0418856\"",
     "lastModified": null,
-    "problem": "couldn't connect: fetch failed (Request was cancelled.)",
-    "failures": 1,
+    "problem": null,
+    "failures": 0,
     "broken": false
   },
   "https://www.newarkyouthonestop.org/syep": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "6e0ff12791cceab9",
     "etag": "W/\"14586501d5a953398c7c65b69f50a7d7--gzip\"",
     "lastModified": null,
-    "problem": "couldn't connect: fetch failed (Request was cancelled.)",
-    "failures": 1,
+    "problem": null,
+    "failures": 0,
     "broken": false
   },
   "https://www.nj.gov/govschool/": {
@@ -1539,7 +1674,7 @@
     "broken": false
   },
   "https://www.nj.gov/labor/career-services/special-services/youth/njyouthcorps.shtml": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "ede7a6f693c74236",
     "etag": null,
     "lastModified": null,
@@ -1718,19 +1853,46 @@
     "failures": 0,
     "broken": false
   },
+  "https://www.pctvs.org/page/admissions": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "ba7dac11b9f154c5",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.pctvs.org/page/apply": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "2e14f3e7afe706ee",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
+  "https://www.pctvs.org/page/licensed-practical-nurse-lpn": {
+    "checkedOn": "2027-01-01",
+    "fingerprint": "38770b598f02797c",
+    "etag": null,
+    "lastModified": null,
+    "problem": null,
+    "failures": 0,
+    "broken": false
+  },
   "https://www.projectselfsufficiency.org/new-jersey-youth-corps": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "2f3faf3097d92ce6",
-    "etag": "W/\"b185cf24e4f2a93d1115599d10392d1a\"",
+    "etag": "W/\"b943ef732b70dc95f41db1012af2e4df\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
     "broken": false
   },
   "https://www.projectselfsufficiency.org/summer-youth-employment-program": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "a49d69a7b396a9ce",
-    "etag": "W/\"2197123977d0c6efc207e27216e5dbff\"",
+    "etag": "W/\"68fecca6646f7224594444d6ee825453\"",
     "lastModified": null,
     "problem": null,
     "failures": 0,
@@ -1800,7 +1962,7 @@
     "broken": false
   },
   "https://www.sprinklerfitters696.org/apprenticeship.aspx": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "f3437f62e6fce60b",
     "etag": null,
     "lastModified": null,
@@ -1809,8 +1971,8 @@
     "broken": false
   },
   "https://www.stevens.edu/admissions/pre-college-programs/how-to-apply": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "69c109aedcd0815e",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "564da9618a015f59",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -1818,8 +1980,8 @@
     "broken": false
   },
   "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "15dc3c7a0a0525a3",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "3601adb2e679278a",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -1827,8 +1989,8 @@
     "broken": false
   },
   "https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses": {
-    "checkedOn": "2026-12-31",
-    "fingerprint": "55e4d4386c53a768",
+    "checkedOn": "2027-01-01",
+    "fingerprint": "b7ddffd422798a28",
     "etag": null,
     "lastModified": null,
     "problem": null,
@@ -1953,7 +2115,7 @@
     "broken": false
   },
   "https://www.uwguc.org/nj-youth-corps-union-county": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "fingerprint": "dcba9f753cfeb3ee",
     "etag": "W/\"1797938934\"",
     "lastModified": "Tue, 22 Dec 2026 11:28:54 GMT",

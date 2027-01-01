@@ -71,7 +71,7 @@
     {
       "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "howToApply.url",
@@ -82,7 +82,7 @@
     {
       "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.day.applicationOpens",
         "offerings.evening.applicationOpens",
@@ -93,7 +93,7 @@
     {
       "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.day.duration",
         "offerings.day.schedule",
@@ -104,7 +104,7 @@
     {
       "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.evening.duration",
         "offerings.evening.schedule",
@@ -115,7 +115,7 @@
     {
       "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.city",
         "location.state",
@@ -126,7 +126,7 @@
     {
       "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.county"
       ],
@@ -135,7 +135,7 @@
     {
       "url": "https://www.pctvs.org/page/licensed-practical-nurse-lpn",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -143,10 +143,10 @@
       "excerpt": "Tuition Fees TEAS ATI Application Form"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2027-01-01",
   "verificationNotes": "Prices, ages and entry rules are in PDFs our reader isn't allowed to open (their host's robots.txt blocks crawlers).",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-12"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-04"
   }
 }

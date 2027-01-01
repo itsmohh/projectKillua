@@ -61,7 +61,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "offerings.fall-2027.duration"
@@ -71,7 +71,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.url",
         "howToApply.steps",
@@ -83,7 +83,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.fall-2027.term"
       ],
@@ -92,7 +92,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.fall-2027.startDate",
         "offerings.fall-2027.endDate"
@@ -102,7 +102,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.fall-2027.schedule"
       ],
@@ -111,7 +111,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.city",
         "location.state",
@@ -122,7 +122,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.county"
       ],
@@ -131,7 +131,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -142,7 +142,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.costNotes"
       ],
@@ -151,7 +151,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.costNotes",
         "howToApply.steps"
@@ -161,7 +161,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.financialAid"
       ],
@@ -170,7 +170,7 @@
     {
       "url": "https://www.mcvsd.org/page/adult-cosmetology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.diplomaOrGedRequired"
       ],
@@ -179,17 +179,17 @@
     {
       "url": "https://www.mcvsd.org/page/adult-education",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.minAge"
       ],
       "excerpt": "Open to all persons 16 years or older who have graduated or left elementary/secondary school"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2027-01-01",
   "verificationNotes": null,
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-12"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-04"
   }
 }

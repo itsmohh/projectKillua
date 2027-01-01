@@ -49,7 +49,7 @@
     {
       "url": "https://aci.edu/primary-programs/dental-assistant-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "location.format"
@@ -59,7 +59,7 @@
     {
       "url": "https://aci.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.city",
         "location.county",
@@ -71,7 +71,7 @@
     {
       "url": "https://aci.edu/primary-programs/dental-assistant-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title"
       ],
@@ -80,7 +80,7 @@
     {
       "url": "https://aci.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.diplomaOrGedRequired"
       ],
@@ -89,7 +89,7 @@
     {
       "url": "https://aci.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -99,7 +99,7 @@
     {
       "url": "https://aci.edu/primary-programs/dental-assistant-training-program/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.financialAid"
       ],
@@ -108,7 +108,7 @@
     {
       "url": "https://aci.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -118,14 +118,14 @@
     {
       "url": "https://aci.edu/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "A class start date must be chosen at that time."
     }
   ],
-  "lastVerified": "2026-12-31",
+  "lastVerified": "2027-01-01",
   "verificationNotes": null,
   "freshness": {
     "tier": "warm",
