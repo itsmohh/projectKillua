@@ -69,7 +69,7 @@
     {
       "url": "https://www.pctvs.org/page/apply",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "howToApply.url",
@@ -81,7 +81,7 @@
     {
       "url": "https://www.pctvs.org/page/apply",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.whoApplies",
         "eligibility.residencyRequired",
@@ -92,7 +92,7 @@
     {
       "url": "https://www.pctvs.org/page/apply",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.otherRequirements",
         "cost.costNotes"
@@ -102,7 +102,7 @@
     {
       "url": "https://www.pctvs.org/page/apply",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.city",
         "location.state",
@@ -115,7 +115,7 @@
     {
       "url": "https://www.pctvs.org/page/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.steps"
       ],
@@ -124,17 +124,17 @@
     {
       "url": "https://www.pctvs.org/page/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.otherRequirements"
       ],
       "excerpt": "evaluation of school transcripts from the previous two school years, final grades, standardized test scores, attendance, discipline"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2027-01-01",
   "verificationNotes": "The apply page doesn't give a deadline. It links to an admissions guide our reader isn't allowed to open (its host's robots.txt blocks crawlers), and that guide may have one. The page doesn't say whether it's free for county residents.",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-12"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-04"
   }
 }

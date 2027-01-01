@@ -66,7 +66,7 @@
     {
       "url": "https://www.essextech.org/page/annual-public-notice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.county",
         "location.state",
@@ -77,7 +77,7 @@
     {
       "url": "https://www.essextech.org/page/career-technical-education",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title"
       ],
@@ -86,7 +86,7 @@
     {
       "url": "https://www.essextech.org/page/shared-time-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "howToApply.url",
@@ -98,7 +98,7 @@
     {
       "url": "https://www.essextech.org/page/shared-time-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.ongoing.schedule"
       ],
@@ -107,7 +107,7 @@
     {
       "url": "https://www.essextech.org/page/shared-time-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.ongoing.term"
       ],
@@ -116,7 +116,7 @@
     {
       "url": "https://www.essextech.org/page/shared-time-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.steps"
       ],
@@ -125,17 +125,17 @@
     {
       "url": "https://www.essextech.org/page/admissions",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "For Special Education or Shared-Time admissions questions, please contact the"
     }
   ],
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2027-01-01",
   "verificationNotes": "Some programs take students all year if there's space. The page gives no deadline for the others. The page doesn't say whether it's free or whether you have to live in Essex County.",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-12"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-04"
   }
 }

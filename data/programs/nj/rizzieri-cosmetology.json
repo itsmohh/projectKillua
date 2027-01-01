@@ -42,7 +42,7 @@
     {
       "url": "https://rizzierischools.com/programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title"
       ],
@@ -51,7 +51,7 @@
     {
       "url": "https://rizzierischools.com/programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.format"
       ],
@@ -60,7 +60,7 @@
     {
       "url": "https://rizzierischools.com/apply-now/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.city",
         "location.county",
@@ -72,7 +72,7 @@
     {
       "url": "https://rizzierischools.com/programs/cosmetology/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "cost.tuitionUsd"
@@ -82,14 +82,14 @@
     {
       "url": "https://rizzierischools.com/apply-now/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "Apply Now | Rizzieri School"
     }
   ],
-  "lastVerified": "2026-12-31",
+  "lastVerified": "2027-01-01",
   "verificationNotes": null,
   "freshness": {
     "tier": "warm",

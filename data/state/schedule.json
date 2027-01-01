@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-31",
+  "lastRun": "2027-01-01",
   "queue": [
     {
       "listing": "camden-practical-nursing",
@@ -9,6 +9,16 @@
         "Page changed: https://www.camdencc.edu/nursing-programs/"
       ],
       "since": "2026-12-30",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "stevens-pre-college-summer",
+      "reasons": [
+        "Page changed: https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs",
+        "Page changed: https://www.stevens.edu/admissions/pre-college-programs/summer-pre-college-programs/courses",
+        "Page changed: https://www.stevens.edu/admissions/pre-college-programs/how-to-apply"
+      ],
+      "since": "2027-01-01",
       "lastVerified": "2026-12-27"
     },
     {
@@ -57,53 +67,83 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "listing": "essex-early-college-summer",
+      "reasons": [
+        "Page changed: https://www.essex.edu/pre-college-readiness/"
+      ],
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "bac-nj-apprenticeship",
+      "reasons": [
+        "Page changed: https://www.bacnj.com/become-an-apprentice"
+      ],
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "listing": "essex-college-courses-in-high-school",
+      "reasons": [
+        "Page changed: https://www.essex.edu/pre-college-readiness/"
+      ],
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-30"
+    },
+    {
       "listing": "aci-dental-assistant",
       "reasons": [
-        "Page changed: https://aci.edu/primary-programs/dental-assistant-training-program/"
+        "Page changed: https://aci.edu/primary-programs/dental-assistant-training-program/",
+        "Page changed: https://aci.edu/admissions/"
       ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
-    },
-    {
-      "listing": "camden-automotive-technician",
-      "reasons": [
-        "Page changed: https://www.camdencc.edu/program/automotive-general-technician-2/"
-      ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
-    },
-    {
-      "listing": "camden-cadd",
-      "reasons": [
-        "Page changed: https://www.camdencc.edu/program/cadd-computer-aided-drafting-design/"
-      ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
     },
     {
       "listing": "ccm-challenger-program",
       "reasons": [
-        "Page changed: https://www.ccm.edu/admissions/high-school-dual-enrollment/"
+        "Page changed: https://www.ccm.edu/admissions/high-school-dual-enrollment/",
+        "Page changed: https://www.ccm.edu/admissions/bursar/",
+        "Page changed: https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/"
       ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "listing": "ccm-data-science-apprenticeship",
+      "reasons": [
+        "Page changed: https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/"
+      ],
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "listing": "ccm-web-development",
+      "reasons": [
+        "Page changed: https://www.ccm.edu/admissions/bursar/"
+      ],
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
     },
     {
       "listing": "eastwick-licensed-practical-nursing",
       "reasons": [
-        "Page changed: https://eastwick.edu/admissions/"
+        "Page changed: https://eastwick.edu/program/licensed-practical-nursing/",
+        "Page changed: https://eastwick.edu/admissions/",
+        "Page changed: https://eastwick.edu/admissions/financial-aid/"
       ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
     },
     {
       "listing": "eastwick-surgical-technology",
       "reasons": [
         "Page changed: https://eastwick.edu/program/surgical-technology/",
-        "Page changed: https://eastwick.edu/admissions/"
+        "Page changed: https://eastwick.edu/admissions/",
+        "Page changed: https://eastwick.edu/admissions/financial-aid/"
       ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
     },
     {
       "listing": "hohokus-electrician",
@@ -113,8 +153,8 @@
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
     },
     {
       "listing": "hohokus-facilities-management",
@@ -124,8 +164,8 @@
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
     },
     {
       "listing": "hohokus-plumber",
@@ -135,8 +175,8 @@
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
     },
     {
       "listing": "hohokus-welding",
@@ -146,8 +186,8 @@
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
     },
     {
       "listing": "rizzieri-barbering",
@@ -155,8 +195,8 @@
         "Page changed: https://rizzierischools.com/programs/barbering/",
         "Page changed: https://rizzierischools.com/apply-now/"
       ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
     },
     {
       "listing": "rizzieri-cosmetology",
@@ -164,8 +204,8 @@
         "Page changed: https://rizzierischools.com/programs/cosmetology/",
         "Page changed: https://rizzierischools.com/apply-now/"
       ],
-      "since": "2026-12-31",
-      "lastVerified": "2026-12-30"
+      "since": "2027-01-01",
+      "lastVerified": "2026-12-31"
     }
   ],
   "facts": {
@@ -256,6 +296,10 @@
     "brookdale-pharmacy-technician": {
       "fingerprint": "a910f22219d7e0ee",
       "changedOn": "2026-12-30"
+    },
+    "brookdale-youth-ged-career-pathways": {
+      "fingerprint": "064e8d237c71559c",
+      "changedOn": "2027-01-01"
     },
     "camden-automotive-technician": {
       "fingerprint": "9223cdebbeea7af3",
@@ -376,6 +420,14 @@
     "essex-tech-shared-time": {
       "fingerprint": "3b810f9317abf3ca",
       "changedOn": "2026-12-30"
+    },
+    "fdu-early-college-dual-enrollment": {
+      "fingerprint": "82a3f9a4d60c0d07",
+      "changedOn": "2027-01-01"
+    },
+    "fdu-early-college-summer": {
+      "fingerprint": "9f5536d5e7cd031f",
+      "changedOn": "2027-01-01"
     },
     "fortis-wayne-electrical-systems": {
       "fingerprint": "28d787e68cae98a8",
