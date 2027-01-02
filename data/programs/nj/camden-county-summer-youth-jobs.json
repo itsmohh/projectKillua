@@ -1,0 +1,131 @@
+{
+  "slug": "camden-county-summer-youth-jobs",
+  "status": "closed",
+  "sponsored": false,
+  "title": "Camden County Summer Youth Work Experience Program",
+  "providerSlug": "camden-county-workforce-development-board",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Paid summer internships for Camden County residents ages 16 to 24. Details for next summer aren't posted yet.",
+  "description": "You go to an orientation and paid training, then work part-time at an internship for seven weeks. You have to do a virtual interview first. Spots are limited.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": "Camden",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Live in Camden County"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "$425 for each 20-hour week in 2026",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.ccwib.com/summeryouthworkexp.html",
+    "steps": null
+  },
+  "offerings": [
+    {
+      "id": "summer-2026",
+      "term": "Summer 2026",
+      "applicationOpens": null,
+      "applicationDeadline": "2026-05-08",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": "7 weeks",
+      "schedule": "20 hours a week",
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ccwib.com/summeryouthworkexp.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "title",
+        "offerings.summer-2026.term",
+        "howToApply.url",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "2026 Summer Youth Work Experience Program"
+    },
+    {
+      "url": "https://www.ccwib.com/images/2026_SYWE_Program_Flyer_-_revised.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Camden County Workforce Development Board Summer Youth Work Experience Program."
+    },
+    {
+      "url": "https://www.ccwib.com/images/2026_SYWE_Program_Flyer_-_revised.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Camden County, New Jersey resident. 16 to 24 years old."
+    },
+    {
+      "url": "https://www.ccwib.com/images/2026_SYWE_Program_Flyer_-_revised.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "paid, in-person training 6/30-7/1"
+    },
+    {
+      "url": "https://www.ccwib.com/images/2026_SYWE_Program_Flyer_-_revised.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Interns will receive a stipend of $425 for each (20 hour) program week completed."
+    },
+    {
+      "url": "https://www.ccwib.com/images/2026_SYWE_Program_Flyer_-_revised.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "offerings.summer-2026.applicationDeadline"
+      ],
+      "excerpt": "Completed applications with all required forms are due by 5/8/26."
+    },
+    {
+      "url": "https://www.ccwib.com/images/2026_SYWE_Program_Flyer_-_revised.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "offerings.summer-2026.duration",
+        "offerings.summer-2026.schedule"
+      ],
+      "excerpt": "Must be available for 7 consecutive weeks of employment 7/6-8/21 (20 hour per week)"
+    }
+  ],
+  "lastVerified": "2026-12-30",
+  "verificationNotes": "The 2026 program is over and 2027 isn't posted yet. The page doesn't say where the internships are. It pays by the week, which the summer job format can't show yet, so it's listed as a youth program. Ask the owner."
+}

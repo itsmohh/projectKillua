@@ -59,7 +59,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/workforce-development/shipyard-training-program/index.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title"
       ],
@@ -68,7 +68,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/workforce-development/shipyard-training-program/index.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "cost.stipendOrWage"
@@ -78,7 +78,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/workforce-development/shipyard-training-program/index.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "credentialEarned"
       ],
@@ -87,7 +87,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/workforce-development/shipyard-training-program/index.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.format"
       ],
@@ -96,7 +96,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/workforce-development/shipyard-training-program/index.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.city",
         "location.county",
@@ -107,7 +107,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/workforce-development/shipyard-training-program/index.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -117,7 +117,7 @@
     {
       "url": "https://www.hccc.edu/programs-courses/workforce-development/shipyard-training-program/index.html",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.next-group.term",
         "offerings.next-group.schedule"
@@ -125,8 +125,8 @@
       "excerpt": "Start: Fall 2026 Schedule: Monday – Friday 7:30 A.M. – 4:30 P.M."
     }
   ],
-  "lastVerified": "2026-12-29",
-  "verificationNotes": "The page still says \"Start: Fall 2026\", which has passed. We don't show a start date until the next one is posted.",
+  "lastVerified": "2027-01-01",
+  "verificationNotes": "The page still says \"Start: Fall 2026\", which has passed. We don't show a start date until the next one is posted. No age or grade on the provider's site (looked on 2026-12-30). No deadline on the provider's site (looked on 2026-12-30).",
   "freshness": {
     "tier": "hot",
     "nextCheckDue": "2027-01-01"

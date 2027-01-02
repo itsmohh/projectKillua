@@ -47,7 +47,7 @@
     {
       "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title"
       ],
@@ -56,7 +56,7 @@
     {
       "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.minAge",
         "eligibility.maxAge",
@@ -68,7 +68,7 @@
     {
       "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "cost.stipendOrWage"
@@ -78,7 +78,7 @@
     {
       "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps",
@@ -89,7 +89,7 @@
     {
       "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.city",
         "location.county",
@@ -101,15 +101,15 @@
     {
       "url": "https://www.mccc.edu/community_youth_jkc_corps.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.format"
       ],
       "excerpt": "Through a combination of classes for the HSE prep and community service experience"
     }
   ],
-  "lastVerified": "2026-12-28",
-  "verificationNotes": null,
+  "lastVerified": "2027-01-01",
+  "verificationNotes": "No deadline on the provider's site (looked on 2026-12-30).",
   "freshness": {
     "tier": "hot",
     "nextCheckDue": "2026-12-31"

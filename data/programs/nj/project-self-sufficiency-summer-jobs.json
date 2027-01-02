@@ -67,7 +67,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/summer-youth-employment-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "eligibility.otherRequirements"
@@ -77,7 +77,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/summer-youth-employment-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "location.format"
@@ -87,7 +87,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/summer-youth-employment-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps",
@@ -98,7 +98,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/summer-youth-employment-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "offerings.summer-2027.term"
       ],
@@ -107,7 +107,7 @@
     {
       "url": "https://www.projectselfsufficiency.org/summer-youth-employment-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-29",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.city",
         "location.county",
@@ -117,8 +117,8 @@
       "excerpt": "127 Mill Street, Newton, NJ 07860"
     }
   ],
-  "lastVerified": "2026-12-29",
-  "verificationNotes": null,
+  "lastVerified": "2027-01-01",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-30). No deadline on the provider's site (looked on 2026-12-30).",
   "freshness": {
     "tier": "hot",
     "nextCheckDue": "2026-12-31"

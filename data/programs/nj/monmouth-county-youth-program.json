@@ -1,0 +1,97 @@
+{
+  "slug": "monmouth-county-youth-program",
+  "status": "published",
+  "sponsored": false,
+  "title": "Monmouth County Youth Program",
+  "providerSlug": "monmouth-county-workforce-development",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Job training and paid work experience for people ages 16 to 24 in Monmouth County, whether or not they're in school.",
+  "description": "You start with Kick Start, a six-day class that gets you ready for work. After that, you can get paid work experience, help with a high school equivalency diploma or college, and career advice. It's for young people who face barriers to getting a job, so ask if you qualify.",
+  "location": {
+    "format": null,
+    "city": null,
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Face barriers to getting a job"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Paid work experience, amount not posted",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.visitmonmouth.com/page.aspx?ID=4866",
+    "steps": [
+      "Call the county's workforce development office."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.visitmonmouth.com/page.aspx?ID=4866",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "provides services to both in school and out of school youth, ages 16-24, who face barriers to employment"
+    },
+    {
+      "url": "https://www.visitmonmouth.com/page.aspx?ID=4866",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "title",
+        "location.county"
+      ],
+      "excerpt": "The Monmouth County Division of Workforce Development Youth Program"
+    },
+    {
+      "url": "https://www.visitmonmouth.com/page.aspx?ID=4866",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "The program framework is built around paid work experience, high school equivalency, post-secondary education"
+    },
+    {
+      "url": "https://www.visitmonmouth.com/page.aspx?ID=4866",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "For additional information please contact us"
+    },
+    {
+      "url": "https://www.visitmonmouth.com/page.aspx?ID=4866",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "Monmouth County, NJ. All Rights Reserved."
+    }
+  ],
+  "lastVerified": "2026-12-30",
+  "verificationNotes": "The page doesn't say if the six-day class is paid, or if you have to live in the county. No deadline on the provider's site (looked on 2026-12-30)."
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "camden-college-now",
+  "status": "published",
+  "sponsored": false,
+  "title": "College Now",
+  "providerSlug": "camden-county-college",
+  "category": "pre_college",
+  "dualEnrollment": true,
+  "trades": [],
+  "summary": "Take Camden County College classes on campus while you are still in high school. Homeschooled students can join too.",
+  "description": "You can start the summer before your junior year. If you take enough classes, you may be able to finish an associate degree before you graduate from high school.",
+  "location": {
+    "format": "in_person",
+    "city": "Blackwood",
+    "county": "Camden",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Going into junior year, or older",
+      "A letter from your school counselor or principal",
+      "A placement test, unless your SAT scores excuse you"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "You pay for your courses, with a discount of one credit on up to two courses. Ask the college for the current price."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+    "steps": [
+      "Get a letter of recommendation from your school counselor or principal.",
+      "Take the placement test, or send your SAT scores.",
+      "Book a registration appointment, and go with a parent or guardian.",
+      "Pay for your courses."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "The College Now Campus Course program allows traditional high school students as well as homeschooled students"
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Students can begin taking courses at Camden County College as a rising junior"
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Obtain a letter of recommendation on school letterhead from high school guidance counselor or principal."
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Take the College Accuplacer or provide an official copy of SAT scores."
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps",
+        "howToApply.url"
+      ],
+      "excerpt": "Schedule a registration appointment in advance. A parent or guardian must attend the appointment along with the student."
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.type",
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "Pay for courses. Students receive a one-credit discount on up to two courses."
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Blackwood Campus Directions & Map"
+    }
+  ],
+  "lastVerified": "2026-12-31",
+  "verificationNotes": "No deadline on the provider's site (looked on 2026-12-31)."
+}

@@ -21,7 +21,7 @@
     "minAge": null,
     "maxAge": null,
     "gradeLevels": null,
-    "diplomaOrGedRequired": null,
+    "diplomaOrGedRequired": true,
     "residencyRequired": null,
     "otherRequirements": null
   },
@@ -41,12 +41,25 @@
       "Speak with an admissions representative."
     ]
   },
-  "offerings": [],
+  "offerings": [
+    {
+      "id": "rolling",
+      "term": "Any time",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": true,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "unknown"
+    }
+  ],
   "sources": [
     {
       "url": "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology/certificate",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "credentialEarned"
@@ -56,7 +69,7 @@
     {
       "url": "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology/certificate",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "credentialEarned"
@@ -66,7 +79,7 @@
     {
       "url": "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology/certificate",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.format"
       ],
@@ -75,7 +88,7 @@
     {
       "url": "https://www.lincolntech.edu/campus/south-plainfield-nj/programs/welding-technology",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.city",
         "location.county",
@@ -87,7 +100,7 @@
     {
       "url": "https://www.lincolntech.edu/financial-assistance/info",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -97,7 +110,7 @@
     {
       "url": "https://www.lincolntech.edu/financial-assistance/info",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.financialAid"
       ],
@@ -106,15 +119,34 @@
     {
       "url": "https://www.lincolntech.edu/admissions/process",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
       ],
       "excerpt": "they’ll walk you step-by-step through the admissions process"
+    },
+    {
+      "url": "https://www.lincolntech.edu/about/frequently-asked-questions-about-lincoln-tech",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "Be a high school graduate or have a state-approved high school equivalency credential"
+    },
+    {
+      "url": "https://www.lincolntech.edu/about/frequently-asked-questions-about-lincoln-tech",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "offerings.rolling.term",
+        "offerings.rolling.rollingAdmission"
+      ],
+      "excerpt": "Students can enroll at any time during the year."
     }
   ],
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2027-01-01",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",

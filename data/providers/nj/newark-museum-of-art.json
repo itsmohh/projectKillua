@@ -1,0 +1,34 @@
+{
+  "slug": "newark-museum-of-art",
+  "name": "The Newark Museum of Art",
+  "type": "nonprofit",
+  "website": "https://newarkmuseumart.org/",
+  "state": "NJ",
+  "county": "Essex",
+  "city": "Newark",
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://newarkmuseumart.org/program/explorers/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "The Newark Museum of Art"
+    },
+    {
+      "url": "https://newarkmuseumart.org/program/explorers/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "49 Washington Street Newark, NJ 07102"
+    }
+  ],
+  "lastVerified": "2026-12-30"
+}

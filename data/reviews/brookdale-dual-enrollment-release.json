@@ -1,0 +1,134 @@
+{
+  "listing": "brookdale-dual-enrollment-release",
+  "reviewed": "ec2afc335ee916884713b3c80f62d1306f71371cad29a0c5c70291d7d9cfed60",
+  "reviewedOn": "2026-12-31",
+  "agrees": false,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": true,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-release-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "title",
+        "eligibility.gradeLevels",
+        "howToApply.url"
+      ],
+      "excerpt": "The Dual Enrollment Release Program allows qualified high school seniors to be released from their high school for half a day",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-release-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.format",
+        "location.city"
+      ],
+      "excerpt": "to take college-level courses at Brookdale’s Lincroft campus or any of Brookdale’s Higher Education Centers.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/regional-locations/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.county"
+      ],
+      "excerpt": "With locations throughout Monmouth County, Brookdale Community College brings educational opportunities closer to you.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/regional-locations/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "Lincroft, NJ 07738",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Attend a high school that participates in the Dual Enrollment Program",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Have junior or senior status and the recommendation of a high school guidance counselor",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Meet all eligibility requirements set by the College or have the following SAT/ACT scores:",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-release-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "responsible for all costs associated with attending Brookdale Community College including tuition, books, fees, course materials, and transportation.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "In many cases, students pay a reduced tuition price for dual enrollment coursework.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Submit a Brookdale Community College application ( the $30 application fee is waived for Dual Enrollment applicants)",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Sign a Brookdale Community College release form (Student and parent will sign)",
+      "apiRecordId": null
+    }
+  ],
+  "problems": [
+    "The listing gives no price and says to ask. The college's tuition page links to its 2026-27 rates: $253.75 a credit with fees for county residents. It should show this, noting that some dual enrollment students pay less."
+  ]
+}

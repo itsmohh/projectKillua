@@ -1,0 +1,140 @@
+{
+  "slug": "rcbc-high-school-students",
+  "status": "published",
+  "sponsored": false,
+  "title": "College Courses for High School Students",
+  "providerSlug": "rowan-college-burlington-county",
+  "category": "pre_college",
+  "dualEnrollment": true,
+  "trades": [],
+  "summary": "Take college classes at Rowan College at Burlington County outside of your high school hours, in person or online.",
+  "description": "You can take classes at the Mount Laurel or Mount Holly campus, or online. Some online classes cost 25% less for high school students. An admissions staff member helps you with the application and any classes you need first.",
+  "location": {
+    "format": "hybrid",
+    "city": "Mount Laurel",
+    "county": "Burlington",
+    "state": "NJ",
+    "zip": "08054"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Current high school student"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$258 a credit if you live in Burlington County, or $277 in other New Jersey counties. That includes a $22.50 fee for course materials. Some courses have extra fees. High school students get 25% off tuition for some online classes.",
+    "perCreditUsd": 258,
+    "hasHigherPrices": true
+  },
+  "credentialEarned": "College credits",
+  "howToApply": {
+    "url": "https://rcbc.edu/high-school-students",
+    "steps": [
+      "Contact the Office of Outreach and Admissions.",
+      "Fill out the special application for high school students."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "title",
+        "credentialEarned"
+      ],
+      "excerpt": "Get credit for classes you take directly through RCBC outside of high school hours."
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Courses can be taken in person at our Mount Laurel or Mount Holly campuses as well as online"
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "900 College Circle, Mount Laurel, New Jersey 08054"
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.url"
+      ],
+      "excerpt": "RCBC offers many opportunities for current high school students"
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "available at a 25% tuition discount for high school students"
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "should reach out to the Office of Outreach and Admissions"
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "completion of a special high school student application"
+    },
+    {
+      "url": "https://www.rcbc.edu/tuition",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Burlington County Residents Per Credit Tuition: $235.50 *ACCESS Fee: $22.50 Course Fees: Fees varies by course (PDF) Total: $258.00"
+    },
+    {
+      "url": "https://www.rcbc.edu/tuition",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Out-of-County Residents Per Credit Tuition: $254.50 *ACCESS Fee: $22.50 Course Fees: Fees varies by course (PDF) Total: $277.00"
+    }
+  ],
+  "lastVerified": "2026-12-30",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-30). No deadline on the provider's site (looked on 2026-12-30)."
+}

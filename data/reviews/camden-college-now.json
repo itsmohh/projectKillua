@@ -1,0 +1,108 @@
+{
+  "listing": "camden-college-now",
+  "reviewed": "4c6cac390e7527475a221978507c0d6cfab02451c4295e7513054c4031f92f72",
+  "reviewedOn": "2026-12-31",
+  "agrees": false,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": true,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "title",
+        "location.format",
+        "howToApply.url"
+      ],
+      "excerpt": "The College Now Campus Course program allows traditional high school students as well as homeschooled students",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.city"
+      ],
+      "excerpt": "Blackwood Campus, Community Center 106",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/blackwood-directions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "200 College Dr, Blackwood, NJ 08012-0200",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Students can begin taking courses at Camden County College as a rising junior",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Obtain a letter of recommendation on school letterhead from high school guidance counselor or principal.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Take the College Accuplacer or provide an official copy of SAT scores.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.type",
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "Pay for courses. Students receive a one-credit discount on up to two courses.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.camdencc.edu/about-1/for-school-districts/college-now/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Schedule a registration appointment in advance. A parent or guardian must attend the appointment along with the student.",
+      "apiRecordId": null
+    }
+  ],
+  "problems": [
+    "The listing gives no price and says to ask. The college's tuition page links to a price list showing $220 a credit with fees for county residents. It should show this, or say why it doesn't apply.",
+    "The page gives Blackwood only as the contact office. It doesn't say classes are there, and the college also has Camden and Cherry Hill locations."
+  ]
+}

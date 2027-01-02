@@ -1,0 +1,151 @@
+{
+  "slug": "berkeley-dual-enrollment",
+  "status": "published",
+  "sponsored": false,
+  "title": "Dual Enrollment",
+  "providerSlug": "berkeley-college",
+  "category": "pre_college",
+  "dualEnrollment": true,
+  "trades": [],
+  "summary": "Juniors and seniors at partner high schools can earn Berkeley College credits before they graduate.",
+  "description": "Courses cover areas like fashion, health services and information technology. Depending on your high school, you take them at school, at a Berkeley campus or online. Your high school needs an agreement with the college, so ask your school counselor.",
+  "location": {
+    "format": "hybrid",
+    "city": "Woodland Park",
+    "county": "Passaic",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      11,
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to a high school that has an agreement with Berkeley College",
+      "Be approved by your school counselor or another school official",
+      "A parent or guardian's permission if you are under 18"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": [
+      "Berkeley College Grants, which depend on the agreement with your school"
+    ],
+    "costNotes": "You or your high school pay the course fees before the course starts. The page does not give the amount, so ask your school counselor."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+    "steps": [
+      "Ask your school counselor how to apply.",
+      "Send in the Dual Enrollment application and pay the course fees."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "title",
+        "location.format"
+      ],
+      "excerpt": "You may be able to take courses at your high school, at one of the Berkeley College campuses, or through Berkeley College Online"
+    },
+    {
+      "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "Campuses are conveniently located in Newark, Woodbridge, and Woodland Park, NJ"
+    },
+    {
+      "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "You must be a junior or senior."
+    },
+    {
+      "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "You must attend a high school that has entered into agreement with Berkeley College to participate in Dual Enrollment."
+    },
+    {
+      "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "You must be approved by a high school guidance counselor or other school official"
+    },
+    {
+      "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "If you’re under the age of 18, you must obtain permission from their parents or legal guardians"
+    },
+    {
+      "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "Course fees may be paid by each individual student or the high school (on behalf of a group of students)."
+    },
+    {
+      "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Course fees are payable in advance."
+    },
+    {
+      "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.financialAid"
+      ],
+      "excerpt": "Berkeley College Grants are available to assist students participating in Dual Enrollment. Award amounts are subject to agreement."
+    },
+    {
+      "url": "https://berkeleycollege.edu/academics/pre-college-programs/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Students are required to submit a Dual Enrollment Application and provide payment for required course fees"
+    }
+  ],
+  "lastVerified": "2026-12-31",
+  "verificationNotes": "No deadline on the provider's site (looked on 2026-12-31)."
+}

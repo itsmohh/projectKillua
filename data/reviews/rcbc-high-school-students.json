@@ -1,0 +1,125 @@
+{
+  "listing": "rcbc-high-school-students",
+  "reviewed": "f9ec48f8650d55e4b37232536e1da1c6386b7c2eb381b712c86a449d79693349",
+  "reviewedOn": "2026-12-30",
+  "agrees": false,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": false,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "title",
+        "credentialEarned"
+      ],
+      "excerpt": "Get credit for classes you take directly through RCBC outside of high school hours.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Courses can be taken in person at our Mount Laurel or Mount Holly campuses as well as online!",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip",
+        "provider.name",
+        "provider.website",
+        "provider.state",
+        "provider.county",
+        "provider.city"
+      ],
+      "excerpt": "900 College Circle, Mount Laurel, New Jersey 08054",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "RCBC offers many opportunities for current high school students",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://rcbc.edu/tuition",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.type",
+        "cost.perCreditUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Total: $258.00",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://rcbc.edu/tuition",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "Total: $277.00",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://rcbc.edu/tuition",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Students will pay the same $22.50 per credit rate for course materials.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Select online courses with RCBC are available at a 25% tuition discount for high school students!",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "to address any potential pre-requisites and completion of a special high school student application.",
+      "apiRecordId": null
+    }
+  ],
+  "problems": [
+    "The tuition page charges more for culinary courses: $607 a credit for Burlington County residents and $634.50 for other New Jersey counties. The listing doesn't mention it.",
+    "The tuition page prices Health Sciences courses at $258.50 or $277.50 a credit, and the course materials fee is extra and varies. The listing's price says materials are included.",
+    "The description says some online classes cost 25% less. The page says the 25% discount is on tuition, so it doesn't cover the $22.50 a credit materials fee.",
+    "The listing says only current high school students can join. The college's Apply page also includes homeschool students."
+  ]
+}

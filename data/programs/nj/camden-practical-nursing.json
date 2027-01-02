@@ -42,7 +42,7 @@
       "Attend an information session.",
       "Apply to Camden County College.",
       "Take the TEAS test.",
-      "Send in the practical nursing application and all documents by the deadline."
+      "Send in the practical nursing application and all documents by the deadline. If you mail them, they must be postmarked by January 27, 2027."
     ]
   },
   "offerings": [
@@ -63,7 +63,7 @@
     {
       "url": "https://www.camdencc.edu/program/practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -72,7 +72,7 @@
     {
       "url": "https://www.camdencc.edu/program/practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -81,7 +81,7 @@
     {
       "url": "https://www.camdencc.edu/program/practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.format",
         "location.city",
@@ -93,7 +93,7 @@
     {
       "url": "https://www.camdencc.edu/program/practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -103,7 +103,7 @@
     {
       "url": "https://www.camdencc.edu/program/practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -112,7 +112,7 @@
     {
       "url": "https://www.camdencc.edu/program/practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -121,7 +121,7 @@
     {
       "url": "https://www.camdencc.edu/program/practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps"
       ],
@@ -130,7 +130,7 @@
     {
       "url": "https://www.camdencc.edu/program/practical-nursing/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps"
       ],
@@ -139,7 +139,7 @@
     {
       "url": "https://www.camdencc.edu/admissions-financial-aid/tuition-and-payment/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.costNotes"
@@ -149,7 +149,7 @@
     {
       "url": "https://www.camdencc.edu/nursing-programs/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.url",
         "howToApply.steps",
@@ -160,7 +160,16 @@
     {
       "url": "https://www.camdencc.edu/nursing-programs/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "If mailing, must be postmarked by January 27, 2027."
+    },
+    {
+      "url": "https://www.camdencc.edu/nursing-programs/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.fall-2027.term",
         "offerings.fall-2027.startDate"
@@ -170,14 +179,14 @@
     {
       "url": "https://www.camdencc.edu/nursing-programs/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.fall-2027.schedule"
       ],
       "excerpt": "Evening & Daytime PN program options available"
     }
   ],
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2027-01-02",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",

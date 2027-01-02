@@ -174,6 +174,56 @@
       "providers": [
         "passaic-county-technical-vocational-schools"
       ]
+    },
+    "board-camden": {
+      "providers": [
+        "camden-county-workforce-development-board"
+      ]
+    },
+    "summer-jobs-camden": {
+      "providers": [
+        "camden-county-workforce-development-board"
+      ]
+    },
+    "board-greater-raritan": {
+      "providers": [
+        "greater-raritan-workforce-development-board"
+      ]
+    },
+    "summer-jobs-somerset": {
+      "providers": [
+        "greater-raritan-workforce-development-board"
+      ]
+    },
+    "city-camden": {
+      "providers": [
+        "city-of-camden"
+      ]
+    },
+    "museum-newark": {
+      "providers": [
+        "newark-museum-of-art"
+      ]
+    },
+    "board-monmouth": {
+      "providers": [
+        "monmouth-county-workforce-development"
+      ]
+    },
+    "summer-jobs-monmouth": {
+      "providers": [
+        "monmouth-county-workforce-development"
+      ]
+    },
+    "board-bergen": {
+      "providers": [
+        "bergen-county-job-center"
+      ]
+    },
+    "park-monmouth": {
+      "providers": [
+        "monmouth-county-park-system"
+      ]
     }
   },
   "checks": {
@@ -342,11 +392,6 @@
       "note": "Its website refuses our reader.",
       "checkedOn": "2026-12-28"
     },
-    "board-greater-raritan": {
-      "status": "blocked",
-      "note": "Its website's security certificate is wrong, so we can't open it safely.",
-      "checkedOn": "2026-12-28"
-    },
     "nces-3400050": {
       "status": "blocked",
       "note": "Its new site, polytech.hcvsd.org, has a robots.txt that doesn't allow our reader.",
@@ -436,6 +481,96 @@
       "status": "blocked",
       "note": "Its website refuses our reader.",
       "checkedOn": "2026-12-29"
+    },
+    "board-ocean": {
+      "status": "not_checked",
+      "note": "Its youth work program's listing is waiting for review. Once it's live, add ocean-county-career-center to its providers in links.",
+      "checkedOn": "2027-01-02"
+    },
+    "board-morris-sussex-warren": {
+      "status": "not_checked",
+      "note": "Partly checked: its youth page sends people to msw-jobtraining.org, which our own network settings block.",
+      "checkedOn": "2026-12-29"
+    },
+    "board-burlington": {
+      "status": "not_checked",
+      "note": "Partly checked: its main page says the board doesn't run programs itself. Look for who runs its youth program.",
+      "checkedOn": "2026-12-29"
+    },
+    "board-essex": {
+      "status": "not_checked",
+      "note": "Partly checked: its training division's page doesn't describe a youth program.",
+      "checkedOn": "2026-12-29"
+    },
+    "board-hudson": {
+      "status": "not_checked",
+      "note": "Partly checked: its home page mentions NJ Build, but gives no ages or how to apply.",
+      "checkedOn": "2026-12-29"
+    },
+    "sponsor-sheet-metal-workers-local-22-jatc-07033": {
+      "status": "not_checked",
+      "note": "Partly checked: its join page and application don't give pay, or say when applications are taken.",
+      "checkedOn": "2026-12-29"
+    },
+    "board-gloucester": {
+      "status": "not_checked",
+      "note": "Its youth program's listing is waiting for review. Once it's live, add rcsj-youth-literacy-education to its programs in links.",
+      "checkedOn": "2026-12-29"
+    },
+    "ymca-ridgewood": {
+      "status": "not_checked",
+      "note": "Partly checked: its camp counselor page gives pay but no minimum age. Camp Bernie's own site, campbernieymca.org, is blocked by our own network settings.",
+      "checkedOn": "2026-12-31"
+    },
+    "ymca-hamilton": {
+      "status": "not_checked",
+      "note": "Partly checked: its hiring page has no summer job for people under 18 yet. Look for 2027 camp jobs.",
+      "checkedOn": "2026-12-31"
+    },
+    "ymca-newark": {
+      "status": "not_checked",
+      "note": "Partly checked: its jobs are on a separate hiring site that we have not read.",
+      "checkedOn": "2026-12-31"
+    },
+    "city-linden": {
+      "status": "not_checked",
+      "note": "Partly checked: its job page had only full-time and part-time adult jobs. Look at its Youth Job Readiness page.",
+      "checkedOn": "2026-12-31"
+    },
+    "park-morris": {
+      "status": "not_checked",
+      "note": "Partly checked: its job page listed no summer jobs. Look again for 2027 seasonal positions.",
+      "checkedOn": "2026-12-31"
+    },
+    "ipeds-186283": {
+      "status": "not_checked",
+      "note": "Eight of its 2027 summer programs are waiting for review. DJ Academy has different dates on two pages, and Solo Vocal Artist still shows 2026.",
+      "checkedOn": "2027-01-02"
+    },
+    "ipeds-186432": {
+      "status": "not_checked",
+      "note": "Its ACE program's listing is waiting for review.",
+      "checkedOn": "2027-01-02"
+    },
+    "ipeds-186584": {
+      "status": "not_checked",
+      "note": "Partly checked: its pre-college page lists summer 2027 courses, but the prices are on pcs.shu.edu, which our own network settings block.",
+      "checkedOn": "2027-01-02"
+    },
+    "ipeds-186618": {
+      "status": "not_checked",
+      "note": "Partly checked: juniors and seniors can take one or two courses, but the page doesn't give the price.",
+      "checkedOn": "2027-01-02"
+    },
+    "ipeds-187444": {
+      "status": "not_checked",
+      "note": "Partly checked: its special programs page lists nothing for high school students. Look for its pre-college page.",
+      "checkedOn": "2027-01-02"
+    },
+    "ipeds-186876": {
+      "status": "not_checked",
+      "note": "Partly checked: its home page links to nothing for high school students. Look for dual credit and summer camps.",
+      "checkedOn": "2027-01-02"
     }
   }
 }

@@ -1,0 +1,168 @@
+{
+  "slug": "greater-raritan-summer-youth-jobs",
+  "status": "closed",
+  "sponsored": false,
+  "title": "Greater Raritan Summer Youth Work Experience Program",
+  "providerSlug": "greater-raritan-workforce-development-board",
+  "category": "summer_job",
+  "trades": [],
+  "summary": "Paid summer jobs with local employers for people ages 16 to 24 who live in Somerset or Hunterdon County. The 2026 program is over.",
+  "description": "You work 180 hours for an employer and spend 20 hours on job-readiness training. Jobs include office work, summer camps and maintenance. You're paid once you finish all 200 hours. The board says it's planning a 2027 program.",
+  "location": {
+    "format": null,
+    "city": null,
+    "county": null,
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Live in Somerset or Hunterdon County"
+    ]
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "job": {
+    "payType": "hourly",
+    "payUsd": 17,
+    "payMaxUsd": null,
+    "payYear": 2026,
+    "hours": "200 hours in total",
+    "workingPapers": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://thegrwdb.org/applications-available-for-2026-summer-youth-work-experience-program-in-hunterdon-and-somerset-counties/",
+    "steps": [
+      "Fill out the application packet on the board's website and email it in."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "summer-2026",
+      "term": "Summer 2026",
+      "applicationOpens": null,
+      "applicationDeadline": "2026-07-02",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://thegrwdb.org/wp-content/uploads/SYWEP_Updated_fillable-complete-Application-and-Packet-2026.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "title",
+        "howToApply.steps"
+      ],
+      "excerpt": "The Greater Raritan Summer Youth Work Experience Program (SYWEP) gives young people the chance to earn money"
+    },
+    {
+      "url": "https://thegrwdb.org/wp-content/uploads/SYWEP_Updated_fillable-complete-Application-and-Packet-2026.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Ages 16–24 • Live in Somerset or Hunterdon County"
+    },
+    {
+      "url": "https://thegrwdb.org/wp-content/uploads/GRWDB_SYWEP_2026-Program-Flyer.Updated.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "cost.type",
+        "job.payType",
+        "job.payUsd",
+        "job.hours"
+      ],
+      "excerpt": "Each participant will be paid a stipend of $17 an hour for 200 hours"
+    },
+    {
+      "url": "https://thegrwdb.org/wp-content/uploads/SYWEP_Updated_fillable-complete-Application-and-Packet-2026.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "title",
+        "job.hours"
+      ],
+      "excerpt": "180 hours with employer/20 hours on independent job readiness training"
+    },
+    {
+      "url": "https://thegrwdb.org/wp-content/uploads/SYWEP_Updated_fillable-complete-Application-and-Packet-2026.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "job.hours"
+      ],
+      "excerpt": "Stipend payment when the 200 hours are completed."
+    },
+    {
+      "url": "https://thegrwdb.org/applications-available-for-2026-summer-youth-work-experience-program-in-hunterdon-and-somerset-counties/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "FOUND SUCCESS WITH 2026 SUMMER YOUTH WORK EXPERIENCE PROGRAM; 2027 PROGRAM BEING PLANNED"
+    },
+    {
+      "url": "https://thegrwdb.org/wp-content/uploads/SYWEP_Updated_fillable-complete-Application-and-Packet-2026.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "job.payYear",
+        "offerings.summer-2026.term"
+      ],
+      "excerpt": "2026 Intake Application"
+    },
+    {
+      "url": "https://thegrwdb.org/wp-content/uploads/GRWDB_SYWEP_2026-Program-Flyer.Updated.pdf",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "offerings.summer-2026.applicationDeadline"
+      ],
+      "excerpt": "Completed applications are due to the GRWDB by Thursday, July 2, 2026."
+    },
+    {
+      "url": "https://thegrwdb.org/applications-available-for-2026-summer-youth-work-experience-program-in-hunterdon-and-somerset-counties/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "howToApply.url",
+        "title"
+      ],
+      "excerpt": "During the 2026 Summer Youth Work Experience Program (SYWEP), sponsored by the Greater Raritan Workforce Development Board"
+    },
+    {
+      "url": "https://thegrwdb.org/applications-available-for-2026-summer-youth-work-experience-program-in-hunterdon-and-somerset-counties/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "with funding from the New Jersey Department of Labor and Workforce Development"
+    }
+  ],
+  "lastVerified": "2026-12-30",
+  "verificationNotes": "The board asked the state on December 17, 2026 for money for a 2027 program, which would take ages 14 to 24. It isn't confirmed, so we show the 2026 ages. The jobs are in two counties, so no single county is given."
+}

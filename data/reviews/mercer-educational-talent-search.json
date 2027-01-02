@@ -1,0 +1,97 @@
+{
+  "listing": "mercer-educational-talent-search",
+  "reviewed": "96418b7b1424a39dd9c505911cf90807a7140513b025a920b87b84ef0faf72bb",
+  "reviewedOn": "2027-01-01",
+  "agrees": false,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": false,
+    "wording": false,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/talentsearch/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "title",
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "Educational Talent Search provides the following services to Trenton youth (grades 8-12).",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Trenton NJ, 08608",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/who.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Be at least 11 years old",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/who.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Reside in Trenton, NJ Demonstrate academic potential Meet low income guidelines",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "All services are free!",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Click here to complete our application.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/news_events.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Remember to re-register for Educational Talent Search each school year.",
+      "apiRecordId": null
+    }
+  ],
+  "problems": [
+    "The listing says in person. The \"Let Us Help\" page says \"We are providing all of these services remotely!\", though it also describes counseling at schools and at the office.",
+    "The pages don't clearly show it runs this school year. The newest dates on the news page are 2023-2024 test dates, and the college tours page has none."
+  ]
+}

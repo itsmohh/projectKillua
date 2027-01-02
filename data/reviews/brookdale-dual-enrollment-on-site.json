@@ -1,0 +1,115 @@
+{
+  "listing": "brookdale-dual-enrollment-on-site",
+  "reviewed": "0b0088bd40cb80ab6b86a9256d0e6d3c6ce054d66dd314647a7074e70d34fb8e",
+  "reviewedOn": "2026-12-31",
+  "agrees": false,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": true,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-on-site-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "title",
+        "location.format",
+        "eligibility.gradeLevels",
+        "howToApply.url"
+      ],
+      "excerpt": "The Dual Enrollment On-Site Program allows qualified seniors to enroll in select Brookdale Community College courses delivered at their high school.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/regional-locations/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.county"
+      ],
+      "excerpt": "With locations throughout Monmouth County, Brookdale Community College brings educational opportunities closer to you.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-on-site-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.county"
+      ],
+      "excerpt": "Monmouth County Arts High School",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/regional-locations/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "Lincroft, NJ 07738",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Attend a high school that participates in the Dual Enrollment Program",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Have junior or senior status and the recommendation of a high school guidance counselor",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-on-site-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "are responsible for Brookdale Community College course tuition, course materials, and, in some instances, the course textbook(s).",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "In many cases, students pay a reduced tuition price for dual enrollment coursework.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Submit a Brookdale Community College application ( the $30 application fee is waived for Dual Enrollment applicants)",
+      "apiRecordId": null
+    }
+  ],
+  "problems": [
+    "The college's requirements page says students in the Dual Enrollment Program must meet its eligibility requirements or have certain SAT or ACT scores. The listing leaves this out.",
+    "The same page says a student and parent must sign a release form. The listing doesn't say whether on-site students need one."
+  ]
+}

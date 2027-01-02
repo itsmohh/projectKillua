@@ -1,0 +1,178 @@
+{
+  "slug": "hudson-tech-high-schools",
+  "status": "closed",
+  "sponsored": false,
+  "title": "Hudson County Schools of Technology: Full-Time High Schools",
+  "providerSlug": "hudson-county-schools-of-technology",
+  "category": "vocational_high_school",
+  "trades": [],
+  "summary": "Public high schools in Hudson County where you choose a career program along with your regular classes. Applications for fall 2027 closed on November 13, 2026.",
+  "description": "One application covers four schools: County Prep, High Tech, the Academy of Technology and Design, and the Academy of Career and Technical Education. You choose a major when you apply, and some arts majors need an audition. Applications opened in early October for this cycle, so look for the next one in the fall. The schools run buses for students.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": "Hudson",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      8
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": null,
+    "whoApplies": "8th graders who live in Hudson County full time"
+  },
+  "cost": {
+    "type": null,
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://hcstonline.org/admissions/",
+    "steps": [
+      "Apply online. You need an essay and a teacher's email address.",
+      "Your teacher fills out a recommendation online.",
+      "Your school counselor sends your grades and records.",
+      "Finish the online portfolio the school sends you.",
+      "If your major needs one, go to an audition."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "fall-2027",
+      "term": "2027–2028 school year",
+      "applicationOpens": "2026-10-05",
+      "applicationDeadline": "2026-11-13",
+      "rollingAdmission": null,
+      "startDate": null,
+      "endDate": null,
+      "duration": null,
+      "schedule": null,
+      "status": "closed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "High School Admissions – Hudson County Schools of Technology"
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "There is one high school application process for all of our full time high school programs"
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Hudson County Schools of Technology provides round-trip transportation at designated bus stops for accepted students."
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.county",
+        "location.state"
+      ],
+      "excerpt": "designated bus stops for accepted students. Click here to view bus stops for the Frank J. Gargiulo Campus in Secaucus"
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.whoApplies",
+        "eligibility.gradeLevels",
+        "offerings.fall-2027.term"
+      ],
+      "excerpt": "The student must also be in 8th grade as of September 1, 2026 to apply for the 2027–2028 school year."
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.whoApplies",
+        "eligibility.residencyRequired"
+      ],
+      "excerpt": "The student and parent/guardian must be a full-time resident of Hudson County."
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "offerings.fall-2027.applicationOpens"
+      ],
+      "excerpt": "Application Opens: Monday, October 5, 2026 at 4:00 PM"
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "offerings.fall-2027.applicationDeadline"
+      ],
+      "excerpt": "Application Due: Friday, November 13, 2026 at 4:00 PM"
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "One online recommendation is required from a current classroom teacher"
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Your child's school counselor is responsible for submitting the required grades, attendance information, transcripts"
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "The Student Portfolio is a required part of the admissions process"
+    },
+    {
+      "url": "https://hcstonline.org/admissions/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Auditions are required for the following programs"
+    }
+  ],
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "The admissions page doesn't give the cost."
+}

@@ -1,0 +1,111 @@
+{
+  "listing": "rcsj-youth-literacy-education",
+  "reviewed": "ac99886e6953c8b04025443961ba3a88a56e32acb8693d292256d0d998c7265c",
+  "reviewedOn": "2026-12-29",
+  "agrees": false,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": true,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.rcsj.edu/degrees-programs/community-education-programs/academy-youth-adult-literacy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "title",
+        "location.format",
+        "howToApply.url"
+      ],
+      "excerpt": "The Academy of Youth Literacy Education Program at RCSJ is located on the Gloucester County Campus",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.rcsj.edu/degrees-programs/community-education-programs/academy-youth-adult-literacy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "serves out-of-school youth between the ages of 16 and 24",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.rcsj.edu/degrees-programs/community-education-programs/academy-youth-adult-literacy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "eligibility.diplomaOrGedRequired"
+      ],
+      "excerpt": "seeking to improve their literacy skills and obtain their high school equivalency diploma",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.rcsj.edu/degrees-programs/community-education-programs/academy-youth-adult-literacy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Sewell, NJ 08080",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.rcsj.edu/degrees-programs/community-education-programs/academy-youth-adult-literacy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Must be a Gloucester County Resident between the ages of 16 and 24",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.rcsj.edu/degrees-programs/community-education-programs/academy-youth-adult-literacy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Minimum attendance of 15 hours per week",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.rcsj.edu/degrees-programs/community-education-programs/academy-youth-adult-literacy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Our program is free to those who qualify",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.rcsj.edu/degrees-programs/community-education-programs/academy-youth-adult-literacy/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "All participants must start by meeting with staff at the Gloucester County One Stop Career Center",
+      "apiRecordId": null
+    }
+  ],
+  "problems": [
+    "The listing leaves out a requirement: the page says males 18 and older must register for Selective Service.",
+    "The listing leaves out the papers needed to apply: birth certificate, Social Security card and proof of residency, plus an IEP for students classified in school.",
+    "The page says students must meet one of several conditions to be eligible for the program's federal (WIOA) funding, such as being a school dropout, homeless, pregnant or parenting, or having a disability. The listing only says \"free if you qualify\"."
+  ]
+}

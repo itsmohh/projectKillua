@@ -1,0 +1,33 @@
+{
+  "slug": "monmouth-county-workforce-development",
+  "name": "Monmouth County Division of Workforce Development",
+  "type": "government",
+  "website": "https://www.visitmonmouth.com/",
+  "state": "NJ",
+  "county": "Monmouth",
+  "city": null,
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://www.visitmonmouth.com/page.aspx?ID=4866",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "name",
+        "county"
+      ],
+      "excerpt": "The Monmouth County Division of Workforce Development Youth Program provides services"
+    },
+    {
+      "url": "https://www.visitmonmouth.com/page.aspx?ID=4866",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "website",
+        "state"
+      ],
+      "excerpt": "Monmouth County, NJ. All Rights Reserved."
+    }
+  ],
+  "lastVerified": "2026-12-30"
+}

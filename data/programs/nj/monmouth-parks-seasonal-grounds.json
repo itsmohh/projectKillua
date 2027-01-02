@@ -52,7 +52,7 @@
     {
       "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "title",
         "location.format"
@@ -62,7 +62,7 @@
     {
       "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "cost.type",
         "job.payType",
@@ -73,7 +73,7 @@
     {
       "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "job.hours"
       ],
@@ -82,7 +82,7 @@
     {
       "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "eligibility.minAge",
         "eligibility.otherRequirements"
@@ -92,7 +92,7 @@
     {
       "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "location.county",
         "location.state"
@@ -102,7 +102,7 @@
     {
       "url": "https://www.monmouthcountyparks.com/page.aspx?ID=5121",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-01",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -110,6 +110,10 @@
       "excerpt": "Download an application."
     }
   ],
-  "lastVerified": "2026-12-30",
-  "verificationNotes": "The page doesn't say when the season starts or ends, which parks are hiring, or if applications are open now."
+  "lastVerified": "2027-01-01",
+  "verificationNotes": "The page doesn't say when the season starts or ends, which parks are hiring, or if applications are open now. No deadline on the provider's site (looked on 2026-12-31).",
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2027-01-03"
+  }
 }

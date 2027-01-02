@@ -45,7 +45,7 @@
     {
       "url": "https://www.pcage.edu/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -54,7 +54,7 @@
     {
       "url": "https://www.pcage.edu/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -66,7 +66,7 @@
     {
       "url": "https://www.pcage.edu/live-online-faqs",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.format"
       ],
@@ -75,7 +75,7 @@
     {
       "url": "https://www.pcage.edu/financing",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.financialAid",
@@ -86,7 +86,7 @@
     {
       "url": "https://www.pcage.edu/stipend",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.financialAid"
       ],
@@ -95,15 +95,15 @@
     {
       "url": "https://www.pcage.edu/contact-us",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "Jersey City Campus"
     }
   ],
-  "lastVerified": "2026-12-30",
-  "verificationNotes": null,
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2027-01-02). No deadline on the provider's site (looked on 2027-01-02).",
   "freshness": {
     "tier": "hot",
     "nextCheckDue": "2027-01-02"

@@ -35,14 +35,19 @@
   "credentialEarned": null,
   "howToApply": {
     "url": "https://eascarpenters.org/become-a-member/",
-    "steps": null
+    "steps": [
+      "Find the training center near you.",
+      "Sign up for an information session. You have to go to one to get an application code.",
+      "Use the code to apply online.",
+      "Go to an interview, then take a skills and math test."
+    ]
   },
   "offerings": [],
   "sources": [
     {
       "url": "https://eascarpenters.org/why-join-the-carpenters-union/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "cost.type"
@@ -52,7 +57,7 @@
     {
       "url": "https://eascarpenters.org/training-centers/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.state",
         "location.format"
@@ -62,7 +67,7 @@
     {
       "url": "https://eascarpenters.org/become-a-member/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.stipendOrWage"
       ],
@@ -71,7 +76,7 @@
     {
       "url": "https://eascarpenters.org/become-a-member/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.costNotes"
       ],
@@ -80,16 +85,43 @@
     {
       "url": "https://eascarpenters.org/become-a-member/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.url",
         "title"
       ],
       "excerpt": "Apprenticeship for those with no or less than 7 years of carpentry experience."
+    },
+    {
+      "url": "https://eascarpenters.org/how-to-become-a-carpenter-a-step-by-step-guide-to-joining-the-trade/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Attendance is mandatory to receive an application code."
+    },
+    {
+      "url": "https://eascarpenters.org/how-to-become-a-carpenter-a-step-by-step-guide-to-joining-the-trade/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Complete Your Application Online – Use your code to submit your application."
+    },
+    {
+      "url": "https://eascarpenters.org/how-to-become-a-carpenter-a-step-by-step-guide-to-joining-the-trade/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Take a Skills & Math Assessment – Demonstrate your foundational skills."
     }
   ],
-  "lastVerified": "2026-12-30",
-  "verificationNotes": null,
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2027-01-02). No deadline on the provider's site (looked on 2027-01-02).",
   "freshness": {
     "tier": "hot",
     "nextCheckDue": "2027-01-02"

@@ -60,7 +60,7 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -72,7 +72,7 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -81,7 +81,7 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "cost.costNotes",
@@ -92,7 +92,7 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "cost.hasHigherPrices",
@@ -103,7 +103,7 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.format",
         "offerings.part-1.duration",
@@ -116,7 +116,7 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.hasHigherPrices",
         "cost.costNotes"
@@ -126,7 +126,7 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.financialAid"
       ],
@@ -135,7 +135,7 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.part-1.term",
         "offerings.part-1.startDate",
@@ -147,7 +147,7 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.part-1.schedule"
       ],
@@ -156,7 +156,7 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps"
       ],
@@ -165,15 +165,15 @@
     {
       "url": "https://www.ccm.edu/programs/coding/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-31",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "REGISTER NOW"
     }
   ],
-  "lastVerified": "2026-12-31",
-  "verificationNotes": null,
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2027-01-02). No deadline on the provider's site (looked on 2027-01-02).",
   "freshness": {
     "tier": "hot",
     "nextCheckDue": "2027-01-03"

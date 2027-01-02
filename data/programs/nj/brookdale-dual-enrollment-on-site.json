@@ -1,0 +1,129 @@
+{
+  "slug": "brookdale-dual-enrollment-on-site",
+  "status": "published",
+  "sponsored": false,
+  "title": "Dual Enrollment On-Site Program",
+  "providerSlug": "brookdale-community-college",
+  "category": "pre_college",
+  "dualEnrollment": true,
+  "trades": [],
+  "summary": "High school seniors take Brookdale Community College courses at their own high school.",
+  "description": "The course is part of your regular school day, and one of your high school's teachers teaches it. Some high schools let juniors join too. Only some Monmouth County high schools take part, and the program's page lists them.",
+  "location": {
+    "format": "in_person",
+    "city": null,
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to a high school that takes part",
+      "Have your school counselor recommend you"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "You pay for tuition and course materials, and sometimes textbooks. The college says many dual enrollment students pay a reduced price. Ask your school or the college for the amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-on-site-program/",
+    "steps": [
+      "Ask your school counselor to recommend you.",
+      "Fill out the Brookdale application. There is no application fee for this program."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-on-site-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "title",
+        "eligibility.gradeLevels",
+        "location.format",
+        "howToApply.url"
+      ],
+      "excerpt": "allows qualified seniors to enroll in select Brookdale Community College courses delivered at their high school"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-on-site-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.state"
+      ],
+      "excerpt": "765 Newman Springs Rd, Lincroft, NJ 07738"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-on-site-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.county"
+      ],
+      "excerpt": "Monmouth County Arts High School"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Attend a high school that participates in the Dual Enrollment Program"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Have junior or senior status and the recommendation of a high school guidance counselor"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Submit a Brookdale Community College application ( the $30 application fee is waived for Dual Enrollment applicants)"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-on-site-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "responsible for Brookdale Community College course tuition, course materials, and, in some instances, the course textbook(s)"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "In many cases, students pay a reduced tuition price for dual enrollment coursework"
+    }
+  ],
+  "lastVerified": "2026-12-31",
+  "verificationNotes": "No deadline on the provider's site (looked on 2026-12-31)."
+}

@@ -1,0 +1,168 @@
+{
+  "slug": "njit-stemx-residency",
+  "status": "published",
+  "sponsored": false,
+  "title": "Summer STEMx Residency",
+  "providerSlug": "njit",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "A three-week summer program where 10th and 11th graders live at NJIT and study AI and engineering.",
+  "description": "You take courses with NJIT teachers in artificial intelligence, biomedical engineering and materials engineering. Evening sessions cover college and careers. You live on campus during the week and go home on weekends.",
+  "location": {
+    "format": "in_person",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07102"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      10,
+      11
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "B average or higher"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 3800,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$3,800 covers classes, meals, housing and materials. It includes a $500 deposit, due April 16. The rest is due May 7. There is also a $70 application fee that you can't get back."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+    "steps": [
+      "Apply online and pay the $70 fee.",
+      "Write a short statement about why you want to join.",
+      "Get a recommendation letter from your math teacher.",
+      "Go to an interview if you are chosen for one."
+    ]
+  },
+  "offerings": [
+    {
+      "applicationOpens": null,
+      "applicationDeadline": "2027-03-01",
+      "rollingAdmission": null,
+      "startDate": "2027-06-28",
+      "endDate": "2027-07-16",
+      "duration": "Three weeks",
+      "schedule": null,
+      "status": "open",
+      "id": "summer-2027",
+      "term": "Summer 2027"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "title",
+        "eligibility.gradeLevels",
+        "howToApply.url",
+        "location.format",
+        "offerings.summer-2027.duration"
+      ],
+      "excerpt": "The STEMx Residency Program offers a three-week on-campus residential experience for current 10th-11th graders."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Maintain a B or higher grade point average Provide a personal statement of interest for STEMx Residency Math teacher recommendation letter"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Eligible applicants will be notified on a rolling basis if selected for interviews."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "$3,800 tuition (includes meals, housing, and academic materials) due May 7th Includes $500 deposit due by April 16th"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "$70 non-refundable application fee"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "Newark, New Jersey 07102 USA"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "offerings.summer-2027.applicationDeadline"
+      ],
+      "excerpt": "Online Application: Applications due by March 1, 2027."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "offerings.summer-2027.startDate"
+      ],
+      "excerpt": "Week 1: Monday, June 28, 2027 - Friday, July 2, 2027"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "offerings.summer-2027.endDate"
+      ],
+      "excerpt": "Week 3: Monday, July 12, 2027 - Friday, July 16, 2027"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/summer-stemx-residency",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "offerings.summer-2027.term",
+        "offerings.summer-2027.status"
+      ],
+      "excerpt": "Summer 2027 STEMx Residency Applications Now Open!"
+    }
+  ],
+  "lastVerified": "2027-01-01",
+  "verificationNotes": "Students move in on Sunday, June 27, the day before classes start."
+}

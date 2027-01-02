@@ -1,0 +1,150 @@
+{
+  "slug": "brookdale-dual-enrollment-release",
+  "status": "published",
+  "sponsored": false,
+  "title": "Dual Enrollment Release Program",
+  "providerSlug": "brookdale-community-college",
+  "category": "pre_college",
+  "dualEnrollment": true,
+  "trades": [],
+  "summary": "High school seniors leave school for half the day to take college classes at Brookdale Community College.",
+  "description": "You take classes at the Lincroft campus or one of the college's other locations. Only some Monmouth County high schools take part, and the program's page lists them. Some high schools let juniors join too. You need your own ride to class.",
+  "location": {
+    "format": "in_person",
+    "city": "Lincroft",
+    "county": "Monmouth",
+    "state": "NJ",
+    "zip": null
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to a high school that takes part",
+      "Have your school counselor recommend you",
+      "Meet the SAT or ACT scores the college lists, or its other requirements"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": null,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "You pay for tuition, fees, books, course materials and rides. The college says many dual enrollment students pay a reduced price. Ask the college for the current amount."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-release-program/",
+    "steps": [
+      "Ask your school counselor to recommend you.",
+      "Fill out the Brookdale application. There is no application fee for this program.",
+      "Sign the release form with a parent."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-release-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "title",
+        "eligibility.gradeLevels",
+        "location.format"
+      ],
+      "excerpt": "allows qualified high school seniors to be released from their high school for half a day to take college-level courses"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-release-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.city",
+        "location.state",
+        "howToApply.url"
+      ],
+      "excerpt": "765 Newman Springs Rd, Lincroft, NJ 07738"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/tuition-fees/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "location.county"
+      ],
+      "excerpt": "Stationed in Monmouth County"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Attend a high school that participates in the Dual Enrollment Program"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements",
+        "howToApply.steps"
+      ],
+      "excerpt": "Have junior or senior status and the recommendation of a high school guidance counselor"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Submit a Brookdale Community College application ( the $30 application fee is waived for Dual Enrollment applicants)"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Meet all eligibility requirements set by the College or have the following SAT/ACT scores"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/requirements-and-responsibilities/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Sign a Brookdale Community College release form (Student and parent will sign)"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/dual-enrollment-release-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.type",
+        "cost.costNotes"
+      ],
+      "excerpt": "responsible for all costs associated with attending Brookdale Community College including tuition, books, fees, course materials, and transportation"
+    },
+    {
+      "url": "https://www.brookdalecc.edu/admissions/getting-started/dual-enrollment-for-high-school-students/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-31",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "In many cases, students pay a reduced tuition price for dual enrollment coursework"
+    }
+  ],
+  "lastVerified": "2026-12-31",
+  "verificationNotes": "No deadline on the provider's site (looked on 2026-12-31)."
+}

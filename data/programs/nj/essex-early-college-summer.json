@@ -42,7 +42,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "howToApply.url"
@@ -52,7 +52,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -64,7 +64,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.residencyRequired",
         "eligibility.otherRequirements"
@@ -74,7 +74,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.format"
       ],
@@ -83,7 +83,7 @@
     {
       "url": "https://www.essex.edu/pre-college-readiness/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -92,10 +92,10 @@
       "excerpt": "NO COST to eligible participants. Lunch included."
     }
   ],
-  "lastVerified": "2026-12-27",
-  "verificationNotes": "The page gives July 13 to August 20 with no year. Those weekdays fit 2026, and the application file is named 2026, so no dates are listed.",
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "The page gives July 13 to August 20 with no year. Those weekdays fit 2026, and the application file is named 2026, so no dates are listed. No age or grade on the provider's site (looked on 2026-12-30). No deadline on the provider's site (looked on 2026-12-30).",
   "freshness": {
-    "tier": "warm",
-    "nextCheckDue": "2027-01-10"
+    "tier": "hot",
+    "nextCheckDue": "2027-01-02"
   }
 }

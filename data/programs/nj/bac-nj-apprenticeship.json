@@ -18,7 +18,7 @@
     "zip": null
   },
   "eligibility": {
-    "minAge": null,
+    "minAge": 18,
     "maxAge": null,
     "gradeLevels": null,
     "diplomaOrGedRequired": true,
@@ -52,7 +52,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "location.format"
@@ -62,7 +62,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "howToApply.url"
@@ -72,7 +72,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -84,7 +84,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.diplomaOrGedRequired"
       ],
@@ -93,7 +93,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -102,7 +102,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -111,7 +111,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -120,7 +120,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.residencyRequired"
       ],
@@ -129,7 +129,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.stipendOrWage"
@@ -139,7 +139,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.costNotes"
       ],
@@ -148,7 +148,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.costNotes"
       ],
@@ -157,7 +157,7 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps"
       ],
@@ -166,15 +166,24 @@
     {
       "url": "https://www.bacnj.com/become-an-apprentice",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-28",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "Upon successful completion of the 12 week pre-training program, candidates will enter the formal apprenticeship program."
+    },
+    {
+      "url": "https://www.bacnj.com/become-an-apprentice",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.minAge"
+      ],
+      "excerpt": "Be 18 years old"
     }
   ],
-  "lastVerified": "2026-12-28",
-  "verificationNotes": "The page has a wage table for May 2024 to April 2025. It's out of date, so we left the amounts out.",
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "The page has a wage table for May 2024 to April 2025. It's out of date, so we left the amounts out. No deadline on the provider's site (looked on 2026-12-30).",
   "freshness": {
     "tier": "hot",
     "nextCheckDue": "2026-12-31"

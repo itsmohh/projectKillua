@@ -1,0 +1,36 @@
+{
+  "slug": "berkeley-college",
+  "name": "Berkeley College",
+  "type": "private_school",
+  "website": "https://berkeleycollege.edu/",
+  "state": "NJ",
+  "county": "Passaic",
+  "city": "Woodland Park",
+  "externalIds": {
+    "ipedsUnitId": "183789"
+  },
+  "sources": [
+    {
+      "url": "https://berkeleycollege.edu/events/recurring/summer-youth-career-immersion-program-2027.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Berkeley College Woodland Park Campus"
+    },
+    {
+      "url": "https://berkeleycollege.edu/events/recurring/summer-youth-career-immersion-program-2027.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-29",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "44 Rifle Camp Road Woodland Park, NJ 07424"
+    }
+  ],
+  "lastVerified": "2026-12-29"
+}

@@ -75,7 +75,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -87,7 +87,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -96,7 +96,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.format",
         "cost.type",
@@ -108,7 +108,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.hasHigherPrices",
         "cost.costNotes"
@@ -118,7 +118,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.costNotes"
       ],
@@ -127,7 +127,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.financialAid"
       ],
@@ -136,7 +136,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.financialAid"
       ],
@@ -145,7 +145,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -154,7 +154,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.excel.term",
         "offerings.excel.startDate",
@@ -166,7 +166,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.sql.term",
         "offerings.sql.startDate",
@@ -178,7 +178,7 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps"
       ],
@@ -187,15 +187,15 @@
     {
       "url": "https://www.ccm.edu/programs/data-analytics-and-visualization/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "REGISTER NOW"
     }
   ],
-  "lastVerified": "2026-12-27",
-  "verificationNotes": null,
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-29).",
   "freshness": {
     "tier": "warm",
     "nextCheckDue": "2027-01-10"

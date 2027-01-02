@@ -1,0 +1,32 @@
+{
+  "slug": "greater-raritan-workforce-development-board",
+  "name": "Greater Raritan Workforce Development Board",
+  "type": "government",
+  "website": "https://thegrwdb.org/",
+  "state": "NJ",
+  "county": null,
+  "city": null,
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://thegrwdb.org/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "The Greater Raritan Workforce Development Board and its partners working collaboratively"
+    },
+    {
+      "url": "https://thegrwdb.org/applications-available-for-2026-summer-youth-work-experience-program-in-hunterdon-and-somerset-counties/",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "state"
+      ],
+      "excerpt": "with funding from the New Jersey Department of Labor and Workforce Development"
+    }
+  ],
+  "lastVerified": "2026-12-30"
+}

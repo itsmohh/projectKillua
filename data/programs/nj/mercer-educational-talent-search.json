@@ -1,0 +1,126 @@
+{
+  "slug": "mercer-educational-talent-search",
+  "status": "published",
+  "sponsored": false,
+  "title": "Educational Talent Search",
+  "providerSlug": "mercer-county-community-college",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Free help with college, careers and tutoring for Trenton students in grades 8 to 12.",
+  "description": "You get counseling, help choosing classes, SAT and ACT prep, and math tutoring. Staff help you with college and financial aid applications. If you join, you may not have to pay the fees for the SAT, the ACT or college applications.",
+  "location": {
+    "format": "in_person",
+    "city": "Trenton",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": "08608"
+  },
+  "eligibility": {
+    "minAge": 11,
+    "maxAge": null,
+    "gradeLevels": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Live in Trenton",
+      "Meet the income limits",
+      "Show that you can do well in school"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.mccc.edu/talentsearch/index.html",
+    "steps": [
+      "Fill out the application on the program's page.",
+      "Sign up again each school year."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/talentsearch/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "title",
+        "howToApply.url",
+        "howToApply.steps"
+      ],
+      "excerpt": "Do you want to join Educational Talent Search? Click here to complete our application."
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "Educational Talent Search provides the following services to Trenton youth (grades 8-12)."
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "All services are free!"
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/index.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "James Kerney Campus Trenton NJ, 08608"
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/who.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Be at least 11 years old Reside in Trenton, NJ Demonstrate academic potential Meet low income guidelines"
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/help.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "We provide individual and group counseling to students onsite in Trenton's middle schools and high school campuses."
+    },
+    {
+      "url": "https://www.mccc.edu/talentsearch/news_events.html",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-01",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Remember to re-register for Educational Talent Search each school year."
+    }
+  ],
+  "lastVerified": "2027-01-01",
+  "verificationNotes": "The college's youth programs page says grades 6 to 12, but the program's own page says 8 to 12. One page still says services are remote, and another says counselors work in Trenton's schools. No deadline on the provider's site (looked on 2027-01-01)."
+}

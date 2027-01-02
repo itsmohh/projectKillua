@@ -122,5 +122,45 @@
     "program": "mcvsd-career-academies",
     "checkBy": "2027-09-01",
     "reason": "Look for the next application. The last one closed November 30, 2026."
+  },
+  {
+    "program": "camden-county-summer-youth-jobs",
+    "checkBy": "2027-03-15",
+    "reason": "Look for the summer 2027 application. The 2026 one was due May 8, 2026."
+  },
+  {
+    "program": "greater-raritan-summer-youth-jobs",
+    "checkBy": "2027-04-05",
+    "reason": "Look for the summer 2027 application, and for the new ages (14 to 24). The state expects to name the winners by April 1, 2027."
+  },
+  {
+    "program": "camden-city-summer-youth-internship",
+    "checkBy": "2027-03-15",
+    "reason": "Look for the summer 2027 application. The 2026 one was posted in March and due May 1."
+  },
+  {
+    "program": "newark-museum-explorers",
+    "checkBy": "2027-03-08",
+    "reason": "Look for the 2027 application. In 2025 it opened March 1."
+  },
+  {
+    "program": "ua-local-9-apprenticeship",
+    "checkBy": "2027-01-08",
+    "reason": "The union's home page links a 2027 apprentice flyer that may give application dates. Our network settings block its host, cdn.prod.website-files.com."
+  },
+  {
+    "program": "governors-school-sciences",
+    "checkBy": "2027-01-08",
+    "reason": "On January 2, 2027 the page still said only mid-January. Look again for the exact 2027 application deadline."
+  },
+  {
+    "program": "rider-musical-theatre-institute",
+    "checkBy": "2027-02-01",
+    "reason": "Look for the exact 2027 audition deadlines. The page said likely February for early applications and April for final ones."
+  },
+  {
+    "program": "hudson-tech-high-schools",
+    "checkBy": "2027-09-15",
+    "reason": "Look for the next application. The last one opened October 5 and closed November 13, 2026."
   }
 ]

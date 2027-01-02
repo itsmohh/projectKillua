@@ -44,7 +44,7 @@
     {
       "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -56,7 +56,7 @@
     {
       "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -65,7 +65,7 @@
     {
       "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -74,7 +74,7 @@
     {
       "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.format"
       ],
@@ -83,7 +83,7 @@
     {
       "url": "https://www.ccm.edu/admissions/bursar/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.perCreditUsd",
@@ -95,15 +95,15 @@
     {
       "url": "https://www.ccm.edu/programs/computer-aided-drafting/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-27",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "Enroll now"
     }
   ],
-  "lastVerified": "2026-12-27",
-  "verificationNotes": null,
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2026-12-29).",
   "freshness": {
     "tier": "warm",
     "nextCheckDue": "2027-01-10"

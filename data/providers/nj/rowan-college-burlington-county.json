@@ -1,0 +1,36 @@
+{
+  "slug": "rowan-college-burlington-county",
+  "name": "Rowan College at Burlington County",
+  "type": "community_college",
+  "website": "https://rcbc.edu/",
+  "state": "NJ",
+  "county": "Burlington",
+  "city": "Mount Laurel",
+  "externalIds": {
+    "ipedsUnitId": "183877"
+  },
+  "sources": [
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "900 College Circle, Mount Laurel, New Jersey 08054"
+    },
+    {
+      "url": "https://rcbc.edu/high-school-students",
+      "sourceType": "webpage",
+      "retrievedAt": "2026-12-30",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Rowan College at Burlington County puts students first"
+    }
+  ],
+  "lastVerified": "2026-12-30"
+}
