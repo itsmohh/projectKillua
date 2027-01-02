@@ -1,0 +1,135 @@
+{
+  "listing": "njit-gear-up-college-bound",
+  "reviewed": "2aa89446d707afaaab302bd502a90c19d6e3341be095c34a9314baabcc9fee61",
+  "reviewedOn": "2027-01-02",
+  "agrees": false,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": false,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "NJ GEAR UP/College Bound",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "exposed to a college or university environment",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "University Heights Newark, NJ 07102",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "Enter the program in grades 7 through 12.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Live in the city of Newark",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Meet family income requirements",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Attend one of the following target schools",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd"
+      ],
+      "excerpt": "It is absolutely free.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "Students are provided with books, instructional supplies, field trips, meals and public transportation tickets at no cost.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Provide a copy of your latest report card",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Site Directors will contact you for an interview with you and your parent/guardian.",
+      "apiRecordId": null
+    }
+  ],
+  "problems": [
+    "The steps leave out required paperwork. The application linked from the page also asks for proof of family income, a medical form, and a Social Security number if the student has one."
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "slug": "saint-peters-ace",
+  "status": "published",
+  "sponsored": false,
+  "title": "Accelerated College Experience (ACE)",
+  "providerSlug": "saint-peters-university",
+  "category": "pre_college",
+  "dualEnrollment": true,
+  "credentialEarned": "College credits",
+  "trades": [],
+  "summary": "Juniors and seniors at high schools that take part can earn up to 18 Saint Peter's University credits.",
+  "description": "You take college courses at your high school or on the university's campus in Jersey City. Subjects include math, computer science, biology, economics and psychology. You need a C or better to get the credits. Classes run all year.",
+  "location": {
+    "format": "in_person",
+    "city": "Jersey City",
+    "county": "Hudson",
+    "state": "NJ",
+    "zip": "07306"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      11,
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Go to a high school that takes part in ACE",
+      "Be in good academic standing"
+    ]
+  },
+  "cost": {
+    "type": "low_cost",
+    "tuitionUsd": 150,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Your high school sets the price per credit. The university says a 3-credit course costs $150 to $225 on average.",
+    "hasHigherPrices": true
+  },
+  "howToApply": {
+    "url": "https://www.saintpeters.edu/academics/ace/",
+    "steps": [
+      "Ask your school counselor if your high school takes part, and when to sign up.",
+      "Fill out the ACE interest form on the program's page.",
+      "Fill out the application the university emails you.",
+      "Once you're accepted, register for your course and pay."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "The Accelerated College Experience (ACE) program is designed for academically talented high school juniors and seniors."
+    },
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.gradeLevels",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "ACE courses are designed for academically talented high school juniors and seniors in good academic standing."
+    },
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title",
+        "credentialEarned"
+      ],
+      "excerpt": "opportunity to earn up to 18 college credits for advanced course-work completed during high school"
+    },
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Students can take courses at their respective high schools or directly on campus at Saint Peter’s University."
+    },
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "2641 John F. Kennedy Boulevard Jersey City, NJ 07306"
+    },
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "your school must already be participating in the Saint Peter’s University ACE program"
+    },
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.hasHigherPrices",
+        "cost.costNotes"
+      ],
+      "excerpt": "The average cost for a 3-credit course can range from $150-$225."
+    },
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "ACE courses are priced per credit and are determined by your respective high school."
+    },
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "please fill out the ACE interest form. A confirmation email that will include the ACE program application will be sent to you"
+    },
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "students will fill out a Saint Peter’s course registration form and will receive information regarding payment"
+    }
+  ],
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "No deadline on the provider's site (looked on 2027-01-02)."
+}

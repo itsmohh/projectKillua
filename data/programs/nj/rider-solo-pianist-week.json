@@ -1,0 +1,217 @@
+{
+  "slug": "rider-solo-pianist-week",
+  "status": "published",
+  "sponsored": false,
+  "title": "High School Solo Pianist Week",
+  "providerSlug": "rider-university",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Spend a week at Rider studying solo piano. Apply by May 28, 2027.",
+  "description": "You have a private lesson every day, plus classes in piano literature, technique and performance. You also learn how to audition for music colleges, and play in a final recital. The program takes up to 15 pianists. You live on campus for the week.",
+  "location": {
+    "format": "in_person",
+    "city": "Lawrenceville",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": "08648"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Going into 9th grade or higher, or just finished your senior year",
+      "Send a video of you playing three pieces, at least one from memory"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 1400,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$1,400 covers the program, housing and meals. You can pay it all when you register, or pay $150 and set up a monthly plan. The $150 isn't refundable. If you finish and later go to Rider, you may get a $2,000 scholarship each year."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+    "steps": [
+      "Email a recommendation letter, a personal statement, a list of pieces you play and your video by May 28, 2027.",
+      "If you went before, send only the statement and the list.",
+      "Once you're accepted, register and pay."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "summer-2027",
+      "term": "Summer 2027",
+      "applicationOpens": null,
+      "applicationDeadline": "2027-05-28",
+      "rollingAdmission": null,
+      "startDate": "2027-07-04",
+      "endDate": "2027-07-09",
+      "duration": null,
+      "schedule": null,
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "High School Solo Pianist Week | Rider University"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "All summer programs take place on Rider University's Lawrenceville campus and are designed as residential experiences."
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "2083 Lawrenceville Road Lawrenceville, NJ 08648"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "$1,400 (includes room and board)"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "Options for payment at the time of registration are paying tuition in full, or paying $150 and setting up a monthly payment plan"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "The $150 deposit per program is non-refundable."
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "you may qualify for an annually renewable $2,000 scholarship"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "offerings.summer-2027.startDate",
+        "offerings.summer-2027.endDate",
+        "offerings.summer-2027.term"
+      ],
+      "excerpt": "July 4-9, 2027 James Goldsworthy, Program Director"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Enrollment is open to high school students entering the 9th grade through those who have just completed their senior year."
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "Enrollment is limited to 15 pianists."
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "A work by J.S. Bach One movement of a sonata by Haydn, Mozart of Beethoven A 19th, 20th or 21st century piece"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "At least one of the above pieces must be performed from memory"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "First-time applicants need to submit a letter of recommendation, a personal statement"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps",
+        "offerings.summer-2027.applicationDeadline"
+      ],
+      "excerpt": "Deadline to submit application materials: May 28, 2027"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-pianist-week",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Returning students must submit only the personal statement and a current repertoire list with the application."
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "There is no payment due until you are admitted into the program."
+    }
+  ],
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2027-01-02)."
+}

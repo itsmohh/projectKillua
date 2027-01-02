@@ -1,0 +1,36 @@
+{
+  "slug": "saint-peters-university",
+  "name": "Saint Peter's University",
+  "type": "university",
+  "website": "https://www.saintpeters.edu/",
+  "state": "NJ",
+  "county": "Hudson",
+  "city": "Jersey City",
+  "externalIds": {
+    "ipedsUnitId": "186432"
+  },
+  "sources": [
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Saint Peter's University - Accelerated College Experience (ACE)"
+    },
+    {
+      "url": "https://www.saintpeters.edu/academics/ace/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "2641 John F. Kennedy Boulevard Jersey City, NJ 07306"
+    }
+  ],
+  "lastVerified": "2027-01-02"
+}

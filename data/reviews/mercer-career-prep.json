@@ -1,0 +1,115 @@
+{
+  "listing": "mercer-career-prep",
+  "reviewed": "44a4590b864feab75dcb793ae66bdf0b34b18a4077181ae35a4dab093b1d61fa",
+  "reviewedOn": "2027-01-02",
+  "agrees": false,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": false,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://www.mccc.edu/community_youth_career-prep.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Career Prep Program",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_career-prep.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "credentialEarned"
+      ],
+      "excerpt": "will receive transferable college credits",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_career-prep.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "on the grounds of the Mercer County Community College's West Windsor campus.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_career-prep.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "1200 Old Trenton Road West Windsor, NJ 08550",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_career-prep.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "offer 12th grade students the opportunity to get a jump-start on their college education",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_career-prep.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Applicants for this program must have a recommended 3.25 GPA as well as excellent attendance records",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_career-prep.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Tuition for these courses is free to eligible high school students in Mercer County.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_career-prep.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "students are responsible for purchasing books, required lab materials, and/or uniforms.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://www.mccc.edu/community_youth_career-prep.shtml",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "encouraged to consult their high school guidance counselor for more information.",
+      "apiRecordId": null
+    }
+  ],
+  "problems": [
+    "The listing says you go every afternoon from 11:45 a.m. to 2:30 p.m. The page says some programs may be scheduled outside that time."
+  ]
+}

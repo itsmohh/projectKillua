@@ -1,0 +1,182 @@
+{
+  "slug": "njit-gear-up-college-bound",
+  "status": "published",
+  "sponsored": false,
+  "title": "NJ GEAR UP/College Bound",
+  "providerSlug": "njit",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "A free college prep program at NJIT for Newark students, during the school year and the summer.",
+  "description": "You get classes, tutoring and mentoring after school and on Saturdays for 20 weeks. In the summer there are four to six weeks of classes. The focus is on math, science, writing and planning for college and a career.",
+  "location": {
+    "format": "in_person",
+    "city": "Newark",
+    "county": "Essex",
+    "state": "NJ",
+    "zip": "07102"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "diplomaOrGedRequired": null,
+    "residencyRequired": true,
+    "otherRequirements": [
+      "Live in Newark",
+      "Go to one of the program's target schools. The high schools are Barringer, Central, East Side and Weequahic",
+      "Meet the family income rules"
+    ]
+  },
+  "cost": {
+    "type": "free",
+    "tuitionUsd": 0,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "Books, supplies, field trips, meals and bus tickets are free too."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+    "steps": [
+      "Fill out the application on the program's page.",
+      "Send a copy of your latest report card.",
+      "Go to an interview with a parent or guardian."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "What is NJ GEAR UP/College Bound?"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "University Heights Newark, NJ 07102-1982"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Students are exposed to a college or university environment, while receiving tutorial, mentoring, academic and culturally enriching services."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "comprehensive academic sessions for 20-weeks after school and Saturdays"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title"
+      ],
+      "excerpt": "intensive academic instruction for four to six weeks"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.gradeLevels"
+      ],
+      "excerpt": "Enter the program in grades 7 through 12."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.residencyRequired",
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "you must: Live in the city of Newark"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Attend one of the following target schools"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Barringer High School - Central High School"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Weequahic High School Meet family income requirements"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "It is absolutely free. Students are provided with books, instructional supplies, field trips, meals and public transportation tickets at no cost."
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Complete a program application Provide a copy of your latest report card"
+    },
+    {
+      "url": "https://www.njit.edu/precollege/nj-gear-upcollege-bound-program",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Site Directors will contact you for an interview with you and your parent/guardian"
+    }
+  ],
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "No deadline on the provider's site (looked on 2027-01-02)."
+}

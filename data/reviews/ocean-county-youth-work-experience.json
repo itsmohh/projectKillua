@@ -1,0 +1,83 @@
+{
+  "listing": "ocean-county-youth-work-experience",
+  "reviewed": "7eb5a3f213aa55626f39bbf6d08c2b545bb1f17b4061810e57e9799adeead3e8",
+  "reviewedOn": "2027-01-02",
+  "agrees": true,
+  "answers": {
+    "rightProgram": true,
+    "relevant": true,
+    "stillOffered": true,
+    "wording": true,
+    "provider": true,
+    "notDuplicate": true
+  },
+  "sources": [
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Ocean County Career Center Youth Work Experience Program",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.minAge",
+        "eligibility.maxAge"
+      ],
+      "excerpt": "is open to young people ages 16 to 24.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Participants gain hands-on workplace exposure and build the job readiness skills employers actually want.",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "1005 Hooper Avenue Toms River, NJ 08753",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Paid Work Experience – Youth wages are fully covered",
+      "apiRecordId": null
+    },
+    {
+      "url": "https://oceancountycareers.com/young-adults/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Call 732-240-5995 or Contact Us for Young Adult Career Services in Ocean County, New Jersey",
+      "apiRecordId": null
+    }
+  ],
+  "problems": []
+}
