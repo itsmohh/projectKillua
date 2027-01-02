@@ -1,0 +1,36 @@
+{
+  "slug": "rider-university",
+  "name": "Rider University",
+  "type": "university",
+  "website": "https://www.rider.edu/",
+  "state": "NJ",
+  "county": "Mercer",
+  "city": "Lawrenceville",
+  "externalIds": {
+    "ipedsUnitId": "186283"
+  },
+  "sources": [
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Questions about Summer Arts Programs?"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "2083 Lawrenceville Road Lawrenceville, NJ 08648"
+    }
+  ],
+  "lastVerified": "2027-01-02"
+}

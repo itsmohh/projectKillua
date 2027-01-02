@@ -1,0 +1,34 @@
+{
+  "slug": "ocean-county-career-center",
+  "name": "Ocean County Career Center",
+  "type": "government",
+  "website": "https://oceancountycareers.com/",
+  "state": "NJ",
+  "county": "Ocean",
+  "city": "Toms River",
+  "externalIds": {},
+  "sources": [
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "name",
+        "website"
+      ],
+      "excerpt": "Ocean County Career Center Youth Work Experience Program"
+    },
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "state",
+        "county",
+        "city"
+      ],
+      "excerpt": "1005 Hooper Avenue Toms River, NJ 08753"
+    }
+  ],
+  "lastVerified": "2027-01-02"
+}

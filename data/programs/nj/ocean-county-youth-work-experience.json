@@ -1,0 +1,115 @@
+{
+  "slug": "ocean-county-youth-work-experience",
+  "status": "published",
+  "sponsored": false,
+  "title": "Youth Work Experience Program",
+  "providerSlug": "ocean-county-career-center",
+  "category": "youth_program",
+  "trades": [],
+  "summary": "Paid work with local employers for people ages 16 to 24, through the Ocean County Career Center.",
+  "description": "You work at a real job site, learn job skills and try out different careers. The career center can also help you finish high school or train for a job. The program is paid for by a federal law called the Workforce Innovation and Opportunity Act, or WIOA. Ask the center if you qualify.",
+  "location": {
+    "format": "in_person",
+    "city": "Toms River",
+    "county": "Ocean",
+    "state": "NJ",
+    "zip": "08753"
+  },
+  "eligibility": {
+    "minAge": 16,
+    "maxAge": 24,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": null
+  },
+  "cost": {
+    "type": "paid_to_learn",
+    "tuitionUsd": null,
+    "stipendOrWage": "Wages, amount not posted",
+    "financialAid": null,
+    "costNotes": null
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+    "steps": [
+      "Call the career center, or use the contact form on its website."
+    ]
+  },
+  "offerings": [],
+  "sources": [
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title",
+        "eligibility.minAge",
+        "eligibility.maxAge"
+      ],
+      "excerpt": "Workforce Innovation & Opportunity Act (WIOA) and is open to young people ages 16 to 24"
+    },
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "Participants gain hands-on workplace exposure and build the job readiness skills"
+    },
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "1005 Hooper Avenue Toms River, NJ 08753"
+    },
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Earn while you learn on the job"
+    },
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.type",
+        "cost.stipendOrWage"
+      ],
+      "excerpt": "Youth wages are fully covered — no cost to the employer, and real income for participants."
+    },
+    {
+      "url": "https://oceancountycareers.com/ocean-county-career-center-youth-work-experience-program/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.url"
+      ],
+      "excerpt": "Learn More About The Youth Work Experience Program"
+    },
+    {
+      "url": "https://oceancountycareers.com/young-adults/",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "howToApply.steps"
+      ],
+      "excerpt": "Contact Us for Young Adult Career Services in Ocean County, New Jersey"
+    }
+  ],
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "The page doesn't give the pay, or say if you have to live in Ocean County. No deadline on the provider's site (looked on 2027-01-02)."
+}

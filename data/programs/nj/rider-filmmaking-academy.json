@@ -1,0 +1,161 @@
+{
+  "slug": "rider-filmmaking-academy",
+  "status": "published",
+  "sponsored": false,
+  "title": "Filmmaking Academy",
+  "providerSlug": "rider-university",
+  "category": "pre_college",
+  "trades": [],
+  "summary": "Spend a week at Rider making your own short film.",
+  "description": "You learn screenwriting, directing, camera work, sound and editing, and make a short film with a team. The films are shown to students and families on the last day. You live on campus for the week.",
+  "location": {
+    "format": "in_person",
+    "city": "Lawrenceville",
+    "county": "Mercer",
+    "state": "NJ",
+    "zip": "08648"
+  },
+  "eligibility": {
+    "minAge": null,
+    "maxAge": null,
+    "gradeLevels": null,
+    "diplomaOrGedRequired": null,
+    "residencyRequired": null,
+    "otherRequirements": [
+      "Going into 9th grade or higher, or just finished your senior year"
+    ]
+  },
+  "cost": {
+    "type": "paid",
+    "tuitionUsd": 1500,
+    "stipendOrWage": null,
+    "financialAid": null,
+    "costNotes": "$1,500 covers the program, housing and meals. You can pay it all when you register, or pay $150 and set up a monthly plan. The $150 isn't refundable. If you finish and later go to Rider, you may get a $2,000 scholarship each year."
+  },
+  "credentialEarned": null,
+  "howToApply": {
+    "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/filmmaking-academy",
+    "steps": [
+      "Register on the program's page.",
+      "Pay the full price, or pay $150 and set up a payment plan."
+    ]
+  },
+  "offerings": [
+    {
+      "id": "summer-2027",
+      "term": "Summer 2027",
+      "applicationOpens": null,
+      "applicationDeadline": null,
+      "rollingAdmission": null,
+      "startDate": "2027-08-01",
+      "endDate": "2027-08-06",
+      "duration": null,
+      "schedule": null,
+      "status": "open"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/filmmaking-academy",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "title",
+        "howToApply.url"
+      ],
+      "excerpt": "Filmmaking Academy | Rider University"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.format"
+      ],
+      "excerpt": "All summer programs take place on Rider University's Lawrenceville campus and are designed as residential experiences."
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/filmmaking-academy",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "location.city",
+        "location.county",
+        "location.state",
+        "location.zip"
+      ],
+      "excerpt": "2083 Lawrenceville Road Lawrenceville, NJ 08648"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/filmmaking-academy",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.type",
+        "cost.tuitionUsd",
+        "cost.costNotes"
+      ],
+      "excerpt": "Tuition $1,500 (includes room and board)"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.costNotes",
+        "howToApply.steps"
+      ],
+      "excerpt": "Options for payment at the time of registration are paying tuition in full, or paying $150 and setting up a monthly payment plan"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "The $150 deposit per program is non-refundable."
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "cost.costNotes"
+      ],
+      "excerpt": "you may qualify for an annually renewable $2,000 scholarship"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/filmmaking-academy",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "offerings.summer-2027.startDate",
+        "offerings.summer-2027.endDate",
+        "offerings.summer-2027.term"
+      ],
+      "excerpt": "August 1-6, 2027 Jay Stern, Program Director"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/filmmaking-academy",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "offerings.summer-2027.status",
+        "howToApply.steps"
+      ],
+      "excerpt": "August 1-6, 2027 Jay Stern, Program Director Register Now"
+    },
+    {
+      "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/filmmaking-academy",
+      "sourceType": "webpage",
+      "retrievedAt": "2027-01-02",
+      "supports": [
+        "eligibility.otherRequirements"
+      ],
+      "excerpt": "Enrollment is open to high school students entering the 9th grade through those who have just completed their senior year."
+    }
+  ],
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "No age or grade on the provider's site (looked on 2027-01-02). No deadline on the provider's site (looked on 2027-01-02)."
+}
