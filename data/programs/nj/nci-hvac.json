@@ -51,7 +51,7 @@
     {
       "url": "https://www.nciedu.com/hvac-i-and-ii/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -60,7 +60,7 @@
     {
       "url": "https://www.nciedu.com/hvac-i-and-ii/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -69,7 +69,7 @@
     {
       "url": "https://www.nciedu.com/hvac-i-and-ii/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.format"
       ],
@@ -78,7 +78,7 @@
     {
       "url": "https://www.nciedu.com/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -90,7 +90,7 @@
     {
       "url": "https://www.nciedu.com/hvac-i-and-ii/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -100,7 +100,7 @@
     {
       "url": "https://www.nciedu.com/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -109,7 +109,7 @@
     {
       "url": "https://www.nciedu.com/financial-aid/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.costNotes",
@@ -120,7 +120,7 @@
     {
       "url": "https://www.nciedu.com/financial-aid/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.financialAid"
       ],
@@ -129,7 +129,7 @@
     {
       "url": "https://www.nciedu.com/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -139,17 +139,17 @@
     {
       "url": "https://www.nciedu.com/admissions/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps"
       ],
       "excerpt": "Your application should be submitted alongside a government photo ID, a copy of your high school diploma or GED certificate"
     }
   ],
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2027-01-02",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2027-01-02"
+    "nextCheckDue": "2027-01-05"
   }
 }

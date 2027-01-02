@@ -56,7 +56,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/hispanic-student-college-institute",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "cost.type",
@@ -69,7 +69,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/hispanic-student-college-institute",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.summer.duration",
         "location.format",
@@ -80,7 +80,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/hispanic-student-college-institute",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.summer.term"
       ],
@@ -89,7 +89,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/hispanic-student-college-institute",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -99,6 +99,10 @@
       "excerpt": "1 Normal Ave Montclair, NJ 07043"
     }
   ],
-  "lastVerified": "2027-01-01",
-  "verificationNotes": "The page gives no dates or application link for 2027 yet. No age or grade on the provider's site (looked on 2027-01-01). No deadline on the provider's site (looked on 2027-01-01)."
+  "lastVerified": "2027-01-02",
+  "verificationNotes": "The page gives no dates or application link for 2027 yet. No age or grade on the provider's site (looked on 2027-01-01). No deadline on the provider's site (looked on 2027-01-01).",
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2027-01-05"
+  }
 }

@@ -44,7 +44,7 @@
     {
       "url": "https://www.mccc.edu/workforce/information.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -56,7 +56,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "location.format"
@@ -66,7 +66,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.diplomaOrGedRequired"
       ],
@@ -75,7 +75,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.tuitionUsd"
@@ -85,7 +85,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.financialAid"
       ],
@@ -94,17 +94,17 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "INTRODUCTION TO DENTAL ASSISTING"
     }
   ],
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2027-01-02",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2027-01-02"
+    "nextCheckDue": "2027-01-05"
   }
 }

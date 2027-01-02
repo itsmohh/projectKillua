@@ -64,7 +64,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -73,7 +73,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "location.format"
@@ -83,7 +83,7 @@
     {
       "url": "https://www.bestcarecollege.edu/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -95,7 +95,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -105,7 +105,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.costNotes",
         "howToApply.url",
@@ -116,7 +116,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.tuitionUsd"
@@ -126,7 +126,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.costNotes"
       ],
@@ -135,7 +135,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.costNotes"
       ],
@@ -144,7 +144,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps",
         "eligibility.otherRequirements"
@@ -154,7 +154,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps",
         "eligibility.otherRequirements"
@@ -164,7 +164,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps"
       ],
@@ -173,7 +173,7 @@
     {
       "url": "https://www.bestcarecollege.edu/licensed-practical-nursing-program",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -182,7 +182,7 @@
     {
       "url": "https://www.bestcarecollege.edu/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.next-classes.term",
         "offerings.next-classes.status",
@@ -191,7 +191,7 @@
       "excerpt": "Best Care College is now accepting applications to its LPN program classes. There are day and evening classes."
     }
   ],
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2027-01-02",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",

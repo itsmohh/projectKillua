@@ -76,7 +76,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "howToApply.url"
@@ -86,7 +86,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.minAge",
         "eligibility.gradeLevels"
@@ -96,7 +96,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements",
         "howToApply.steps"
@@ -106,7 +106,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.steps"
       ],
@@ -115,7 +115,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.perCreditUsd",
@@ -126,7 +126,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "credentialEarned"
       ],
@@ -135,7 +135,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.format"
       ],
@@ -144,7 +144,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -156,7 +156,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.summer-2027.term",
         "offerings.summer-2027.applicationOpens",
@@ -167,7 +167,7 @@
     {
       "url": "https://www.montclair.edu/academics/opportunities-high-school-students/early-college-credits",
       "sourceType": "webpage",
-      "retrievedAt": "2027-01-01",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.fall-2027.term",
         "offerings.fall-2027.applicationOpens",
@@ -176,6 +176,10 @@
       "excerpt": "Fall 2027 Early College Scholars January 4, 2027 August 2, 2027"
     }
   ],
-  "lastVerified": "2027-01-01",
-  "verificationNotes": null
+  "lastVerified": "2027-01-02",
+  "verificationNotes": null,
+  "freshness": {
+    "tier": "hot",
+    "nextCheckDue": "2027-01-04"
+  }
 }

@@ -1,6 +1,39 @@
 {
-  "lastRun": "2027-01-01",
+  "lastRun": "2027-01-02",
   "queue": [
+    {
+      "listing": "governors-school-engineering",
+      "reasons": [
+        "Asked to re-check: Check that the January 7, 2027 deadline hasn't changed."
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "governors-school-sciences",
+      "reasons": [
+        "Asked to re-check: Find the exact 2027 application deadline. The program's page only says mid-January. The state's notice for the 2026 program gave January 8, 2026."
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "pctvs-practical-nursing",
+      "reasons": [
+        "Asked to re-check: Applications were due to open January 4, 2027. Check that they did, and look for a deadline."
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "listing": "aims-sterile-processing",
+      "reasons": [
+        "Page changed: https://aimseducation.edu/sterile-processing-technician",
+        "Page changed: https://aimseducation.edu/tuition-refund-policy"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
     {
       "listing": "camden-practical-nursing",
       "reasons": [
@@ -10,6 +43,15 @@
       ],
       "since": "2026-12-30",
       "lastVerified": "2026-12-27"
+    },
+    {
+      "listing": "aims-surgical-technologist",
+      "reasons": [
+        "Page changed: https://aimseducation.edu/surgical-technologist",
+        "Page changed: https://aimseducation.edu/tuition-refund-policy"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
     },
     {
       "listing": "stevens-pre-college-summer",
@@ -83,111 +125,230 @@
       "lastVerified": "2026-12-28"
     },
     {
-      "listing": "essex-college-courses-in-high-school",
+      "listing": "aims-ekg-phlebotomy",
       "reasons": [
-        "Page changed: https://www.essex.edu/pre-college-readiness/"
+        "Page changed: https://aimseducation.edu/ekg-phlebotomy-technician",
+        "Page changed: https://aimseducation.edu/tuition-refund-policy"
       ],
-      "since": "2027-01-01",
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "aims-medical-billing",
+      "reasons": [
+        "Page changed: https://aimseducation.edu/medical-billing-and-coding",
+        "Page changed: https://aimseducation.edu/tuition-refund-policy"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "american-institute-clifton-electrical",
+      "reasons": [
+        "Page changed: https://www.americaninstitute.edu/locations/clifton/",
+        "Page changed: https://www.americaninstitute.edu/electrical-trades-technology/",
+        "Page changed: https://www.americaninstitute.edu/admissions/admission-process/",
+        "Page changed: https://www.americaninstitute.edu/admissions/faq/",
+        "Page changed: https://www.americaninstitute.edu/financial-aid/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "american-institute-somerset-electrical",
+      "reasons": [
+        "Page changed: https://www.americaninstitute.edu/locations/somerset/",
+        "Page changed: https://www.americaninstitute.edu/electrical-trades-technology/",
+        "Page changed: https://www.americaninstitute.edu/",
+        "Page changed: https://www.americaninstitute.edu/admissions/admission-process/",
+        "Page changed: https://www.americaninstitute.edu/admissions/faq/",
+        "Page changed: https://www.americaninstitute.edu/financial-aid/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "bergen-youth-career-services",
+      "reasons": [
+        "Page changed: https://bergenjobcenter.com/specialized-support/",
+        "Page changed: https://bergenjobcenter.com/contact/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "best-care-practical-nursing",
+      "reasons": [
+        "Page changed: https://www.bestcarecollege.edu/licensed-practical-nursing-program",
+        "Page changed: https://www.bestcarecollege.edu/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "brookdale-dental-assistant",
+      "reasons": [
+        "Page changed: https://www.brookdalecc.edu/continuinged/healthcare/dental/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "brookdale-film-academy",
+      "reasons": [
+        "Page changed: https://www.brookdalecc.edu/continuinged/careerdevelopment/nj-film-academy-programs/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "brookdale-full-stack-developer",
+      "reasons": [
+        "Page changed: https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "brookdale-home-health-aide",
+      "reasons": [
+        "Page changed: https://www.brookdalecc.edu/continuinged/healthcare/cna/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "brookdale-it-help-desk",
+      "reasons": [
+        "Page changed: https://www.brookdalecc.edu/continuinged/information-technology/it-cloud-cybersecurity/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "brookdale-java-python",
+      "reasons": [
+        "Page changed: https://www.brookdalecc.edu/continuinged/careerdevelopment/comptraining/programming/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "brookdale-massage-therapy",
+      "reasons": [
+        "Page changed: https://www.brookdalecc.edu/continuinged/healthcare/massage-therapy/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "brookdale-medical-coding",
+      "reasons": [
+        "Page changed: https://www.brookdalecc.edu/continuinged/healthcare/med-billing/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "brookdale-pharmacy-technician",
+      "reasons": [
+        "Page changed: https://www.brookdalecc.edu/continuinged/healthcare/pharmacy-technician/"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "fortis-wayne-hvacr",
+      "reasons": [
+        "Page changed: https://www.fortis.edu/programs/skilled-trades/heating--ventilation--air-conditioning-and-refrigeration-trades.html"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "kean-upward-bound",
+      "reasons": [
+        "Page changed: https://www.kean.edu/upwardbound"
+      ],
+      "since": "2027-01-02",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "listing": "pc-age-it-training",
+      "reasons": [
+        "Page changed: https://www.pcage.edu/",
+        "Page changed: https://www.pcage.edu/live-online-faqs",
+        "Page changed: https://www.pcage.edu/financing",
+        "Page changed: https://www.pcage.edu/stipend",
+        "Page changed: https://www.pcage.edu/contact-us"
+      ],
+      "since": "2027-01-02",
       "lastVerified": "2026-12-30"
     },
     {
       "listing": "aci-dental-assistant",
       "reasons": [
-        "Page changed: https://aci.edu/primary-programs/dental-assistant-training-program/",
-        "Page changed: https://aci.edu/admissions/"
+        "Page changed: https://aci.edu/primary-programs/dental-assistant-training-program/"
       ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "listing": "ccm-challenger-program",
-      "reasons": [
-        "Page changed: https://www.ccm.edu/admissions/high-school-dual-enrollment/",
-        "Page changed: https://www.ccm.edu/admissions/bursar/",
-        "Page changed: https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/"
-      ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "listing": "ccm-data-science-apprenticeship",
-      "reasons": [
-        "Page changed: https://www.ccm.edu/programs/ai-data-science-apprenticeship-program/"
-      ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "listing": "ccm-web-development",
-      "reasons": [
-        "Page changed: https://www.ccm.edu/admissions/bursar/"
-      ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
+      "since": "2027-01-02",
+      "lastVerified": "2027-01-01"
     },
     {
       "listing": "eastwick-licensed-practical-nursing",
       "reasons": [
         "Page changed: https://eastwick.edu/program/licensed-practical-nursing/",
-        "Page changed: https://eastwick.edu/admissions/",
         "Page changed: https://eastwick.edu/admissions/financial-aid/"
       ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
+      "since": "2027-01-02",
+      "lastVerified": "2027-01-01"
     },
     {
       "listing": "eastwick-surgical-technology",
       "reasons": [
         "Page changed: https://eastwick.edu/program/surgical-technology/",
-        "Page changed: https://eastwick.edu/admissions/",
         "Page changed: https://eastwick.edu/admissions/financial-aid/"
       ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
+      "since": "2027-01-02",
+      "lastVerified": "2027-01-01"
     },
     {
       "listing": "hohokus-electrician",
       "reasons": [
         "Page changed: https://eastwick.edu/program/electrician-apprenticeship/",
-        "Page changed: https://eastwick.edu/admissions/",
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
+      "since": "2027-01-02",
+      "lastVerified": "2027-01-01"
     },
     {
       "listing": "hohokus-facilities-management",
       "reasons": [
         "Page changed: https://eastwick.edu/program/construction-technology/",
-        "Page changed: https://eastwick.edu/admissions/",
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
+      "since": "2027-01-02",
+      "lastVerified": "2027-01-01"
     },
     {
       "listing": "hohokus-plumber",
       "reasons": [
         "Page changed: https://eastwick.edu/program/plumber-apprenticeship/",
-        "Page changed: https://eastwick.edu/admissions/",
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
+      "since": "2027-01-02",
+      "lastVerified": "2027-01-01"
     },
     {
       "listing": "hohokus-welding",
       "reasons": [
-        "Page changed: https://eastwick.edu/program/welding/",
-        "Page changed: https://eastwick.edu/admissions/",
         "Page changed: https://eastwick.edu/hohokus-school-of-trades/tuition-price-table/",
         "Page changed: https://eastwick.edu/apply/"
       ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
+      "since": "2027-01-02",
+      "lastVerified": "2027-01-01"
     },
     {
       "listing": "rizzieri-barbering",
@@ -195,8 +356,8 @@
         "Page changed: https://rizzierischools.com/programs/barbering/",
         "Page changed: https://rizzierischools.com/apply-now/"
       ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
+      "since": "2027-01-02",
+      "lastVerified": "2027-01-01"
     },
     {
       "listing": "rizzieri-cosmetology",
@@ -204,8 +365,8 @@
         "Page changed: https://rizzierischools.com/programs/cosmetology/",
         "Page changed: https://rizzierischools.com/apply-now/"
       ],
-      "since": "2027-01-01",
-      "lastVerified": "2026-12-31"
+      "since": "2027-01-02",
+      "lastVerified": "2027-01-01"
     }
   ],
   "facts": {
@@ -628,6 +789,14 @@
     "monmouth-parks-seasonal-grounds": {
       "fingerprint": "062c9e12f4dcdd70",
       "changedOn": "2026-12-31"
+    },
+    "montclair-early-college-scholars": {
+      "fingerprint": "86d567591382b722",
+      "changedOn": "2027-01-02"
+    },
+    "montclair-hispanic-student-college-institute": {
+      "fingerprint": "49269e30df1a6620",
+      "changedOn": "2027-01-02"
     },
     "montclair-pre-college-summer": {
       "fingerprint": "5ac5a73e27637ef4",
