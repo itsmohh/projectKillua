@@ -148,7 +148,7 @@
     "title": "Youth Work Experience and Career Opportunity Program",
     "url": "https://oceancountycareers.com/young-adults/",
     "foundOn": "2026-12-29",
-    "program": null,
+    "program": "ocean-county-youth-work-experience",
     "skipped": null
   },
   {
@@ -412,7 +412,7 @@
     "title": "NJ GEAR UP/College Bound",
     "url": "https://www.njit.edu/precollege/nj-gear-college-bound-programs",
     "foundOn": "2027-01-01",
-    "program": null,
+    "program": "njit-gear-up-college-bound",
     "skipped": null
   },
   {
@@ -436,7 +436,7 @@
     "title": "Career Prep Program",
     "url": "https://www.mccc.edu/community_youth_career-prep.shtml",
     "foundOn": "2027-01-01",
-    "program": null,
+    "program": "mercer-career-prep",
     "skipped": null
   },
   {
@@ -468,7 +468,7 @@
     "title": "High School Solo Pianist Week",
     "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
     "foundOn": "2027-01-01",
-    "program": null,
+    "program": "rider-solo-pianist-week",
     "skipped": null
   },
   {
@@ -476,7 +476,7 @@
     "title": "Game Design Academy",
     "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
     "foundOn": "2027-01-01",
-    "program": null,
+    "program": "rider-game-design-academy",
     "skipped": null
   },
   {
@@ -484,7 +484,7 @@
     "title": "Musical Theatre Institute",
     "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
     "foundOn": "2027-01-01",
-    "program": null,
+    "program": "rider-musical-theatre-institute",
     "skipped": null
   },
   {
@@ -492,7 +492,7 @@
     "title": "BRONCast Sports Media Academy",
     "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
     "foundOn": "2027-01-01",
-    "program": null,
+    "program": "rider-broncast-sports-media-academy",
     "skipped": null
   },
   {
@@ -500,7 +500,7 @@
     "title": "Radio and Podcasting Institute",
     "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
     "foundOn": "2027-01-01",
-    "program": null,
+    "program": "rider-radio-podcasting-institute",
     "skipped": null
   },
   {
@@ -508,7 +508,7 @@
     "title": "Filmmaking Academy",
     "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts",
     "foundOn": "2027-01-01",
-    "program": null,
+    "program": "rider-filmmaking-academy",
     "skipped": null
   },
   {
@@ -516,6 +516,110 @@
     "title": "Accelerated College Experience (ACE)",
     "url": "https://www.saintpeters.edu/academics/ace/",
     "foundOn": "2027-01-01",
+    "program": "saint-peters-ace",
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186283",
+    "title": "TV Camp",
+    "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/tv-camp",
+    "foundOn": "2027-01-02",
+    "program": "rider-tv-camp",
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186283",
+    "title": "Summer Organ Institute",
+    "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/summer-organ-institute",
+    "foundOn": "2027-01-02",
+    "program": "rider-summer-organ-institute",
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186283",
+    "title": "DJ Academy",
+    "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/dj-academy",
+    "foundOn": "2027-01-02",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186283",
+    "title": "Solo Vocal Artist",
+    "url": "https://www.rider.edu/westminster-conservatory/precollege-summer-arts/solo-vocal-artist",
+    "foundOn": "2027-01-02",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186584",
+    "title": "Pre-College Summer Courses",
+    "url": "https://www.shu.edu/summer/pre-college-summer-courses.html",
+    "foundOn": "2027-01-02",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186618",
+    "title": "Pre-College Courses",
+    "url": "https://www.steu.edu/admissions/special-programs.html",
+    "foundOn": "2027-01-02",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186867",
+    "title": "Accessing Careers in Engineering and Science (ACES)",
+    "url": "https://www.stevens.edu/admissions/pre-college-programs/aces",
+    "foundOn": "2027-01-02",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-186867",
+    "title": "Art Harper Saturday Academy",
+    "url": "https://www.stevens.edu/admissions/pre-college-programs/art-harper-saturday-academy",
+    "foundOn": "2027-01-02",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "nces-3407570",
+    "title": "HCST full-time high schools",
+    "url": "https://hcstonline.org/admissions/",
+    "foundOn": "2027-01-02",
+    "program": "hudson-tech-high-schools",
+    "skipped": null
+  },
+  {
+    "institution": "nces-3407570",
+    "title": "Explore Middle School",
+    "url": "https://explore.hcstonline.org/admissions/",
+    "foundOn": "2027-01-02",
+    "program": null,
+    "skipped": "A middle school for students now in 5th grade"
+  },
+  {
+    "institution": "nces-3402730",
+    "title": "GED preparation",
+    "url": "https://capemaytech.com/programs-departments/adult-community-education/free-adult-education-classes/",
+    "foundOn": "2027-01-02",
+    "program": null,
+    "skipped": "Adult education classes, not a program for young people"
+  },
+  {
+    "institution": "ipeds-185536",
+    "title": "Medical Assistant and Phlebotomy certificates",
+    "url": "https://middlesexcollege.edu/workforce-development/professional-certifications/",
+    "foundOn": "2027-01-02",
+    "program": null,
+    "skipped": null
+  },
+  {
+    "institution": "ipeds-185536",
+    "title": "Understanding Electricity certificates",
+    "url": "https://middlesexcollege.edu/workforce-development/trade-courses/",
+    "foundOn": "2027-01-02",
     "program": null,
     "skipped": null
   }

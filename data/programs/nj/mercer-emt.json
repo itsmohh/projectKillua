@@ -62,7 +62,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title",
         "location.format"
@@ -72,7 +72,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -84,7 +84,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -93,7 +93,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.minAge"
       ],
@@ -102,7 +102,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.minAge"
       ],
@@ -111,7 +111,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -120,7 +120,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.otherRequirements"
       ],
@@ -129,7 +129,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -140,7 +140,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.url",
         "howToApply.steps"
@@ -150,7 +150,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.spring-2027.term"
       ],
@@ -159,7 +159,7 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.spring-2027.startDate",
         "offerings.spring-2027.endDate"
@@ -169,17 +169,17 @@
     {
       "url": "https://www.mccc.edu/workforce/we-cs-health-professions.shtml",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.spring-2027.schedule"
       ],
       "excerpt": "Spring: 6:00 p.m. - 10:00 p.m (Weekdays); 8:00 a.m. - 4:00 p.m. (Saturdays"
     }
   ],
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2027-01-02",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",
-    "nextCheckDue": "2027-01-02"
+    "nextCheckDue": "2027-01-05"
   }
 }

@@ -67,7 +67,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/dental/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.city",
         "location.county",
@@ -79,7 +79,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/dental/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "eligibility.minAge",
         "eligibility.diplomaOrGedRequired"
@@ -89,7 +89,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/dental/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -98,7 +98,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/dental/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "title"
       ],
@@ -107,7 +107,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/dental/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "location.format"
       ],
@@ -116,7 +116,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/dental/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "cost.type",
         "cost.tuitionUsd",
@@ -127,7 +127,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/dental/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.spring-2027.term",
         "offerings.spring-2027.startDate",
@@ -139,7 +139,7 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/dental/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "offerings.summer-2027.term",
         "offerings.summer-2027.startDate",
@@ -151,14 +151,14 @@
     {
       "url": "https://www.brookdalecc.edu/continuinged/healthcare/dental/",
       "sourceType": "webpage",
-      "retrievedAt": "2026-12-30",
+      "retrievedAt": "2027-01-02",
       "supports": [
         "howToApply.url"
       ],
       "excerpt": "Dental Assistant"
     }
   ],
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2027-01-02",
   "verificationNotes": null,
   "freshness": {
     "tier": "hot",
